@@ -1,21 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915536",
-  "creado": "2026-11-05T16:50:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-levski-sofia-jagiellonia-bialystok.png"
-  ],
-  "titulo": "Levski Sofia 1–0 Jagiellonia Bialystok",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,132,216,115,759,825 cannot be found.\",\"fbtrace_id\":\"AI0Rgk0DECDlqTbkx8BZLiR\"}}",
-  "intentos": 1,
-  "ig_id": "18132761680704075",
-  "publicado": "2026-11-05T20:02:35+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915527",
   "creado": "2026-11-05T16:50:21-03:00",
   "archivos": [
@@ -5394,5 +5379,16 @@
   "enviado": true,
   "ig_id": "18114195527183340",
   "publicado": "2026-11-28T15:16:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875081",
+  "creado": "2026-11-28T13:24:33-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/ita1-frosinone-parma.png"
+  ],
+  "titulo": "Frosinone 3–0 Parma",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "ita1-frosinone-parma",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "Frosinone",
+  "visita": "Parma",
+  "gl": 3,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "55'",
+    "jugador": "Tomas Bobcek",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "61'",
+    "jugador": "Tomas Bobcek",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "79'",
+    "jugador": "Tomas Bobcek",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "28'",
+    "jugador": "Enrico Del Prato",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Ilario Monterisi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Hans Nicolussi Caviglia",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Nesta Elphege",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
