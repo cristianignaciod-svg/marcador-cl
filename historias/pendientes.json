@@ -1,30 +1,76 @@
 [
  {
-  "id": "chipb-magallanes-san-marcos",
-  "liga": "chi.pb",
+  "id": "chi1-coquimbo-unido-deportes-limache",
+  "liga": "chi.1",
   "fase": "",
   "fecha": "2026-11-28",
-  "local": "Magallanes",
-  "visita": "San Marcos",
-  "gl": 1,
+  "local": "Coquimbo Unido",
+  "visita": "Deportes Limache",
+  "gl": 3,
   "gv": 1,
   "goles": [
    {
-    "min": "75'",
-    "jugador": "Gonzalo Reyes",
+    "min": "14'",
+    "jugador": "Benjamín Chandía",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Cesar Fuentes",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "86'",
-    "jugador": "Ignacio Serpa",
+    "min": "58'",
+    "jugador": "Luis Riveros",
     "lado": "local",
     "penal": false,
     "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Guido Vadalá",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
    }
   ],
-  "tarjetas": [],
-  "anulados": []
+  "tarjetas": [
+   {
+    "min": "22'",
+    "jugador": "Luis Riveros",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "29'",
+    "jugador": "Francisco Salinas",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Gonzalo Sosa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "82'",
+    "jugador": "Salvador Cordero",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Sebastián Galani",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  }
 ]
