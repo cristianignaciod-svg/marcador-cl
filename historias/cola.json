@@ -5391,8 +5391,10 @@
   ],
   "titulo": "Angers 2–5 Lens",
   "liga": "fra.1",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,137,516,326,759,825 cannot be found.\",\"fbtrace_id\":\"AGSBCtNlnoDLob6jpVybCg2\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "17953978017349197",
+  "publicado": "2026-11-28T18:44:40+00:00"
  }
 ]
