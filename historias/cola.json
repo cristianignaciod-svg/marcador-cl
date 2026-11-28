@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915523",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-sunderland-dinamo-zagreb.png"
-  ],
-  "titulo": "Sunderland 0–2 Dinamo Zagreb",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18077938268726754",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915529",
   "creado": "2026-11-05T19:29:50-03:00",
   "archivos": [
@@ -5396,5 +5383,16 @@
   "enviado": true,
   "ig_id": "17984442240068781",
   "publicado": "2026-11-28T19:43:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884726",
+  "creado": "2026-11-28T17:13:02-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/ger1-vfb-stuttgart-eintracht.png"
+  ],
+  "titulo": "VfB Stuttgart 2–2 Eintracht",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]
