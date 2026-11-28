@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Real Madrid: ESPN 33 pts/13 PJ, FotMob 34 pts/14 PJ"
+   "pendiente": "Real Madrid: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -948,10 +948,42 @@
        "color": "#81D6AC"
       },
       {
+       "equipo": "Brentford",
+       "largo": "Brentford",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+       "pos": 5,
+       "pj": 12,
+       "g": 5,
+       "e": 5,
+       "p": 2,
+       "gf": 24,
+       "gc": 11,
+       "dg": 13,
+       "pts": 20,
+       "zona": "Europa League",
+       "color": "##B5E7CE"
+      },
+      {
+       "equipo": "Leeds",
+       "largo": "Leeds United",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+       "pos": 6,
+       "pj": 12,
+       "g": 5,
+       "e": 5,
+       "p": 2,
+       "gf": 17,
+       "gc": 9,
+       "dg": 8,
+       "pts": 20,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Bournemouth",
        "largo": "AFC Bournemouth",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-       "pos": 5,
+       "pos": 7,
        "pj": 11,
        "g": 5,
        "e": 3,
@@ -960,38 +992,6 @@
        "gc": 14,
        "dg": 4,
        "pts": 18,
-       "zona": "Europa League",
-       "color": "##B5E7CE"
-      },
-      {
-       "equipo": "Brentford",
-       "largo": "Brentford",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-       "pos": 6,
-       "pj": 11,
-       "g": 4,
-       "e": 5,
-       "p": 2,
-       "gf": 20,
-       "gc": 11,
-       "dg": 9,
-       "pts": 17,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Leeds",
-       "largo": "Leeds United",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-       "pos": 7,
-       "pj": 11,
-       "g": 4,
-       "e": 5,
-       "p": 2,
-       "gf": 14,
-       "gc": 9,
-       "dg": 5,
-       "pts": 17,
        "zona": null,
        "color": null
       },
@@ -1044,10 +1044,26 @@
        "color": null
       },
       {
+       "equipo": "Aston Villa",
+       "largo": "Aston Villa",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+       "pos": 11,
+       "pj": 12,
+       "g": 3,
+       "e": 6,
+       "p": 3,
+       "gf": 16,
+       "gc": 19,
+       "dg": -3,
+       "pts": 15,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Hull City",
        "largo": "Hull City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-       "pos": 11,
+       "pos": 12,
        "pj": 11,
        "g": 3,
        "e": 5,
@@ -1055,22 +1071,6 @@
        "gf": 13,
        "gc": 11,
        "dg": 2,
-       "pts": 14,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Aston Villa",
-       "largo": "Aston Villa",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-       "pos": 12,
-       "pj": 11,
-       "g": 3,
-       "e": 5,
-       "p": 3,
-       "gf": 14,
-       "gc": 17,
-       "dg": -3,
        "pts": 14,
        "zona": null,
        "color": null
@@ -1108,17 +1108,33 @@
        "color": null
       },
       {
+       "equipo": "Ipswich",
+       "largo": "Ipswich Town",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+       "pos": 15,
+       "pj": 12,
+       "g": 3,
+       "e": 3,
+       "p": 6,
+       "gf": 17,
+       "gc": 24,
+       "dg": -7,
+       "pts": 12,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Coventry",
        "largo": "Coventry City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-       "pos": 15,
-       "pj": 11,
+       "pos": 16,
+       "pj": 12,
        "g": 4,
        "e": 0,
-       "p": 7,
+       "p": 8,
        "gf": 13,
-       "gc": 21,
-       "dg": -8,
+       "gc": 24,
+       "dg": -11,
        "pts": 12,
        "zona": null,
        "color": null
@@ -1127,7 +1143,7 @@
        "equipo": "Fulham",
        "largo": "Fulham",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-       "pos": 16,
+       "pos": 17,
        "pj": 11,
        "g": 2,
        "e": 5,
@@ -1135,22 +1151,6 @@
        "gf": 11,
        "gc": 13,
        "dg": -2,
-       "pts": 11,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Ipswich",
-       "largo": "Ipswich Town",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-       "pos": 17,
-       "pj": 11,
-       "g": 3,
-       "e": 2,
-       "p": 6,
-       "gf": 15,
-       "gc": 22,
-       "dg": -7,
        "pts": 11,
        "zona": null,
        "color": null
@@ -1176,13 +1176,13 @@
        "largo": "Manchester United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
        "pos": 19,
-       "pj": 11,
+       "pj": 12,
        "g": 1,
        "e": 5,
-       "p": 5,
+       "p": 6,
        "gf": 14,
-       "gc": 23,
-       "dg": -9,
+       "gc": 27,
+       "dg": -13,
        "pts": 8,
        "zona": "Relegation",
        "color": "#FF7F84"
@@ -1206,12 +1206,11 @@
      ]
     }
    ],
-   "actualizado": "2026-11-27T19:54-03:00",
+   "actualizado": "2026-11-28T17:23-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Aston Villa: ESPN 14 pts/11 PJ, FotMob 15 pts/12 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1819,7 +1818,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "PSG: ESPN 26 pts/11 PJ, FotMob 27 pts/12 PJ"
+   "pendiente": "PSG: ESPN 26 pts/11 PJ, FotMob 29 pts/12 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
