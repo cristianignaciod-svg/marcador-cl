@@ -2,7 +2,7 @@
  "errores": [],
  "eventos": {
   "chi.1": [
-   "401850705 STATUS_SECOND_HALF 2026-11-28T21:00Z",
+   "401850705 STATUS_HALFTIME 2026-11-28T21:00Z",
    "401850706 STATUS_SCHEDULED 2026-11-28T23:30Z",
    "401850704 STATUS_SCHEDULED 2026-11-29T21:00Z",
    "401850702 STATUS_SCHEDULED 2026-11-29T21:00Z",
@@ -37,7 +37,7 @@
   "uefa.champions": [],
   "uefa.europa": [],
   "conmebol.libertadores": [
-   "401912519 STATUS_FULL_TIME 2026-11-28T20:00Z"
+   "401912519 STATUS_SECOND_HALF 2026-11-28T20:00Z"
   ],
   "ger.1": [
    "401884720 STATUS_FULL_TIME 2026-11-27T19:30Z",
@@ -51,7 +51,7 @@
    "401875004 STATUS_FULL_TIME 2026-11-27T19:45Z",
    "401875081 STATUS_FULL_TIME 2026-11-28T14:00Z",
    "401874826 STATUS_FULL_TIME 2026-11-28T17:00Z",
-   "401874977 STATUS_SECOND_HALF 2026-11-28T19:45Z"
+   "401874977 STATUS_FULL_TIME 2026-11-28T19:45Z"
   ],
   "fra.1": [
    "401876392 STATUS_FULL_TIME 2026-11-27T19:45Z",
@@ -66,14 +66,8 @@
    "401936413 STATUS_SCHEDULED 2026-11-29T01:00Z"
   ]
  },
- "cruce": {
-  "fra.1:401876387": [
-   "partido no encontrado en FotMob: sin segunda fuente"
-  ]
- },
  "tablas_web": {
-  "chi.1": "Coquimbo Unido: ESPN 41 pts/28 PJ, FotMob 42 pts/29 PJ",
-  "esp.1": "Real Madrid: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ",
-  "fra.1": "PSG: ESPN 26 pts/11 PJ, FotMob 29 pts/12 PJ"
+  "chi.1": "Coquimbo Unido: ESPN 41 pts/28 PJ, FotMob 44 pts/29 PJ",
+  "esp.1": "Real Madrid: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ"
  }
 }

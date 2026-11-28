@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882809",
-  "creado": "2026-11-06T19:02:58-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/esp1-sevilla-alaves.png"
-  ],
-  "titulo": "Sevilla 0–0 Alavés",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "17996977820842303",
-  "publicado": "2026-11-06T22:03:24+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401874815",
   "creado": "2026-11-06T19:02:58-03:00",
   "archivos": [
@@ -5394,5 +5381,16 @@
   "enviado": true,
   "ig_id": "18028407287938174",
   "publicado": "2026-11-28T22:19:28+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874977",
+  "creado": "2026-11-28T19:30:56-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/ita1-inter-genova.png"
+  ],
+  "titulo": "Inter 4–0 Génova",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

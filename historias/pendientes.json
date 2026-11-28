@@ -1,188 +1,38 @@
 [
  {
-  "id": "esp1-real-madrid-alaves",
-  "liga": "esp.1",
+  "id": "ita1-inter-genova",
+  "liga": "ita.1",
   "fase": "",
   "fecha": "2026-11-28",
-  "local": "Real Madrid",
-  "visita": "Alavés",
-  "gl": 1,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "22'",
-    "jugador": "Toni Martínez",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "61'",
-    "jugador": "Ángel Pérez",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "69'",
-    "jugador": "Kylian Mbappé",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "74'",
-    "jugador": "Antonio Sivera",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "74'",
-    "jugador": "Ibrahima Konaté",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "75'",
-    "jugador": "Selu Diallo",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "78'",
-    "jugador": "Jonny",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "88'",
-    "jugador": "Jude Bellingham",
-    "lado": "local",
-    "tipo": "doble"
-   },
-   {
-    "min": "90+6'",
-    "jugador": "Bernardo Silva",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "conmebollibertadores-palmeiras-estudiantes-de-la-plata",
-  "liga": "conmebol.libertadores",
-  "fase": "",
-  "fecha": "2026-11-28",
-  "local": "Palmeiras",
-  "visita": "Estudiantes de La Plata",
-  "gl": 1,
+  "local": "Inter",
+  "visita": "Génova",
+  "gl": 4,
   "gv": 0,
   "goles": [
    {
-    "min": "52'",
-    "jugador": "Ramón Sosa",
+    "min": "29'",
+    "jugador": "Lautaro Martínez",
     "lado": "local",
     "penal": false,
     "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "23'",
-    "jugador": "Leandro González Pírez",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "33'",
-    "jugador": "José Manuel López",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "34'",
-    "jugador": "Agustín Giay",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "39'",
-    "jugador": "Tomas Palacios",
-    "lado": "visita",
-    "tipo": "amarilla"
    },
    {
     "min": "40'",
-    "jugador": "Carlos Miguel",
+    "jugador": "Marcus Thuram",
     "lado": "local",
-    "tipo": "amarilla"
+    "penal": false,
+    "autogol": false
    },
    {
-    "min": "41'",
-    "jugador": "Marcos Rojo",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "64'",
-    "jugador": "Eric Meza",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "65'",
-    "jugador": "Alexander Barboza",
+    "min": "45+3'",
+    "jugador": "Petar Sucic",
     "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "81'",
-    "jugador": "Santiago Núñez",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-le-havre-ac-strasbourg",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-11-28",
-  "local": "Le Havre AC",
-  "visita": "Strasbourg",
-  "gl": 1,
-  "gv": 3,
-  "goles": [
-   {
-    "min": "7'",
-    "jugador": "Conrad Harder",
-    "lado": "visita",
-    "penal": false,
+    "penal": true,
     "autogol": false
    },
    {
-    "min": "58'",
-    "jugador": "Sebastian Nanasi",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "88'",
-    "jugador": "Samir El Mourabet",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90'",
-    "jugador": "Sota Nakamura",
+    "min": "54'",
+    "jugador": "Marcus Thuram",
     "lado": "local",
     "penal": false,
     "autogol": false
@@ -190,208 +40,25 @@
   ],
   "tarjetas": [
    {
-    "min": "34'",
-    "jugador": "Ismael Doukoure",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "49'",
-    "jugador": "Mbwana Samatta",
-    "lado": "local",
-    "tipo": "roja"
-   },
-   {
-    "min": "53'",
-    "jugador": "Tyrese Noubissie",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-le-mans-lille",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-11-28",
-  "local": "Le Mans",
-  "visita": "Lille",
-  "gl": 2,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "45+2'",
-    "jugador": "Louis Mafouta",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "61'",
-    "jugador": "Ayase Ueda",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "88'",
-    "jugador": "Antoine Rabillard",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "18'",
-    "jugador": "Benjamin André",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "35'",
-    "jugador": "Nabil Bentaleb",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "41'",
-    "jugador": "Isaac Cossier",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "43'",
-    "jugador": "Harold Voyer",
+    "min": "17'",
+    "jugador": "Nicolò Barella",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "53'",
-    "jugador": "Rayan Bamba",
+    "min": "28'",
+    "jugador": "Carlos Augusto",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "68'",
-    "jugador": "Maxima Goffi",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90'",
-    "jugador": "Erwan Colas",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+1'",
-    "jugador": "Dilane Bakwa",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+6'",
-    "jugador": "Basar Önal",
+    "min": "73'",
+    "jugador": "Alessandro Marcandalli",
     "lado": "visita",
     "tipo": "amarilla"
    }
   ],
   "anulados": [],
   "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-nice-troyes",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-11-28",
-  "local": "Nice",
-  "visita": "Troyes",
-  "gl": 4,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "8'",
-    "jugador": "Youssouf Ndayishimiye",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "24'",
-    "jugador": "Mouhamed Diop",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "36'",
-    "jugador": "Elye Wahi",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "65'",
-    "jugador": "Elye Wahi",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "69'",
-    "jugador": "Elye Wahi",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "47'",
-    "jugador": "Sofiane Diop",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-psg-lorient",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-11-28",
-  "local": "PSG",
-  "visita": "Lorient",
-  "gl": 2,
-  "gv": 0,
-  "goles": [
-   {
-    "min": "32'",
-    "jugador": "Senny Mayulu",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "67'",
-    "jugador": "Ousmane Dembélé",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "84'",
-    "jugador": "Quentin Ndjantou",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": []
  }
 ]
