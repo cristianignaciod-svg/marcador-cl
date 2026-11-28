@@ -5363,7 +5363,9 @@
   ],
   "titulo": "Málaga 3–4 Athletic",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18477698527186347",
+  "publicado": "2026-11-28T17:15:53+00:00"
  },
  {
   "tipo": "historia",
@@ -5374,7 +5376,9 @@
   ],
   "titulo": "Leeds 3–0 Coventry",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"A-FxyJimkoR1bmp1FWYuV_S\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -5385,6 +5389,8 @@
   ],
   "titulo": "Man. United 0–4 Brentford",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18038882360666035",
+  "publicado": "2026-11-28T17:15:53+00:00"
  }
 ]
