@@ -5367,7 +5367,9 @@
   ],
   "titulo": "Elche 2–3 Atlético",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18123639850955107",
+  "publicado": "2026-11-28T19:43:13+00:00"
  },
  {
   "tipo": "historia",
@@ -5378,7 +5380,9 @@
   ],
   "titulo": "Ipswich 2–2 Aston Villa",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18178886821455230",
+  "publicado": "2026-11-28T19:43:13+00:00"
  },
  {
   "tipo": "historia",
@@ -5389,6 +5393,8 @@
   ],
   "titulo": "Torino 1–2 Lazio",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17984442240068781",
+  "publicado": "2026-11-28T19:43:13+00:00"
  }
 ]
