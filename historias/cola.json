@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841659",
-  "creado": "2026-11-05T17:12:10-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/arg1-aldosivi-river-plate.png"
-  ],
-  "titulo": "Aldosivi 0–2 River Plate",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18231354046327108",
-  "publicado": "2026-11-05T20:12:32+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915533",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-leverkusen-marseille.png"
-  ],
-  "titulo": "Leverkusen 0–1 Marseille",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17936061198142921",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915525",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-benfica-lech-poznan.png"
-  ],
-  "titulo": "Benfica 3–1 Lech Poznan",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18134883623506780",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915531",
   "creado": "2026-11-05T18:58:21-03:00",
   "archivos": [
@@ -5392,5 +5353,38 @@
   "enviado": true,
   "ig_id": "18139952860726461",
   "publicado": "2026-11-28T17:04:39+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882790",
+  "creado": "2026-11-28T14:15:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/esp1-malaga-athletic.png"
+  ],
+  "titulo": "Málaga 3–4 Athletic",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879227",
+  "creado": "2026-11-28T14:15:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/eng1-leeds-coventry.png"
+  ],
+  "titulo": "Leeds 3–0 Coventry",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879226",
+  "creado": "2026-11-28T14:15:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/eng1-man-united-brentford.png"
+  ],
+  "titulo": "Man. United 0–4 Brentford",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
