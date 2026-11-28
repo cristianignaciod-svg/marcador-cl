@@ -5326,7 +5326,9 @@
   ],
   "titulo": "Real Madrid 1–2 Alavés",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17950317435362375",
+  "publicado": "2026-11-28T22:19:28+00:00"
  },
  {
   "tipo": "historia",
@@ -5337,7 +5339,9 @@
   ],
   "titulo": "Palmeiras 1–0 Estudiantes de La Plata",
   "liga": "conmebol.libertadores",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17996384964073144",
+  "publicado": "2026-11-28T22:19:28+00:00"
  },
  {
   "tipo": "historia",
@@ -5348,7 +5352,9 @@
   ],
   "titulo": "Le Havre AC 1–3 Strasbourg",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18122554909952257",
+  "publicado": "2026-11-28T22:19:28+00:00"
  },
  {
   "tipo": "historia",
@@ -5359,7 +5365,9 @@
   ],
   "titulo": "Le Mans 2–1 Lille",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18119189189151581",
+  "publicado": "2026-11-28T22:19:28+00:00"
  },
  {
   "tipo": "historia",
@@ -5370,7 +5378,9 @@
   ],
   "titulo": "Nice 4–1 Troyes",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18142346779650340",
+  "publicado": "2026-11-28T22:19:28+00:00"
  },
  {
   "tipo": "historia",
@@ -5381,6 +5391,8 @@
   ],
   "titulo": "PSG 2–0 Lorient",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18028407287938174",
+  "publicado": "2026-11-28T22:19:28+00:00"
  }
 ]
