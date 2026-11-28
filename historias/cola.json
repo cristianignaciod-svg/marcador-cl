@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915538",
-  "creado": "2026-11-05T16:50:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-anderlecht-rb-salzburg.png"
-  ],
-  "titulo": "Anderlecht 2–0 RB Salzburg",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17900756199398900",
-  "publicado": "2026-11-05T19:50:57+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915526",
   "creado": "2026-11-05T16:50:21-03:00",
   "archivos": [
@@ -5393,5 +5380,17 @@
   "enviado": true,
   "ig_id": "18129348968483969",
   "publicado": "2026-11-28T01:09:25+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-11-28",
+  "creado": "2026-11-28T09:21:55-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/agenda-2026-11-28-1.png",
+   "historias/img/2026-11-28/agenda-2026-11-28-2.png"
+  ],
+  "titulo": "Hoy se juega (11 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]

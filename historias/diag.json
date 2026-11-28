@@ -65,5 +65,22 @@
    "401936353 STATUS_SCHEDULED 2026-11-28T23:00Z",
    "401936413 STATUS_SCHEDULED 2026-11-29T01:00Z"
   ]
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Paderborn-Schalke 04",
+   "FC Köln-Elversberg",
+   "Hamburgo-Bayern Múnich",
+   "Mainz-Union Berlín",
+   "Stuttgart-Eintracht Frankfurt",
+   "Frosinone-Parma",
+   "Inter-Genoa",
+   "Angers-Lens",
+   "PSG-Lorient",
+   "Niza-Troyes",
+   "Le Mans-Lille",
+   "Le Havre-Estrasburgo"
+  ]
  }
 }
