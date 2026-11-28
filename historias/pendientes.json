@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": "chipb-magallanes-san-marcos",
+  "liga": "chi.pb",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "Magallanes",
+  "visita": "San Marcos",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "75'",
+    "jugador": "Gonzalo Reyes",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Ignacio Serpa",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": []
+ }
+]
