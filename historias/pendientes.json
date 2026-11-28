@@ -1,1 +1,249 @@
-[]
+[
+ {
+  "id": "ger1-fc-cologne-sv-elversberg",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "FC Cologne",
+  "visita": "SV Elversberg",
+  "gl": 5,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "8'",
+    "jugador": "Marius Bulter",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "16'",
+    "jugador": "Said El Mala",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "39'",
+    "jugador": "Marius Bulter",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "63'",
+    "jugador": "Marius Bulter",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "68'",
+    "jugador": "Said El Mala",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "64'",
+    "jugador": "Linton Maina",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Maximilian Rohr",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "ger1-hamburg-sv-bayern",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "Hamburg SV",
+  "visita": "Bayern",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "44'",
+    "jugador": "Joshua Kimmich",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "45'",
+    "jugador": "David Møller Wolfe",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "Zakaria El Ouahdi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Bakery Jatta",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-mainz-1-fc-union-berlin",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "Mainz",
+  "visita": "1. FC Union Berlin",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "37'",
+    "jugador": "Janik Haberer",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "85'",
+    "jugador": "Phillip Tietz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Anthony Caci",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "39'",
+    "jugador": "Anthony Caci",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Ransford-Yeboah Königsdörffer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Frederik Ronnow",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-sc-paderborn-07-schalke-04",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "SC Paderborn 07",
+  "visita": "Schalke 04",
+  "gl": 8,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "21'",
+    "jugador": "Jano Horst",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "39'",
+    "jugador": "Stefano Marino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Stefano Marino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "Steffen Tigges",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "57'",
+    "jugador": "Stefano Marino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "59'",
+    "jugador": "Adil Aouchiche",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "73'",
+    "jugador": "Deniz Zeitler",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "85'",
+    "jugador": "Gabriel Vidovic",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Felix Götze",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "45+4'",
+    "jugador": "Loris Karius",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Mert Can Ayhan",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
