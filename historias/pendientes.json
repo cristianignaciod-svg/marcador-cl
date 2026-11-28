@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "id": "esp1-betis-rayo",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-11-28",
+  "local": "Betis",
+  "visita": "Rayo",
+  "gl": 0,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "72'",
+    "jugador": "Jorge de Frutos",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "19'",
+    "jugador": "Sergio Camello",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Junior Firpo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Isco",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "75'",
+    "jugador": "Unai López",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Abde Ezzalzouli",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Nelson Deossa",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
