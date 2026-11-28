@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915522",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-celtic-besiktas.png"
-  ],
-  "titulo": "Celtic 3–2 Besiktas",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18136561435658789",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915532",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-hapoel-be-er-ofi-crete.png"
-  ],
-  "titulo": "Hapoel Be'er 0–2 OFI Crete",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18138927559636819",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915524",
-  "creado": "2026-11-05T18:58:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-sk-sturm-graz-nk-celje.png"
-  ],
-  "titulo": "SK Sturm Graz 2–3 NK Celje",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18177100201453702",
-  "publicado": "2026-11-05T21:59:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915523",
   "creado": "2026-11-05T18:58:21-03:00",
   "archivos": [
@@ -5396,5 +5357,38 @@
   "intentos": 1,
   "ig_id": "17953978017349197",
   "publicado": "2026-11-28T18:44:40+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882793",
+  "creado": "2026-11-28T16:42:26-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/esp1-elche-atletico.png"
+  ],
+  "titulo": "Elche 2–3 Atlético",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878752",
+  "creado": "2026-11-28T16:42:26-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/eng1-ipswich-aston-villa.png"
+  ],
+  "titulo": "Ipswich 2–2 Aston Villa",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874826",
+  "creado": "2026-11-28T16:42:26-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/ita1-torino-lazio.png"
+  ],
+  "titulo": "Torino 1–2 Lazio",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
