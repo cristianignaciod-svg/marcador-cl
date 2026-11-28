@@ -1,86 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915529",
-  "creado": "2026-11-05T19:29:50-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-az-alkmaar-juventus.png"
-  ],
-  "titulo": "AZ Alkmaar 1–2 Juventus",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18116239076585982",
-  "publicado": "2026-11-05T22:30:42+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915530",
-  "creado": "2026-11-05T19:29:50-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-torreense-ararat-armenia.png"
-  ],
-  "titulo": "Torreense 3–2 Ararat-Armenia",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17977010457152777",
-  "publicado": "2026-11-05T22:30:42+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401841667",
-  "creado": "2026-11-05T21:16:41-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/arg1-gimnasia-la-plata-belgrano-cordoba.png"
-  ],
-  "titulo": "Gimnasia La Plata 2–1 Belgrano (Córdoba)",
-  "liga": "arg.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,132,249,814,759,825 cannot be found.\",\"fbtrace_id\":\"As6V000vUp3342-U40Ss8Xk\"}}",
-  "intentos": 1,
-  "ig_id": "18118557989091499",
-  "publicado": "2026-11-06T00:27:01+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-06",
-  "creado": "2026-11-06T09:25:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/agenda-2026-11-06-1.png"
-  ],
-  "titulo": "Hoy se juega (2 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "17994133137115642",
-  "publicado": "2026-11-06T12:26:11+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401841670",
-  "creado": "2026-11-06T17:16:42-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/arg1-barracas-central-racing-club.png"
-  ],
-  "titulo": "Barracas Central 2–0 Racing Club",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18640151974040015",
-  "publicado": "2026-11-06T20:17:08+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884739",
-  "creado": "2026-11-06T18:52:52-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/ger1-hamburg-sv-borussia-monchengladbach.png"
-  ],
-  "titulo": "Hamburg SV 3–1 Borussia Monchengladbach",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18143133664619378",
-  "publicado": "2026-11-06T21:53:23+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882809",
   "creado": "2026-11-06T19:02:58-03:00",
   "archivos": [
@@ -5396,5 +5316,71 @@
   "enviado": true,
   "ig_id": "18142403375506576",
   "publicado": "2026-11-28T20:13:52+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882789",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/esp1-real-madrid-alaves.png"
+  ],
+  "titulo": "Real Madrid 1–2 Alavés",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "conmebol.libertadores:401912519",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/conmebollibertadores-palmeiras-estudiantes-de-la-plata.png"
+  ],
+  "titulo": "Palmeiras 1–0 Estudiantes de La Plata",
+  "liga": "conmebol.libertadores",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876391",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/fra1-le-havre-ac-strasbourg.png"
+  ],
+  "titulo": "Le Havre AC 1–3 Strasbourg",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876390",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/fra1-le-mans-lille.png"
+  ],
+  "titulo": "Le Mans 2–1 Lille",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876388",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/fra1-nice-troyes.png"
+  ],
+  "titulo": "Nice 4–1 Troyes",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876387",
+  "creado": "2026-11-28T19:18:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/fra1-psg-lorient.png"
+  ],
+  "titulo": "PSG 2–0 Lorient",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
