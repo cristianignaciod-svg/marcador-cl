@@ -1,213 +1,207 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "fuentes": [
-  "https://redgol.cl/copa-libertadores/palmeiras-vs-estudiantes-cuando-y-donde-ver-la-final-de-la-copa-libertadores-2026",
-  "https://redgol.cl/colocolo/colo-colo-vs-deportes-la-serena-cuando-juegan-horario-y-donde-ver-la-fecha-29-de-la-liga-de-primera",
-  "https://www.t13.cl/noticia/deportes13/va-por-tv-hora-como-ver-vivo-partido-colo-colo-vs-serena-por-liga-primera-26-11-2026",
+  "https://redgol.cl/ucatolica/universidad-catolica-vs-huachipato-horario-donde-ver-y-que-canal-transmite-en-vivo-por-la-liga-de-primera-2026",
+  "https://redgol.cl/udechile/va-por-tv-horario-y-donde-ver-en-vivo-u-de-chile-vs-deportes-concepcion-por-la-liga-de-primera",
   "https://www.prensafutbol.cl/u-catolica-sin-tv-cartelera-fecha-29-chile/",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-sabado-28-de-noviembre-2026/",
+  "https://www.pauta.cl/deportes/2026/11/29/universidad-catolica-vs-huachipato-donde-ver-online-en-vivo-la-liga-de-primera.html",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-domingo-29-de-noviembre-2026/",
   "https://www.fotmob.com/es/tv-guide/cl"
  ],
  "partidos": [
   {
-   "local": "Coquimbo Unido",
-   "visita": "Deportes Limache",
+   "local": "Universidad Católica",
+   "visita": "Huachipato",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Deportes Concepción",
+   "visita": "Universidad de Chile",
    "tv": "TNT Sports Premium · HBO Max",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Colo-Colo",
-   "visita": "Deportes La Serena",
+   "local": "Unión La Calera",
+   "visita": "Universidad de Concepción",
    "tv": "TNT Sports Premium · HBO Max",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Magallanes",
-   "visita": "San Marcos de Arica",
-   "tv": "TNT Sports",
+   "local": "Everton",
+   "visita": "O'Higgins",
+   "tv": "HBO Max",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Palmeiras",
-   "visita": "Estudiantes",
-   "tv": "Chilevisión · ESPN Premium · Disney+ Premium",
+   "local": "Audax Italiano",
+   "visita": "Palestino",
+   "tv": "HBO Max",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Real Betis",
-   "visita": "Rayo Vallecano",
+   "local": "Ñublense",
+   "visita": "Cobresal",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Everton",
+   "visita": "Liverpool",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Málaga",
-   "visita": "Athletic Club",
+   "local": "Sunderland",
+   "visita": "Tottenham",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Fulham",
+   "visita": "Bournemouth",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Crystal Palace",
+   "visita": "Hull City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Brighton",
+   "visita": "Newcastle",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Arsenal",
+   "visita": "Man. City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Valencia",
+   "visita": "Osasuna",
    "tv": "DIRECTV Sports · Paramount+ · DAZN",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Elche",
-   "visita": "Atlético de Madrid",
-   "tv": "DAZN · Paramount+ · Prime Video",
+   "local": "Deportivo La Coruña",
+   "visita": "Barcelona",
+   "tv": "DIRECTV Sports · Paramount+ · DAZN",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Real Madrid",
-   "visita": "Alavés",
+   "local": "Celta de Vigo",
+   "visita": "Villarreal",
+   "tv": "DIRECTV Sports · Paramount+ · DAZN",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Real Sociedad",
+   "visita": "Sevilla",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Man. United",
-   "visita": "Brentford",
+   "local": "Sassuolo",
+   "visita": "Napoli",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Leeds United",
-   "visita": "Coventry City",
+   "local": "Roma",
+   "visita": "Monza",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Ipswich Town",
-   "visita": "Aston Villa",
+   "local": "Como",
+   "visita": "Juventus",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Paderborn",
-   "visita": "Schalke 04",
+   "local": "Friburgo",
+   "visita": "RB Leipzig",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "FC Köln",
-   "visita": "Elversberg",
+   "local": "Hoffenheim",
+   "visita": "Augsburgo",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Hamburgo",
-   "visita": "Bayern Múnich",
+   "local": "Borussia Dortmund",
+   "visita": "Bayer Leverkusen",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Mainz",
-   "visita": "Union Berlín",
+   "local": "Auxerre",
+   "visita": "Marsella",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Stuttgart",
-   "visita": "Eintracht Frankfurt",
+   "local": "Toulouse",
+   "visita": "Rennes",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Frosinone",
-   "visita": "Parma",
+   "local": "Lyon",
+   "visita": "Mónaco",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Inter",
-   "visita": "Genoa",
-   "tv": "Disney+ Premium",
+   "local": "Coritiba",
+   "visita": "Flamengo",
+   "tv": "Fanatiz",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Angers",
-   "visita": "Lens",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "PSG",
-   "visita": "Lorient",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Niza",
-   "visita": "Troyes",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Le Mans",
-   "visita": "Lille",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Le Havre",
-   "visita": "Estrasburgo",
-   "tv": "Disney+ Premium",
+   "local": "Atlético Mineiro",
+   "visita": "Vasco da Gama",
+   "tv": "Fanatiz",
    "verificado": "2_fuentes"
   }
  ],
  "conflictos": [
   {
-   "local": "Palmeiras",
-   "visita": "Estudiantes",
-   "detalle": "RedGol y FotMob indican Chilevisión · ESPN Premium · Disney+ Premium; Al Aire Libre indica Chilevisión · DIRECTV Sports. Se publica lo de RedGol (coincide con FotMob)."
+   "local": "Universidad Católica",
+   "visita": "Huachipato",
+   "detalle": "RedGol, Pauta y PrensaFútbol (cartelera) dicen solo HBO Max (sin TV); FotMob, Al Aire Libre y otra nota de PrensaFútbol agregan TNT Sports. Se publica solo HBO Max."
   },
   {
-   "local": "Magallanes",
-   "visita": "San Marcos de Arica",
-   "detalle": "Al Aire Libre indica TNT Sports · TNT Go; FotMob indica TNT Sports · HBO Max. Se publica solo TNT Sports (coinciden ambas)."
+   "local": "Everton",
+   "visita": "O'Higgins",
+   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
   },
   {
-   "local": "Real Betis",
-   "visita": "Rayo Vallecano",
-   "detalle": "Al Aire Libre agrega ESPN; FotMob no. Se publica solo Disney+ Premium."
+   "local": "Audax Italiano",
+   "visita": "Palestino",
+   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
   },
   {
-   "local": "Real Madrid",
-   "visita": "Alavés",
-   "detalle": "Al Aire Libre agrega ESPN; FotMob no. Se publica solo Disney+ Premium."
+   "local": "Ñublense",
+   "visita": "Cobresal",
+   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
   },
   {
-   "local": "Man. United",
-   "visita": "Brentford",
-   "detalle": "Al Aire Libre agrega ESPN; FotMob no. Se publica solo Disney+ Premium."
+   "local": "Udinese",
+   "visita": "Fiorentina",
+   "detalle": "Solo Al Aire Libre lo informa (Disney+ Premium); FotMob no lo lista el domingo. No se publica."
   },
   {
-   "local": "Ipswich Town",
-   "visita": "Aston Villa",
-   "detalle": "Al Aire Libre agrega ESPN 2; FotMob no. Se publica solo Disney+ Premium."
-  },
-  {
-   "local": "Hamburgo",
-   "visita": "Bayern Múnich",
-   "detalle": "Al Aire Libre agrega ESPN Premium; FotMob no. Se publica solo Disney+ Premium."
-  },
-  {
-   "local": "Stuttgart",
-   "visita": "Eintracht Frankfurt",
-   "detalle": "Al Aire Libre agrega ESPN Premium; FotMob no. Se publica solo Disney+ Premium."
-  },
-  {
-   "local": "Frosinone",
-   "visita": "Parma",
-   "detalle": "Al Aire Libre agrega ESPN 2; FotMob no. Se publica solo Disney+ Premium."
-  },
-  {
-   "local": "Inter",
-   "visita": "Genoa",
-   "detalle": "Al Aire Libre agrega ESPN 2; FotMob no. Se publica solo Disney+ Premium."
-  },
-  {
-   "local": "Málaga",
-   "visita": "Athletic Club",
-   "detalle": "FotMob agrega DGO y Prime Video; Al Aire Libre no. Se publica lo que coincide."
-  },
-  {
-   "local": "Elche",
-   "visita": "Atlético de Madrid",
-   "detalle": "FotMob agrega DSports/DGO; Al Aire Libre no. Se publica lo que coincide."
+   "local": "Vitória",
+   "visita": "Santos",
+   "detalle": "Solo Al Aire Libre (Fanatiz); no aparece en FotMob el domingo. No se publica (mismo caso Internacional-Bragantino, Mirassol-Athletico PR, Corinthians-Grêmio)."
   }
  ]
 }
