@@ -1,58 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401878758",
-  "creado": "2026-11-07T12:14:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/eng1-leeds-tottenham.png"
-  ],
-  "titulo": "Leeds 1–0 Tottenham",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "17990952831074991",
-  "publicado": "2026-11-07T15:15:21+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874791",
-  "creado": "2026-11-07T13:32:31-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ita1-cagliari-frosinone.png"
-  ],
-  "titulo": "Cagliari 1–0 Frosinone",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18212021395368162",
-  "publicado": "2026-11-07T16:32:57+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884745",
-  "creado": "2026-11-07T13:42:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ger1-borussia-dortmund-sv-elversberg.png"
-  ],
-  "titulo": "Borussia Dortmund 2–1 SV Elversberg",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18074122160760147",
-  "publicado": "2026-11-07T16:43:03+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884740",
-  "creado": "2026-11-07T13:42:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ger1-mainz-bayern.png"
-  ],
-  "titulo": "Mainz 1–2 Bayern",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17975282730172066",
-  "publicado": "2026-11-07T16:43:03+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884744",
   "creado": "2026-11-07T13:42:30-03:00",
   "archivos": [
@@ -5265,5 +5213,49 @@
   "enviado": true,
   "ig_id": "17951082948363582",
   "publicado": "2026-11-29T16:27:15+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879231",
+  "creado": "2026-11-29T13:37:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-brighton-newcastle.png"
+  ],
+  "titulo": "Brighton 0–1 Newcastle",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879230",
+  "creado": "2026-11-29T13:37:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-crystal-palace-hull-city.png"
+  ],
+  "titulo": "Crystal Palace 2–3 Hull City",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879228",
+  "creado": "2026-11-29T13:37:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-fulham-bournemouth.png"
+  ],
+  "titulo": "Fulham 1–2 Bournemouth",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879224",
+  "creado": "2026-11-29T13:37:19-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-sunderland-tottenham.png"
+  ],
+  "titulo": "Sunderland 0–2 Tottenham",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

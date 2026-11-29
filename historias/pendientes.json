@@ -1,57 +1,17 @@
 [
  {
-  "id": "ita1-sassuolo-napoli",
-  "liga": "ita.1",
+  "id": "eng1-brighton-newcastle",
+  "liga": "eng.1",
   "fase": "",
   "fecha": "2026-11-29",
-  "local": "Sassuolo",
-  "visita": "Napoli",
+  "local": "Brighton",
+  "visita": "Newcastle",
   "gl": 0,
-  "gv": 0,
-  "goles": [],
-  "tarjetas": [
-   {
-    "min": "35'",
-    "jugador": "Jay Idzes",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "57'",
-    "jugador": "Nemanja Matic",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "80'",
-    "jugador": "David Neres",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-aj-auxerre-marseille",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-11-29",
-  "local": "AJ Auxerre",
-  "visita": "Marseille",
-  "gl": 0,
-  "gv": 2,
+  "gv": 1,
   "goles": [
    {
-    "min": "5'",
-    "jugador": "Amine Gouiri",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "45+4'",
-    "jugador": "Igor Paixão",
+    "min": "8'",
+    "jugador": "Harvey Barnes",
     "lado": "visita",
     "penal": true,
     "autogol": false
@@ -59,26 +19,258 @@
   ],
   "tarjetas": [
    {
+    "min": "25'",
+    "jugador": "Lewis Miley",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
     "min": "45+2'",
-    "jugador": "Axel Tuanzebe",
+    "jugador": "Olivier Boscagli",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Anthony Elanga",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Pascal Struijk",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Jacob Ramsey",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Yoane Wissa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Charalambos Kostoulas",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-crystal-palace-hull-city",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Crystal Palace",
+  "visita": "Hull City",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "38'",
+    "jugador": "Oliver McBurnie",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "48'",
+    "jugador": "Sorba Thomas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Regan Slater",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Jørgen Strand Larsen",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Adam Wharton",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "33'",
+    "jugador": "Brooke Norton-Cuffy",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Nobel Mendy",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Sorba Thomas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "John Egan",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Anan Khalaili",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-fulham-bournemouth",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Fulham",
+  "visita": "Bournemouth",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "21'",
+    "jugador": "Marcus Tavernier",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "28'",
+    "jugador": "Rodrigo Muniz",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "62'",
+    "jugador": "Justin Kluivert",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "31'",
+    "jugador": "Tyler Adams",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Shea Charles",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Ryan Sessegnon",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "52'",
+    "jugador": "Junior Kroupi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Adrien Truffert",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Justin Kluivert",
+    "lado": "visita",
+    "tipo": "doble"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-sunderland-tottenham",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Sunderland",
+  "visita": "Tottenham",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "35'",
+    "jugador": "James Maddison",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "70'",
+    "jugador": "James Maddison",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "12'",
+    "jugador": "Thomas Meunier",
     "lado": "local",
     "tipo": "roja"
    },
    {
-    "min": "50'",
-    "jugador": "Rayan Mandengue",
+    "min": "23'",
+    "jugador": "Micky van de Ven",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Rodrigo Bentancur",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "64'",
+    "jugador": "Enzo Le Fée",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "55'",
-    "jugador": "Marvin Senaya",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "87'",
-    "jugador": "Remy Labeau Lascary",
+    "min": "66'",
+    "jugador": "Trai Hume",
     "lado": "local",
     "tipo": "amarilla"
    }
