@@ -1,146 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "uefa.europa:2026-11-05",
-  "creado": "2026-11-06T19:33:03-03:00",
-  "archivos": [
-   "historias/img/2026-11-05/uefaeuropa-20261105-1.png",
-   "historias/img/2026-11-05/uefaeuropa-20261105-2.png"
-  ],
-  "titulo": "uefa.europa 5 de noviembre",
-  "liga": "uefa.europa",
-  "fase": "",
-  "rango": "5 de noviembre",
-  "partidos": [
-   {
-    "dia": "Jue 5",
-    "local": "Milan",
-    "visita": "Ferencvaros",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Anderlecht",
-    "visita": "RB Salzburg",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Crystal Palace",
-    "visita": "TSG Hoffenheim",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Levski Sofia",
-    "visita": "Jagiellonia Bialystok",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Lillestrom",
-    "visita": "Viktoria Plzen",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "NEC Nijmegen",
-    "visita": "Omonia Nicosia",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Real Sociedad",
-    "visita": "Lyon",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Sparta Prague",
-    "visita": "Bournemouth",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "dia": "Jue 5",
-    "local": "AZ Alkmaar",
-    "visita": "Juventus",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Leverkusen",
-    "visita": "Marseille",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Benfica",
-    "visita": "Lech Poznan",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Celta",
-    "visita": "Union St.-Gilloise",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Celtic",
-    "visita": "Besiktas",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Hapoel Be'er",
-    "visita": "OFI Crete",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "SK Sturm Graz",
-    "visita": "NK Celje",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Sunderland",
-    "visita": "Dinamo Zagreb",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 5",
-    "local": "Torreense",
-    "visita": "Ararat-Armenia",
-    "gl": 3,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": true,
-  "enviado": true,
-  "texto": "¡Batacazo en San Siro! 😱 El Ferencváros le ganó 0-2 al Milan en la Europa League.\nY no fue la única sorpresa: el Marseille se llevó el triunfo 0-1 desde Leverkusen, mientras la Juventus ganó 1-2 en la cancha del AZ Alkmaar.\nEl Bournemouth también la rompió de visita: 1-3 al Sparta Praga.\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #EuropaLeague #UEL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18129502429884846",
-  "publicado": "2026-11-06T23:32:28+00:00"
- },
- {
   "tipo": "historia",
   "clave": "eng.1:401879242",
   "creado": "2026-11-06T19:52:37-03:00",
@@ -5393,5 +5252,16 @@
   "enviado": true,
   "ig_id": "17981730411158578",
   "publicado": "2026-11-28T23:11:40+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850706",
+  "creado": "2026-11-28T22:36:39-03:00",
+  "archivos": [
+   "historias/img/2026-11-28/chi1-colo-colo-la-serena.png"
+  ],
+  "titulo": "Colo-Colo 2–2 La Serena",
+  "liga": "chi.1",
+  "enviado": false
  }
 ]
