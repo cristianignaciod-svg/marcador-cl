@@ -1211,7 +1211,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Liverpool: ESPN 21 pts/11 PJ, FotMob 22 pts/12 PJ"
+   "pendiente": "Brighton: ESPN 22 pts/11 PJ, FotMob 23 pts/12 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1817,7 +1817,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Marseille: ESPN 18 pts/11 PJ, FotMob 21 pts/12 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
