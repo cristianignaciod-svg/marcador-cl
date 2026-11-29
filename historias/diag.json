@@ -62,12 +62,12 @@
    "401876387 STATUS_FULL_TIME 2026-11-28T19:45Z"
   ],
   "arg.1": [
-   "401936353 STATUS_IN_PROGRESS 2026-11-28T23:00Z",
-   "401936413 STATUS_SCHEDULED 2026-11-29T01:00Z"
+   "401936353 STATUS_OVERTIME 2026-11-28T23:00Z",
+   "401936413 STATUS_FIRST_HALF 2026-11-29T01:00Z"
   ]
  },
  "tablas_web": {
   "chi.1": "Colo-Colo: ESPN 64 pts/28 PJ, FotMob 65 pts/29 PJ",
-  "bra.1": "Bahia: ESPN 54 pts/36 PJ, FotMob 57 pts/37 PJ"
+  "bra.1": "Bahia: ESPN 54 pts/36 PJ, FotMob 55 pts/37 PJ"
  }
 }
