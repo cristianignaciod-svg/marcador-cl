@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401878757",
-  "creado": "2026-11-07T16:39:32-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/eng1-nottingham-f-man-city.png"
-  ],
-  "titulo": "Nottingham F. 3–1 Man. City",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18095089592678903",
-  "publicado": "2026-11-07T19:39:52+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884743",
   "creado": "2026-11-07T16:39:32-03:00",
   "archivos": [
@@ -5342,5 +5329,16 @@
   "enviado": true,
   "ig_id": "18098004434169320",
   "publicado": "2026-11-29T19:47:01+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884727",
+  "creado": "2026-11-29T17:35:54-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ger1-borussia-dortmund-leverkusen.png"
+  ],
+  "titulo": "Borussia Dortmund 1–2 Leverkusen",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]
