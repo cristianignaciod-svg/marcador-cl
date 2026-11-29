@@ -5234,7 +5234,9 @@
   ],
   "titulo": "Arsenal 2–2 Man. City",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18347522728279712",
+  "publicado": "2026-11-29T18:37:15+00:00"
  },
  {
   "tipo": "historia",
@@ -5245,7 +5247,9 @@
   ],
   "titulo": "TSG Hoffenheim 0–4 F. C. Augsburgo",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17942327673402414",
+  "publicado": "2026-11-29T18:37:15+00:00"
  },
  {
   "tipo": "historia",
@@ -5256,6 +5260,8 @@
   ],
   "titulo": "Toulouse 3–2 Stade Rennais",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18096390842193519",
+  "publicado": "2026-11-29T18:37:15+00:00"
  }
 ]
