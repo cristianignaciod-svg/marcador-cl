@@ -1,1 +1,43 @@
-[]
+[
+ {
+  "id": "ita1-udinese-fiorentina",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Udinese",
+  "visita": "Fiorentina",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "8'",
+    "jugador": "Sandi Lovric",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "60'",
+    "jugador": "Luca Ranieri",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Jurgen Ekkelenkamp",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Cher Ndour",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

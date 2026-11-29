@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841660",
-  "creado": "2026-11-06T21:20:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/arg1-union-santa-fe-velez-sarsfield.png"
-  ],
-  "titulo": "Unión (Santa Fe) 2–0 Vélez Sarsfield",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18226122220354217",
-  "publicado": "2026-11-07T00:21:32+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401841671",
   "creado": "2026-11-07T00:24:38-03:00",
   "archivos": [
@@ -5266,5 +5253,16 @@
   "enviado": true,
   "ig_id": "17880869154573832",
   "publicado": "2026-11-29T12:23:23+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875031",
+  "creado": "2026-11-29T11:19:23-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ita1-udinese-fiorentina.png"
+  ],
+  "titulo": "Udinese 1–0 Fiorentina",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
