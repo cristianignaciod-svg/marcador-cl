@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841666",
-  "creado": "2026-11-07T16:59:10-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/arg1-gimnasia-mendoza-independiente-rivadavia.png"
-  ],
-  "titulo": "Gimnasia (Mendoza) 1–1 Independiente Rivadavia",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18118669426821611",
-  "publicado": "2026-11-07T19:59:42+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401841661",
-  "creado": "2026-11-07T16:59:10-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/arg1-talleres-cordoba-estudiantes-de-la-plata.png"
-  ],
-  "titulo": "Talleres (Córdoba) 1–1 Estudiantes de La Plata",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18084394970718542",
-  "publicado": "2026-11-07T19:59:42+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.1:401850688",
   "creado": "2026-11-07T17:09:35-03:00",
   "archivos": [
@@ -5342,5 +5316,27 @@
   "enviado": true,
   "ig_id": "18643162981051293",
   "publicado": "2026-11-29T22:04:31+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874994",
+  "creado": "2026-11-29T19:14:07-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ita1-como-juventus.png"
+  ],
+  "titulo": "Como 3–0 Juventus",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876389",
+  "creado": "2026-11-29T19:14:07-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/fra1-lyon-as-monaco.png"
+  ],
+  "titulo": "Lyon 1–3 AS Mónaco",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

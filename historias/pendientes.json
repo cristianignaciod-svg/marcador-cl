@@ -1,52 +1,93 @@
 [
  {
-  "id": "esp1-real-sociedad-sevilla",
-  "liga": "esp.1",
+  "id": "ita1-como-juventus",
+  "liga": "ita.1",
   "fase": "",
   "fecha": "2026-11-29",
-  "local": "Real Sociedad",
-  "visita": "Sevilla",
-  "gl": 2,
-  "gv": 4,
+  "local": "Como",
+  "visita": "Juventus",
+  "gl": 3,
+  "gv": 0,
   "goles": [
    {
-    "min": "2'",
-    "jugador": "Felix Correia",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "37'",
-    "jugador": "Rubén Vargas",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "49'",
-    "jugador": "Luka Sucic",
+    "min": "45+1'",
+    "jugador": "Nico Paz",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "84'",
-    "jugador": "Youssouf Fofana",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90'",
-    "jugador": "Daniel Díaz",
+    "min": "63'",
+    "jugador": "Tasos Douvikas",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "90+6'",
-    "jugador": "Isaac Romero",
+    "min": "80'",
+    "jugador": "Tasos Douvikas",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "5'",
+    "jugador": "Randal Kolo Muani",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "5'",
+    "jugador": "Álex Valle",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "14'",
+    "jugador": "Lucas Da Cunha",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-lyon-as-monaco",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Lyon",
+  "visita": "AS Mónaco",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "15'",
+    "jugador": "Keito Nakamura",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "23'",
+    "jugador": "Matthis Abline",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Vanderson",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+10'",
+    "jugador": "Folarin Balogun",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -54,33 +95,27 @@
   ],
   "tarjetas": [
    {
-    "min": "44'",
-    "jugador": "Enrique Salas",
+    "min": "34'",
+    "jugador": "Vanderson",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "46'",
-    "jugador": "Jon Aramburu",
+    "min": "58'",
+    "jugador": "Eric Dier",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "64'",
+    "jugador": "Ernest Nuamah",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "71'",
-    "jugador": "Odisseas Vlachodimos",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "85'",
-    "jugador": "Youssouf Fofana",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "86'",
-    "jugador": "Andrés Castrín",
-    "lado": "visita",
+    "min": "87'",
+    "jugador": "Kail Boudache",
+    "lado": "local",
     "tipo": "amarilla"
    }
   ],
