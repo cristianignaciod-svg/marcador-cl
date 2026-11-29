@@ -4561,7 +4561,7 @@
    }
   ],
   "sin_tabla": true,
-  "enviado": false,
+  "enviado": "vencido",
   "texto": "¡Batacazo en Pilsen! 😱 El Viktoria Plzen le pasó por encima al Benfica: 4-0 en una noche para el recuerdo.\nEl Milan ganó un partidazo en Grecia ante Olympiacos (2-4) y la Juve no tuvo piedad con el Omonia (4-1).\nAdemás, Crystal Palace venció 2-1 a la Real Sociedad y el Bournemouth se trajo el triunfo desde Vigo (1-2).\n¿Qué resultado los sorprendió más de esta jornada de Europa League? 👇\n\n#MarcadorCL #Futbol #EuropaLeague #UEL #FutbolEuropeo",
   "avisado": true
  },
@@ -5339,6 +5339,8 @@
   ],
   "titulo": "Real Sociedad 2–4 Sevilla",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18643162981051293",
+  "publicado": "2026-11-29T22:04:31+00:00"
  }
 ]
