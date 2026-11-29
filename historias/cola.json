@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879241",
-  "creado": "2026-11-07T14:32:50-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/eng1-fulham-newcastle.png"
-  ],
-  "titulo": "Fulham 1–1 Newcastle",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "17927785176202807",
-  "publicado": "2026-11-07T17:33:22+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401874974",
   "creado": "2026-11-07T16:10:03-03:00",
   "archivos": [
@@ -5263,5 +5250,92 @@
   "enviado": true,
   "ig_id": "18096390842193519",
   "publicado": "2026-11-29T18:37:15+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-11-27",
+  "creado": "2026-11-29T16:06:50-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-20261127-1.png",
+   "historias/img/2026-11-29/eng1-20261127-2.png"
+  ],
+  "titulo": "eng.1 27 al 29 de noviembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "27 al 29 de noviembre",
+  "partidos": [
+   {
+    "dia": "Vie 27",
+    "local": "Nottingham F.",
+    "visita": "Chelsea",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Leeds",
+    "visita": "Coventry",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Man. United",
+    "visita": "Brentford",
+    "gl": 0,
+    "gv": 4
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Ipswich",
+    "visita": "Aston Villa",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Everton",
+    "visita": "Liverpool",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Brighton",
+    "visita": "Newcastle",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Crystal Palace",
+    "visita": "Hull City",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Fulham",
+    "visita": "Bournemouth",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Sunderland",
+    "visita": "Tottenham",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Arsenal",
+    "visita": "Man. City",
+    "gl": 2,
+    "gv": 2
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]

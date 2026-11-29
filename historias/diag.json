@@ -74,12 +74,10 @@
    "401936657 STATUS_SCHEDULED 2026-11-29T23:30Z"
   ]
  },
- "tablas": {
-  "eng.1:2026-11-27": "Arsenal: ESPN 28 pts/11 PJ, FotMob 29 pts/12 PJ"
- },
  "tablas_web": {
   "esp.1": "Villarreal: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ",
   "ger.1": "Borussia Dortmund: ESPN 24 pts/10 PJ, FotMob 27 pts/11 PJ",
-  "fra.1": "Stade Rennais no aparece en FotMob"
+  "fra.1": "Stade Rennais no aparece en FotMob",
+  "bra.1": "Flamengo: ESPN 80 pts/36 PJ, FotMob 81 pts/37 PJ"
  }
 }
