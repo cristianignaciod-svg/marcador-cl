@@ -5326,7 +5326,9 @@
   ],
   "titulo": "Como 3–0 Juventus",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18426634564153111",
+  "publicado": "2026-11-29T22:14:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5337,6 +5339,8 @@
   ],
   "titulo": "Lyon 1–3 AS Mónaco",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18087151739720237",
+  "publicado": "2026-11-29T22:14:30+00:00"
  }
 ]
