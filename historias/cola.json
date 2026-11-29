@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841662",
-  "creado": "2026-11-06T21:20:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/arg1-san-lorenzo-platense.png"
-  ],
-  "titulo": "San Lorenzo 0–2 Platense",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "17998280841020081",
-  "publicado": "2026-11-07T00:21:32+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401841660",
   "creado": "2026-11-06T21:20:54-03:00",
   "archivos": [
@@ -5265,5 +5252,17 @@
   "enviado": true,
   "ig_id": "17982340332148249",
   "publicado": "2026-11-29T02:55:24+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-11-29",
+  "creado": "2026-11-29T09:22:40-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/agenda-2026-11-29-1.png",
+   "historias/img/2026-11-29/agenda-2026-11-29-2.png"
+  ],
+  "titulo": "Hoy se juega (16 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]

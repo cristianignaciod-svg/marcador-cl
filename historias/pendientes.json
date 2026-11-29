@@ -1,1 +1,120 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-11-29",
+  "fecha": "2026-11-29",
+  "grupos": [
+   {
+    "liga": "chi.1",
+    "partidos": [
+     {
+      "hora": "18:00",
+      "local": "Deportes Concepción",
+      "visita": "U. de Chile",
+      "tv": "TNT Sports Premium · HBO Max"
+     },
+     {
+      "hora": "18:00",
+      "local": "U. Católica",
+      "visita": "Huachipato",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "20:30",
+      "local": "Audax Italiano",
+      "visita": "Palestino",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "20:30",
+      "local": "Everton",
+      "visita": "O'Higgins",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "20:30",
+      "local": "Ñublense",
+      "visita": "Cobresal",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "20:30",
+      "local": "Unión La Calera",
+      "visita": "Universidad de Concepción",
+      "tv": "TNT Sports Premium · HBO Max"
+     }
+    ]
+   },
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "10:00",
+      "local": "Valencia",
+      "visita": "Osasuna",
+      "tv": "DIRECTV Sports · Paramount+ · DAZN"
+     },
+     {
+      "hora": "12:15",
+      "local": "Deportivo",
+      "visita": "Barcelona",
+      "tv": "DIRECTV Sports · Paramount+ · DAZN"
+     },
+     {
+      "hora": "14:30",
+      "local": "Celta",
+      "visita": "Villarreal",
+      "tv": "DIRECTV Sports · Paramount+ · DAZN"
+     },
+     {
+      "hora": "17:00",
+      "local": "Real Sociedad",
+      "visita": "Sevilla",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "09:00",
+      "local": "Everton",
+      "visita": "Liverpool",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:05",
+      "local": "Brighton",
+      "visita": "Newcastle",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:05",
+      "local": "Crystal Palace",
+      "visita": "Hull City",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:05",
+      "local": "Fulham",
+      "visita": "Bournemouth",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:05",
+      "local": "Sunderland",
+      "visita": "Tottenham",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "13:30",
+      "local": "Arsenal",
+      "visita": "Man. City",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
