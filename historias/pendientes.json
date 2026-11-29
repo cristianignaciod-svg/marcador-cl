@@ -1,1 +1,81 @@
-[]
+[
+ {
+  "id": "arg1-rosario-central-barracas-central",
+  "liga": "arg.1",
+  "fase": "ROS Gana 3-2 en tiros de penal",
+  "fecha": "2026-11-29",
+  "local": "Rosario Central",
+  "visita": "Barracas Central",
+  "gl": 2,
+  "gv": 2,
+  "penales": [
+   3,
+   2
+  ],
+  "clasifica": "Rosario Central",
+  "goles": [
+   {
+    "min": "15'",
+    "jugador": "Nicolás Orsini",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Agustín Sández",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "67'",
+    "jugador": "Gastón Ávila",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Iván Tapia",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "34'",
+    "jugador": "Rafael Barrios",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Norberto Briasco",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Jáminton Campaz",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "93'",
+    "jugador": "Elías Pereyra",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "105+1'",
+    "jugador": "Vicente Pizarro",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

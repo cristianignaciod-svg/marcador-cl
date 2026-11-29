@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.1:401850688",
-  "creado": "2026-11-07T17:09:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/chi1-la-serena-palestino.png"
-  ],
-  "titulo": "La Serena 1–0 Palestino",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17913918063474430",
-  "publicado": "2026-11-07T20:10:04+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876411",
   "creado": "2026-11-07T17:09:35-03:00",
   "archivos": [
@@ -5342,5 +5329,16 @@
   "enviado": true,
   "ig_id": "18087151739720237",
   "publicado": "2026-11-29T22:14:30+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "arg.1:401936373",
+  "creado": "2026-11-29T19:53:29-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/arg1-rosario-central-barracas-central.png"
+  ],
+  "titulo": "Rosario Central 2–2 Barracas Central",
+  "liga": "arg.1",
+  "enviado": false
  }
 ]
