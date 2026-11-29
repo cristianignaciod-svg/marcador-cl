@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.1:401884744",
-  "creado": "2026-11-07T13:42:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ger1-rb-leipzig-f-c-augsburgo.png"
-  ],
-  "titulo": "RB Leipzig 5–2 F. C. Augsburgo",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17899312278610281",
-  "publicado": "2026-11-07T16:43:03+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884737",
   "creado": "2026-11-07T13:42:30-03:00",
   "archivos": [
@@ -5265,5 +5252,16 @@
   "enviado": true,
   "ig_id": "18079969760571403",
   "publicado": "2026-11-29T16:37:55+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884724",
+  "creado": "2026-11-29T14:18:01-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ger1-sc-freiburg-rb-leipzig.png"
+  ],
+  "titulo": "SC Freiburg 2–2 RB Leipzig",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

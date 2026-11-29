@@ -1,1 +1,64 @@
-[]
+[
+ {
+  "id": "ger1-sc-freiburg-rb-leipzig",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "SC Freiburg",
+  "visita": "RB Leipzig",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "11'",
+    "jugador": "Igor Matanovic",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "43'",
+    "jugador": "Maximilian Eggestein",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "53'",
+    "jugador": "Christopher Nkunku",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Christoph Baumgartner",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "23'",
+    "jugador": "Neil El Aynaoui",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Ezechiel Banzuzi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Brajan Gruda",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
