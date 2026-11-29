@@ -1,224 +1,64 @@
 [
  {
-  "tipo": "resumen",
-  "id": "eng1-20261127",
-  "liga": "eng.1",
+  "id": "ita1-as-roma-monza",
+  "liga": "ita.1",
   "fase": "",
   "fecha": "2026-11-29",
-  "rango": "27 al 29 de noviembre",
-  "partidos": [
+  "local": "AS Roma",
+  "visita": "Monza",
+  "gl": 4,
+  "gv": 0,
+  "goles": [
    {
-    "dia": "Vie 27",
-    "local": "Nottingham F.",
-    "visita": "Chelsea",
-    "gl": 3,
-    "gv": 2
+    "min": "12'",
+    "jugador": "Donyell Malen",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    },
    {
-    "dia": "Sáb 28",
-    "local": "Leeds",
-    "visita": "Coventry",
-    "gl": 3,
-    "gv": 0
+    "min": "24'",
+    "jugador": "Matìas Soulè",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    },
    {
-    "dia": "Sáb 28",
-    "local": "Man. United",
-    "visita": "Brentford",
-    "gl": 0,
-    "gv": 4
+    "min": "36'",
+    "jugador": "Matìas Soulè",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    },
    {
-    "dia": "Sáb 28",
-    "local": "Ipswich",
-    "visita": "Aston Villa",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Everton",
-    "visita": "Liverpool",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Brighton",
-    "visita": "Newcastle",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Crystal Palace",
-    "visita": "Hull City",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Fulham",
-    "visita": "Bournemouth",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Sunderland",
-    "visita": "Tottenham",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Arsenal",
-    "visita": "Man. City",
-    "gl": 2,
-    "gv": 2
+    "min": "90+1'",
+    "jugador": "Santiago Castro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    }
   ],
-  "tabla": [
+  "tarjetas": [
    {
-    "equipo": "Arsenal",
-    "pj": 12,
-    "dg": 10,
-    "pts": 29,
-    "pos": 1
+    "min": "66'",
+    "jugador": "Andrea Carboni",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Man. City",
-    "pj": 12,
-    "dg": 8,
-    "pts": 23,
-    "pos": 2
+    "min": "74'",
+    "jugador": "Leonardo Balerdi",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Brighton",
-    "pj": 12,
-    "dg": 16,
-    "pts": 22,
-    "pos": 3
-   },
-   {
-    "equipo": "Liverpool",
-    "pj": 12,
-    "dg": 8,
-    "pts": 22,
-    "pos": 4
-   },
-   {
-    "equipo": "Bournemouth",
-    "pj": 12,
-    "dg": 5,
-    "pts": 21,
-    "pos": 5
-   },
-   {
-    "equipo": "Brentford",
-    "pj": 12,
-    "dg": 13,
-    "pts": 20,
-    "pos": 6
-   },
-   {
-    "equipo": "Leeds",
-    "pj": 12,
-    "dg": 8,
-    "pts": 20,
-    "pos": 7
-   },
-   {
-    "equipo": "Tottenham",
-    "pj": 12,
-    "dg": 3,
-    "pts": 18,
-    "pos": 8
-   },
-   {
-    "equipo": "Hull City",
-    "pj": 12,
-    "dg": 3,
-    "pts": 17,
-    "pos": 9
-   },
-   {
-    "equipo": "Everton",
-    "pj": 12,
-    "dg": -2,
-    "pts": 17,
-    "pos": 10
-   },
-   {
-    "equipo": "Chelsea",
-    "pj": 12,
-    "dg": -1,
-    "pts": 16,
-    "pos": 11
-   },
-   {
-    "equipo": "Newcastle",
-    "pj": 12,
-    "dg": -2,
-    "pts": 16,
-    "pos": 12
-   },
-   {
-    "equipo": "Aston Villa",
-    "pj": 12,
-    "dg": -3,
-    "pts": 15,
-    "pos": 13
-   },
-   {
-    "equipo": "Nottingham F.",
-    "pj": 12,
-    "dg": -5,
-    "pts": 12,
-    "pos": 14
-   },
-   {
-    "equipo": "Ipswich",
-    "pj": 12,
-    "dg": -7,
-    "pts": 12,
-    "pos": 15
-   },
-   {
-    "equipo": "Coventry",
-    "pj": 12,
-    "dg": -11,
-    "pts": 12,
-    "pos": 16
-   },
-   {
-    "equipo": "Fulham",
-    "pj": 12,
-    "dg": -3,
-    "pts": 11,
-    "pos": 17
-   },
-   {
-    "equipo": "Sunderland",
-    "pj": 12,
-    "dg": -11,
-    "pts": 9,
-    "pos": 18
-   },
-   {
-    "equipo": "Man. United",
-    "pj": 12,
-    "dg": -13,
-    "pts": 8,
-    "pos": 19
-   },
-   {
-    "equipo": "Crystal Palace",
-    "pj": 12,
-    "dg": -16,
-    "pts": 7,
-    "pos": 20
+    "min": "90+4'",
+    "jugador": "Niccolò Pisilli",
+    "lado": "local",
+    "tipo": "amarilla"
    }
-  ]
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  }
 ]

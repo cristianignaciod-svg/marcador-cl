@@ -54,7 +54,7 @@
    "401874977 STATUS_FULL_TIME 2026-11-28T19:45Z",
    "401875031 STATUS_FULL_TIME 2026-11-29T11:30Z",
    "401874992 STATUS_FULL_TIME 2026-11-29T14:00Z",
-   "401874769 STATUS_SECOND_HALF 2026-11-29T17:00Z",
+   "401874769 STATUS_FULL_TIME 2026-11-29T17:00Z",
    "401874994 STATUS_SCHEDULED 2026-11-29T19:45Z"
   ],
   "fra.1": [
@@ -77,7 +77,6 @@
  "tablas_web": {
   "esp.1": "Villarreal: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ",
   "ger.1": "Borussia Dortmund: ESPN 24 pts/10 PJ, FotMob 27 pts/11 PJ",
-  "fra.1": "Stade Rennais no aparece en FotMob",
   "bra.1": "Flamengo: ESPN 80 pts/36 PJ, FotMob 81 pts/37 PJ"
  }
 }

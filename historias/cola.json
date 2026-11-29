@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401874974",
-  "creado": "2026-11-07T16:10:03-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ita1-parma-bolonia.png"
-  ],
-  "titulo": "Parma 1–2 Bolonia",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18631628644050495",
-  "publicado": "2026-11-07T19:10:27+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882811",
   "creado": "2026-11-07T16:29:41-03:00",
   "archivos": [
@@ -5336,6 +5323,17 @@
    }
   ],
   "sin_tabla": false,
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874769",
+  "creado": "2026-11-29T16:16:31-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ita1-as-roma-monza.png"
+  ],
+  "titulo": "AS Roma 4–0 Monza",
+  "liga": "ita.1",
   "enviado": false
  }
 ]
