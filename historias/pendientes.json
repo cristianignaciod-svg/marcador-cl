@@ -1,1 +1,89 @@
-[]
+[
+ {
+  "id": "ita1-sassuolo-napoli",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Sassuolo",
+  "visita": "Napoli",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Jay Idzes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Nemanja Matic",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "David Neres",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-aj-auxerre-marseille",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "AJ Auxerre",
+  "visita": "Marseille",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Amine Gouiri",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Igor Paixão",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "45+2'",
+    "jugador": "Axel Tuanzebe",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "50'",
+    "jugador": "Rayan Mandengue",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "Marvin Senaya",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Remy Labeau Lascary",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

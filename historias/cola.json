@@ -1,33 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-11-07",
-  "creado": "2026-11-07T09:21:40-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/agenda-2026-11-07-1.png",
-   "historias/img/2026-11-07/agenda-2026-11-07-2.png"
-  ],
-  "titulo": "Hoy se juega (10 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18035099378907606",
-  "publicado": "2026-11-07T12:22:14+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882812",
-  "creado": "2026-11-07T12:14:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/esp1-malaga-racing.png"
-  ],
-  "titulo": "Málaga 1–2 Racing",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18118353353085833",
-  "publicado": "2026-11-07T15:15:21+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401878758",
   "creado": "2026-11-07T12:14:51-03:00",
   "archivos": [
@@ -5266,5 +5239,27 @@
   "intentos": 1,
   "ig_id": "18134667937837369",
   "publicado": "2026-11-29T15:09:26+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874992",
+  "creado": "2026-11-29T13:26:46-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ita1-sassuolo-napoli.png"
+  ],
+  "titulo": "Sassuolo 0–0 Napoli",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876393",
+  "creado": "2026-11-29T13:26:46-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/fra1-aj-auxerre-marseille.png"
+  ],
+  "titulo": "AJ Auxerre 0–2 Marseille",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
