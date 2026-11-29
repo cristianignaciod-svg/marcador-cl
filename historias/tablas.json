@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Arsenal: ESPN 28 pts/11 PJ, FotMob 29 pts/12 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1817,7 +1818,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Stade Rennais no aparece en FotMob"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -2653,7 +2655,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Flamengo: ESPN 80 pts/36 PJ, FotMob 81 pts/37 PJ"
+   "pendiente": "Flamengo: ESPN 80 pts/36 PJ, FotMob 80 pts/37 PJ"
   },
   "uefa.champions": {
    "nombre": "Champions League",
