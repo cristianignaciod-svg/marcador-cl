@@ -1,21 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841671",
-  "creado": "2026-11-07T00:24:38-03:00",
-  "archivos": [
-   "historias/img/2026-11-06/arg1-banfield-atletico-tucuman.png"
-  ],
-  "titulo": "Banfield 2–2 Atlético Tucumán",
-  "liga": "arg.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ALjHrJzd2b_mh6ScB1Bc383\"}}",
-  "intentos": 1,
-  "ig_id": "17888368155652903",
-  "publicado": "2026-11-07T03:35:17+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401841673",
   "creado": "2026-11-07T00:24:38-03:00",
   "archivos": [
@@ -5266,5 +5251,16 @@
   "enviado": true,
   "ig_id": "18118186832118774",
   "publicado": "2026-11-29T14:19:52+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879229",
+  "creado": "2026-11-29T11:29:34-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-everton-liverpool.png"
+  ],
+  "titulo": "Everton 1–1 Liverpool",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

@@ -1,38 +1,45 @@
 [
  {
-  "id": "ita1-udinese-fiorentina",
-  "liga": "ita.1",
+  "id": "eng1-everton-liverpool",
+  "liga": "eng.1",
   "fase": "",
   "fecha": "2026-11-29",
-  "local": "Udinese",
-  "visita": "Fiorentina",
+  "local": "Everton",
+  "visita": "Liverpool",
   "gl": 1,
-  "gv": 0,
+  "gv": 1,
   "goles": [
    {
-    "min": "8'",
-    "jugador": "Sandi Lovric",
-    "lado": "local",
+    "min": "5'",
+    "jugador": "Dominik Szoboszlai",
+    "lado": "visita",
     "penal": false,
     "autogol": false
+   },
+   {
+    "min": "25'",
+    "jugador": "Jeremie Frimpong",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
    }
   ],
   "tarjetas": [
    {
-    "min": "60'",
-    "jugador": "Luca Ranieri",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+3'",
-    "jugador": "Jurgen Ekkelenkamp",
+    "min": "70'",
+    "jugador": "Jack Grealish",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "90+4'",
-    "jugador": "Cher Ndour",
+    "min": "78'",
+    "jugador": "Vitaliy Mykolenko",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Trey Nyoni",
     "lado": "visita",
     "tipo": "amarilla"
    }
