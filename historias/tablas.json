@@ -1210,8 +1210,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Arsenal: ESPN 28 pts/11 PJ, FotMob 29 pts/12 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1818,7 +1817,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Lyon: ESPN 20 pts/11 PJ, FotMob 21 pts/12 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",

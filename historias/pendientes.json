@@ -1,1 +1,81 @@
-[]
+[
+ {
+  "id": "esp1-celta-villarreal",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Celta",
+  "visita": "Villarreal",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "3'",
+    "jugador": "Georges Mikautadze",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "30'",
+    "jugador": "Ferran Jutglà",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "54'",
+    "jugador": "Georges Mikautadze",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "10'",
+    "jugador": "Santi Comesaña",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "34'",
+    "jugador": "Georges Mikautadze",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Pape Gueye",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Santiago Mouriño",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "84'",
+    "jugador": "Carlos Macià",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Ayoze Pérez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Marcos Alonso",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
