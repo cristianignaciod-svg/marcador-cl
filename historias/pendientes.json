@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "id": "esp1-real-sociedad-sevilla",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Real Sociedad",
+  "visita": "Sevilla",
+  "gl": 2,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "2'",
+    "jugador": "Felix Correia",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "Rubén Vargas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Luka Sucic",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "84'",
+    "jugador": "Youssouf Fofana",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Daniel Díaz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Isaac Romero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "44'",
+    "jugador": "Enrique Salas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "46'",
+    "jugador": "Jon Aramburu",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Odisseas Vlachodimos",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Youssouf Fofana",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Andrés Castrín",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
