@@ -5223,7 +5223,9 @@
   ],
   "titulo": "Brighton 0–1 Newcastle",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18119474315114814",
+  "publicado": "2026-11-29T16:37:55+00:00"
  },
  {
   "tipo": "historia",
@@ -5234,7 +5236,9 @@
   ],
   "titulo": "Crystal Palace 2–3 Hull City",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18145042381623578",
+  "publicado": "2026-11-29T16:37:55+00:00"
  },
  {
   "tipo": "historia",
@@ -5245,7 +5249,9 @@
   ],
   "titulo": "Fulham 1–2 Bournemouth",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18111129710525193",
+  "publicado": "2026-11-29T16:37:55+00:00"
  },
  {
   "tipo": "historia",
@@ -5256,6 +5262,8 @@
   ],
   "titulo": "Sunderland 0–2 Tottenham",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18079969760571403",
+  "publicado": "2026-11-29T16:37:55+00:00"
  }
 ]
