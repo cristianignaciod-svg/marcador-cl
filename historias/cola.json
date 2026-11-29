@@ -5249,7 +5249,9 @@
   ],
   "titulo": "Sassuolo 0–0 Napoli",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17991638420882956",
+  "publicado": "2026-11-29T16:27:15+00:00"
  },
  {
   "tipo": "historia",
@@ -5260,6 +5262,8 @@
   ],
   "titulo": "AJ Auxerre 0–2 Marseille",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17951082948363582",
+  "publicado": "2026-11-29T16:27:15+00:00"
  }
 ]
