@@ -1,73 +1,58 @@
 [
  {
-  "id": "chi1-colo-colo-la-serena",
-  "liga": "chi.1",
-  "fase": "",
+  "id": "arg1-velez-sarsfield-independiente",
+  "liga": "arg.1",
+  "fase": "Independiente Gana 3-1 en tiros de penal",
   "fecha": "2026-11-28",
-  "local": "Colo-Colo",
-  "visita": "La Serena",
-  "gl": 2,
-  "gv": 2,
+  "local": "Vélez Sarsfield",
+  "visita": "Independiente",
+  "gl": 1,
+  "gv": 1,
+  "penales": [
+   1,
+   3
+  ],
+  "clasifica": "Independiente",
   "goles": [
    {
-    "min": "15'",
-    "jugador": "Matías Marín",
+    "min": "92'",
+    "jugador": "Sebastian Valdez",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "49'",
-    "jugador": "Joaquín Sosa",
+    "min": "104'",
+    "jugador": "Ronaldo Martínez",
     "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "57'",
-    "jugador": "Joaquín Sosa",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "78'",
-    "jugador": "Gonzalo Figueroa",
-    "lado": "visita",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "20'",
-    "jugador": "Ángelo Henríquez",
+    "min": "30'",
+    "jugador": "Nahuel Banegas",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "58'",
-    "jugador": "Gonzalo Escalante",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "59'",
-    "jugador": "Tomás Alarcón",
+    "min": "38'",
+    "jugador": "Manuel Lanzini",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "86'",
-    "jugador": "Arturo Vidal",
-    "lado": "local",
+    "min": "45'",
+    "jugador": "Felipe Tempone",
+    "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "90+1'",
-    "jugador": "Alexander Oroz",
+    "min": "81'",
+    "jugador": "Facundo Zabala",
     "lado": "visita",
-    "tipo": "roja"
+    "tipo": "amarilla"
    }
   ],
   "anulados": [],
