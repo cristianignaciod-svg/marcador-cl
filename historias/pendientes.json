@@ -1,43 +1,52 @@
 [
  {
-  "id": "arg1-rosario-central-barracas-central",
-  "liga": "arg.1",
-  "fase": "ROS Gana 3-2 en tiros de penal",
+  "id": "chi1-deportes-concepcion-u-de-chile",
+  "liga": "chi.1",
+  "fase": "",
   "fecha": "2026-11-29",
-  "local": "Rosario Central",
-  "visita": "Barracas Central",
-  "gl": 2,
-  "gv": 2,
-  "penales": [
-   3,
-   2
-  ],
-  "clasifica": "Rosario Central",
+  "local": "Deportes Concepción",
+  "visita": "U. de Chile",
+  "gl": 1,
+  "gv": 5,
   "goles": [
    {
-    "min": "15'",
-    "jugador": "Nicolás Orsini",
+    "min": "19'",
+    "jugador": "Charles Aránguiz",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "23'",
+    "jugador": "Nicolás Fernández",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "35'",
-    "jugador": "Agustín Sández",
+    "min": "38'",
+    "jugador": "Maximiliano Guerrero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "43'",
+    "jugador": "Maximiliano Guerrero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Joaquin Larrivey",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "67'",
-    "jugador": "Gastón Ávila",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "89'",
-    "jugador": "Iván Tapia",
+    "min": "90+4'",
+    "jugador": "Octavio Rivero",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -45,33 +54,100 @@
   ],
   "tarjetas": [
    {
-    "min": "34'",
-    "jugador": "Rafael Barrios",
+    "min": "30'",
+    "jugador": "Agustin Arce",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "60'",
-    "jugador": "Norberto Briasco",
+    "min": "45'",
+    "jugador": "Lucas Barrera",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "79'",
-    "jugador": "Jáminton Campaz",
+    "min": "56'",
+    "jugador": "Norman Rodríguez",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "93'",
-    "jugador": "Elías Pereyra",
+    "min": "86'",
+    "jugador": "Marcelo Díaz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "chi1-u-catolica-huachipato",
+  "liga": "chi.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "U. Católica",
+  "visita": "Huachipato",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "20'",
+    "jugador": "Fernando Zampedri",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "58'",
+    "jugador": "Martín Gómez",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Rafael Caroca",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "27'",
+    "jugador": "Cristian Cuevas",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Clemente Montes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Claudio Sepúlveda",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "105+1'",
-    "jugador": "Vicente Pizarro",
+    "min": "49'",
+    "jugador": "Agustín Farías",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Cristian Toro",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Kevin Altez",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],

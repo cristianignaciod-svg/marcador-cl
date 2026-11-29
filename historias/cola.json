@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876411",
-  "creado": "2026-11-07T17:09:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/fra1-aj-auxerre-paris-fc.png"
-  ],
-  "titulo": "AJ Auxerre 0–1 Paris FC",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18148753426569863",
-  "publicado": "2026-11-07T20:10:04+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882808",
-  "creado": "2026-11-07T19:14:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/esp1-valencia-real-madrid.png"
-  ],
-  "titulo": "Valencia 0–3 Real Madrid",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18097903685470662",
-  "publicado": "2026-11-07T22:15:29+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401874803",
   "creado": "2026-11-07T19:14:46-03:00",
   "archivos": [
@@ -5342,5 +5316,27 @@
   "enviado": true,
   "ig_id": "18111126728339550",
   "publicado": "2026-11-29T22:53:58+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850704",
+  "creado": "2026-11-29T20:03:36-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/chi1-deportes-concepcion-u-de-chile.png"
+  ],
+  "titulo": "Deportes Concepción 1–5 U. de Chile",
+  "liga": "chi.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850702",
+  "creado": "2026-11-29T20:03:36-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/chi1-u-catolica-huachipato.png"
+  ],
+  "titulo": "U. Católica 2–1 Huachipato",
+  "liga": "chi.1",
+  "enviado": false
  }
 ]
