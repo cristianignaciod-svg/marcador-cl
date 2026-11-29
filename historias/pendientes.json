@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": "esp1-valencia-osasuna",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Valencia",
+  "visita": "Osasuna",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "63'",
+    "jugador": "Rubén García",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "74'",
+    "jugador": "Hugo Duro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "12'",
+    "jugador": "Guido Rodríguez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "28'",
+    "jugador": "Moi Gómez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Luis Rioja",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "59'",
+    "jugador": "Aimar Oroz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "César Tárrega",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
