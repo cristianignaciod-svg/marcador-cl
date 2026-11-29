@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Osasuna: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ"
+   "pendiente": "Osasuna: ESPN 15 pts/13 PJ, FotMob 16 pts/14 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1514,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "SC Freiburg: ESPN 22 pts/10 PJ, FotMob 23 pts/11 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
