@@ -27,14 +27,14 @@
        "largo": "Universidad de Chile",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
        "pos": 2,
-       "pj": 28,
-       "g": 16,
+       "pj": 29,
+       "g": 17,
        "e": 6,
        "p": 6,
-       "gf": 48,
-       "gc": 22,
-       "dg": 26,
-       "pts": 54,
+       "gf": 53,
+       "gc": 23,
+       "dg": 30,
+       "pts": 57,
        "zona": null,
        "color": "#2AD572"
       },
@@ -43,14 +43,14 @@
        "largo": "Universidad Católica",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
        "pos": 3,
-       "pj": 28,
-       "g": 15,
+       "pj": 29,
+       "g": 16,
        "e": 4,
        "p": 9,
-       "gf": 56,
-       "gc": 40,
-       "dg": 16,
-       "pts": 49,
+       "gf": 58,
+       "gc": 41,
+       "dg": 17,
+       "pts": 52,
        "zona": null,
        "color": "#FFD908"
       },
@@ -123,13 +123,13 @@
        "largo": "Deportes Concepcion",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8110.png",
        "pos": 8,
-       "pj": 28,
+       "pj": 29,
        "g": 11,
        "e": 6,
-       "p": 11,
-       "gf": 30,
-       "gc": 30,
-       "dg": 0,
+       "p": 12,
+       "gf": 31,
+       "gc": 35,
+       "dg": -4,
        "pts": 39,
        "zona": null,
        "color": null
@@ -171,13 +171,13 @@
        "largo": "Huachipato",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png",
        "pos": 11,
-       "pj": 28,
+       "pj": 29,
        "g": 10,
        "e": 7,
-       "p": 11,
-       "gf": 35,
-       "gc": 41,
-       "dg": -6,
+       "p": 12,
+       "gf": 36,
+       "gc": 43,
+       "dg": -7,
        "pts": 37,
        "zona": null,
        "color": null
@@ -265,12 +265,11 @@
      ]
     }
    ],
-   "actualizado": "2026-11-28T22:46-03:00",
+   "actualizado": "2026-11-29T20:24-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "U. de Chile: ESPN 54 pts/28 PJ, FotMob 57 pts/29 PJ"
+   ]
   },
   "chi.pb": {
    "nombre": "Primera B",
@@ -875,8 +874,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Real Sociedad: ESPN 22 pts/13 PJ, FotMob 22 pts/14 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1817,8 +1815,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Lyon: ESPN 20 pts/11 PJ, FotMob 20 pts/12 PJ"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
