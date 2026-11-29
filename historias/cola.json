@@ -5326,7 +5326,9 @@
   ],
   "titulo": "Deportes Concepción 1–5 U. de Chile",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18110344862577048",
+  "publicado": "2026-11-29T23:04:06+00:00"
  },
  {
   "tipo": "historia",
@@ -5337,6 +5339,8 @@
   ],
   "titulo": "U. Católica 2–1 Huachipato",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18040543760892687",
+  "publicado": "2026-11-29T23:04:06+00:00"
  }
 ]
