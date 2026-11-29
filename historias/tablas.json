@@ -2408,14 +2408,14 @@
        "largo": "Bahia",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
        "pos": 6,
-       "pj": 36,
-       "g": 14,
+       "pj": 37,
+       "g": 15,
        "e": 12,
        "p": 10,
-       "gf": 50,
-       "gc": 46,
-       "dg": 4,
-       "pts": 54,
+       "gf": 52,
+       "gc": 47,
+       "dg": 5,
+       "pts": 57,
        "zona": null,
        "color": "#0046A7"
       },
@@ -2536,13 +2536,13 @@
        "largo": "Botafogo",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
        "pos": 14,
-       "pj": 36,
+       "pj": 37,
        "g": 11,
        "e": 10,
-       "p": 15,
-       "gf": 47,
-       "gc": 58,
-       "dg": -11,
+       "p": 16,
+       "gf": 48,
+       "gc": 60,
+       "dg": -12,
        "pts": 43,
        "zona": null,
        "color": null
@@ -2646,12 +2646,11 @@
      ]
     }
    ],
-   "actualizado": "2026-11-27T22:57-03:00",
+   "actualizado": "2026-11-28T23:45-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Bahia: ESPN 54 pts/36 PJ, FotMob 57 pts/37 PJ"
+   ]
   },
   "uefa.champions": {
    "nombre": "Champions League",
