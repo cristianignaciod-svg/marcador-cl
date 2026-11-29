@@ -1,47 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401874811",
-  "creado": "2026-11-07T13:42:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ita1-torino-lecce.png"
-  ],
-  "titulo": "Torino 1–1 Lecce",
-  "liga": "ita.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,132,642,187,759,825 cannot be found.\",\"fbtrace_id\":\"AMFMWzkfxdI4FDFsHn_Ium7\"}}",
-  "intentos": 1,
-  "ig_id": "17999342658021004",
-  "publicado": "2026-11-07T16:54:05+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882813",
-  "creado": "2026-11-07T14:32:50-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/esp1-espanyol-deportivo.png"
-  ],
-  "titulo": "Espanyol 0–0 Deportivo",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18095883317183977",
-  "publicado": "2026-11-07T17:33:22+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401878760",
-  "creado": "2026-11-07T14:32:50-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/eng1-arsenal-hull-city.png"
-  ],
-  "titulo": "Arsenal 1–0 Hull City",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18473016301137130",
-  "publicado": "2026-11-07T17:33:22+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879241",
   "creado": "2026-11-07T14:32:50-03:00",
   "archivos": [
@@ -5265,5 +5224,38 @@
   "enviado": true,
   "ig_id": "18109728176367891",
   "publicado": "2026-11-29T17:28:42+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878753",
+  "creado": "2026-11-29T15:36:31-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/eng1-arsenal-man-city.png"
+  ],
+  "titulo": "Arsenal 2–2 Man. City",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884725",
+  "creado": "2026-11-29T15:36:31-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/ger1-tsg-hoffenheim-f-c-augsburgo.png"
+  ],
+  "titulo": "TSG Hoffenheim 0–4 F. C. Augsburgo",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876386",
+  "creado": "2026-11-29T15:36:31-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/fra1-toulouse-stade-rennais.png"
+  ],
+  "titulo": "Toulouse 3–2 Stade Rennais",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

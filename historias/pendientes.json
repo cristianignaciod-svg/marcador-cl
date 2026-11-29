@@ -1,1 +1,230 @@
-[]
+[
+ {
+  "id": "eng1-arsenal-man-city",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Arsenal",
+  "visita": "Man. City",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "34'",
+    "jugador": "Erling Haaland",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "40'",
+    "jugador": "Kai Havertz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "48'",
+    "jugador": "Enzo Fernández",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "83'",
+    "jugador": "Jurriën Timber",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "12'",
+    "jugador": "Riccardo Calafiori",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "13'",
+    "jugador": "Mikel Merino",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "23'",
+    "jugador": "Enzo Fernández",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "39'",
+    "jugador": "Iliman Ndiaye",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+2'",
+    "jugador": "Bruno Guimarães",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Gianluigi Donnarumma",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Jurriën Timber",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Marc Guéhi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-tsg-hoffenheim-f-c-augsburgo",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "TSG Hoffenheim",
+  "visita": "F. C. Augsburgo",
+  "gl": 0,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "12'",
+    "jugador": "Yannik Keitel",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "23'",
+    "jugador": "Fabian Rieder",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Marius Wolf",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+7'",
+    "jugador": "Juma Bah",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "18'",
+    "jugador": "Juma Bah",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "20'",
+    "jugador": "Mats Rots",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "56'",
+    "jugador": "Hennes Behrens",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-toulouse-stade-rennais",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Toulouse",
+  "visita": "Stade Rennais",
+  "gl": 3,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "2'",
+    "jugador": "Sion Oppong",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "21'",
+    "jugador": "Casper Tengstedt",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "63'",
+    "jugador": "Thomas Jørgensen",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Esteban Lepaul",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+12'",
+    "jugador": "Esteban Lepaul",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Mahamadou Nagida",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "36'",
+    "jugador": "Quentin Merlin",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Henrick Do Marcolino",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Aron Donnum",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]
