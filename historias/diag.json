@@ -71,11 +71,11 @@
    "401936353 STATUS_FINAL_PEN 2026-11-28T23:00Z",
    "401936413 STATUS_FULL_TIME 2026-11-29T01:00Z",
    "401936373 STATUS_FINAL_PEN 2026-11-29T20:00Z",
-   "401936657 STATUS_SCHEDULED 2026-11-29T23:30Z"
+   "401936657 STATUS_FIRST_HALF 2026-11-29T23:30Z"
   ]
  },
  "tablas_web": {
-  "chi.1": "Everton: ESPN 40 pts/28 PJ, FotMob 41 pts/29 PJ",
+  "chi.1": "Everton: ESPN 40 pts/28 PJ, FotMob 40 pts/29 PJ",
   "bra.1": "Athletico Paranaense: ESPN 57 pts/36 PJ, FotMob 57 pts/37 PJ"
  }
 }
