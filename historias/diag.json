@@ -62,6 +62,12 @@
    "401936657 STATUS_FINAL_AET 2026-11-29T23:30Z"
   ]
  },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Lecce-Atalanta"
+  ]
+ },
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",
