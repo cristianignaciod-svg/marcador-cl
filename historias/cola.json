@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882814",
-  "creado": "2026-11-08T11:59:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/esp1-elche-betis.png"
-  ],
-  "titulo": "Elche 0–2 Betis",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18019162079973267",
-  "publicado": "2026-11-08T14:59:41+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879244",
   "creado": "2026-11-08T13:35:47-03:00",
   "archivos": [
@@ -5405,5 +5392,92 @@
   "enviado": true,
   "ig_id": "18119173658164227",
   "publicado": "2026-11-30T22:02:32+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "esp.1:2026-11-27",
+  "creado": "2026-11-30T19:40:59-03:00",
+  "archivos": [
+   "historias/img/2026-11-30/esp1-20261127-1.png",
+   "historias/img/2026-11-30/esp1-20261127-2.png"
+  ],
+  "titulo": "esp.1 27 al 30 de noviembre",
+  "liga": "esp.1",
+  "fase": "",
+  "rango": "27 al 30 de noviembre",
+  "partidos": [
+   {
+    "dia": "Vie 27",
+    "local": "Levante",
+    "visita": "Racing",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Betis",
+    "visita": "Rayo",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Málaga",
+    "visita": "Athletic",
+    "gl": 3,
+    "gv": 4
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Elche",
+    "visita": "Atlético",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Real Madrid",
+    "visita": "Alavés",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Valencia",
+    "visita": "Osasuna",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Deportivo",
+    "visita": "Barcelona",
+    "gl": 1,
+    "gv": 5
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Celta",
+    "visita": "Villarreal",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Real Sociedad",
+    "visita": "Sevilla",
+    "gl": 2,
+    "gv": 4
+   },
+   {
+    "dia": "Lun 30",
+    "local": "Espanyol",
+    "visita": "Getafe",
+    "gl": 0,
+    "gv": 0
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
