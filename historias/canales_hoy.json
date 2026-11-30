@@ -1,207 +1,23 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "fuentes": [
-  "https://redgol.cl/ucatolica/universidad-catolica-vs-huachipato-horario-donde-ver-y-que-canal-transmite-en-vivo-por-la-liga-de-primera-2026",
-  "https://redgol.cl/udechile/va-por-tv-horario-y-donde-ver-en-vivo-u-de-chile-vs-deportes-concepcion-por-la-liga-de-primera",
-  "https://www.prensafutbol.cl/u-catolica-sin-tv-cartelera-fecha-29-chile/",
-  "https://www.pauta.cl/deportes/2026/11/29/universidad-catolica-vs-huachipato-donde-ver-online-en-vivo-la-liga-de-primera.html",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-domingo-29-de-noviembre-2026/",
-  "https://www.fotmob.com/es/tv-guide/cl"
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-lunes-30-de-noviembre-2026/",
+  "https://www.goal.com/es-cl/noticias/espanyol-vs-getafe-en-directo-hoy-quien-televisa-el-partido-y-donde-verlo-en-streaming/bltd321f334118cd514",
+  "https://www.goal.com/es-cl/noticias/lecce-contra-atalanta-en-directo-hoy-donde-ver-el-partido-por-tv-y-streaming/blt702fa519f9204770"
  ],
  "partidos": [
   {
-   "local": "Universidad Católica",
-   "visita": "Huachipato",
-   "tv": "HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Deportes Concepción",
-   "visita": "Universidad de Chile",
-   "tv": "TNT Sports Premium · HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Unión La Calera",
-   "visita": "Universidad de Concepción",
-   "tv": "TNT Sports Premium · HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Everton",
-   "visita": "O'Higgins",
-   "tv": "HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Audax Italiano",
-   "visita": "Palestino",
-   "tv": "HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Ñublense",
-   "visita": "Cobresal",
-   "tv": "HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Everton",
-   "visita": "Liverpool",
+   "local": "Lecce",
+   "visita": "Atalanta",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Sunderland",
-   "visita": "Tottenham",
+   "local": "Espanyol",
+   "visita": "Getafe",
    "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Fulham",
-   "visita": "Bournemouth",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Crystal Palace",
-   "visita": "Hull City",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Brighton",
-   "visita": "Newcastle",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Arsenal",
-   "visita": "Man. City",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Valencia",
-   "visita": "Osasuna",
-   "tv": "DIRECTV Sports · Paramount+ · DAZN",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Deportivo La Coruña",
-   "visita": "Barcelona",
-   "tv": "DIRECTV Sports · Paramount+ · DAZN",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Celta de Vigo",
-   "visita": "Villarreal",
-   "tv": "DIRECTV Sports · Paramount+ · DAZN",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Real Sociedad",
-   "visita": "Sevilla",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Sassuolo",
-   "visita": "Napoli",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Roma",
-   "visita": "Monza",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Como",
-   "visita": "Juventus",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Friburgo",
-   "visita": "RB Leipzig",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Hoffenheim",
-   "visita": "Augsburgo",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Borussia Dortmund",
-   "visita": "Bayer Leverkusen",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Auxerre",
-   "visita": "Marsella",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Toulouse",
-   "visita": "Rennes",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Lyon",
-   "visita": "Mónaco",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Coritiba",
-   "visita": "Flamengo",
-   "tv": "Fanatiz",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Atlético Mineiro",
-   "visita": "Vasco da Gama",
-   "tv": "Fanatiz",
    "verificado": "2_fuentes"
   }
  ],
- "conflictos": [
-  {
-   "local": "Universidad Católica",
-   "visita": "Huachipato",
-   "detalle": "RedGol, Pauta y PrensaFútbol (cartelera) dicen solo HBO Max (sin TV); FotMob, Al Aire Libre y otra nota de PrensaFútbol agregan TNT Sports. Se publica solo HBO Max."
-  },
-  {
-   "local": "Everton",
-   "visita": "O'Higgins",
-   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
-  },
-  {
-   "local": "Audax Italiano",
-   "visita": "Palestino",
-   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
-  },
-  {
-   "local": "Ñublense",
-   "visita": "Cobresal",
-   "detalle": "PrensaFútbol: solo TNT Sports en HBO Max; FotMob: TNT Sports Premium · HBO Max; Al Aire Libre: TNT Sports · MAX. Se publica solo HBO Max (coinciden todas)."
-  },
-  {
-   "local": "Udinese",
-   "visita": "Fiorentina",
-   "detalle": "Solo Al Aire Libre lo informa (Disney+ Premium); FotMob no lo lista el domingo. No se publica."
-  },
-  {
-   "local": "Vitória",
-   "visita": "Santos",
-   "detalle": "Solo Al Aire Libre (Fanatiz); no aparece en FotMob el domingo. No se publica (mismo caso Internacional-Bragantino, Mirassol-Athletico PR, Corinthians-Grêmio)."
-  }
- ]
+ "conflictos": []
 }
