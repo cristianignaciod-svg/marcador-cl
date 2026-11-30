@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401874803",
-  "creado": "2026-11-07T19:14:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/ita1-as-roma-sassuolo.png"
-  ],
-  "titulo": "AS Roma 3–0 Sassuolo",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18098277809395705",
-  "publicado": "2026-11-07T22:15:29+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876407",
   "creado": "2026-11-07T19:25:22-03:00",
   "archivos": [
@@ -5342,5 +5329,16 @@
   "enviado": true,
   "ig_id": "18040543760892687",
   "publicado": "2026-11-29T23:04:06+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850703",
+  "creado": "2026-11-29T22:29:47-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/chi1-everton-o-higgins.png"
+  ],
+  "titulo": "Everton 2–2 O'Higgins",
+  "liga": "chi.1",
+  "enviado": false
  }
 ]

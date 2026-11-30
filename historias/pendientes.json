@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "id": "chi1-everton-o-higgins",
+  "liga": "chi.1",
+  "fase": "",
+  "fecha": "2026-11-29",
+  "local": "Everton",
+  "visita": "O'Higgins",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "39'",
+    "jugador": "Arnaldo Castillo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "82'",
+    "jugador": "Josue Ovalle",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "88'",
+    "jugador": "Arnaldo Castillo",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Julián Alfaro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "13'",
+    "jugador": "Esteban Kirkman",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Julián Alfaro",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Alan Robledo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Diego Oyarzún",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Juan Leiva",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Ignacio González",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Felipe Ogaz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Martín Maturana",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
