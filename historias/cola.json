@@ -5313,7 +5313,9 @@
   ],
   "titulo": "Audax Italiano 2–1 Palestino",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18140633659656252",
+  "publicado": "2026-11-30T01:40:44+00:00"
  },
  {
   "tipo": "historia",
@@ -5324,7 +5326,9 @@
   ],
   "titulo": "Ñublense 2–0 Cobresal",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18140716438631662",
+  "publicado": "2026-11-30T01:40:44+00:00"
  },
  {
   "tipo": "historia",
@@ -5335,6 +5339,8 @@
   ],
   "titulo": "Unión La Calera 2–1 Universidad de Concepción",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18173588506470004",
+  "publicado": "2026-11-30T01:40:44+00:00"
  }
 ]
