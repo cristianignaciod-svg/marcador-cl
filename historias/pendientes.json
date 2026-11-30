@@ -1,1 +1,43 @@
-[]
+[
+ {
+  "id": "ita1-cagliari-milan",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-11-30",
+  "local": "Cagliari",
+  "visita": "Milan",
+  "gl": 0,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "8'",
+    "jugador": "Adrien Rabiot",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "12'",
+    "jugador": "Daniel Maldini",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "58'",
+    "jugador": "Diego Moreira",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Nicola Grandu",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
