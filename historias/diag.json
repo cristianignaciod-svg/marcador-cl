@@ -1,16 +1,5 @@
 {
- "errores": [
-  "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
-  "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob eng.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob ger.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob fra.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob arg.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob bra.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob uefa.champions: HTTP Error 401: Unauthorized",
-  "tabla web FotMob uefa.europa: HTTP Error 401: Unauthorized"
- ],
+ "errores": [],
  "eventos": {
   "chi.1": [
    "401850704 STATUS_FULL_TIME 2026-11-29T21:00Z",
@@ -61,17 +50,5 @@
    "401936373 STATUS_FINAL_PEN 2026-11-29T20:00Z",
    "401936657 STATUS_FINAL_AET 2026-11-29T23:30Z"
   ]
- },
- "tablas_web": {
-  "chi.1": "falta una de las dos fuentes",
-  "chi.pb": "FotMob sin tabla",
-  "esp.1": "falta una de las dos fuentes",
-  "eng.1": "falta una de las dos fuentes",
-  "ger.1": "falta una de las dos fuentes",
-  "fra.1": "falta una de las dos fuentes",
-  "arg.1": "falta una de las dos fuentes",
-  "bra.1": "falta una de las dos fuentes",
-  "uefa.champions": "falta una de las dos fuentes",
-  "uefa.europa": "falta una de las dos fuentes"
  }
 }

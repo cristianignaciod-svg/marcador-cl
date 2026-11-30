@@ -269,8 +269,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "chi.pb": {
    "nombre": "Primera B",
@@ -540,8 +539,7 @@
    "actualizado": "2026-11-15T21:56-03:00",
    "fuentes": [
     "FotMob"
-   ],
-   "pendiente": "FotMob sin tabla"
+   ]
   },
   "esp.1": {
    "nombre": "LaLiga",
@@ -876,8 +874,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1212,8 +1209,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1516,8 +1512,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1820,8 +1815,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -2321,8 +2315,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "bra.1": {
    "nombre": "Brasileirão",
@@ -2657,8 +2650,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "uefa.champions": {
    "nombre": "Champions League",
@@ -3249,8 +3241,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   },
   "uefa.europa": {
    "nombre": "Europa League",
@@ -3841,8 +3832,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "falta una de las dos fuentes"
+   ]
   }
  },
  "orden": [
