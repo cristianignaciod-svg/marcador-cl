@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "ita1-lecce-atalanta",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-11-30",
+  "local": "Lecce",
+  "visita": "Atalanta",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Eljif Elmas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "6'",
+    "jugador": "Nikola Krstovic",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "8'",
+    "jugador": "Medon Berisha",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "62'",
+    "jugador": "Joel Monteiro",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Danilo Veiga",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Kialonda Gaspar",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Gianluca Gaetano",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
