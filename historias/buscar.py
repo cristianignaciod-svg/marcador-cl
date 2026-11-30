@@ -777,10 +777,13 @@ TV_DEFECTO = {"chi.1": "TNT Sports Premium · HBO Max", "chi.pb": "TNT Sports ·
               "esp.1": "DSports o ESPN", "eng.1": "ESPN · Disney+ Premium",
               "uefa.champions": "ESPN · Disney+ Premium", "uefa.europa": "ESPN · Disney+ Premium",
               "conmebol.libertadores": "ESPN · Disney+ Premium", "conmebol.sudamericana": "ESPN · Disney+ Premium · DSports",
-              "uefa.nations": "ESPN · Disney+ Premium", "fifa.friendly": ""}
+              "uefa.nations": "ESPN · Disney+ Premium", "fifa.friendly": "",
+              "ger.1": "Disney+ Premium", "ita.1": "ESPN · Disney+ Premium", "fra.1": "Disney+ Premium",
+              "arg.1": "ESPN · Disney+ Premium"}
 CHILENOS_AG = {"chi.1", "chi.pb"}
+# "Hoy se juega" muestra las mismas ligas que tienen historia por partido
 ORDEN_AGENDA = ["chi.1", "chi.pb", "fifa.friendly", "conmebol.libertadores", "conmebol.sudamericana",
-                "uefa.champions", "uefa.europa", "esp.1", "eng.1", "uefa.nations"]
+                "uefa.champions", "uefa.europa", "esp.1", "eng.1", "ita.1", "ger.1", "fra.1", "arg.1", "uefa.nations"]
 
 
 def _parecido(a, b):
@@ -818,7 +821,7 @@ def agenda_del_dia(ahora, publicados, pendientes, cola):
         return idx
 
     grupos = {}
-    for liga in LIGAS_PRINCIPALES:
+    for liga in LIGAS:  # mismas ligas que las historias (principales + solo historias)
         vistos = set()
         for k in (0, 1):
             for ev in scoreboard(liga, hoy + dt.timedelta(days=k)).get("events", []):
