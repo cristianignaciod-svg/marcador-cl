@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841669",
-  "creado": "2026-11-07T19:35:33-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/arg1-boca-juniors-defensa-y-justicia.png"
-  ],
-  "titulo": "Boca Juniors 1–0 Defensa y Justicia",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18101594723356682",
-  "publicado": "2026-11-07T22:35:58+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401841663",
   "creado": "2026-11-07T19:35:33-03:00",
   "archivos": [
@@ -5342,5 +5329,78 @@
   "enviado": true,
   "ig_id": "18173588506470004",
   "publicado": "2026-11-30T01:40:44+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "chi.1:2026-11-28",
+  "creado": "2026-11-29T23:10:31-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/chi1-20261128-1.png",
+   "historias/img/2026-11-29/chi1-20261128-2.png"
+  ],
+  "titulo": "chi.1 28 al 29 de noviembre",
+  "liga": "chi.1",
+  "fase": "",
+  "rango": "28 al 29 de noviembre",
+  "partidos": [
+   {
+    "dia": "Sáb 28",
+    "local": "Coquimbo Unido",
+    "visita": "Deportes Limache",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 28",
+    "local": "Colo-Colo",
+    "visita": "La Serena",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Deportes Concepción",
+    "visita": "U. de Chile",
+    "gl": 1,
+    "gv": 5
+   },
+   {
+    "dia": "Dom 29",
+    "local": "U. Católica",
+    "visita": "Huachipato",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Audax Italiano",
+    "visita": "Palestino",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Everton",
+    "visita": "O'Higgins",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Ñublense",
+    "visita": "Cobresal",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 29",
+    "local": "Unión La Calera",
+    "visita": "Universidad de Concepción",
+    "gl": 2,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
