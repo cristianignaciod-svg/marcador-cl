@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401841663",
-  "creado": "2026-11-07T19:35:33-03:00",
-  "archivos": [
-   "historias/img/2026-11-07/arg1-rosario-central-estudiantes-de-rio-cuarto.png"
-  ],
-  "titulo": "Rosario Central 2–0 Estudiantes de Río Cuarto",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18133217491700555",
-  "publicado": "2026-11-07T22:35:58+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401841664",
   "creado": "2026-11-08T00:05:51-03:00",
   "archivos": [
@@ -5401,6 +5388,17 @@
    }
   ],
   "sin_tabla": false,
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "arg.1:401936657",
+  "creado": "2026-11-29T23:30:12-03:00",
+  "archivos": [
+   "historias/img/2026-11-29/arg1-boca-juniors-gimnasia-la-plata.png"
+  ],
+  "titulo": "Boca Juniors 1–0 Gimnasia La Plata",
+  "liga": "arg.1",
   "enviado": false
  }
 ]
