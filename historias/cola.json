@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876410",
-  "creado": "2026-11-08T15:26:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/fra1-brest-lyon.png"
-  ],
-  "titulo": "Brest 2–0 Lyon",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18111322034242214",
-  "publicado": "2026-11-08T18:26:57+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876409",
-  "creado": "2026-11-08T15:26:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/fra1-le-havre-ac-lorient.png"
-  ],
-  "titulo": "Le Havre AC 0–2 Lorient",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18132804853795183",
-  "publicado": "2026-11-08T18:26:57+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876408",
   "creado": "2026-11-08T15:26:17-03:00",
   "archivos": [
@@ -5484,5 +5458,27 @@
   "enviado": true,
   "ig_id": "18660017137008654",
   "publicado": "2026-12-01T22:21:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936400",
+  "creado": "2026-12-01T19:53:25-03:00",
+  "archivos": [
+   "historias/img/2026-12-01/espcopa_del_rey-ce-europa-rayo.png"
+  ],
+  "titulo": "CE Europa 4–4 Rayo",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936408",
+  "creado": "2026-12-01T19:53:25-03:00",
+  "archivos": [
+   "historias/img/2026-12-01/espcopa_del_rey-fc-cartagena-elche.png"
+  ],
+  "titulo": "FC Cartagena 4–3 Elche",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
  }
 ]

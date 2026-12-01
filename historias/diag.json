@@ -1,5 +1,8 @@
 {
  "errores": [
+  "FotMob 2026-12-01: HTTP Error 401: Unauthorized",
+  "FotMob 2026-11-30: HTTP Error 401: Unauthorized",
+  "FotMob 2026-12-02: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
   "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
@@ -40,8 +43,8 @@
    "401936411 STATUS_FULL_TIME 2026-12-01T18:00Z",
    "401936401 STATUS_FULL_TIME 2026-12-01T18:00Z",
    "401936406 STATUS_FULL_TIME 2026-12-01T20:00Z",
-   "401936400 STATUS_OVERTIME 2026-12-01T20:00Z",
-   "401936408 STATUS_OVERTIME 2026-12-01T20:00Z",
+   "401936400 STATUS_FINAL_PEN 2026-12-01T20:00Z",
+   "401936408 STATUS_FINAL_AET 2026-12-01T20:00Z",
    "401936397 STATUS_FULL_TIME 2026-12-01T20:00Z",
    "401936399 STATUS_FULL_TIME 2026-12-01T20:00Z"
   ],
@@ -55,6 +58,17 @@
    "401912257 STATUS_FULL_TIME 2026-12-01T20:00Z"
   ]
  },
+ "cruce": {
+  "esp.copa_del_rey:401936400": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936408": [
+   "FotMob no respondió: sin segunda fuente"
+  ]
+ },
+ "sin_escudo": [
+  "esp.copa_del_rey: CE Europa"
+ ],
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",
