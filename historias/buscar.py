@@ -1224,6 +1224,24 @@ def main():
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
         guardar("debug/tablas.json", out)
         return
+    if os.path.exists(os.path.join(BASE, "probar_slugs")):
+        # qué códigos de ESPN existen para copas y supercopas (eventos de 2026)
+        out = {}
+        for sl in ["ita.coppa_italia", "ita.super_cup", "chi.super_cup", "chi.supercopa", "chi.copa_chi", "chi.copa_liga",
+                   "arg.supercopa", "arg.super_cup", "arg.trofeo_de_la_liga", "arg.trofeo", "arg.copa_lpf", "arg.copa",
+                   "bra.copa_do_brazil", "bra.super_cup", "esp.copa_del_rey", "esp.super_cup", "eng.fa", "eng.league_cup",
+                   "ger.dfb_pokal", "fra.coupe_de_france"]:
+            try:
+                j = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{sl}/scoreboard?dates=20260101-20261231&limit=400&lang=es&region=cl")
+                ev = j.get("events") or []
+                out[sl] = {"liga": ((j.get("leagues") or [{}])[0]).get("name"), "eventos": len(ev),
+                           "ejemplos": [e.get("name") + " " + e.get("date", "")[:10] for e in ev[-4:]],
+                           "logo_ej": (((ev[-1]["competitions"][0]["competitors"][0].get("team") or {}).get("logo")) if ev else None)}
+            except Exception as ex:
+                out[sl] = {"error": str(ex)[:120]}
+        os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
+        guardar("debug/slugs.json", out)
+        os.remove(os.path.join(BASE, "probar_slugs"))
     if os.path.exists(os.path.join(BASE, "probar_formaciones")):
         # muestra cruda de alineaciones (ESPN summary + FotMob matchDetails) para diseñar la vista de formaciones
         out = {}
