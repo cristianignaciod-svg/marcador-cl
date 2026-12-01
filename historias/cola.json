@@ -5468,7 +5468,9 @@
   ],
   "titulo": "CE Europa 4–4 Rayo",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17885933658535294",
+  "publicado": "2026-12-01T22:53:45+00:00"
  },
  {
   "tipo": "historia",
@@ -5479,6 +5481,8 @@
   ],
   "titulo": "FC Cartagena 4–3 Elche",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17964303471255580",
+  "publicado": "2026-12-01T22:53:45+00:00"
  }
 ]
