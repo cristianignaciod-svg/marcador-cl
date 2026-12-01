@@ -1,10 +1,14 @@
 {
  "errores": [
+  "FotMob 2026-12-01: HTTP Error 401: Unauthorized",
+  "FotMob 2026-11-30: HTTP Error 401: Unauthorized",
+  "FotMob 2026-12-02: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
   "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob eng.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob ger.1: HTTP Error 401: Unauthorized",
+  "tabla web FotMob ita.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob fra.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob arg.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob bra.1: HTTP Error 401: Unauthorized",
@@ -19,7 +23,7 @@
    "401882700 STATUS_SCHEDULED 2026-12-02T20:30Z"
   ],
   "eng.1": [
-   "401879221 STATUS_HALFTIME 2026-12-01T20:00Z",
+   "401879221 STATUS_FULL_TIME 2026-12-01T20:00Z",
    "401879222 STATUS_SCHEDULED 2026-12-02T19:30Z",
    "401879220 STATUS_SCHEDULED 2026-12-02T19:30Z",
    "401879219 STATUS_SCHEDULED 2026-12-02T19:30Z",
@@ -34,14 +38,74 @@
   "ita.1": [
    "401875095 STATUS_FULL_TIME 2026-11-30T17:30Z",
    "401875019 STATUS_FULL_TIME 2026-11-30T19:45Z"
+  ],
+  "esp.copa_del_rey": [
+   "401936411 STATUS_FULL_TIME 2026-12-01T18:00Z",
+   "401936401 STATUS_FULL_TIME 2026-12-01T18:00Z",
+   "401936406 STATUS_FULL_TIME 2026-12-01T20:00Z",
+   "401936400 STATUS_HALFTIME_ET 2026-12-01T20:00Z",
+   "401936408 STATUS_OVERTIME 2026-12-01T20:00Z",
+   "401936397 STATUS_FULL_TIME 2026-12-01T20:00Z",
+   "401936399 STATUS_FULL_TIME 2026-12-01T20:00Z"
+  ],
+  "ger.dfb_pokal": [
+   "401932919 STATUS_FULL_TIME 2026-12-01T17:00Z",
+   "401932937 STATUS_FULL_TIME 2026-12-01T17:00Z",
+   "401932935 STATUS_FULL_TIME 2026-12-01T19:45Z",
+   "401932915 STATUS_FULL_TIME 2026-12-01T19:45Z"
+  ],
+  "ita.coppa_italia": [
+   "401912257 STATUS_FULL_TIME 2026-12-01T20:00Z"
   ]
  },
+ "cruce": {
+  "eng.1:401879221": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936411": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936401": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936406": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936397": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "esp.copa_del_rey:401936399": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "ger.dfb_pokal:401932919": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "ger.dfb_pokal:401932937": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "ger.dfb_pokal:401932935": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "ger.dfb_pokal:401932915": [
+   "FotMob no respondió: sin segunda fuente"
+  ],
+  "ita.coppa_italia:401912257": [
+   "FotMob no respondió: sin segunda fuente"
+  ]
+ },
+ "sin_escudo": [
+  "esp.copa_del_rey: Antequera CF",
+  "esp.copa_del_rey: Reus FC Reddis",
+  "esp.copa_del_rey: CD Extremadura",
+  "esp.copa_del_rey: Gimnástica Torrelavega"
+ ],
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",
   "esp.1": "falta una de las dos fuentes",
   "eng.1": "falta una de las dos fuentes",
   "ger.1": "falta una de las dos fuentes",
+  "ita.1": "falta una de las dos fuentes",
   "fra.1": "falta una de las dos fuentes",
   "arg.1": "falta una de las dos fuentes",
   "bra.1": "falta una de las dos fuentes",

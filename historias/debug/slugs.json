@@ -1,0 +1,62 @@
+{
+ "ita.coppa_italia": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "ita.super_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "chi.super_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "chi.supercopa": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "chi.copa_chi": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "chi.copa_liga": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.supercopa": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.super_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.trofeo_de_la_liga": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.trofeo": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.copa_lpf": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "arg.copa": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "bra.copa_do_brazil": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "bra.super_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "esp.copa_del_rey": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "esp.super_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "eng.fa": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "eng.league_cup": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "ger.dfb_pokal": {
+  "error": "HTTP Error 400: Bad Request"
+ },
+ "fra.coupe_de_france": {
+  "error": "HTTP Error 400: Bad Request"
+ }
+}

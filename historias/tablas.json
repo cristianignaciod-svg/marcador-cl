@@ -3843,6 +3843,10 @@
     "FotMob"
    ],
    "pendiente": "falta una de las dos fuentes"
+  },
+  "ita.1": {
+   "nombre": "Serie A",
+   "pendiente": "falta una de las dos fuentes"
   }
  },
  "orden": [
@@ -3851,6 +3855,7 @@
   "esp.1",
   "eng.1",
   "ger.1",
+  "ita.1",
   "fra.1",
   "arg.1",
   "bra.1",
