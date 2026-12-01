@@ -5349,9 +5349,11 @@
   ],
   "titulo": "Coventry 2–0 Ipswich",
   "liga": "eng.1",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,138,147,037,759,825 cannot be found.\",\"fbtrace_id\":\"ATjhdyyZTjzSvYazvaQX_KT\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "17883937626547361",
+  "publicado": "2026-12-01T22:34:20+00:00"
  },
  {
   "tipo": "historia",
