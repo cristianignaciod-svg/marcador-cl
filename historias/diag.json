@@ -36,6 +36,10 @@
    "401875019 STATUS_FULL_TIME 2026-11-30T19:45Z"
   ]
  },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": []
+ },
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",

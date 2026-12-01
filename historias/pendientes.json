@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-01",
+  "fecha": "2026-12-01",
+  "grupos": [
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Coventry",
+      "visita": "Ipswich",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
