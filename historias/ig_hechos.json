@@ -2613,5 +2613,55 @@
   "ig_id": "18034808162911714",
   "publicado": "2026-12-01T12:28:10+00:00",
   "titulo": "Hoy se juega (1 partidos)"
+ },
+ "esp.copa_del_rey:401936411|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18402428086200721",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Antequera CF 2–0 Levante"
+ },
+ "esp.copa_del_rey:401936401|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18427663204154467",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Reus FC Reddis 3–1 Racing"
+ },
+ "esp.copa_del_rey:401936406|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18432033949159141",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "CD Extremadura 1–3 Betis"
+ },
+ "esp.copa_del_rey:401936397|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18025899992949162",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Gimnástica Torrelavega 0–2 Alavés"
+ },
+ "esp.copa_del_rey:401936399|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18205066057387349",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Numancia 0–2 Athletic"
+ },
+ "ger.dfb_pokal:401932919|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18459906328127605",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Holstein Kiel 5–2 FC Cologne"
+ },
+ "ger.dfb_pokal:401932937|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18362445151217746",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "VfB Stuttgart 2–1 Dynamo Dresden"
+ },
+ "ger.dfb_pokal:401932935|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18159724213518406",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Bayern 6–1 Hertha Berlin"
+ },
+ "ger.dfb_pokal:401932915|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18030523904703702",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Borussia Monchengladbach 1–2 SV Darmstadt 98"
+ },
+ "ita.coppa_italia:401912257|2026-12-01T19:20:02-03:00": {
+  "ig_id": "18660017137008654",
+  "publicado": "2026-12-01T22:21:13+00:00",
+  "titulo": "Inter 1–0 Génova"
  }
 }
