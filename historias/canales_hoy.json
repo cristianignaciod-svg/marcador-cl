@@ -1,23 +1,23 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "fuentes": [
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-lunes-30-de-noviembre-2026/",
-  "https://www.goal.com/es-cl/noticias/espanyol-vs-getafe-en-directo-hoy-quien-televisa-el-partido-y-donde-verlo-en-streaming/bltd321f334118cd514",
-  "https://www.goal.com/es-cl/noticias/lecce-contra-atalanta-en-directo-hoy-donde-ver-el-partido-por-tv-y-streaming/blt702fa519f9204770"
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-martes-1-de-diciembre-2026/",
+  "https://www.goal.com/es-cl/noticias/coventry-city-vs-ipswich-town-en-directo-hoy-donde-ver-el-partido-por-television-y-streaming/blt5486b36c4be5cde1",
+  "https://www.goal.com/es-cl/noticias/ve-el-inter-genoa-en-directo-hoy-donde-se-televisa-y-como-verlo-en-streaming/bltf42f5e29ec1eb46f"
  ],
  "partidos": [
   {
-   "local": "Lecce",
-   "visita": "Atalanta",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Espanyol",
-   "visita": "Getafe",
-   "tv": "Disney+ Premium",
+   "local": "Coventry",
+   "visita": "Ipswich",
+   "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   }
  ],
- "conflictos": []
+ "conflictos": [
+  {
+   "local": "Inter",
+   "visita": "Genoa",
+   "detalle": "AlAireLibre dice DAZN · Paramount+ · Prime Video, Goal Chile dice DIRECTV Sports Chile · DGO"
+  }
+ ]
 }
