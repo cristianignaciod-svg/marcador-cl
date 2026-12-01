@@ -31,7 +31,15 @@ LIGAS_PRINCIPALES = ["chi.1", "esp.1", "eng.1", "uefa.champions", "uefa.europa",
 SELECCIONES = {"uefa.nations", "fifa.friendly"}
 POR_DIA = {"uefa.champions", "uefa.europa", "uefa.nations", "fifa.friendly"}
 # Solo historias por partido (sin resumen de fecha ni agenda de la mañana)
-SOLO_HISTORIAS = ["ger.1", "ita.1", "fra.1", "arg.1"]
+# Copas nacionales: historia por partido y "Hoy se juega" (sin resumen). Solo partidos donde juega al menos
+# un equipo de primera división del país (en rondas tempranas hay cientos de partidos de clubes amateur).
+COPAS = {  # código ESPN: ligas de primera del país (para reconocer a sus equipos)
+    "chi.copa_chi": ["chi.1", "chi.pb"], "esp.copa_del_rey": ["esp.1"], "esp.super_cup": ["esp.1"],
+    "eng.fa": ["eng.1"], "eng.league_cup": ["eng.1"], "ger.dfb_pokal": ["ger.1"], "ita.coppa_italia": ["ita.1"],
+    "ita.super_cup": ["ita.1"], "fra.coupe_de_france": ["fra.1"], "arg.copa": ["arg.1"],
+    "bra.copa_do_brazil": ["bra.1"],
+}
+SOLO_HISTORIAS = ["ger.1", "ita.1", "fra.1", "arg.1"] + list(COPAS)
 LIGAS = LIGAS_PRINCIPALES + SOLO_HISTORIAS
 UA = {"User-Agent": "Mozilla/5.0 (MarcadorCL)", "Accept": "application/json"}
 DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
@@ -141,6 +149,37 @@ def guardar(n, v):
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def _copa_relevante(liga, ev):
+    """Partido de copa con al menos un equipo de primera división del país."""
+    from render import escudo
+    try:
+        cs = ev["competitions"][0]["competitors"]
+    except (KeyError, IndexError):
+        return False
+    return any(escudo(lp, nombre(c.get("team", {})), solo_propia=True) for c in cs for lp in COPAS[liga])
+
+
+def escudo_copa(liga, team):
+    """Equipos de ascenso o amateur en copas: si no hay escudo guardado, se usa el logo oficial que entrega ESPN."""
+    from render import escudo
+    n = nombre(team)
+    if escudo(liga, n):
+        return
+    url = team.get("logo") or ((team.get("logos") or [{}])[0]).get("href")
+    if not url:
+        return
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=12) as r:
+            img = r.read()
+    except Exception:
+        return
+    if img.startswith(b"\x89PNG"):
+        d = os.path.join(BASE, "escudos", "copas-extra")
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, slug(n) + ".png"), "wb").write(img)
 
 
 def _amistoso_conmebol(ev):
@@ -470,7 +509,7 @@ def tabla_verificada(liga):
 # Si no coinciden, la página sigue mostrando la última tabla verificada y avisa que se está confirmando.
 WEB_TABLAS = [  # (liga ESPN, id FotMob, nombre)
     ("chi.1", 273, "Liga de Primera"), ("chi.pb", 9126, "Primera B"),
-    ("esp.1", 87, "LaLiga"), ("eng.1", 47, "Premier League"), ("ger.1", 54, "Bundesliga"),
+    ("esp.1", 87, "LaLiga"), ("eng.1", 47, "Premier League"), ("ger.1", 54, "Bundesliga"), ("ita.1", 55, "Serie A"),
     ("fra.1", 53, "Ligue 1"), ("arg.1", 112, "Liga Profesional"), ("bra.1", 268, "Brasileirão"),
     ("uefa.champions", 42, "Champions League"), ("uefa.europa", 73, "Europa League"),
 ]
@@ -782,8 +821,10 @@ TV_DEFECTO = {"chi.1": "TNT Sports Premium · HBO Max", "chi.pb": "TNT Sports ·
               "arg.1": "ESPN · Disney+ Premium"}
 CHILENOS_AG = {"chi.1", "chi.pb"}
 # "Hoy se juega" muestra las mismas ligas que tienen historia por partido
-ORDEN_AGENDA = ["chi.1", "chi.pb", "fifa.friendly", "conmebol.libertadores", "conmebol.sudamericana",
-                "uefa.champions", "uefa.europa", "esp.1", "eng.1", "ita.1", "ger.1", "fra.1", "arg.1", "uefa.nations"]
+ORDEN_AGENDA = ["chi.1", "chi.pb", "chi.copa_chi", "fifa.friendly", "conmebol.libertadores", "conmebol.sudamericana",
+                "uefa.champions", "uefa.europa", "esp.1", "esp.copa_del_rey", "esp.super_cup", "eng.1", "eng.fa",
+                "eng.league_cup", "ita.1", "ita.coppa_italia", "ita.super_cup", "ger.1", "ger.dfb_pokal", "fra.1",
+                "fra.coupe_de_france", "arg.1", "arg.copa", "bra.copa_do_brazil", "uefa.nations"]
 
 
 def _parecido(a, b):
@@ -832,6 +873,11 @@ def agenda_del_dia(ahora, publicados, pendientes, cola):
                     continue
                 if liga == "fifa.friendly" and not _amistoso_conmebol(ev):
                     continue
+                if liga in COPAS and not _copa_relevante(liga, ev):
+                    continue
+                if liga in COPAS:
+                    for x in ev["competitions"][0]["competitors"]:
+                        escudo_copa(liga, x.get("team", {}))
                 vistos.add(ev["id"])
                 c = ev["competitions"][0]
                 lo = nombre(next(x for x in c["competitors"] if x["homeAway"] == "home")["team"])
@@ -1299,6 +1345,8 @@ def main():
                 datas[ev["id"]] = data
         if liga == "fifa.friendly":
             eventos = {k: e for k, e in eventos.items() if _amistoso_conmebol(e)}
+        if liga in COPAS:
+            eventos = {k: e for k, e in eventos.items() if _copa_relevante(liga, e)}
         if not eventos:
             continue
         lista = sorted(eventos.values(), key=lambda e: e["date"])
@@ -1319,6 +1367,9 @@ def main():
             comp = ev["competitions"][0]
             loc = next(c for c in comp["competitors"] if c["homeAway"] == "home")
             vis = next(c for c in comp["competitors"] if c["homeAway"] == "away")
+            if liga in COPAS:
+                for c in (loc, vis):
+                    escudo_copa(liga, c.get("team", {}))
             goles, tarjetas, anulados = detalle(liga, ev)
             p = {"id": f"{liga.replace('.', '')}-{slug(nombre(loc['team']))}-{slug(nombre(vis['team']))}",
                  "liga": liga, "fase": fase_de(datas[ev["id"]], ev), "fecha": inicio.date().isoformat(),

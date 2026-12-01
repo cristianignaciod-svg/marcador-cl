@@ -16,7 +16,7 @@
   --bg:#f3f5f2; --surface:#ffffff; --surface-2:#e9ede7; --line:#d6ddd3;
   --fg:#16201a; --muted:#5c6b61; --accent:#c8871a; --accent-ink:#ffffff;
   --live:#d1342f; --final:#2f3a33; --soon:#3d6b52;
-  --cl:#d52b1e; --es:#e8a400; --en:#5b3fa6; --ar:#3a9ad9; --de:#3c4a42; --in:#12857a; --se:#b5452e; --fr:#2f62c9; --br:#1d8f45;
+  --cl:#d52b1e; --es:#e8a400; --en:#5b3fa6; --ar:#3a9ad9; --de:#3c4a42; --in:#12857a; --se:#b5452e; --fr:#2f62c9; --it:#0a8f6a; --br:#1d8f45;
   --display:"Saira Condensed","Arial Narrow",system-ui,sans-serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
@@ -24,12 +24,12 @@
   --bg:#0f1512; --surface:#18201b; --surface-2:#212b25; --line:#2c3830;
   --fg:#e8eee9; --muted:#93a399; --accent:#e9a63b; --accent-ink:#1a1306;
   --live:#ff5a4f; --final:#c9d3cc; --soon:#7fc29c;
-  --cl:#ff5747; --es:#ffc53d; --en:#a58cf0; --ar:#6cbcf0; --de:#d8dfda; --in:#4fc7b8; --se:#f08a6c; --fr:#86a8ff; --br:#5fd38a; color-scheme:dark}}
+  --cl:#ff5747; --es:#ffc53d; --en:#a58cf0; --ar:#6cbcf0; --de:#d8dfda; --in:#4fc7b8; --se:#f08a6c; --fr:#86a8ff; --it:#4ad3a4; --br:#5fd38a; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1512; --surface:#18201b; --surface-2:#212b25; --line:#2c3830;
   --fg:#e8eee9; --muted:#93a399; --accent:#e9a63b; --accent-ink:#1a1306;
   --live:#ff5a4f; --final:#c9d3cc; --soon:#7fc29c;
-  --cl:#ff5747; --es:#ffc53d; --en:#a58cf0; --ar:#6cbcf0; --de:#d8dfda; --in:#4fc7b8; --se:#f08a6c; --fr:#86a8ff; --br:#5fd38a; color-scheme:dark}
+  --cl:#ff5747; --es:#ffc53d; --en:#a58cf0; --ar:#6cbcf0; --de:#d8dfda; --in:#4fc7b8; --se:#f08a6c; --fr:#86a8ff; --it:#4ad3a4; --br:#5fd38a; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.45}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
@@ -257,6 +257,7 @@ const LIGAS = [
   {id:"espana", nombre:"España", c:"var(--es)"},
   {id:"inglaterra", nombre:"Inglaterra", c:"var(--en)"},
   {id:"alemania", nombre:"Alemania", c:"var(--de)"},
+  {id:"italia", nombre:"Italia", c:"var(--it)"},
   {id:"francia", nombre:"Francia", c:"var(--fr)"},
   {id:"argentina", nombre:"Argentina", c:"var(--ar)"},
   {id:"brasil", nombre:"Brasil", c:"var(--br)"},
@@ -288,6 +289,10 @@ const TORNEOS = [
   {slug:"ger.super_cup", liga:"alemania", nivel:3, nombre:"Supercopa de Alemania", tv:"Por confirmar"},
   {slug:"ger.2", liga:"alemania", nivel:4, nombre:"2. Bundesliga", tv:"Por confirmar"},
   // Francia
+  {slug:"ita.1", liga:"italia", nivel:1, nombre:"Serie A", tv:"ESPN · Disney+ Premium"},
+  {slug:"ita.coppa_italia", liga:"italia", nivel:3, nombre:"Coppa Italia", tv:"Por confirmar"},
+  {slug:"ita.super_cup", liga:"italia", nivel:3, nombre:"Supercoppa Italiana", tv:"Por confirmar"},
+
   {slug:"fra.1", liga:"francia", nivel:1, nombre:"Ligue 1", tv:"Disney+ Premium"},
   {slug:"fra.coupe_de_france", liga:"francia", nivel:3, nombre:"Copa de Francia", tv:"Por confirmar"},
   {slug:"fra.super_cup", liga:"francia", nivel:3, nombre:"Supercopa de Francia", tv:"Por confirmar"},
@@ -321,7 +326,7 @@ const ESPN_VERIF = [
 const ESPN_T = TORNEOS.filter(t => t.slug).concat(ESPN_VERIF);
 const FM_T = Object.fromEntries(TORNEOS.filter(t => t.fm).map(t => [t.fm, t]));
 const COLOR = Object.fromEntries(LIGAS.map(l => [l.id, l.c]));
-const ORDER = ["chile","espana","inglaterra","alemania","francia","argentina","brasil","internacional"];
+const ORDER = ["chile","espana","inglaterra","alemania","italia","francia","argentina","brasil","internacional","selecciones"];
 const TORDER = Object.fromEntries(TORNEOS.map((t, i) => [t.nombre, i]));
 const FUENTE = {espn:"ESPN", fm:"FotMob"};
 
@@ -611,7 +616,7 @@ function renderUpd() {
 
 /* ---------- tablas de posiciones (historias/tablas.json, verificadas ESPN vs FotMob) ---------- */
 const TABLAS_URL = "https://raw.githubusercontent.com/cristianignaciod-svg/marcador-cl/main/historias/tablas.json";
-const TABLA_LIGA = {"chi.1":"chile","chi.pb":"chile","esp.1":"espana","eng.1":"inglaterra","ger.1":"alemania",
+const TABLA_LIGA = {"chi.1":"chile","chi.pb":"chile","esp.1":"espana","eng.1":"inglaterra","ger.1":"alemania","ita.1":"italia",
   "fra.1":"francia","arg.1":"argentina","bra.1":"brasil","uefa.champions":"internacional","uefa.europa":"internacional"};
 async function loadTablas() {
   try {

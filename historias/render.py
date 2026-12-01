@@ -32,10 +32,22 @@ LIGAS = {
     "ita.1": ("Serie A", ["serie-a"]),
     "fra.1": ("Ligue 1", ["ligue-1"]),
     "arg.1": ("Liga Profesional", ["liga-argentina"]),
+    "chi.copa_chi": ("Copa Chile", ["chile-primera", "chile-primera-b", "copas-extra"]),
+    "esp.copa_del_rey": ("Copa del Rey", ["laliga", "copas-extra"]),
+    "esp.super_cup": ("Supercopa de España", ["laliga", "copas-extra"]),
+    "eng.fa": ("FA Cup", ["premier-league", "copas-extra"]),
+    "eng.league_cup": ("Carabao Cup", ["premier-league", "copas-extra"]),
+    "ger.dfb_pokal": ("DFB-Pokal", ["bundesliga", "copas-extra"]),
+    "ita.coppa_italia": ("Coppa Italia", ["serie-a", "copas-extra"]),
+    "ita.super_cup": ("Supercoppa Italiana", ["serie-a", "copas-extra"]),
+    "fra.coupe_de_france": ("Copa de Francia", ["ligue-1", "copas-extra"]),
+    "arg.copa": ("Copa Argentina", ["liga-argentina", "copas-extra"]),
+    "bra.copa_do_brazil": ("Copa do Brasil", ["brasileirao", "copas-extra"]),
     "uefa.nations": ("Nations League", ["selecciones"]),
     "fifa.friendly": ("Amistoso internacional", ["selecciones"]),
 }
 SELECCIONES = {"uefa.nations", "fifa.friendly"}
+os.makedirs(os.path.join(BASE, "escudos", "copas-extra"), exist_ok=True)
 TODAS = sorted(c for c in os.listdir(os.path.join(BASE, "escudos")) if c not in ("selecciones", "selecciones-escudos"))
 
 STOP = {"fc", "cf", "cd", "sc", "ac", "afc", "club", "de", "del", "la", "el", "the",
@@ -90,7 +102,7 @@ def _clave_alias(s):
     return " ".join(re.sub(r"[^a-z0-9 ]+", " ", s).split())
 
 
-def escudo(liga, nombre):
+def escudo(liga, nombre, solo_propia=False):
     """Busca el escudo del equipo; devuelve data URI o None.
     Primero en la carpeta de la propia liga; fuera de ella exige una coincidencia casi exacta,
     para no poner el escudo de otro club (mejor iniciales que un escudo equivocado)."""
@@ -129,7 +141,9 @@ def escudo(liga, nombre):
     m, r = buscar(carpetas, True)
     if m and r >= 0.75:
         return datauri(m)
-    m, r = buscar([c for c in TODAS if c not in carpetas], False)
+    if solo_propia:
+        return None
+    m, r = buscar([c for c in TODAS if c not in carpetas and c != "copas-extra"], False)
     return datauri(m) if m and r >= 0.85 else None
 
 
