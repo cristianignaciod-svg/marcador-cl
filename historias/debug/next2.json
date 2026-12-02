@@ -1,0 +1,130 @@
+{
+ "fixtures_keys": [
+  "firstUnplayedMatch",
+  "allMatches",
+  "hasOngoingMatch",
+  "fixtureInfo"
+ ],
+ "n_all": 124,
+ "muestra_match": {
+  "round": "1/2",
+  "roundName": "Semi-Finals",
+  "pageUrl": "/matches/coquimbo-unido-vs-universidad-de-chile/w14vk#6806762",
+  "id": "6806762",
+  "home": {
+   "name": "Universidad de Chile",
+   "shortName": "Universidad de Chile",
+   "id": "6310"
+  },
+  "away": {
+   "name": "Coquimbo Unido",
+   "shortName": "Coquimbo Unido",
+   "id": "4062"
+  },
+  "status": {
+   "utcTime": "2026-12-10T21:00:00Z",
+   "timezone": "UTC",
+   "started": false,
+   "cancelled": false,
+   "finished": false
+  },
+  "eliminatedTeamId": null
+ },
+ "overview_keys": [
+  "season",
+  "selectedSeason",
+  "table",
+  "topPlayers",
+  "hasTotw",
+  "leagueOverviewMatches",
+  "hasOngoingMatch",
+  "shotMap",
+  "matches"
+ ],
+ "details": "Copa Chile",
+ "tv_muestra": {
+  "key": 946196,
+  "leagueId": 9091,
+  "leagueName": "Cup",
+  "leagueStage": "1/2",
+  "leagueCcode": "CHI",
+  "matches": [
+   {
+    "id": 6806759,
+    "utcTime": "2026-12-02T22:00:00.000Z",
+    "home": {
+     "id": 6296,
+     "name": "O'Higgins"
+    },
+    "away": {
+     "id": 7815,
+     "name": "Colo Colo"
+    },
+    "leagueName": "Cup",
+    "leagueCcode": "CHI",
+    "leagueId": 9091,
+    "channels": [
+     {
+      "name": "TNT Sports Premium",
+      "imageUrl": null,
+      "affiliates": []
+     },
+     {
+      "name": "HBO MAX",
+      "imageUrl": null,
+      "affiliates": []
+     }
+    ],
+    "isLive": true
+   }
+  ]
+ },
+ "liga_138": [
+  "Copa del Rey",
+  "ESP"
+ ],
+ "liga_132": [
+  "FA Cup",
+  "ENG"
+ ],
+ "liga_133": [
+  "EFL Cup",
+  "ENG"
+ ],
+ "liga_209": [
+  "DFB Pokal",
+  "GER"
+ ],
+ "liga_141": [
+  "Coppa Italia",
+  "ITA"
+ ],
+ "liga_134": [
+  "Coupe de France",
+  "FRA"
+ ],
+ "liga_9097": [
+  "State Cup",
+  "ISR"
+ ],
+ "liga_9305": [
+  "Copa Argentina",
+  "ARG"
+ ],
+ "liga_45": [
+  "Copa Libertadores",
+  "INT"
+ ],
+ "liga_299": [
+  "Copa Sudamericana",
+  "INT"
+ ],
+ "liga_9806": [
+  "UEFA Nations League A",
+  "INT"
+ ],
+ "liga_114": [
+  "Friendlies",
+  "INT"
+ ]
+}

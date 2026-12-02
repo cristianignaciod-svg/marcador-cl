@@ -1,82 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "uefa.nations:2026-11-12",
-  "creado": "2026-11-13T09:40:53-03:00",
-  "archivos": [
-   "historias/img/2026-11-12/uefanations-20261112-1.png"
-  ],
-  "titulo": "uefa.nations 12 de noviembre",
-  "liga": "uefa.nations",
-  "fase": "",
-  "rango": "12 de noviembre",
-  "partidos": [
-   {
-    "dia": "Jue 12",
-    "local": "Armenia",
-    "visita": "Chipre",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Turquía",
-    "visita": "Bélgica",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Albania",
-    "visita": "Finlandia",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Chequia",
-    "visita": "España",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Inglaterra",
-    "visita": "Croacia",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Italia",
-    "visita": "Francia",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 12",
-    "local": "Montenegro",
-    "visita": "Letonia",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 12",
-    "local": "San Marino",
-    "visita": "Bielorrusia",
-    "gl": 0,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Italia le pasó por encima a Francia! 🇮🇹 Un 3-1 que nadie veía venir en la Nations League.\nEspaña cumplió de visita y se impuso 2-0 en Chequia, mientras Inglaterra le ganó 2-1 a Croacia.\nBélgica también sacó un triunfo de peso: 2-1 en su visita a Turquía.\n¿Quién los sorprendió más en esta fecha? 👇\n\n#MarcadorCL #Futbol #NationsLeague #UNL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17910927066324930",
-  "publicado": "2026-11-13T13:50:25+00:00"
- },
- {
   "tipo": "historia",
   "clave": "agenda:2026-11-13",
   "creado": "2026-11-13T10:19:50-03:00",
@@ -5268,5 +5191,16 @@
   "enviado": true,
   "ig_id": "18077707724776746",
   "publicado": "2026-12-02T22:32:57+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882700",
+  "creado": "2026-12-02T19:53:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/esp1-barcelona-atletico.png"
+  ],
+  "titulo": "Barcelona 2–1 Atlético",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]
