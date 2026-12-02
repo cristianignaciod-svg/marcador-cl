@@ -1,8 +1,5 @@
 {
  "errores": [
-  "FotMob 2026-12-02: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-01: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-03: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
   "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
@@ -23,8 +20,8 @@
   ],
   "eng.1": [
    "401879221 STATUS_FULL_TIME 2026-12-01T20:00Z",
-   "401879222 STATUS_HALFTIME 2026-12-02T19:30Z",
-   "401879220 STATUS_FIRST_HALF 2026-12-02T19:30Z",
+   "401879222 STATUS_SECOND_HALF 2026-12-02T19:30Z",
+   "401879220 STATUS_HALFTIME 2026-12-02T19:30Z",
    "401879219 STATUS_HALFTIME 2026-12-02T19:30Z",
    "401879218 STATUS_HALFTIME 2026-12-02T19:30Z",
    "401879223 STATUS_FIRST_HALF 2026-12-02T20:15Z",
@@ -58,30 +55,16 @@
    "401932936 STATUS_FINAL_AET 2026-12-02T17:00Z",
    "401932917 STATUS_FULL_TIME 2026-12-02T17:00Z",
    "401932916 STATUS_FIRST_HALF 2026-12-02T19:45Z",
-   "401932918 STATUS_SCHEDULED 2026-12-02T19:45Z"
+   "401932918 STATUS_FIRST_HALF 2026-12-02T19:45Z"
   ],
   "ita.coppa_italia": [
    "401912257 STATUS_FULL_TIME 2026-12-01T20:00Z",
-   "401912495 STATUS_SCHEDULED 2026-12-02T20:00Z"
+   "401912495 STATUS_FIRST_HALF 2026-12-02T20:00Z"
   ],
   "arg.copa": [
    "401932277 STATUS_SCHEDULED 2026-12-02T23:00Z"
   ]
  },
- "cruce": {
-  "esp.1:401882698": [
-   "FotMob no respondió: sin segunda fuente"
-  ],
-  "esp.copa_del_rey:401936412": [
-   "FotMob no respondió: sin segunda fuente"
-  ],
-  "esp.copa_del_rey:401936415": [
-   "FotMob no respondió: sin segunda fuente"
-  ]
- },
- "sin_escudo": [
-  "esp.copa_del_rey: Portugalete"
- ],
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",
