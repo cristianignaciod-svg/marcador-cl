@@ -552,30 +552,14 @@
        "largo": "Barcelona",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
        "pos": 1,
-       "pj": 14,
-       "g": 13,
+       "pj": 15,
+       "g": 14,
        "e": 0,
        "p": 1,
-       "gf": 56,
-       "gc": 16,
-       "dg": 40,
-       "pts": 39,
-       "zona": "Champions League",
-       "color": "#81D6AC"
-      },
-      {
-       "equipo": "Atlético",
-       "largo": "Atlético de Madrid",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-       "pos": 2,
-       "pj": 14,
-       "g": 11,
-       "e": 1,
-       "p": 2,
-       "gf": 29,
-       "gc": 12,
-       "dg": 17,
-       "pts": 34,
+       "gf": 58,
+       "gc": 17,
+       "dg": 41,
+       "pts": 42,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -583,15 +567,31 @@
        "equipo": "Real Madrid",
        "largo": "Real Madrid",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-       "pos": 3,
-       "pj": 14,
-       "g": 11,
+       "pos": 2,
+       "pj": 15,
+       "g": 12,
        "e": 0,
        "p": 3,
-       "gf": 34,
+       "gf": 38,
        "gc": 13,
-       "dg": 21,
-       "pts": 33,
+       "dg": 25,
+       "pts": 36,
+       "zona": "Champions League",
+       "color": "#81D6AC"
+      },
+      {
+       "equipo": "Atlético",
+       "largo": "Atlético de Madrid",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+       "pos": 3,
+       "pj": 15,
+       "g": 11,
+       "e": 1,
+       "p": 3,
+       "gf": 30,
+       "gc": 14,
+       "dg": 16,
+       "pts": 34,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -632,13 +632,13 @@
        "largo": "Real Sociedad",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
        "pos": 6,
-       "pj": 14,
+       "pj": 15,
        "g": 7,
        "e": 1,
-       "p": 6,
+       "p": 7,
        "gf": 25,
-       "gc": 27,
-       "dg": -2,
+       "gc": 31,
+       "dg": -6,
        "pts": 22,
        "zona": "Europa League",
        "color": "#c6d1e0"
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-11-30T19:31-03:00",
+   "actualizado": "2026-12-02T20:24-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Barcelona: ESPN 39 pts/14 PJ, FotMob 42 pts/15 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,8 +1209,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Arsenal: ESPN 29 pts/12 PJ, FotMob 30 pts/13 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
