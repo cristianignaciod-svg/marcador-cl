@@ -5366,7 +5366,9 @@
   ],
   "titulo": "Chelsea 2–1 Crystal Palace",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18199757689398895",
+  "publicado": "2026-12-02T21:40:41+00:00"
  },
  {
   "tipo": "historia",
@@ -5377,7 +5379,9 @@
   ],
   "titulo": "Hull City 1–1 Nottingham F.",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17935411497164806",
+  "publicado": "2026-12-02T21:40:41+00:00"
  },
  {
   "tipo": "historia",
@@ -5388,7 +5392,9 @@
   ],
   "titulo": "Liverpool 2–1 Sunderland",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18122679772788504",
+  "publicado": "2026-12-02T21:40:41+00:00"
  },
  {
   "tipo": "historia",
@@ -5399,6 +5405,8 @@
   ],
   "titulo": "Man. City 2–0 Leeds",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17956940796302957",
+  "publicado": "2026-12-02T21:40:41+00:00"
  }
 ]
