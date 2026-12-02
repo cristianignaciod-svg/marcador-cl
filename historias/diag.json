@@ -1,8 +1,5 @@
 {
  "errores": [
-  "FotMob 2026-12-02: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-01: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-03: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
   "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
   "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
@@ -35,7 +32,7 @@
   ],
   "conmebol.libertadores": [],
   "chi.copa_chi": [
-   "401936515 STATUS_SCHEDULED 2026-12-02T22:00Z"
+   "401936515 STATUS_FIRST_HALF 2026-12-02T22:00Z"
   ],
   "esp.copa_del_rey": [
    "401936411 STATUS_FULL_TIME 2026-12-01T18:00Z",
@@ -68,24 +65,6 @@
    "401932277 STATUS_SCHEDULED 2026-12-02T23:00Z"
   ]
  },
- "cruce": {
-  "eng.1:401878751": [
-   "FotMob no respondió: sin segunda fuente"
-  ],
-  "esp.copa_del_rey:401936416": [
-   "FotMob no respondió: sin segunda fuente"
-  ],
-  "esp.copa_del_rey:401936398": [
-   "FotMob no respondió: sin segunda fuente"
-  ],
-  "ita.coppa_italia:401912495": [
-   "FotMob no respondió: sin segunda fuente"
-  ]
- },
- "sin_escudo": [
-  "esp.copa_del_rey: Arosa",
-  "esp.copa_del_rey: Sestao"
- ],
  "tablas_web": {
   "chi.1": "falta una de las dos fuentes",
   "chi.pb": "FotMob sin tabla",

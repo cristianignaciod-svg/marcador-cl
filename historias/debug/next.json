@@ -1,9 +1,249 @@
 {
  "hoy": {
-  "props_keys": [],
-  "top": [],
-  "arbol": {},
-  "tamano_next": 0,
+  "props_keys": [
+   "pageProps",
+   "translations",
+   "translationsLocale",
+   "toggles",
+   "context",
+   "url",
+   "__N_SSP"
+  ],
+  "top": [
+   "props",
+   "page",
+   "query",
+   "buildId",
+   "assetPrefix",
+   "isFallback",
+   "isExperimentalCompile",
+   "dynamicIds",
+   "gssp",
+   "appGip",
+   "scriptLoader"
+  ],
+  "fallback_keys": [],
+  "pp_keys": [
+   "appFallback"
+  ],
+  "arbol": {
+   "appFallback": {
+    "/api/translationmapping?locale=en": {
+     "Language": "en",
+     "Participants": null,
+     "CountryCodes": {
+      "ENG": "England",
+      "GRL": "Greenland",
+      "INT": "International",
+      "INT-2": "International - clubs",
+      "KIR": "Kiribati",
+      "MON": "Monaco",
+      "NIR": "Northern Ireland",
+      "NRU": "Nauru",
+      "PLE": "Palestine",
+      "PLW": "Palau",
+      "SCO": "Scotland",
+      "VGB": "British Virgin Islands",
+      "WAL": "Wales"
+     },
+     "TournamentTemplates": {
+      "42": "Champions League",
+      "50": "EURO",
+      "65": "Summer Olympics Women",
+      "66": "Summer Olympics",
+      "73": "Europa League",
+      "77": "FIFA World Cup",
+      "78": "FIFA Club World Cup",
+      "114": "Friendlies",
+      "292": "UEFA Women's EURO",
+      "293": "Women's Friendlies",
+      "344": "Friendlies U21",
+      "489": "Club friendlies",
+      "9375": "Women's Champions League",
+      "9741": "UEFA Youth League",
+      "10096": "Women club friendlies",
+      "10195": "World Cup Qualification UEFA",
+      "10196": "World Cup Qualification CAF",
+      "10197": "World Cup Qualification AFC",
+      "10198": "World Cup Qualification CONCACAF",
+      "10199": "World Cup Qualification CONMEBOL",
+      "10200": "World Cup Qualification OFC",
+      "10201": "World Cup Qualification Inter-confederation",
+      "10216": "Conference League"
+     },
+     "TournamentPrefixes": {
+      "38": "Bundesliga",
+      "40": "First Division A",
+      "42": "Champions League",
+      "43": "Confederations Cup",
+      "44": "Copa America",
+      "45": "Copa Libertadores",
+      "46": "Superligaen",
+      "48": "Championship",
+      "50": "EURO",
+      "51": "Veikkausliiga",
+      "53": "Ligue 1",
+      "54": "Bundesliga",
+      "57": "Eredivisie",
+      "58": "Eredivisie",
+      "64": "Premiership",
+      "65": "Summer Olympics (Women)",
+      "66": "Summer Olympics",
+      "67": "Allsvenskan",
+      "68": "Allsvenskan",
+      "69": "Super League",
+      "71": "Süper Lig",
+      "73": "Europa League",
+      "85": "1. Division",
+      "86": "Serie B",
+      "108": "League One",
+      "109": "League Two",
+      "112": "Liga Profesional",
+      "113": "A-League",
+      "114": "Friendlies",
+      "116": "Cymru Premier",
+      "117": "National League",
+      "119": "2. Liga",
+      "120": "Super League",
+      "121": "Primera Division",
+      "122": "1. Liga",
+      "123": "Championship",
+      "124": "League One",
+      "125": "League Two",
+      "127": "Ligat ha'Al",
+      "128": "Leumit League"
+     },
+     "Words": {},
+     "LeagueMapping": {
+      "41": "40",
+      "52": "51",
+      "58": "57",
+      "60": "59",
+      "68": "67",
+      "70": "69",
+      "172": "168",
+      "181": "64",
+      "221": "126",
+      "492": "173",
+      "8979": "129",
+      "9081": "54",
+      "9170": "8965",
+      "9173": "260",
+      "9174": "229",
+      "9177": "249",
+      "9178": "232",
+      "9255": "263",
+      "9310": "439",
+      "9332": "261",
+      "9333": "63",
+      "9334": "144",
+      "9382": "331",
+      "9409": "523",
+      "9410": "256",
+      "9422": "9080",
+      "9555": "540",
+      "9584": "270",
+      "9587": "189",
+      "9628": "9088",
+      "9632": "228",
+      "9634": "169",
+      "9661": "535",
+      "9666": "53",
+      "9667": "110",
+      "9668": "185",
+      "9669": "544",
+      "9734": "146",
+      "9735": "128",
+      "9737": "123"
+     },
+     "Shortened": {
+      "1677": "Arsenal",
+      "1838": "Progreso",
+      "1839": "Celaya",
+      "1841": "León",
+      "1842": "Necaxa",
+      "1926": "Demirspor",
+      "1942": "Atlante",
+      "1943": "Querétaro",
+      "1946": "Pumas",
+      "2034": "Dorados",
+      "2088": "Karagümrük",
+      "6001": "Columbus",
+      "6358": "San Luis",
+      "6382": "Veracruz",
+      "6397": "Chicago",
+      "6399": "Dallas",
+      "6514": "NY Red Bulls",
+      "6574": "Mineros",
+      "6576": "América",
+      "6577": "Atlas",
+      "6578": "Cruz Azul",
+      "6580": "New England",
+      "6602": "DC United",
+      "6603": "San Jose",
+      "6604": "Sporting KC",
+      "6606": "Salt Lake",
+      "6618": "Toluca",
+      "6637": "LA Galaxy",
+      "7807": "Chivas",
+      "7847": "Puebla",
+      "7848": "Pachuca",
+      "7849": "Monterrey",
+      "7857": "Santos",
+      "7988": "Odd",
+      "8066": "Inverness",
+      "8119": "Rotherham",
+      "8149": "Union Berlin",
+      "8164": "Central Coast",
+      "8178": "Leverkusen",
+      "8194": "Düsseldorf"
+     },
+     "RemoteLocalizableStrings": {
+      "championsleague": "Champions League",
+      "europaleague": "Europa League",
+      "clqual": "Champions League qualification",
+      "euroqual": "Europa League qualification",
+      "relegation": "Relegation",
+      "relegationqual": "Relegation qualification",
+      "promotion": "Promotion",
+      "promotionqual": "Promotion qualification",
+      "qualification_next_stage": "Qualification next stage",
+      "possible_qualification_next_stage": "Possible qualification next stage",
+      "world_cup": "FIFA World Cup",
+      "h2h_undefeated": "{0} haven't lost to {1} in their last {2} meetings ({3}W, {4",
+      "h2h_winstreak": "{0} have won the previous {2} matches against {1}.",
+      "championship_playoff": "Championship playoff",
+      "concacaf_championsleague": "CONCACAF Champions League",
+      "h2h_draw_streak_v2": "{0} and {1} have drawn their last {2} matches against each o",
+      "h2h_no_draws_v2": "{0} and {1} have not drawn any of their last {2} matches aga",
+      "copaLibertadores": "Copa Libertadores",
+      "copaLibertadoresQual": "Copa Libertadores qualification",
+      "copaSudAmericana": "Copa Sudamericana",
+      "euroqual_playoff": "Europa League qualification playoff",
+      "europa_conference_league": "Conference League qualification",
+      "insights_clean_sheets": "Have kept the most clean sheets in the competition ({0})",
+      "insights_penalties_awarded": "Have been awarded the most penalties this season ({0})",
+      "insights_penalties_conceded": "Have conceded the most penalties this season ({0})",
+      "insights_undefeated": "Undefeated in {0} matches",
+      "insights_lost_last_matches": "Have lost their last {0} matches",
+      "insights_not_clean_sheet": "Haven't kept a clean sheet in {0} matches",
+      "insights_unbeaten_at_home": "Unbeaten in {0} home games",
+      "insights_unbeaten_away": "Unbeaten in {0} away games",
+      "insights_gone_without_win": "Have gone {0} matches without a win",
+      "insights_player_goals_scored": "{0} is the competition's top scorer ({1})",
+      "insights_best_home": "Ranked {0} at home this season",
+      "insights_best_away": "Ranked {0} away from home this season",
+      "insights_player_scored_x_in_y": "{0} has scored in {1} of {2}'s last {3} matches",
+      "insights_player_scored_consecutive": "{0} has scored in {1} consecutive matches",
+      "insights_good_form_team": "Have won their last {0} matches",
+      "insights_undefeated_team": "Haven't lost in {0} matches",
+      "insights_not_won_team": "Haven't won a match in {0} attempts",
+      "insights_not_won_at_home": "Haven't won at home in their last {0} matches"
+     }
+    }
+   }
+  },
+  "tamano_next": 112506,
   "marcas": {
    "\"lineup\"": 1,
    "\"homeTeam\"": 0,
@@ -16,11 +256,2421 @@
   },
   "muestra": ""
  },
+ "liga_fix": {
+  "props_keys": [
+   "pageProps",
+   "translations",
+   "translationsLocale",
+   "toggles",
+   "context",
+   "url",
+   "__N_SSP"
+  ],
+  "top": [
+   "props",
+   "page",
+   "query",
+   "buildId",
+   "assetPrefix",
+   "isFallback",
+   "isExperimentalCompile",
+   "dynamicIds",
+   "gssp",
+   "appGip",
+   "scriptLoader"
+  ],
+  "fallback_keys": [],
+  "pp_keys": [
+   "tabs",
+   "allAvailableSeasons",
+   "details",
+   "seostr",
+   "QAData",
+   "table",
+   "transfers",
+   "overview",
+   "stats",
+   "fixtures",
+   "playoff",
+   "seasons",
+   "appFallback"
+  ],
+  "arbol": {
+   "tabs": [
+    7,
+    "overview"
+   ],
+   "allAvailableSeasons": [
+    18,
+    "2026"
+   ],
+   "details": {
+    "id": 9126,
+    "type": "league",
+    "name": "Liga de Ascenso",
+    "selectedSeason": "2026",
+    "latestSeason": "2026",
+    "shortName": "Liga de Ascenso",
+    "country": "CHI",
+    "gender": "male",
+    "nationalTeamId": 9762,
+    "faqJSONLD": null,
+    "breadcrumbJSONLD": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      2,
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.fotmob.com"
+      }
+     ]
+    },
+    "canSyncCalendar": true,
+    "hasFixtureDifficulty": true,
+    "leagueColor": "#E01A2B",
+    "teamColors": null,
+    "dataProvider": "opta",
+    "seopath": "liga-de-ascenso"
+   },
+   "seostr": "liga-de-ascenso",
+   "QAData": [
+    0
+   ],
+   "table": [
+    1,
+    {
+     "data": {
+      "ccode": "CHI",
+      "leagueId": 9126,
+      "pageUrl": "/leagues/9126/overview/primera-b",
+      "leagueName": "Primera B",
+      "legend": [
+       4,
+       {
+        "title": "str",
+        "tKey": "str",
+        "color": "str",
+        "indices": "list",
+        "targetLeague": "dict"
+       }
+      ],
+      "ongoing": [
+       1,
+       {
+        "id": "int",
+        "hTeam": "str",
+        "aTeam": "str",
+        "hScore": "int",
+        "aScore": "int",
+        "hId": "int",
+        "aId": "int",
+        "stage": "str",
+        "time": "str",
+        "status": "str",
+        "sId": "int",
+        "gs": "str",
+        "extId": "str"
+       }
+      ],
+      "table": {
+       "all": [
+        16,
+        "dict"
+       ],
+       "home": [
+        16,
+        "dict"
+       ],
+       "away": [
+        16,
+        "dict"
+       ],
+       "form": [
+        16,
+        "dict"
+       ]
+      },
+      "tableFilterTypes": [
+       4,
+       "all"
+      ],
+      "composite": false,
+      "selectedSeason": "2026",
+      "isCurrentSeason": true,
+      "positionHistoryUrl": "https://data.fotmob.com/leagues/9126/1000000340/position_his"
+     },
+     "tableFilterTypes": [
+      4,
+      "all"
+     ],
+     "teamForm": {
+      "1843": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "1849": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4057": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4059": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4060": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4061": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "6201": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "7843": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "162904": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "162905": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "191607": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "192433": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "192436": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "246503": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "584834": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "1264972": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ]
+     },
+     "nextOpponent": {
+      "6201": [
+       6,
+       "192433"
+      ],
+      "191607": [
+       6,
+       "1264972"
+      ],
+      "192433": [
+       6,
+       "6201"
+      ],
+      "1264972": [
+       6,
+       "191607"
+      ]
+     },
+     "tableHeader": {
+      "staticTableHeaders": [
+       9,
+       "#"
+      ],
+      "dynamicTableHeaders": [
+       2,
+       "Form"
+      ]
+     }
+    }
+   ],
+   "transfers": {
+    "type": "league",
+    "data": [
+     62,
+     {
+      "name": "Pablo Palacio",
+      "playerId": 1092017,
+      "position": {
+       "label": "CM",
+       "key": "centermidfielder_short"
+      },
+      "transferDate": "2026-08-09T09:13:44Z",
+      "transferText": [
+       3,
+       null
+      ],
+      "fromClub": "Unión",
+      "fromClubFullName": "Unión",
+      "fromClubId": 10096,
+      "fromClubColors": {
+       "lightMode": "#C01820",
+       "darkMode": "#C01820"
+      },
+      "toClub": "Deportes Iquique",
+      "toClubFullName": "Deportes Iquique",
+      "toClubId": 162904,
+      "toClubColors": {
+       "lightMode": "#0CA2D6",
+       "darkMode": "#0CA2D6"
+      },
+      "fee": {
+       "feeText": "on loan",
+       "localizedFeeText": "on_loan"
+      },
+      "amountEuroEstimated": null,
+      "transferType": {
+       "text": "on loan",
+       "localizationKey": "on_loan"
+      },
+      "contractExtension": false,
+      "onLoan": true,
+      "fromDate": "2026-08-04T22:00:00Z",
+      "toDate": "2026-12-30T23:00:00Z",
+      "marketValue": 95561
+     }
+    ]
+   },
+   "overview": {
+    "season": "2026",
+    "selectedSeason": "2026",
+    "table": [
+     1,
+     {
+      "data": {
+       "ccode": "CHI",
+       "leagueId": 9126,
+       "pageUrl": "/leagues/9126/overview/primera-b",
+       "leagueName": "Primera B",
+       "legend": [
+        4,
+        "dict"
+       ],
+       "ongoing": [
+        1,
+        "dict"
+       ],
+       "table": {
+        "all": "list",
+        "home": "list",
+        "away": "list",
+        "form": "list"
+       },
+       "tableFilterTypes": [
+        4,
+        "str"
+       ],
+       "composite": false,
+       "selectedSeason": "2026",
+       "isCurrentSeason": true,
+       "positionHistoryUrl": "https://data.fotmob.com/leagues/9126/1000000340/position_his"
+      },
+      "tableFilterTypes": [
+       4,
+       "all"
+      ],
+      "teamForm": {
+       "1843": [
+        5,
+        "dict"
+       ],
+       "1849": [
+        5,
+        "dict"
+       ],
+       "4057": [
+        5,
+        "dict"
+       ],
+       "4059": [
+        5,
+        "dict"
+       ],
+       "4060": [
+        5,
+        "dict"
+       ],
+       "4061": [
+        5,
+        "dict"
+       ],
+       "6201": [
+        5,
+        "dict"
+       ],
+       "7843": [
+        5,
+        "dict"
+       ],
+       "162904": [
+        5,
+        "dict"
+       ],
+       "162905": [
+        5,
+        "dict"
+       ],
+       "191607": [
+        5,
+        "dict"
+       ],
+       "192433": [
+        5,
+        "dict"
+       ],
+       "192436": [
+        5,
+        "dict"
+       ],
+       "246503": [
+        5,
+        "dict"
+       ],
+       "584834": [
+        5,
+        "dict"
+       ],
+       "1264972": [
+        5,
+        "dict"
+       ]
+      },
+      "nextOpponent": {
+       "6201": [
+        6,
+        "str"
+       ],
+       "191607": [
+        6,
+        "str"
+       ],
+       "192433": [
+        6,
+        "str"
+       ],
+       "1264972": [
+        6,
+        "str"
+       ]
+      },
+      "tableHeader": {
+       "staticTableHeaders": [
+        9,
+        "str"
+       ],
+       "dynamicTableHeaders": [
+        2,
+        "str"
+       ]
+      }
+     }
+    ],
+    "topPlayers": {
+     "byRating": {
+      "seeAllLink": "/leagues/9126/stats/season/1000000340/players/rating/liga-de"
+     },
+     "byGoals": {
+      "players": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "teamId": "int",
+        "teamName": "str",
+        "goals": "int",
+        "value": "int",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "seeAllLink": "/leagues/9126/stats/season/1000000340/players/goals/liga-de-"
+     },
+     "byAssists": {
+      "seeAllLink": "/leagues/9126/stats/season/1000000340/players/goal_assist/li"
+     },
+     "seeAllUrl": "stats"
+    },
+    "hasTotw": false,
+    "leagueOverviewMatches": [
+     251,
+     {
+      "id": "1000007121",
+      "pageUrl": "/matches/san-marcos-vs-deportes-santa-cruz/3urqg1ww#10000071",
+      "opponent": {
+       "id": "192433",
+       "name": "San Marcos",
+       "score": 1
+      },
+      "home": {
+       "id": "192433",
+       "name": "San Marcos",
+       "score": 1
+      },
+      "away": {
+       "id": "584834",
+       "name": "Deportes Santa Cruz",
+       "score": 1
+      },
+      "displayTournament": true,
+      "notStarted": false,
+      "tournament": {
+       "stage": ""
+      },
+      "status": {
+       "utcTime": "2026-02-20T23:00:00Z",
+       "timezone": "UTC",
+       "finished": true,
+       "started": true,
+       "cancelled": false,
+       "awarded": false,
+       "scoreStr": "1 - 1",
+       "reason": {
+        "short": "str",
+        "shortKey": "str",
+        "long": "str",
+        "longKey": "str"
+       }
+      }
+     }
+    ],
+    "hasOngoingMatch": true,
+    "shotMap": null,
+    "matches": {
+     "firstUnplayedMatch": {
+      "firstUnplayedMatchIndex": 247,
+      "firstUnplayedMatchId": "1000024891"
+     },
+     "allMatches": [
+      251,
+      {
+       "round": "1",
+       "roundName": 1,
+       "pageUrl": "/matches/san-marcos-vs-deportes-santa-cruz/3urqg1ww#10000071",
+       "id": "1000007121",
+       "home": {
+        "name": "str",
+        "shortName": "str",
+        "id": "str"
+       },
+       "away": {
+        "name": "str",
+        "shortName": "str",
+        "id": "str"
+       },
+       "status": {
+        "utcTime": "str",
+        "timezone": "str",
+        "finished": "bool",
+        "started": "bool",
+        "cancelled": "bool",
+        "awarded": "bool",
+        "scoreStr": "str",
+        "reason": "dict"
+       },
+       "eliminatedTeamId": null
+      }
+     ],
+     "hasOngoingMatch": true,
+     "fixtureInfo": {
+      "activeRound": {
+       "roundId": "Promotion Play-offs - 2nd Round"
+      },
+      "rounds": [
+       33,
+       {
+        "roundId": "str",
+        "localizedKey": "str"
+       }
+      ],
+      "teams": [
+       16,
+       {
+        "id": "int",
+        "name": "str"
+       }
+      ],
+      "groups": [
+       0
+      ]
+     }
+    }
+   },
+   "stats": {
+    "players": [
+     5,
+     {
+      "header": "Top scorer",
+      "participant": {
+       "id": 570775,
+       "name": "Gustavo Gotti",
+       "rank": 1,
+       "teamId": 1843,
+       "teamName": "Cobreloa",
+       "value": 20,
+       "stat": {
+        "name": "str",
+        "value": "int",
+        "format": "str",
+        "fractions": "int"
+       }
+      },
+      "fetchAllUrl": "https://data.fotmob.com/stats/9126/season/1000000340/goals.j",
+      "topThree": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "rank": "int",
+        "teamId": "int",
+        "teamName": "str",
+        "value": "int",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "order": 1,
+      "name": "goals",
+      "localizedTitleId": "goals_title",
+      "category": "Top Stat"
+     }
+    ],
+    "teams": [
+     1,
+     {
+      "header": "Goals per match",
+      "participant": {
+       "id": 0,
+       "name": "Antofagasta",
+       "rank": 1,
+       "teamId": 6201,
+       "teamName": "Antofagasta",
+       "value": 1.8,
+       "stat": {
+        "name": "str",
+        "value": "float",
+        "format": "str",
+        "fractions": "int"
+       }
+      },
+      "fetchAllUrl": "https://data.fotmob.com/stats/9126/season/1000000340/goals_t",
+      "topThree": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "rank": "int",
+        "teamId": "int",
+        "teamName": "str",
+        "value": "float",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "order": 49,
+      "name": "goals_team_match",
+      "localizedTitleId": "goals_team_match_title",
+      "category": "Top Stat"
+     }
+    ],
+    "seasonStatLinks": [
+     7,
+     {
+      "Name": "2026",
+      "CountryCode": "CHL",
+      "RelativePath": "stats/9126/season/1000000340/topstats.json",
+      "League": "Liga de Ascenso",
+      "StageId": 0,
+      "TemplateId": 9126,
+      "TournamentId": 1000000340
+     }
+    ],
+    "seasonsWithLinks": [
+     18,
+     "2026"
+    ]
+   },
+   "fixtures": {
+    "firstUnplayedMatch": {
+     "firstUnplayedMatchIndex": 247,
+     "firstUnplayedMatchId": "1000024891"
+    },
+    "allMatches": [
+     251,
+     {
+      "round": "1",
+      "roundName": 1,
+      "pageUrl": "/matches/san-marcos-vs-deportes-santa-cruz/3urqg1ww#10000071",
+      "id": "1000007121",
+      "home": {
+       "name": "San Marcos",
+       "shortName": "San Marcos",
+       "id": "192433"
+      },
+      "away": {
+       "name": "Deportes Santa Cruz",
+       "shortName": "Deportes Santa Cruz",
+       "id": "584834"
+      },
+      "status": {
+       "utcTime": "2026-02-20T23:00:00Z",
+       "timezone": "UTC",
+       "finished": true,
+       "started": true,
+       "cancelled": false,
+       "awarded": false,
+       "scoreStr": "1 - 1",
+       "reason": {
+        "short": "str",
+        "shortKey": "str",
+        "long": "str",
+        "longKey": "str"
+       }
+      },
+      "eliminatedTeamId": null
+     }
+    ],
+    "hasOngoingMatch": true,
+    "fixtureInfo": {
+     "activeRound": {
+      "roundId": "Promotion Play-offs - 2nd Round"
+     },
+     "rounds": [
+      33,
+      {
+       "roundId": "1",
+       "localizedKey": "round_fmt"
+      }
+     ],
+     "teams": [
+      16,
+      {
+       "id": 6201,
+       "name": "Antofagasta"
+      }
+     ],
+     "groups": [
+      0
+     ]
+    }
+   },
+   "playoff": {
+    "rounds": [
+     3,
+     {
+      "participantCount": 16,
+      "stage": "1/8",
+      "matchups": [
+       8,
+       {
+        "homeTeamId": "int",
+        "awayTeamId": "int",
+        "drawOrder": "int",
+        "stage": "str",
+        "bestOf": "int",
+        "winner": "int",
+        "homeScore": "int",
+        "awayScore": "int",
+        "homeTeam": "str",
+        "awayTeam": "str",
+        "homeTeamShortName": "str",
+        "awayTeamShortName": "str",
+        "tbdTeam1": "bool",
+        "tbdTeam2": "bool",
+        "matches": "list",
+        "winnerColors": "dict",
+        "aggregatedResult": "dict",
+        "aggregatedWinner": "int",
+        "aggregatedLoser": "int"
+       }
+      ],
+      "started": true
+     }
+    ],
+    "hasDrawOrder": true,
+    "special": [
+     0
+    ],
+    "liveFixtureApiLink": {
+     "url": "https://pub.fotmob.com/prod/db/api/fixture/live?leagueId=912",
+     "pollFromUtc": "2026-12-02T21:55:00Z"
+    },
+    "leagueId": 9126,
+    "bronzeFinal": null,
+    "draw": null
+   },
+   "seasons": [
+    15,
+    {
+     "seasonName": "2025",
+     "winner": {
+      "id": 4054,
+      "seasonName": "2025",
+      "name": "Universidad de Concepción",
+      "winner": true
+     },
+     "loser": {
+      "id": 192436,
+      "seasonName": "2025",
+      "name": "Deportes Copiapó",
+      "winner": false
+     }
+    }
+   ],
+   "appFallback": {
+    "/api/translationmapping?locale=en": {
+     "Language": "en",
+     "Participants": null,
+     "CountryCodes": {
+      "ENG": "England",
+      "GRL": "Greenland",
+      "INT": "International",
+      "INT-2": "International - clubs",
+      "KIR": "Kiribati",
+      "MON": "Monaco",
+      "NIR": "Northern Ireland",
+      "NRU": "Nauru",
+      "PLE": "Palestine",
+      "PLW": "Palau",
+      "SCO": "Scotland",
+      "VGB": "British Virgin Islands",
+      "WAL": "Wales"
+     },
+     "TournamentTemplates": {
+      "42": "Champions League",
+      "50": "EURO",
+      "65": "Summer Olympics Women",
+      "66": "Summer Olympics",
+      "73": "Europa League",
+      "77": "FIFA World Cup",
+      "78": "FIFA Club World Cup",
+      "114": "Friendlies",
+      "292": "UEFA Women's EURO",
+      "293": "Women's Friendlies",
+      "344": "Friendlies U21",
+      "489": "Club friendlies",
+      "9375": "Women's Champions League",
+      "9741": "UEFA Youth League",
+      "10096": "Women club friendlies",
+      "10195": "World Cup Qualification UEFA",
+      "10196": "World Cup Qualification CAF",
+      "10197": "World Cup Qualification AFC",
+      "10198": "World Cup Qualification CONCACAF",
+      "10199": "World Cup Qualification CONMEBOL",
+      "10200": "World Cup Qualification OFC",
+      "10201": "World Cup Qualification Inter-confederation",
+      "10216": "Conference League"
+     },
+     "TournamentPrefixes": {
+      "38": "Bundesliga",
+      "40": "First Division A",
+      "42": "Champions League",
+      "43": "Confederations Cup",
+      "44": "Copa America",
+      "45": "Copa Libertadores",
+      "46": "Superligaen",
+      "48": "Championship",
+      "50": "EURO",
+      "51": "Veikkausliiga",
+      "53": "Ligue 1",
+      "54": "Bundesliga",
+      "57": "Eredivisie",
+      "58": "Eredivisie",
+      "64": "Premiership",
+      "65": "Summer Olympics (Women)",
+      "66": "Summer Olympics",
+      "67": "Allsvenskan",
+      "68": "Allsvenskan",
+      "69": "Super League",
+      "71": "Süper Lig",
+      "73": "Europa League",
+      "85": "1. Division",
+      "86": "Serie B",
+      "108": "League One",
+      "109": "League Two",
+      "112": "Liga Profesional",
+      "113": "A-League",
+      "114": "Friendlies",
+      "116": "Cymru Premier",
+      "117": "National League",
+      "119": "2. Liga",
+      "120": "Super League",
+      "121": "Primera Division",
+      "122": "1. Liga",
+      "123": "Championship",
+      "124": "League One",
+      "125": "League Two",
+      "127": "Ligat ha'Al",
+      "128": "Leumit League"
+     },
+     "Words": {},
+     "LeagueMapping": {
+      "41": "40",
+      "52": "51",
+      "58": "57",
+      "60": "59",
+      "68": "67",
+      "70": "69",
+      "172": "168",
+      "181": "64",
+      "221": "126",
+      "492": "173",
+      "8979": "129",
+      "9081": "54",
+      "9170": "8965",
+      "9173": "260",
+      "9174": "229",
+      "9177": "249",
+      "9178": "232",
+      "9255": "263",
+      "9310": "439",
+      "9332": "261",
+      "9333": "63",
+      "9334": "144",
+      "9382": "331",
+      "9409": "523",
+      "9410": "256",
+      "9422": "9080",
+      "9555": "540",
+      "9584": "270",
+      "9587": "189",
+      "9628": "9088",
+      "9632": "228",
+      "9634": "169",
+      "9661": "535",
+      "9666": "53",
+      "9667": "110",
+      "9668": "185",
+      "9669": "544",
+      "9734": "146",
+      "9735": "128",
+      "9737": "123"
+     },
+     "Shortened": {
+      "1677": "Arsenal",
+      "1838": "Progreso",
+      "1839": "Celaya",
+      "1841": "León",
+      "1842": "Necaxa",
+      "1926": "Demirspor",
+      "1942": "Atlante",
+      "1943": "Querétaro",
+      "1946": "Pumas",
+      "2034": "Dorados",
+      "2088": "Karagümrük",
+      "6001": "Columbus",
+      "6358": "San Luis",
+      "6382": "Veracruz",
+      "6397": "Chicago",
+      "6399": "Dallas",
+      "6514": "NY Red Bulls",
+      "6574": "Mineros",
+      "6576": "América",
+      "6577": "Atlas",
+      "6578": "Cruz Azul",
+      "6580": "New England",
+      "6602": "DC United",
+      "6603": "San Jose",
+      "6604": "Sporting KC",
+      "6606": "Salt Lake",
+      "6618": "Toluca",
+      "6637": "LA Galaxy",
+      "7807": "Chivas",
+      "7847": "Puebla",
+      "7848": "Pachuca",
+      "7849": "Monterrey",
+      "7857": "Santos",
+      "7988": "Odd",
+      "8066": "Inverness",
+      "8119": "Rotherham",
+      "8149": "Union Berlin",
+      "8164": "Central Coast",
+      "8178": "Leverkusen",
+      "8194": "Düsseldorf"
+     },
+     "RemoteLocalizableStrings": {
+      "championsleague": "Champions League",
+      "europaleague": "Europa League",
+      "clqual": "Champions League qualification",
+      "euroqual": "Europa League qualification",
+      "relegation": "Relegation",
+      "relegationqual": "Relegation qualification",
+      "promotion": "Promotion",
+      "promotionqual": "Promotion qualification",
+      "qualification_next_stage": "Qualification next stage",
+      "possible_qualification_next_stage": "Possible qualification next stage",
+      "world_cup": "FIFA World Cup",
+      "h2h_undefeated": "{0} haven't lost to {1} in their last {2} meetings ({3}W, {4",
+      "h2h_winstreak": "{0} have won the previous {2} matches against {1}.",
+      "championship_playoff": "Championship playoff",
+      "concacaf_championsleague": "CONCACAF Champions League",
+      "h2h_draw_streak_v2": "{0} and {1} have drawn their last {2} matches against each o",
+      "h2h_no_draws_v2": "{0} and {1} have not drawn any of their last {2} matches aga",
+      "copaLibertadores": "Copa Libertadores",
+      "copaLibertadoresQual": "Copa Libertadores qualification",
+      "copaSudAmericana": "Copa Sudamericana",
+      "euroqual_playoff": "Europa League qualification playoff",
+      "europa_conference_league": "Conference League qualification",
+      "insights_clean_sheets": "Have kept the most clean sheets in the competition ({0})",
+      "insights_penalties_awarded": "Have been awarded the most penalties this season ({0})",
+      "insights_penalties_conceded": "Have conceded the most penalties this season ({0})",
+      "insights_undefeated": "Undefeated in {0} matches",
+      "insights_lost_last_matches": "Have lost their last {0} matches",
+      "insights_not_clean_sheet": "Haven't kept a clean sheet in {0} matches",
+      "insights_unbeaten_at_home": "Unbeaten in {0} home games",
+      "insights_unbeaten_away": "Unbeaten in {0} away games",
+      "insights_gone_without_win": "Have gone {0} matches without a win",
+      "insights_player_goals_scored": "{0} is the competition's top scorer ({1})",
+      "insights_best_home": "Ranked {0} at home this season",
+      "insights_best_away": "Ranked {0} away from home this season",
+      "insights_player_scored_x_in_y": "{0} has scored in {1} of {2}'s last {3} matches",
+      "insights_player_scored_consecutive": "{0} has scored in {1} consecutive matches",
+      "insights_good_form_team": "Have won their last {0} matches",
+      "insights_undefeated_team": "Haven't lost in {0} matches",
+      "insights_not_won_team": "Haven't won a match in {0} attempts",
+      "insights_not_won_at_home": "Haven't won at home in their last {0} matches"
+     }
+    }
+   }
+  },
+  "tamano_next": 735570,
+  "marcas": {
+   "\"lineup\"": 1,
+   "\"homeTeam\"": 166,
+   "\"matches\"": 9,
+   "\"table\"": 7,
+   "tvListings": 0,
+   "__next_f": 0,
+   "\"starters\"": 0,
+   "\"utcTime\"": 924
+  },
+  "muestra": "ay\",\"form\"],\"teamForm\":{\"1843\":[{\"result\":-1,\"resultString\":\"L\",\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/192436.png\",\"linkToMatch\":\"/matches/cobreloa-vs-deportes-copiapo/8o46734#1000007324\",\"date\":null,\"teamPageUrl\":\"/teams/192436/overview/deportes-copiapo\",\"tooltipText\":{\"utcTime\":\"2026-10-11T18:00:00Z\",\"timezone\":\"UTC\",\"homeTeam\":\"Deportes Copiapó\",\"homeTeamId\":192436,\"homeScore\":2,\"awayTeam\":\"Cobreloa\",\"awayTeamId\":1843,\"awayScore\":1},\"score\":\"2 - 1\",\"home\":{\"id\":\"192436\",\"name\":\"Deportes Copiapó\",\"shortName\":\"Deportes Copiapó\",\"isOurTeam\":false},\"away\":{\"id\":\"184"
+ },
  "liga": {
-  "props_keys": [],
-  "top": [],
-  "arbol": {},
-  "tamano_next": 0,
+  "props_keys": [
+   "pageProps",
+   "translations",
+   "translationsLocale",
+   "toggles",
+   "context",
+   "url",
+   "__N_SSP"
+  ],
+  "top": [
+   "props",
+   "page",
+   "query",
+   "buildId",
+   "assetPrefix",
+   "isFallback",
+   "isExperimentalCompile",
+   "dynamicIds",
+   "gssp",
+   "appGip",
+   "scriptLoader"
+  ],
+  "fallback_keys": [],
+  "pp_keys": [
+   "tabs",
+   "allAvailableSeasons",
+   "details",
+   "seostr",
+   "QAData",
+   "table",
+   "transfers",
+   "overview",
+   "stats",
+   "fixtures",
+   "playoff",
+   "seasons",
+   "appFallback"
+  ],
+  "arbol": {
+   "tabs": [
+    6,
+    "overview"
+   ],
+   "allAvailableSeasons": [
+    24,
+    "2026"
+   ],
+   "details": {
+    "id": 273,
+    "type": "league",
+    "name": "Liga de Primera",
+    "selectedSeason": "2026",
+    "latestSeason": "2026",
+    "shortName": "Liga de Primera",
+    "country": "CHI",
+    "gender": "male",
+    "nationalTeamId": 9762,
+    "faqJSONLD": null,
+    "breadcrumbJSONLD": {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      2,
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://www.fotmob.com"
+      }
+     ]
+    },
+    "canSyncCalendar": true,
+    "hasFixtureDifficulty": true,
+    "leagueColor": "#E5C42E",
+    "teamColors": null,
+    "dataProvider": "opta",
+    "seopath": "liga-de-primera"
+   },
+   "seostr": "liga-de-primera",
+   "QAData": [
+    0
+   ],
+   "table": [
+    1,
+    {
+     "data": {
+      "ccode": "CHI",
+      "leagueId": 273,
+      "pageUrl": "/leagues/273/overview/primera-division",
+      "leagueName": "Primera División",
+      "legend": [
+       4,
+       {
+        "title": "str",
+        "tKey": "str",
+        "color": "str",
+        "indices": "list"
+       }
+      ],
+      "ongoing": [
+       0
+      ],
+      "table": {
+       "all": [
+        16,
+        "dict"
+       ],
+       "home": [
+        16,
+        "dict"
+       ],
+       "away": [
+        16,
+        "dict"
+       ],
+       "form": [
+        16,
+        "dict"
+       ]
+      },
+      "tableFilterTypes": [
+       4,
+       "all"
+      ],
+      "composite": false,
+      "selectedSeason": "2026",
+      "isCurrentSeason": true,
+      "positionHistoryUrl": "https://data.fotmob.com/leagues/273/1000000461/position_hist"
+     },
+     "tableFilterTypes": [
+      4,
+      "all"
+     ],
+     "teamForm": {
+      "1890": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "1891": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4054": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4055": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4056": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4058": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4062": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "4134": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "6296": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "6310": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "6455": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "6458": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "7815": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "49559": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "192435": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ],
+      "584840": [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "NoneType",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ]
+     },
+     "nextOpponent": {
+      "1890": [
+       6,
+       "6455"
+      ],
+      "1891": [
+       6,
+       "4058"
+      ],
+      "4054": [
+       6,
+       "6458"
+      ],
+      "4055": [
+       6,
+       "7815"
+      ],
+      "4056": [
+       6,
+       "49559"
+      ],
+      "4058": [
+       6,
+       "1891"
+      ],
+      "4062": [
+       6,
+       "6296"
+      ],
+      "4134": [
+       6,
+       "584840"
+      ],
+      "6296": [
+       6,
+       "4062"
+      ],
+      "6310": [
+       6,
+       "192435"
+      ],
+      "6455": [
+       6,
+       "1890"
+      ],
+      "6458": [
+       6,
+       "4054"
+      ],
+      "7815": [
+       6,
+       "4055"
+      ],
+      "49559": [
+       6,
+       "4056"
+      ],
+      "192435": [
+       6,
+       "6310"
+      ],
+      "584840": [
+       6,
+       "4134"
+      ]
+     },
+     "tableHeader": {
+      "staticTableHeaders": [
+       9,
+       "#"
+      ],
+      "dynamicTableHeaders": [
+       2,
+       "Form"
+      ]
+     }
+    }
+   ],
+   "transfers": {
+    "type": "league",
+    "data": [
+     100,
+     {
+      "name": "Cristóbal Zambrano",
+      "playerId": 1804987,
+      "position": {
+       "label": "RW",
+       "key": "rightwinger_short"
+      },
+      "transferDate": "2026-09-28T00:00:00Z",
+      "transferText": [
+       3,
+       null
+      ],
+      "fromClub": "Universidad de Concepción",
+      "fromClubFullName": "Universidad de Concepción",
+      "fromClubId": 4054,
+      "fromClubColors": {
+       "lightMode": "#e19b00",
+       "darkMode": "#E6D700"
+      },
+      "toClub": "Deportes Concepción",
+      "toClubFullName": "Deportes Concepción",
+      "toClubId": 4134,
+      "toClubColors": {
+       "lightMode": "#7519AC",
+       "darkMode": "#7519AC"
+      },
+      "fee": {
+       "feeText": "on loan",
+       "localizedFeeText": "on_loan"
+      },
+      "amountEuroEstimated": null,
+      "transferType": {
+       "text": "on loan",
+       "localizationKey": "on_loan"
+      },
+      "contractExtension": false,
+      "onLoan": true,
+      "fromDate": "2026-09-28T00:00:00Z",
+      "toDate": "2026-12-31T00:00:00Z",
+      "marketValue": 546273
+     }
+    ]
+   },
+   "overview": {
+    "season": "2026",
+    "selectedSeason": "2026",
+    "table": [
+     1,
+     {
+      "data": {
+       "ccode": "CHI",
+       "leagueId": 273,
+       "pageUrl": "/leagues/273/overview/primera-division",
+       "leagueName": "Primera División",
+       "legend": [
+        4,
+        "dict"
+       ],
+       "ongoing": [
+        0
+       ],
+       "table": {
+        "all": "list",
+        "home": "list",
+        "away": "list",
+        "form": "list"
+       },
+       "tableFilterTypes": [
+        4,
+        "str"
+       ],
+       "composite": false,
+       "selectedSeason": "2026",
+       "isCurrentSeason": true,
+       "positionHistoryUrl": "https://data.fotmob.com/leagues/273/1000000461/position_hist"
+      },
+      "tableFilterTypes": [
+       4,
+       "all"
+      ],
+      "teamForm": {
+       "1890": [
+        5,
+        "dict"
+       ],
+       "1891": [
+        5,
+        "dict"
+       ],
+       "4054": [
+        5,
+        "dict"
+       ],
+       "4055": [
+        5,
+        "dict"
+       ],
+       "4056": [
+        5,
+        "dict"
+       ],
+       "4058": [
+        5,
+        "dict"
+       ],
+       "4062": [
+        5,
+        "dict"
+       ],
+       "4134": [
+        5,
+        "dict"
+       ],
+       "6296": [
+        5,
+        "dict"
+       ],
+       "6310": [
+        5,
+        "dict"
+       ],
+       "6455": [
+        5,
+        "dict"
+       ],
+       "6458": [
+        5,
+        "dict"
+       ],
+       "7815": [
+        5,
+        "dict"
+       ],
+       "49559": [
+        5,
+        "dict"
+       ],
+       "192435": [
+        5,
+        "dict"
+       ],
+       "584840": [
+        5,
+        "dict"
+       ]
+      },
+      "nextOpponent": {
+       "1890": [
+        6,
+        "str"
+       ],
+       "1891": [
+        6,
+        "str"
+       ],
+       "4054": [
+        6,
+        "str"
+       ],
+       "4055": [
+        6,
+        "str"
+       ],
+       "4056": [
+        6,
+        "str"
+       ],
+       "4058": [
+        6,
+        "str"
+       ],
+       "4062": [
+        6,
+        "str"
+       ],
+       "4134": [
+        6,
+        "str"
+       ],
+       "6296": [
+        6,
+        "str"
+       ],
+       "6310": [
+        6,
+        "str"
+       ],
+       "6455": [
+        6,
+        "str"
+       ],
+       "6458": [
+        6,
+        "str"
+       ],
+       "7815": [
+        6,
+        "str"
+       ],
+       "49559": [
+        6,
+        "str"
+       ],
+       "192435": [
+        6,
+        "str"
+       ],
+       "584840": [
+        6,
+        "str"
+       ]
+      },
+      "tableHeader": {
+       "staticTableHeaders": [
+        9,
+        "str"
+       ],
+       "dynamicTableHeaders": [
+        2,
+        "str"
+       ]
+      }
+     }
+    ],
+    "topPlayers": {
+     "byRating": {
+      "players": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "teamId": "int",
+        "teamName": "str",
+        "rating": "float",
+        "value": "float",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "seeAllLink": "/leagues/273/stats/season/1000000461/players/rating/liga-de-"
+     },
+     "byGoals": {
+      "players": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "teamId": "int",
+        "teamName": "str",
+        "goals": "int",
+        "value": "int",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "seeAllLink": "/leagues/273/stats/season/1000000461/players/goals/liga-de-p"
+     },
+     "byAssists": {
+      "players": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "teamId": "int",
+        "teamName": "str",
+        "assists": "int",
+        "value": "int",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "seeAllLink": "/leagues/273/stats/season/1000000461/players/goal_assist/lig"
+     },
+     "seeAllUrl": "stats"
+    },
+    "hasTotw": true,
+    "leagueOverviewMatches": [
+     240,
+     {
+      "id": "5140423",
+      "pageUrl": "/matches/audax-italiano-vs-universidad-de-chile/w08va#514042",
+      "opponent": {
+       "id": "6310",
+       "name": "Universidad de Chile",
+       "score": 0
+      },
+      "home": {
+       "id": "6310",
+       "name": "Universidad de Chile",
+       "score": 0
+      },
+      "away": {
+       "id": "4058",
+       "name": "Audax Italiano",
+       "score": 0
+      },
+      "displayTournament": true,
+      "notStarted": false,
+      "tournament": {
+       "stage": ""
+      },
+      "status": {
+       "utcTime": "2026-01-30T23:00:00Z",
+       "timezone": "UTC",
+       "finished": true,
+       "started": true,
+       "cancelled": false,
+       "awarded": false,
+       "scoreStr": "0 - 0",
+       "reason": {
+        "short": "str",
+        "shortKey": "str",
+        "long": "str",
+        "longKey": "str"
+       }
+      }
+     }
+    ],
+    "hasOngoingMatch": false,
+    "shotMap": null,
+    "matches": {
+     "firstUnplayedMatch": {
+      "firstUnplayedMatchIndex": 232,
+      "firstUnplayedMatchId": "1000013287"
+     },
+     "allMatches": [
+      240,
+      {
+       "round": "1",
+       "roundName": 1,
+       "pageUrl": "/matches/audax-italiano-vs-universidad-de-chile/w08va#514042",
+       "id": "5140423",
+       "home": {
+        "name": "str",
+        "shortName": "str",
+        "id": "str"
+       },
+       "away": {
+        "name": "str",
+        "shortName": "str",
+        "id": "str"
+       },
+       "status": {
+        "utcTime": "str",
+        "timezone": "str",
+        "finished": "bool",
+        "started": "bool",
+        "cancelled": "bool",
+        "awarded": "bool",
+        "scoreStr": "str",
+        "reason": "dict"
+       },
+       "eliminatedTeamId": null
+      }
+     ],
+     "hasOngoingMatch": false,
+     "fixtureInfo": {
+      "activeRound": {
+       "roundId": "30",
+       "localizedKey": "round_fmt"
+      },
+      "rounds": [
+       30,
+       {
+        "roundId": "str",
+        "localizedKey": "str"
+       }
+      ],
+      "teams": [
+       16,
+       {
+        "id": "int",
+        "name": "str"
+       }
+      ],
+      "groups": [
+       0
+      ]
+     }
+    }
+   },
+   "stats": {
+    "players": [
+     35,
+     {
+      "header": "Top scorer",
+      "participant": {
+       "id": 203530,
+       "name": "Fernando Zampedri",
+       "rank": 1,
+       "teamId": 6458,
+       "teamName": "Universidad Católica",
+       "value": 30,
+       "stat": {
+        "name": "str",
+        "value": "int",
+        "format": "str",
+        "fractions": "int"
+       }
+      },
+      "fetchAllUrl": "https://data.fotmob.com/stats/273/season/1000000461/goals.js",
+      "topThree": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "rank": "int",
+        "teamId": "int",
+        "teamName": "str",
+        "value": "int",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "order": 1,
+      "name": "goals",
+      "localizedTitleId": "goals_title",
+      "category": "Top Stat"
+     }
+    ],
+    "teams": [
+     25,
+     {
+      "header": "FotMob rating",
+      "participant": {
+       "id": 0,
+       "name": "Colo Colo",
+       "rank": 1,
+       "teamId": 7815,
+       "value": 7.13,
+       "stat": {
+        "name": "str",
+        "value": "float",
+        "format": "str",
+        "fractions": "int"
+       }
+      },
+      "fetchAllUrl": "https://data.fotmob.com/stats/273/season/1000000461/rating_t",
+      "topThree": [
+       3,
+       {
+        "id": "int",
+        "name": "str",
+        "rank": "int",
+        "teamId": "int",
+        "value": "float",
+        "stat": "dict",
+        "teamColors": "dict"
+       }
+      ],
+      "order": 48,
+      "name": "rating_team",
+      "localizedTitleId": "rating_team_title",
+      "category": "Top Stat"
+     }
+    ],
+    "seasonStatLinks": [
+     9,
+     {
+      "Name": "2026",
+      "CountryCode": "CHL",
+      "RelativePath": "stats/273/season/1000000461/topstats.json",
+      "League": "Liga de Primera",
+      "StageId": 0,
+      "TemplateId": 273,
+      "TournamentId": 1000000461
+     }
+    ],
+    "seasonsWithLinks": [
+     24,
+     "2026"
+    ]
+   },
+   "fixtures": {
+    "firstUnplayedMatch": {
+     "firstUnplayedMatchIndex": 232,
+     "firstUnplayedMatchId": "1000013287"
+    },
+    "allMatches": [
+     240,
+     {
+      "round": "1",
+      "roundName": 1,
+      "pageUrl": "/matches/audax-italiano-vs-universidad-de-chile/w08va#514042",
+      "id": "5140423",
+      "home": {
+       "name": "Universidad de Chile",
+       "shortName": "Universidad de Chile",
+       "id": "6310"
+      },
+      "away": {
+       "name": "Audax Italiano",
+       "shortName": "Audax Italiano",
+       "id": "4058"
+      },
+      "status": {
+       "utcTime": "2026-01-30T23:00:00Z",
+       "timezone": "UTC",
+       "finished": true,
+       "started": true,
+       "cancelled": false,
+       "awarded": false,
+       "scoreStr": "0 - 0",
+       "reason": {
+        "short": "str",
+        "shortKey": "str",
+        "long": "str",
+        "longKey": "str"
+       }
+      },
+      "eliminatedTeamId": null
+     }
+    ],
+    "hasOngoingMatch": false,
+    "fixtureInfo": {
+     "activeRound": {
+      "roundId": "30",
+      "localizedKey": "round_fmt"
+     },
+     "rounds": [
+      30,
+      {
+       "roundId": "1",
+       "localizedKey": "round_fmt"
+      }
+     ],
+     "teams": [
+      16,
+      {
+       "id": 4058,
+       "name": "Audax Italiano"
+      }
+     ],
+     "groups": [
+      0
+     ]
+    }
+   },
+   "playoff": null,
+   "seasons": [
+    110,
+    {
+     "seasonName": "2025",
+     "winner": {
+      "id": 4062,
+      "seasonName": "2025",
+      "name": "Coquimbo Unido",
+      "winner": true
+     },
+     "loser": {
+      "id": 6458,
+      "seasonName": "2025",
+      "name": "Universidad Católica",
+      "winner": false
+     }
+    }
+   ],
+   "appFallback": {
+    "/api/translationmapping?locale=en": {
+     "Language": "en",
+     "Participants": null,
+     "CountryCodes": {
+      "ENG": "England",
+      "GRL": "Greenland",
+      "INT": "International",
+      "INT-2": "International - clubs",
+      "KIR": "Kiribati",
+      "MON": "Monaco",
+      "NIR": "Northern Ireland",
+      "NRU": "Nauru",
+      "PLE": "Palestine",
+      "PLW": "Palau",
+      "SCO": "Scotland",
+      "VGB": "British Virgin Islands",
+      "WAL": "Wales"
+     },
+     "TournamentTemplates": {
+      "42": "Champions League",
+      "50": "EURO",
+      "65": "Summer Olympics Women",
+      "66": "Summer Olympics",
+      "73": "Europa League",
+      "77": "FIFA World Cup",
+      "78": "FIFA Club World Cup",
+      "114": "Friendlies",
+      "292": "UEFA Women's EURO",
+      "293": "Women's Friendlies",
+      "344": "Friendlies U21",
+      "489": "Club friendlies",
+      "9375": "Women's Champions League",
+      "9741": "UEFA Youth League",
+      "10096": "Women club friendlies",
+      "10195": "World Cup Qualification UEFA",
+      "10196": "World Cup Qualification CAF",
+      "10197": "World Cup Qualification AFC",
+      "10198": "World Cup Qualification CONCACAF",
+      "10199": "World Cup Qualification CONMEBOL",
+      "10200": "World Cup Qualification OFC",
+      "10201": "World Cup Qualification Inter-confederation",
+      "10216": "Conference League"
+     },
+     "TournamentPrefixes": {
+      "38": "Bundesliga",
+      "40": "First Division A",
+      "42": "Champions League",
+      "43": "Confederations Cup",
+      "44": "Copa America",
+      "45": "Copa Libertadores",
+      "46": "Superligaen",
+      "48": "Championship",
+      "50": "EURO",
+      "51": "Veikkausliiga",
+      "53": "Ligue 1",
+      "54": "Bundesliga",
+      "57": "Eredivisie",
+      "58": "Eredivisie",
+      "64": "Premiership",
+      "65": "Summer Olympics (Women)",
+      "66": "Summer Olympics",
+      "67": "Allsvenskan",
+      "68": "Allsvenskan",
+      "69": "Super League",
+      "71": "Süper Lig",
+      "73": "Europa League",
+      "85": "1. Division",
+      "86": "Serie B",
+      "108": "League One",
+      "109": "League Two",
+      "112": "Liga Profesional",
+      "113": "A-League",
+      "114": "Friendlies",
+      "116": "Cymru Premier",
+      "117": "National League",
+      "119": "2. Liga",
+      "120": "Super League",
+      "121": "Primera Division",
+      "122": "1. Liga",
+      "123": "Championship",
+      "124": "League One",
+      "125": "League Two",
+      "127": "Ligat ha'Al",
+      "128": "Leumit League"
+     },
+     "Words": {},
+     "LeagueMapping": {
+      "41": "40",
+      "52": "51",
+      "58": "57",
+      "60": "59",
+      "68": "67",
+      "70": "69",
+      "172": "168",
+      "181": "64",
+      "221": "126",
+      "492": "173",
+      "8979": "129",
+      "9081": "54",
+      "9170": "8965",
+      "9173": "260",
+      "9174": "229",
+      "9177": "249",
+      "9178": "232",
+      "9255": "263",
+      "9310": "439",
+      "9332": "261",
+      "9333": "63",
+      "9334": "144",
+      "9382": "331",
+      "9409": "523",
+      "9410": "256",
+      "9422": "9080",
+      "9555": "540",
+      "9584": "270",
+      "9587": "189",
+      "9628": "9088",
+      "9632": "228",
+      "9634": "169",
+      "9661": "535",
+      "9666": "53",
+      "9667": "110",
+      "9668": "185",
+      "9669": "544",
+      "9734": "146",
+      "9735": "128",
+      "9737": "123"
+     },
+     "Shortened": {
+      "1677": "Arsenal",
+      "1838": "Progreso",
+      "1839": "Celaya",
+      "1841": "León",
+      "1842": "Necaxa",
+      "1926": "Demirspor",
+      "1942": "Atlante",
+      "1943": "Querétaro",
+      "1946": "Pumas",
+      "2034": "Dorados",
+      "2088": "Karagümrük",
+      "6001": "Columbus",
+      "6358": "San Luis",
+      "6382": "Veracruz",
+      "6397": "Chicago",
+      "6399": "Dallas",
+      "6514": "NY Red Bulls",
+      "6574": "Mineros",
+      "6576": "América",
+      "6577": "Atlas",
+      "6578": "Cruz Azul",
+      "6580": "New England",
+      "6602": "DC United",
+      "6603": "San Jose",
+      "6604": "Sporting KC",
+      "6606": "Salt Lake",
+      "6618": "Toluca",
+      "6637": "LA Galaxy",
+      "7807": "Chivas",
+      "7847": "Puebla",
+      "7848": "Pachuca",
+      "7849": "Monterrey",
+      "7857": "Santos",
+      "7988": "Odd",
+      "8066": "Inverness",
+      "8119": "Rotherham",
+      "8149": "Union Berlin",
+      "8164": "Central Coast",
+      "8178": "Leverkusen",
+      "8194": "Düsseldorf"
+     },
+     "RemoteLocalizableStrings": {
+      "championsleague": "Champions League",
+      "europaleague": "Europa League",
+      "clqual": "Champions League qualification",
+      "euroqual": "Europa League qualification",
+      "relegation": "Relegation",
+      "relegationqual": "Relegation qualification",
+      "promotion": "Promotion",
+      "promotionqual": "Promotion qualification",
+      "qualification_next_stage": "Qualification next stage",
+      "possible_qualification_next_stage": "Possible qualification next stage",
+      "world_cup": "FIFA World Cup",
+      "h2h_undefeated": "{0} haven't lost to {1} in their last {2} meetings ({3}W, {4",
+      "h2h_winstreak": "{0} have won the previous {2} matches against {1}.",
+      "championship_playoff": "Championship playoff",
+      "concacaf_championsleague": "CONCACAF Champions League",
+      "h2h_draw_streak_v2": "{0} and {1} have drawn their last {2} matches against each o",
+      "h2h_no_draws_v2": "{0} and {1} have not drawn any of their last {2} matches aga",
+      "copaLibertadores": "Copa Libertadores",
+      "copaLibertadoresQual": "Copa Libertadores qualification",
+      "copaSudAmericana": "Copa Sudamericana",
+      "euroqual_playoff": "Europa League qualification playoff",
+      "europa_conference_league": "Conference League qualification",
+      "insights_clean_sheets": "Have kept the most clean sheets in the competition ({0})",
+      "insights_penalties_awarded": "Have been awarded the most penalties this season ({0})",
+      "insights_penalties_conceded": "Have conceded the most penalties this season ({0})",
+      "insights_undefeated": "Undefeated in {0} matches",
+      "insights_lost_last_matches": "Have lost their last {0} matches",
+      "insights_not_clean_sheet": "Haven't kept a clean sheet in {0} matches",
+      "insights_unbeaten_at_home": "Unbeaten in {0} home games",
+      "insights_unbeaten_away": "Unbeaten in {0} away games",
+      "insights_gone_without_win": "Have gone {0} matches without a win",
+      "insights_player_goals_scored": "{0} is the competition's top scorer ({1})",
+      "insights_best_home": "Ranked {0} at home this season",
+      "insights_best_away": "Ranked {0} away from home this season",
+      "insights_player_scored_x_in_y": "{0} has scored in {1} of {2}'s last {3} matches",
+      "insights_player_scored_consecutive": "{0} has scored in {1} consecutive matches",
+      "insights_good_form_team": "Have won their last {0} matches",
+      "insights_undefeated_team": "Haven't lost in {0} matches",
+      "insights_not_won_team": "Haven't won a match in {0} attempts",
+      "insights_not_won_at_home": "Haven't won at home in their last {0} matches"
+     }
+    }
+   }
+  },
+  "tamano_next": 824343,
   "marcas": {
    "\"lineup\"": 1,
    "\"homeTeam\"": 160,
@@ -34,10 +2684,2505 @@
   "muestra": "\"form\"],\"teamForm\":{\"1890\":[{\"result\":-1,\"resultString\":\"L\",\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/6310.png\",\"linkToMatch\":\"/matches/everton-cd-vs-universidad-de-chile/k0te2#1000013244\",\"date\":null,\"teamPageUrl\":\"/teams/6310/overview/universidad-de-chile\",\"tooltipText\":{\"utcTime\":\"2026-10-26T21:00:00Z\",\"timezone\":\"UTC\",\"homeTeam\":\"Universidad de Chile\",\"homeTeamId\":6310,\"homeScore\":4,\"awayTeam\":\"Everton CD\",\"awayTeamId\":1890,\"awayScore\":1},\"score\":\"4 - 1\",\"home\":{\"id\":\"6310\",\"name\":\"Universidad de Chile\",\"shortName\":\"Universidad de Chile\",\"isOurTeam\":false},\"away\":"
  },
  "partido": {
-  "props_keys": [],
-  "top": [],
-  "arbol": {},
-  "tamano_next": 0,
+  "props_keys": [
+   "pageProps",
+   "translations",
+   "translationsLocale",
+   "toggles",
+   "context",
+   "url",
+   "__N_SSP"
+  ],
+  "top": [
+   "props",
+   "page",
+   "query",
+   "buildId",
+   "assetPrefix",
+   "isFallback",
+   "isExperimentalCompile",
+   "dynamicIds",
+   "gssp",
+   "appGip",
+   "scriptLoader"
+  ],
+  "fallback_keys": [],
+  "pp_keys": [
+   "general",
+   "header",
+   "nav",
+   "ongoing",
+   "hasPendingVAR",
+   "content",
+   "seo",
+   "fetchingLeagueData",
+   "ssr",
+   "canonicalUrl",
+   "appFallback"
+  ],
+  "arbol": {
+   "general": {
+    "matchId": "5749761",
+    "matchName": "Cagliari-vs-Milan_Mon, Nov 30, 2026, 19:45 UTC",
+    "matchRound": "13",
+    "teamColors": {
+     "darkMode": {
+      "home": "#B51F2B",
+      "away": "#FFFFFF"
+     },
+     "lightMode": {
+      "home": "#B51F2B",
+      "away": "#000000"
+     },
+     "fontDarkMode": {
+      "home": "rgba(255, 255, 255, 1.0)",
+      "away": "rgba(29, 29, 29, 1.0)"
+     },
+     "fontLightMode": {
+      "home": "rgba(255, 255, 255, 1.0)",
+      "away": "rgba(255, 255, 255, 1.0)"
+     }
+    },
+    "leagueId": 55,
+    "leagueName": "Serie A",
+    "leagueRoundName": "13",
+    "parentLeagueId": 55,
+    "countryCode": "ITA",
+    "homeTeam": {
+     "name": "Cagliari",
+     "id": 8529
+    },
+    "awayTeam": {
+     "name": "Milan",
+     "id": 8564
+    },
+    "coverageLevel": "xG",
+    "matchTimeUTC": "Mon, Nov 30, 2026, 19:45 UTC",
+    "matchTimeUTCDate": "2026-11-30T19:45:00.000Z",
+    "started": true,
+    "finished": true,
+    "gender": "male"
+   },
+   "header": {
+    "teams": [
+     2,
+     {
+      "name": "Cagliari",
+      "id": 8529,
+      "score": 0,
+      "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529",
+      "pageUrl": "/teams/8529/overview/cagliari"
+     }
+    ],
+    "status": {
+     "utcTime": "2026-11-30T19:45:00.000Z",
+     "timezone": "UTC",
+     "numberOfHomeRedCards": 0,
+     "numberOfAwayRedCards": 0,
+     "halfs": {
+      "firstHalfStarted": "30.11.2026 20:45:49",
+      "firstHalfEnded": "30.11.2026 21:33:30",
+      "secondHalfStarted": "30.11.2026 21:48:37",
+      "secondHalfEnded": "30.11.2026 22:38:05",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "30.11.2026 22:38:05"
+     },
+     "finished": true,
+     "started": true,
+     "cancelled": false,
+     "awarded": false,
+     "scoreStr": "0 - 1",
+     "reason": {
+      "short": "FT",
+      "shortKey": "fulltime_short",
+      "long": "Full-Time",
+      "longKey": "finished"
+     },
+     "whoLostOnPenalties": null,
+     "whoLostOnAggregated": ""
+    },
+    "events": {
+     "homeTeamGoals": {},
+     "awayTeamGoals": {
+      "Rabiot": [
+       1,
+       {
+        "reactKey": "str",
+        "timeStr": "int",
+        "type": "str",
+        "time": "int",
+        "overloadTime": "NoneType",
+        "eventId": "int",
+        "player": "dict",
+        "homeScore": "int",
+        "awayScore": "int",
+        "profileUrl": "str",
+        "overloadTimeStr": "bool",
+        "isHome": "bool",
+        "ownGoal": "NoneType",
+        "goalDescription": "NoneType",
+        "goalDescriptionKey": "NoneType",
+        "suffix": "NoneType",
+        "suffixKey": "NoneType",
+        "isPenaltyShootoutEvent": "bool",
+        "nameStr": "str",
+        "firstName": "str",
+        "lastName": "str",
+        "fullName": "str",
+        "playerId": "int",
+        "newScore": "list",
+        "penShootoutScore": "NoneType",
+        "shotmapEvent": "dict",
+        "assistStr": "NoneType",
+        "assistProfileUrl": "NoneType"
+       }
+      ]
+     },
+     "homeTeamRedCards": {},
+     "awayTeamRedCards": {}
+    }
+   },
+   "nav": [
+    6,
+    "matchfacts"
+   ],
+   "ongoing": false,
+   "hasPendingVAR": false,
+   "content": {
+    "matchFacts": {
+     "matchId": 5749761,
+     "highlights": {
+      "image": "https://i.ytimg.com/vi/qu1Am4dtc5k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qu1Am4dtc5k",
+      "source": "www.youtube.com"
+     },
+     "playerOfTheMatch": {
+      "id": 1342754,
+      "name": {
+       "firstName": "Diego",
+       "lastName": "Moreira",
+       "fullName": "Diego Moreira"
+      },
+      "teamName": "Milan",
+      "teamId": 8564,
+      "rating": {
+       "num": "8.7",
+       "isTop": {
+        "isTopRating": "bool",
+        "isMatchFinished": "bool"
+       }
+      },
+      "minutesPlayed": 90,
+      "shotmap": [
+       3,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "pageUrl": "/players/1342754/diego-moreira",
+      "isHomeTeam": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "role": "Attacker",
+      "teamData": {
+       "home": {
+        "id": "int",
+        "color": "str"
+       },
+       "away": {
+        "id": "int",
+        "color": "str"
+       }
+      }
+     },
+     "events": {
+      "ongoing": false,
+      "events": [
+       19,
+       {
+        "reactKey": "str",
+        "timeStr": "int",
+        "type": "str",
+        "time": "int",
+        "overloadTime": "NoneType",
+        "eventId": "int",
+        "player": "dict",
+        "homeScore": "int",
+        "awayScore": "int",
+        "profileUrl": "str",
+        "overloadTimeStr": "bool",
+        "isHome": "bool",
+        "ownGoal": "NoneType",
+        "goalDescription": "NoneType",
+        "goalDescriptionKey": "NoneType",
+        "suffix": "NoneType",
+        "suffixKey": "NoneType",
+        "isPenaltyShootoutEvent": "bool",
+        "nameStr": "str",
+        "firstName": "str",
+        "lastName": "str",
+        "fullName": "str",
+        "playerId": "int",
+        "newScore": "list",
+        "penShootoutScore": "NoneType",
+        "shotmapEvent": "dict",
+        "assistStr": "NoneType",
+        "assistProfileUrl": "NoneType"
+       }
+      ],
+      "eventTypes": [
+       8,
+       "Goal"
+      ],
+      "penaltyShootoutEvents": null
+     },
+     "infoBox": {
+      "legInfo": null,
+      "Match Date": {
+       "utcTime": "2026-11-30T19:45:00.000Z",
+       "timezone": "UTC",
+       "isDateCorrect": true
+      },
+      "Tournament": {
+       "id": 55,
+       "parentLeagueId": 55,
+       "link": "/leagues/55/overview/serie",
+       "leagueName": "Serie A",
+       "roundName": "13",
+       "round": "13"
+      },
+      "Stadium": {
+       "name": "Unipol Domus",
+       "city": "Cagliari",
+       "country": "Italy",
+       "lat": 39.199802357,
+       "long": 9.137473349,
+       "capacity": 16416,
+       "surface": "grass"
+      },
+      "Referee": {
+       "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/ita.",
+       "text": "Marco Di Bello",
+       "countryCode": "ITA",
+       "country": "Italy",
+       "id": 1001071238,
+       "leagueId": 55,
+       "leagueName": "Serie A",
+       "stats": [
+        6,
+        "dict"
+       ]
+      },
+      "Attendance": 16096
+     },
+     "teamForm": [
+      2,
+      [
+       5,
+       {
+        "result": "int",
+        "resultString": "str",
+        "imageUrl": "str",
+        "linkToMatch": "str",
+        "date": "dict",
+        "teamPageUrl": "str",
+        "tooltipText": "dict",
+        "score": "str",
+        "home": "dict",
+        "away": "dict"
+       }
+      ]
+     ],
+     "poll": {
+      "oddspoll": {
+       "PollName": "oddspoll-match-5749761",
+       "MatchId": 5749761,
+       "HomeTeamId": 8529,
+       "AwayTeamId": 8564,
+       "HomeTeam": "Cagliari",
+       "AwayTeam": "Milan",
+       "Facts": [
+        4,
+        "dict"
+       ]
+      },
+      "renderToTop": false
+     },
+     "topPlayers": {
+      "homeTopPlayers": [
+       5,
+       {
+        "playerId": "int",
+        "name": "dict",
+        "playerRatingRounded": "str",
+        "playerRating": "float",
+        "color": "str",
+        "manOfTheMatch": "bool",
+        "teamId": "str",
+        "positionLabel": "dict"
+       }
+      ],
+      "awayTopPlayers": [
+       5,
+       {
+        "playerId": "int",
+        "name": "dict",
+        "playerRatingRounded": "str",
+        "playerRating": "float",
+        "color": "str",
+        "manOfTheMatch": "bool",
+        "teamId": "str",
+        "positionLabel": "dict"
+       }
+      ]
+     },
+     "insights": [
+      6,
+      {
+       "type": "team",
+       "playerId": null,
+       "teamId": 8529,
+       "priority": 1338,
+       "defaultText": "Have scored {0} goals in their last {1} matches",
+       "localizedTextId": "insights_goals_team",
+       "statValues": [
+        2,
+        "dict"
+       ],
+       "text": "Have scored 4 goals in their last 5 matches",
+       "color": "#B51F2B"
+      }
+     ],
+     "topScorers": {
+      "section": "Top scorers",
+      "sectionId": 6,
+      "homePlayer": {
+       "playerId": 1072054,
+       "position": 3,
+       "matchesWithRating": 12,
+       "lastName": "Maldini",
+       "fullName": "Daniel Maldini",
+       "stats": {
+        "goals": "int",
+        "goalAssist": "int",
+        "ontargetScoringAtt": "float",
+        "motm": "int",
+        "gamesPlayed": "int",
+        "minsPlayed": "int",
+        "minsPlayedGoal": "int",
+        "expectedGoals": "float",
+        "playerRating": "float"
+       }
+      },
+      "awayPlayer": {
+       "playerId": 1445650,
+       "position": 2,
+       "matchesWithRating": 8,
+       "lastName": "Cissè",
+       "fullName": "Alphadjo Cissè",
+       "stats": {
+        "goals": "int",
+        "goalAssist": "int",
+        "ontargetScoringAtt": "float",
+        "motm": "int",
+        "gamesPlayed": "int",
+        "minsPlayed": "int",
+        "minsPlayedGoal": "int",
+        "expectedGoals": "float",
+        "playerRating": "float"
+       }
+      },
+      "statsOrder": [
+       9,
+       "playerRating"
+      ]
+     },
+     "momentum": {
+      "main": {
+       "data": [
+        92,
+        "dict"
+       ],
+       "debugTitle": "Using xT SA-version"
+      },
+      "alternateModels": [
+       0
+      ]
+     },
+     "countryCode": "ITA",
+     "postReview": [
+      8,
+      {
+       "id": "1cabe3p5oig2p1usw1qev4o6x8",
+       "title": "Cagliari 0-1 AC Milan: Ruthless Rabiot punishes Caprile cala",
+       "image": "https://images.performgroup.com/di/library/omnisport/a/7a/ra",
+       "description": "Adrien Rabiot capitalised on a calamitous error from Elia Ca",
+       "lang": "en",
+       "contentUrl": "https://apigw.fotmob.com/searchapi/search?entity=id&term=1ca",
+       "dateUpdated": "2026-11-30T21:59:31Z",
+       "source": "Opta",
+       "shareUrl": "https://www.fotmob.com/news/1cabe3p5oig2p1usw1qev4o6x8-cagli"
+      }
+     ],
+     "preReview": [
+      8,
+      {
+       "id": "xjfbew9ohdkf1hd5o31uxh44n",
+       "title": "Cagliari boss Pisacane accuses Amorim of 'mind games' ahead ",
+       "image": "https://images.performgroup.com/di/library/omnisport/e7/59/f",
+       "description": "AC Milan boss Ruben Amorim said he was \"worried\" about facin",
+       "lang": "en",
+       "contentUrl": "https://apigw.fotmob.com/searchapi/search?entity=id&term=xjf",
+       "dateUpdated": "2026-11-29T23:30:23Z",
+       "source": "Opta",
+       "shareUrl": "https://www.fotmob.com/news/xjfbew9ohdkf1hd5o31uxh44n-caglia"
+      }
+     ],
+     "QAData": [
+      1,
+      {
+       "question": "Who won between Cagliari and Milan on Mon, 30 Nov 2026 19:45",
+       "answer": "Milan won 1–0 over Cagliari on Mon, 30 Nov 2026 19:45:00 GMT"
+      }
+     ],
+     "matchInsightsConfig": {
+      "hasBettingInsight": true,
+      "languages": [
+       33,
+       "en"
+      ],
+      "urlTemplate": "https://data.fotmob.com/generated-match-insights/55/5749761/",
+      "hasRefereeInsight": true
+     }
+    },
+    "liveticker": {
+     "langs": "ar_gen,de,en,es_gen,fr_gen,it,ja_gen,pt-BR_gen,pt_gen,tr_gen",
+     "teams": [
+      2,
+      "Cagliari"
+     ]
+    },
+    "superlive": {
+     "superLiveUrl": "https://pub.fotmob.com/prod/news/api/law?matchid=7v1indse0cq",
+     "showSuperLive": false
+    },
+    "buzz": null,
+    "stats": {
+     "Periods": {
+      "All": {
+       "stats": [
+        7,
+        "dict"
+       ],
+       "teamColors": {
+        "darkMode": "dict",
+        "lightMode": "dict",
+        "fontDarkMode": "dict",
+        "fontLightMode": "dict"
+       }
+      },
+      "FirstHalf": {
+       "stats": [
+        7,
+        "dict"
+       ],
+       "teamColors": {
+        "darkMode": "dict",
+        "lightMode": "dict",
+        "fontDarkMode": "dict",
+        "fontLightMode": "dict"
+       }
+      },
+      "SecondHalf": {
+       "stats": [
+        7,
+        "dict"
+       ],
+       "teamColors": {
+        "darkMode": "dict",
+        "lightMode": "dict",
+        "fontDarkMode": "dict",
+        "fontLightMode": "dict"
+       }
+      }
+     }
+    },
+    "playerStats": {
+     "352879": {
+      "name": "Adrien Rabiot",
+      "id": 352879,
+      "optaId": "120743",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "float",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "int",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "12",
+      "positionId": 84,
+      "usualPosition": 2
+     },
+     "435684": {
+      "name": "Boris Radunović",
+      "id": 435684,
+      "optaId": "213535",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": true,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "23",
+      "usualPosition": 0
+     },
+     "449283": {
+      "name": "Alessandro Deiola",
+      "id": 449283,
+      "optaId": "162330",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       2,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "14",
+      "usualPosition": 2
+     },
+     "466439": {
+      "name": "Mike Maignan",
+      "id": 466439,
+      "optaId": "129487",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": true,
+      "stats": [
+       1,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "16",
+      "positionId": 11,
+      "usualPosition": 0
+     },
+     "485634": {
+      "name": "Roberto Gagliardini",
+      "id": 485634,
+      "optaId": "171152",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "21",
+      "usualPosition": 2
+     },
+     "528453": {
+      "name": "Harry Winks",
+      "id": 528453,
+      "optaId": "157668",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "float",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "int",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "6",
+      "positionId": 65,
+      "usualPosition": 2
+     },
+     "613334": {
+      "name": "M'Bala Nzola",
+      "id": 613334,
+      "optaId": "218707",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "18",
+      "usualPosition": 3
+     },
+     "688278": {
+      "name": "Pervis Estupiñán",
+      "id": 688278,
+      "optaId": "204214",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "2",
+      "usualPosition": 2
+     },
+     "688295": {
+      "name": "Christian Pulisic",
+      "id": 688295,
+      "optaId": "176413",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "11",
+      "positionId": 86,
+      "usualPosition": 3
+     },
+     "749662": {
+      "name": "Fikayo Tomori",
+      "id": 749662,
+      "optaId": "194794",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "23",
+      "usualPosition": 1
+     },
+     "924610": {
+      "name": "Yukinari Sugawara",
+      "id": 924610,
+      "optaId": "219279",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "28",
+      "usualPosition": 2
+     },
+     "936164": {
+      "name": "Michel Ndary Adopo",
+      "id": 936164,
+      "optaId": "449470",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "8",
+      "positionId": 67,
+      "usualPosition": 2
+     },
+     "940087": {
+      "name": "Gonçalo Ramos",
+      "id": 940087,
+      "optaId": "449980",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       3,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "9",
+      "positionId": 105,
+      "usualPosition": 3
+     },
+     "957107": {
+      "name": "Zé Pedro",
+      "id": 957107,
+      "optaId": "545932",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "2",
+      "positionId": 32,
+      "usualPosition": 1
+     },
+     "958422": {
+      "name": "Elia Caprile",
+      "id": 958422,
+      "optaId": "463912",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": true,
+      "stats": [
+       1,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "1",
+      "positionId": 11,
+      "usualPosition": 0,
+      "funFacts": [
+       1,
+       {
+        "translationKey": "str",
+        "fallbackText": "str",
+        "value": "int",
+        "isPositive": "bool",
+        "statKey": "str"
+       }
+      ]
+     },
+     "1072054": {
+      "name": "Daniel Maldini",
+      "id": 1072054,
+      "optaId": "488253",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       2,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "int",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "70",
+      "positionId": 86,
+      "usualPosition": 3
+     },
+     "1106074": {
+      "name": "Mario Gila",
+      "id": 1106074,
+      "optaId": "466064",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "34",
+      "positionId": 33,
+      "usualPosition": 1,
+      "funFacts": [
+       1,
+       {
+        "translationKey": "str",
+        "liveTranslationKey": "str",
+        "fallbackText": "str",
+        "value": "int",
+        "valueFormat": "str",
+        "isPositive": "bool",
+        "statKey": "str"
+       }
+      ]
+     },
+     "1137272": {
+      "name": "Yunus Musah",
+      "id": 1137272,
+      "optaId": "244847",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "80",
+      "positionId": 64,
+      "usualPosition": 2
+     },
+     "1159233": {
+      "name": "Alieu Fadera",
+      "id": 1159233,
+      "optaId": "509026",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "39",
+      "positionId": 84,
+      "usualPosition": 3
+     },
+     "1163219": {
+      "name": "Ardon Jashari",
+      "id": 1163219,
+      "optaId": "508855",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       2,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "int",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "30",
+      "positionId": 66,
+      "usualPosition": 2
+     },
+     "1163501": {
+      "name": "Filippo Terracciano",
+      "id": 1163501,
+      "optaId": "508625",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "42",
+      "usualPosition": 1
+     },
+     "1165232": {
+      "name": "Giuseppe Aurelio",
+      "id": 1165232,
+      "optaId": "508629",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "24",
+      "usualPosition": 2
+     },
+     "1166344": {
+      "name": "Kevin Carlos",
+      "id": 1166344,
+      "optaId": "509201",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "9",
+      "usualPosition": 3
+     },
+     "1178779": {
+      "name": "Alen Sherri",
+      "id": 1178779,
+      "optaId": "210284",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": true,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "12",
+      "usualPosition": 0
+     },
+     "1200630": {
+      "name": "Koni De Winter",
+      "id": 1200630,
+      "optaId": "248881",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "5",
+      "positionId": 35,
+      "usualPosition": 1
+     },
+     "1210653": {
+      "name": "Riccardo Ciervo",
+      "id": 1210653,
+      "optaId": "515593",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "20",
+      "usualPosition": 2
+     },
+     "1215652": {
+      "name": "Omari Hutchinson",
+      "id": 1215652,
+      "optaId": "503301",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       1,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "20",
+      "positionId": 62,
+      "usualPosition": 3
+     },
+     "1289961": {
+      "name": "Adam Obert",
+      "id": 1289961,
+      "optaId": "484995",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       2,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "33",
+      "positionId": 38,
+      "usualPosition": 1
+     },
+     "1305226": {
+      "name": "Ivan Sulev",
+      "id": 1305226,
+      "optaId": "572156",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "32",
+      "usualPosition": 2
+     },
+     "1329487": {
+      "name": "Jacopo Fazzini",
+      "id": 1329487,
+      "optaId": "550095",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "10",
+      "usualPosition": 2
+     },
+     "1342754": {
+      "name": "Diego Moreira",
+      "id": 1342754,
+      "optaId": "491011",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "isPotm": true,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       3,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "float",
+        "blockedY": "float",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "22",
+      "positionId": 68,
+      "usualPosition": 3,
+      "funFacts": [
+       2,
+       {
+        "translationKey": "str",
+        "liveTranslationKey": "str",
+        "fallbackText": "str",
+        "value": "int",
+        "valueFormat": "str",
+        "isPositive": "bool",
+        "statKey": "str"
+       }
+      ]
+     },
+     "1382392": {
+      "name": "Yanis Massolin",
+      "id": 1382392,
+      "optaId": "582822",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "79",
+      "usualPosition": 2
+     },
+     "1396084": {
+      "name": "Raphael Kofler",
+      "id": 1396084,
+      "optaId": "587803",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "22",
+      "positionId": 34,
+      "usualPosition": 1
+     },
+     "1445650": {
+      "name": "Alphadjo Cissè",
+      "id": 1445650,
+      "optaId": "578315",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       2,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "teamColor": "str"
+       }
+      ],
+      "shirtNumber": "70",
+      "usualPosition": 2
+     },
+     "1554575": {
+      "name": "Francesco Camarda",
+      "id": 1554575,
+      "optaId": "633952",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "73",
+      "usualPosition": 3
+     },
+     "1621219": {
+      "name": "Juan Rodríguez",
+      "id": 1621219,
+      "optaId": "617160",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "15",
+      "positionId": 36,
+      "usualPosition": 1,
+      "funFacts": [
+       1,
+       {
+        "translationKey": "str",
+        "liveTranslationKey": "str",
+        "fallbackText": "str",
+        "value": "int",
+        "valueFormat": "str",
+        "isPositive": "bool",
+        "statKey": "str"
+       }
+      ]
+     },
+     "1642393": {
+      "name": "Lorenzo Torriani",
+      "id": 1642393,
+      "optaId": "592922",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": true,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "96",
+      "usualPosition": 0
+     },
+     "1668219": {
+      "name": "Riyad Idrissi",
+      "id": 1668219,
+      "optaId": "660646",
+      "teamId": 8529,
+      "teamName": "Cagliari",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "3",
+      "usualPosition": 2
+     },
+     "1669433": {
+      "name": "Sankhoun Diawara",
+      "id": 1669433,
+      "optaId": "662133",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       4,
+       {
+        "title": "str",
+        "key": "str",
+        "stats": "dict"
+       }
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "13",
+      "positionId": 37,
+      "usualPosition": 1
+     },
+     "1689732": {
+      "name": "Lorenzo Ossola",
+      "id": 1689732,
+      "optaId": "669457",
+      "teamId": 8564,
+      "teamName": "Milan",
+      "isGoalkeeper": false,
+      "stats": [
+       0
+      ],
+      "shotmap": [
+       0
+      ],
+      "shirtNumber": "40",
+      "usualPosition": 2
+     }
+    },
+    "shotmap": {
+     "shots": [
+      27,
+      {
+       "id": 3003969575,
+       "eventType": "Goal",
+       "teamId": 8564,
+       "playerId": 352879,
+       "playerName": "Adrien Rabiot",
+       "x": 80.4577669912,
+       "y": 28.959285713000003,
+       "min": 8,
+       "minAdded": null,
+       "isBlocked": false,
+       "isOnTarget": true,
+       "blockedX": null,
+       "blockedY": null,
+       "goalCrossedY": 34.533750000000005,
+       "goalCrossedZ": 0.9759999952,
+       "expectedGoals": 0.08851135522127151,
+       "expectedGoalsOnTarget": 0.03603262081742287,
+       "shotType": "LeftFoot",
+       "situation": "RegularPlay",
+       "period": "FirstHalf",
+       "isOwnGoal": false,
+       "onGoalShot": {
+        "x": "float",
+        "y": "float",
+        "zoomRatio": "int"
+       },
+       "isSavedOffLine": false,
+       "isFromInsideBox": false,
+       "keeperId": 958422,
+       "firstName": "Adrien",
+       "lastName": "Rabiot",
+       "fullName": "Adrien Rabiot",
+       "teamColor": "#CF2C27"
+      }
+     ],
+     "Periods": {
+      "All": [
+       27,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "float",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "int",
+        "firstName": "str",
+        "lastName": "str",
+        "fullName": "str",
+        "teamColor": "str"
+       }
+      ],
+      "FirstHalf": [
+       12,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "float",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "int",
+        "firstName": "str",
+        "lastName": "str",
+        "fullName": "str",
+        "teamColor": "str"
+       }
+      ],
+      "SecondHalf": [
+       15,
+       {
+        "id": "int",
+        "eventType": "str",
+        "teamId": "int",
+        "playerId": "int",
+        "playerName": "str",
+        "x": "float",
+        "y": "float",
+        "min": "int",
+        "minAdded": "NoneType",
+        "isBlocked": "bool",
+        "isOnTarget": "bool",
+        "blockedX": "NoneType",
+        "blockedY": "NoneType",
+        "goalCrossedY": "float",
+        "goalCrossedZ": "float",
+        "expectedGoals": "float",
+        "expectedGoalsOnTarget": "int",
+        "shotType": "str",
+        "situation": "str",
+        "period": "str",
+        "isOwnGoal": "bool",
+        "onGoalShot": "dict",
+        "isSavedOffLine": "bool",
+        "isFromInsideBox": "bool",
+        "keeperId": "NoneType",
+        "firstName": "str",
+        "lastName": "str",
+        "fullName": "str",
+        "teamColor": "str"
+       }
+      ]
+     }
+    },
+    "weather": {
+     "temperature": 10,
+     "windSpeed": 1,
+     "windDirectionCardinal": "N",
+     "iconCode": 33,
+     "relativeHumidity": 88,
+     "precipitation": 0,
+     "snow": 0,
+     "cloudCover": 26,
+     "description": "Fair",
+     "apiUsed": "current",
+     "lastUpdated": "2026-11-30T21:30:00Z",
+     "localizedKey": "weather_condition_clear",
+     "defaultTitle": "Clear"
+    },
+    "lineup": {
+     "matchId": 5749761,
+     "lineupType": "standard",
+     "source": "enetpulse",
+     "availableFilters": [
+      5,
+      "season"
+     ],
+     "homeTeam": {
+      "id": 8529,
+      "name": "Cagliari",
+      "rating": 6.5,
+      "formation": "4-3-2-1",
+      "starters": [
+       11,
+       {
+        "id": "int",
+        "age": "int",
+        "name": "str",
+        "positionId": "int",
+        "usualPlayingPositionId": "int",
+        "shirtNumber": "str",
+        "isCaptain": "bool",
+        "countryName": "str",
+        "countryCode": "str",
+        "horizontalLayout": "dict",
+        "verticalLayout": "dict",
+        "marketValue": "int",
+        "performance": "dict",
+        "firstName": "str",
+        "lastName": "str",
+        "nationalTeamId": "int",
+        "rankings": "NoneType"
+       }
+      ],
+      "coach": {
+       "id": 41732,
+       "age": 40,
+       "name": "Fabio Pisacane",
+       "countryName": "Italy",
+       "countryCode": "ITA",
+       "firstName": "Fabio",
+       "lastName": "Pisacane",
+       "nationalTeamId": 8204,
+       "primaryTeamId": 8529,
+       "primaryTeamName": "Cagliari",
+       "usualPlayingPositionId": null,
+       "isCoach": true
+      },
+      "subs": [
+       15,
+       {
+        "id": "int",
+        "age": "int",
+        "name": "str",
+        "usualPlayingPositionId": "int",
+        "shirtNumber": "str",
+        "countryName": "str",
+        "countryCode": "str",
+        "marketValue": "int",
+        "performance": "dict",
+        "firstName": "str",
+        "lastName": "str",
+        "nationalTeamId": "int",
+        "rankings": "NoneType"
+       }
+      ],
+      "unavailable": [
+       0
+      ],
+      "averageStarterAge": 24.5,
+      "totalStarterMarketValue": 109604866
+     },
+     "awayTeam": {
+      "id": 8564,
+      "name": "Milan",
+      "rating": 7.3,
+      "formation": "3-4-2-1",
+      "starters": [
+       11,
+       {
+        "id": "int",
+        "age": "int",
+        "name": "str",
+        "positionId": "int",
+        "usualPlayingPositionId": "int",
+        "shirtNumber": "str",
+        "isCaptain": "bool",
+        "countryName": "str",
+        "countryCode": "str",
+        "horizontalLayout": "dict",
+        "verticalLayout": "dict",
+        "marketValue": "int",
+        "performance": "dict",
+        "firstName": "str",
+        "lastName": "str",
+        "nationalTeamId": "int",
+        "rankings": "NoneType"
+       }
+      ],
+      "coach": {
+       "id": 11754,
+       "age": 41,
+       "name": "Ruben Amorim",
+       "countryName": "Portugal",
+       "countryCode": "POR",
+       "firstName": "Ruben",
+       "lastName": "Amorim",
+       "nationalTeamId": 8361,
+       "primaryTeamId": 8564,
+       "primaryTeamName": "Milan",
+       "usualPlayingPositionId": null,
+       "isCoach": true
+      },
+      "subs": [
+       13,
+       {
+        "id": "int",
+        "age": "int",
+        "name": "str",
+        "usualPlayingPositionId": "int",
+        "shirtNumber": "str",
+        "countryName": "str",
+        "countryCode": "str",
+        "marketValue": "int",
+        "performance": "dict",
+        "firstName": "str",
+        "lastName": "str",
+        "nationalTeamId": "int",
+        "rankings": "NoneType"
+       }
+      ],
+      "unavailable": [
+       0
+      ],
+      "averageStarterAge": 25.6,
+      "totalStarterMarketValue": 297475448
+     }
+    },
+    "hasPlayoff": false,
+    "table": {
+     "leagueId": "55",
+     "url": "https://data.fotmob.com/tables.ext.55.fot.gz",
+     "teams": [
+      2,
+      8529
+     ],
+     "tournamentNameForUrl": "Serie A",
+     "parentLeagueId": 55,
+     "countryCode": "ITA"
+    },
+    "h2h": {
+     "summary": [
+      3,
+      2
+     ],
+     "matches": [
+      30,
+      {
+       "time": {
+        "utcTime": "str",
+        "timezone": "str"
+       },
+       "matchUrl": "/matches/cagliari-vs-milan/2ezhcz#5749900",
+       "league": {
+        "name": "str",
+        "id": "str",
+        "pageUrl": "str"
+       },
+       "home": {
+        "name": "str",
+        "id": "str"
+       },
+       "status": {
+        "utcTime": "str",
+        "timezone": "str",
+        "started": "bool",
+        "cancelled": "bool",
+        "finished": "bool"
+       },
+       "finished": false,
+       "away": {
+        "name": "str",
+        "id": "str"
+       }
+      }
+     ]
+    },
+    "momentum": {
+     "main": {
+      "data": [
+       94,
+       {
+        "minute": "int",
+        "value": "int"
+       }
+      ],
+      "debugTitle": "Using xT SA-version"
+     },
+     "alternateModels": [
+      0
+     ]
+    },
+    "attackingZones": {
+     "home": {
+      "total": {
+       "left": 34,
+       "center": 33,
+       "right": 33
+      },
+      "firstHalf": {
+       "left": 40,
+       "center": 30,
+       "right": 30
+      },
+      "secondHalf": {
+       "left": 30,
+       "center": 35,
+       "right": 35
+      }
+     },
+     "away": {
+      "total": {
+       "left": 39,
+       "center": 27,
+       "right": 34
+      },
+      "firstHalf": {
+       "left": 40,
+       "center": 27,
+       "right": 33
+      },
+      "secondHalf": {
+       "left": 38,
+       "center": 28,
+       "right": 34
+      }
+     }
+    },
+    "highlightStories": {
+     "stories": [
+      1,
+      {
+       "provider": "WSC_URL",
+       "content": [
+        8,
+        "dict"
+       ]
+      }
+     ]
+    },
+    "heatmapUrl": "/api/data/heatmap/match/5749761/heatmaps?heatmapUrl=https%3A",
+    "hasPassNetwork": true
+   },
+   "seo": {
+    "path": "cagliari-vs-milan",
+    "eventJSONLD": {
+     "@context": "https://schema.org",
+     "@type": "SportsEvent",
+     "@id": "https://www.fotmob.com/match/5749761",
+     "sport": "Football/Soccer",
+     "homeTeam": {
+      "@context": "https://schema.org",
+      "@type": "SportsTeam",
+      "name": "Cagliari",
+      "sport": "Football/Soccer",
+      "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/8529",
+      "url": "https://www.fotmob.com/teams/8529/overview/cagliari",
+      "location": null,
+      "memberOf": null
+     },
+     "awayTeam": {
+      "@context": "https://schema.org",
+      "@type": "SportsTeam",
+      "name": "Milan",
+      "sport": "Football/Soccer",
+      "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/8564",
+      "url": "https://www.fotmob.com/teams/8564/overview/milan",
+      "location": null,
+      "memberOf": null
+     },
+     "name": "Cagliari vs Milan",
+     "description": "Follow Cagliari vs Milan live on fotmob.com",
+     "startDate": "2026-11-30T19:45:00.000Z",
+     "endDate": "2026-11-30T21:45:00.000Z",
+     "eventStatus": "https://schema.org/EventScheduled",
+     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+     "location": {
+      "@type": "Place",
+      "name": "Unipol Domus",
+      "latitude": 39.199802357,
+      "longitude": 9.137473349,
+      "address": {
+       "@type": "PostalAddress",
+       "addressCountry": "Italy",
+       "addressLocality": "Cagliari"
+      }
+     },
+     "image": [
+      2,
+      "https://images.fotmob.com/image_resources/logo/teamlogo/8529"
+     ],
+     "organizer": {
+      "@type": "Organization",
+      "name": "FotMob",
+      "url": "https://www.fotmob.com",
+      "logo": "https://www.fotmob.com/img/fotmob_icon_2017.png"
+     },
+     "offers": {
+      "@type": "Offer",
+      "url": "https://www.fotmob.com/match/5749761",
+      "availability": "https://schema.org/InStock",
+      "price": "0",
+      "priceCurrency": "USD",
+      "validFrom": "2026-11-30T19:45:00.000Z"
+     },
+     "performer": [
+      2,
+      {
+       "@type": "SportsTeam",
+       "name": "Cagliari",
+       "url": "https://www.fotmob.com/teams/8529/overview/cagliari"
+      }
+     ]
+    },
+    "breadcrumbJSONLD": [
+     3,
+     {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       3,
+       {
+        "@type": "str",
+        "position": "int",
+        "name": "str",
+        "item": "str"
+       }
+      ]
+     }
+    ],
+    "faqJSONLD": {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      1,
+      {
+       "@type": "Question",
+       "name": "Who won between Cagliari and Milan on Mon, 30 Nov 2026 19:45",
+       "acceptedAnswer": {
+        "@type": "str",
+        "text": "str"
+       }
+      }
+     ]
+    }
+   },
+   "fetchingLeagueData": true,
+   "ssr": true,
+   "canonicalUrl": "https://www.fotmob.com/matches/cagliari-vs-milan/2ezhcz",
+   "appFallback": {
+    "/api/translationmapping?locale=en": {
+     "Language": "en",
+     "Participants": null,
+     "CountryCodes": {
+      "ENG": "England",
+      "GRL": "Greenland",
+      "INT": "International",
+      "INT-2": "International - clubs",
+      "KIR": "Kiribati",
+      "MON": "Monaco",
+      "NIR": "Northern Ireland",
+      "NRU": "Nauru",
+      "PLE": "Palestine",
+      "PLW": "Palau",
+      "SCO": "Scotland",
+      "VGB": "British Virgin Islands",
+      "WAL": "Wales"
+     },
+     "TournamentTemplates": {
+      "42": "Champions League",
+      "50": "EURO",
+      "65": "Summer Olympics Women",
+      "66": "Summer Olympics",
+      "73": "Europa League",
+      "77": "FIFA World Cup",
+      "78": "FIFA Club World Cup",
+      "114": "Friendlies",
+      "292": "UEFA Women's EURO",
+      "293": "Women's Friendlies",
+      "344": "Friendlies U21",
+      "489": "Club friendlies",
+      "9375": "Women's Champions League",
+      "9741": "UEFA Youth League",
+      "10096": "Women club friendlies",
+      "10195": "World Cup Qualification UEFA",
+      "10196": "World Cup Qualification CAF",
+      "10197": "World Cup Qualification AFC",
+      "10198": "World Cup Qualification CONCACAF",
+      "10199": "World Cup Qualification CONMEBOL",
+      "10200": "World Cup Qualification OFC",
+      "10201": "World Cup Qualification Inter-confederation",
+      "10216": "Conference League"
+     },
+     "TournamentPrefixes": {
+      "38": "Bundesliga",
+      "40": "First Division A",
+      "42": "Champions League",
+      "43": "Confederations Cup",
+      "44": "Copa America",
+      "45": "Copa Libertadores",
+      "46": "Superligaen",
+      "48": "Championship",
+      "50": "EURO",
+      "51": "Veikkausliiga",
+      "53": "Ligue 1",
+      "54": "Bundesliga",
+      "57": "Eredivisie",
+      "58": "Eredivisie",
+      "64": "Premiership",
+      "65": "Summer Olympics (Women)",
+      "66": "Summer Olympics",
+      "67": "Allsvenskan",
+      "68": "Allsvenskan",
+      "69": "Super League",
+      "71": "Süper Lig",
+      "73": "Europa League",
+      "85": "1. Division",
+      "86": "Serie B",
+      "108": "League One",
+      "109": "League Two",
+      "112": "Liga Profesional",
+      "113": "A-League",
+      "114": "Friendlies",
+      "116": "Cymru Premier",
+      "117": "National League",
+      "119": "2. Liga",
+      "120": "Super League",
+      "121": "Primera Division",
+      "122": "1. Liga",
+      "123": "Championship",
+      "124": "League One",
+      "125": "League Two",
+      "127": "Ligat ha'Al",
+      "128": "Leumit League"
+     },
+     "Words": {},
+     "LeagueMapping": {
+      "41": "40",
+      "52": "51",
+      "58": "57",
+      "60": "59",
+      "68": "67",
+      "70": "69",
+      "172": "168",
+      "181": "64",
+      "221": "126",
+      "492": "173",
+      "8979": "129",
+      "9081": "54",
+      "9170": "8965",
+      "9173": "260",
+      "9174": "229",
+      "9177": "249",
+      "9178": "232",
+      "9255": "263",
+      "9310": "439",
+      "9332": "261",
+      "9333": "63",
+      "9334": "144",
+      "9382": "331",
+      "9409": "523",
+      "9410": "256",
+      "9422": "9080",
+      "9555": "540",
+      "9584": "270",
+      "9587": "189",
+      "9628": "9088",
+      "9632": "228",
+      "9634": "169",
+      "9661": "535",
+      "9666": "53",
+      "9667": "110",
+      "9668": "185",
+      "9669": "544",
+      "9734": "146",
+      "9735": "128",
+      "9737": "123"
+     },
+     "Shortened": {
+      "1677": "Arsenal",
+      "1838": "Progreso",
+      "1839": "Celaya",
+      "1841": "León",
+      "1842": "Necaxa",
+      "1926": "Demirspor",
+      "1942": "Atlante",
+      "1943": "Querétaro",
+      "1946": "Pumas",
+      "2034": "Dorados",
+      "2088": "Karagümrük",
+      "6001": "Columbus",
+      "6358": "San Luis",
+      "6382": "Veracruz",
+      "6397": "Chicago",
+      "6399": "Dallas",
+      "6514": "NY Red Bulls",
+      "6574": "Mineros",
+      "6576": "América",
+      "6577": "Atlas",
+      "6578": "Cruz Azul",
+      "6580": "New England",
+      "6602": "DC United",
+      "6603": "San Jose",
+      "6604": "Sporting KC",
+      "6606": "Salt Lake",
+      "6618": "Toluca",
+      "6637": "LA Galaxy",
+      "7807": "Chivas",
+      "7847": "Puebla",
+      "7848": "Pachuca",
+      "7849": "Monterrey",
+      "7857": "Santos",
+      "7988": "Odd",
+      "8066": "Inverness",
+      "8119": "Rotherham",
+      "8149": "Union Berlin",
+      "8164": "Central Coast",
+      "8178": "Leverkusen",
+      "8194": "Düsseldorf"
+     },
+     "RemoteLocalizableStrings": {
+      "championsleague": "Champions League",
+      "europaleague": "Europa League",
+      "clqual": "Champions League qualification",
+      "euroqual": "Europa League qualification",
+      "relegation": "Relegation",
+      "relegationqual": "Relegation qualification",
+      "promotion": "Promotion",
+      "promotionqual": "Promotion qualification",
+      "qualification_next_stage": "Qualification next stage",
+      "possible_qualification_next_stage": "Possible qualification next stage",
+      "world_cup": "FIFA World Cup",
+      "h2h_undefeated": "{0} haven't lost to {1} in their last {2} meetings ({3}W, {4",
+      "h2h_winstreak": "{0} have won the previous {2} matches against {1}.",
+      "championship_playoff": "Championship playoff",
+      "concacaf_championsleague": "CONCACAF Champions League",
+      "h2h_draw_streak_v2": "{0} and {1} have drawn their last {2} matches against each o",
+      "h2h_no_draws_v2": "{0} and {1} have not drawn any of their last {2} matches aga",
+      "copaLibertadores": "Copa Libertadores",
+      "copaLibertadoresQual": "Copa Libertadores qualification",
+      "copaSudAmericana": "Copa Sudamericana",
+      "euroqual_playoff": "Europa League qualification playoff",
+      "europa_conference_league": "Conference League qualification",
+      "insights_clean_sheets": "Have kept the most clean sheets in the competition ({0})",
+      "insights_penalties_awarded": "Have been awarded the most penalties this season ({0})",
+      "insights_penalties_conceded": "Have conceded the most penalties this season ({0})",
+      "insights_undefeated": "Undefeated in {0} matches",
+      "insights_lost_last_matches": "Have lost their last {0} matches",
+      "insights_not_clean_sheet": "Haven't kept a clean sheet in {0} matches",
+      "insights_unbeaten_at_home": "Unbeaten in {0} home games",
+      "insights_unbeaten_away": "Unbeaten in {0} away games",
+      "insights_gone_without_win": "Have gone {0} matches without a win",
+      "insights_player_goals_scored": "{0} is the competition's top scorer ({1})",
+      "insights_best_home": "Ranked {0} at home this season",
+      "insights_best_away": "Ranked {0} away from home this season",
+      "insights_player_scored_x_in_y": "{0} has scored in {1} of {2}'s last {3} matches",
+      "insights_player_scored_consecutive": "{0} has scored in {1} consecutive matches",
+      "insights_good_form_team": "Have won their last {0} matches",
+      "insights_undefeated_team": "Haven't lost in {0} matches",
+      "insights_not_won_team": "Haven't won a match in {0} attempts",
+      "insights_not_won_at_home": "Haven't won at home in their last {0} matches"
+     }
+    }
+   }
+  },
+  "tamano_next": 405133,
   "marcas": {
    "\"lineup\"": 7,
    "\"homeTeam\"": 14,
@@ -51,10 +5196,444 @@
   "muestra": "0,\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/8529_small.png\",\"pageUrl\":\"/teams/8529/overview/cagliari\"},{\"name\":\"Milan\",\"id\":8564,\"score\":1,\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/8564_small.png\",\"pageUrl\":\"/teams/8564/overview/milan\"}],\"status\":{\"utcTime\":\"2026-11-30T19:45:00.000Z\",\"timezone\":\"UTC\",\"numberOfHomeRedCards\":0,\"numberOfAwayRedCards\":0,\"halfs\":{\"firstHalfStarted\":\"30.11.2026 20:45:49\",\"firstHalfEnded\":\"30.11.2026 21:33:30\",\"secondHalfStarted\":\"30.11.2026 21:48:37\",\"secondHalfEnded\":\"30.11.2026 22:38:05\",\"firstExtraHalfStarted\":\""
  },
  "tv": {
-  "props_keys": [],
-  "top": [],
-  "arbol": {},
-  "tamano_next": 0,
+  "props_keys": [
+   "pageProps",
+   "translations",
+   "translationsLocale",
+   "toggles",
+   "context",
+   "url",
+   "__N_SSP"
+  ],
+  "top": [
+   "props",
+   "page",
+   "query",
+   "buildId",
+   "assetPrefix",
+   "isFallback",
+   "isExperimentalCompile",
+   "dynamicIds",
+   "gssp",
+   "appGip",
+   "scriptLoader"
+  ],
+  "fallback_keys": [
+   "tvguide-groups:cl"
+  ],
+  "pp_keys": [
+   "fallback",
+   "appFallback"
+  ],
+  "arbol": {
+   "fallback": {
+    "tvguide-groups:cl": {
+     "20261202": [
+      4,
+      {
+       "key": 946196,
+       "leagueId": 9091,
+       "leagueName": "Cup",
+       "leagueStage": "1/2",
+       "leagueCcode": "CHI",
+       "matches": [
+        1,
+        "dict"
+       ]
+      }
+     ],
+     "20261203": [
+      12,
+      {
+       "key": 47,
+       "leagueId": 47,
+       "leagueName": "Premier League",
+       "leagueStage": "13",
+       "leagueCcode": "ENG",
+       "matches": [
+        1,
+        "dict"
+       ]
+      }
+     ],
+     "20261204": [
+      14,
+      {
+       "key": 87,
+       "leagueId": 87,
+       "leagueName": "LaLiga",
+       "leagueStage": "15",
+       "leagueCcode": "ESP",
+       "matches": [
+        1,
+        "dict"
+       ]
+      }
+     ],
+     "20261205": [
+      25,
+      {
+       "key": 47,
+       "leagueId": 47,
+       "leagueName": "Premier League",
+       "leagueStage": "14",
+       "leagueCcode": "ENG",
+       "matches": [
+        7,
+        "dict"
+       ]
+      }
+     ],
+     "20261206": [
+      19,
+      {
+       "key": 47,
+       "leagueId": 47,
+       "leagueName": "Premier League",
+       "leagueStage": "14",
+       "leagueCcode": "ENG",
+       "matches": [
+        3,
+        "dict"
+       ]
+      }
+     ],
+     "20261207": [
+      4,
+      {
+       "key": 55,
+       "leagueId": 55,
+       "leagueName": "Serie A",
+       "leagueStage": "14",
+       "leagueCcode": "ITA",
+       "matches": [
+        2,
+        "dict"
+       ]
+      }
+     ],
+     "20261208": [
+      5,
+      {
+       "key": 943230,
+       "leagueId": 42,
+       "leagueName": "Champions League",
+       "leagueStage": "6",
+       "leagueCcode": "INT",
+       "matches": [
+        9,
+        "dict"
+       ]
+      }
+     ]
+    }
+   },
+   "appFallback": {
+    "/api/translationmapping?locale=es": {
+     "Language": "es",
+     "Participants": {
+      "2131": "Kazajistán U21",
+      "4167": "Lesoto",
+      "4433": "Esuatini",
+      "4445": "Finlandia (W)",
+      "4456": "Irlanda del Norte U19",
+      "5750": "Mauricio",
+      "5756": "Puerto Rico",
+      "5757": "Guadalupe",
+      "5787": "Eslovenia",
+      "5788": "Tailandia",
+      "5789": "Emiratos Árabes Unidos",
+      "5790": "Gales",
+      "5791": "Irlanda",
+      "5792": "Luxemburgo",
+      "5793": "Chipre",
+      "5794": "Moldavia",
+      "5795": "Letonia",
+      "5796": "Uruguay",
+      "5797": "Bolivia",
+      "5798": "Perú",
+      "5799": "Liechtenstein",
+      "5800": "Venezuela",
+      "5802": "Namibia",
+      "5803": "Sierra Leona",
+      "5804": "Liberia",
+      "5805": "Sudán",
+      "5806": "Jamaica",
+      "5807": "Nicaragua",
+      "5808": "Honduras",
+      "5809": "Madagascar",
+      "5810": "Canadá",
+      "5811": "Inglaterra (W)",
+      "5812": "Alemania (W)",
+      "5813": "Noruega (W)",
+      "5814": "Suecia (W)",
+      "5815": "Malí",
+      "5816": "Jordania",
+      "5817": "Rusia (W)",
+      "5818": "Dinamarca (W)",
+      "5819": "Irak"
+     },
+     "CountryCodes": {
+      "AFG": "Afganistán",
+      "AIA": "Anguila",
+      "ALB": "Albania",
+      "ALG": "Argelia",
+      "AND": "Andorra",
+      "ANG": "Angola",
+      "ANT": "Antillas Neerlandesas",
+      "ARG": "Argentina",
+      "ARM": "Armenia",
+      "ARU": "Aruba",
+      "ASA": "Samoa Americana",
+      "ATG": "Antigua y Barbuda",
+      "AUS": "Australia",
+      "AUT": "Austria",
+      "AZE": "Azerbaiyán",
+      "BAH": "Bahamas",
+      "BAN": "Bangladés",
+      "BDI": "Burundi",
+      "BEL": "Bélgica",
+      "BEN": "Benín",
+      "BER": "Bermudas",
+      "BFA": "Burkina Faso",
+      "BHR": "Baréin",
+      "BHU": "Bután",
+      "BIH": "Bosnia y Herzegovina",
+      "BLR": "Bielorrusia",
+      "BLZ": "Belice",
+      "BOL": "Bolivia",
+      "BOT": "Botsuana",
+      "BRA": "Brasil",
+      "BRB": "Barbados",
+      "BRU": "Brunéi",
+      "BUL": "Bulgaria",
+      "CAM": "Camboya",
+      "CAN": "Canadá",
+      "CAY": "Islas Caimán",
+      "CHI": "Chile",
+      "CHN": "China",
+      "CIS": "Comunidad de Estados Independientes",
+      "CIV": "Costa de Marfil"
+     },
+     "TournamentTemplates": {
+      "42": "Champions League",
+      "50": "Eurocopa",
+      "65": "Juegos Olímpicos – Femenil",
+      "66": "Juegos Olímpicos",
+      "73": "Europa League",
+      "77": "Copa del Mundo",
+      "78": "Copa Mundial de Clubes de la FIFA",
+      "114": "Amistoso",
+      "292": "EURO Femenil de la UEFA",
+      "293": "Amistoso Femenil",
+      "344": "Amistoso sub-21",
+      "489": "Amistoso entre clubes",
+      "9375": "Liga de Campeones Femenina",
+      "9741": "Liga Juvenil de la UEFA",
+      "10096": "Amistoso femenil de clubes",
+      "10195": "Eliminatorias de la Copa del Mundo de la UEFA",
+      "10196": "Eliminatorias de la Copa del Mundo de la CAF",
+      "10197": "Eliminatorias de la Copa del Mundo de la AFC",
+      "10198": "Eliminatorias de la Copa del Mundo de la CONCACAF",
+      "10199": "Eliminatorias de la Copa del Mundo de la CONMEBOL",
+      "10200": "Eliminatorias de la Copa del Mundo de la OFC",
+      "10201": "Repesca intercontinental de la Copa del Mundo",
+      "10216": "Conference League"
+     },
+     "TournamentPrefixes": {
+      "38": "Bundesliga",
+      "40": "First Division A",
+      "42": "Champions League",
+      "43": "Confederations Cup",
+      "44": "Copa America",
+      "45": "Copa Libertadores",
+      "46": "Superligaen",
+      "48": "Championship",
+      "50": "EURO",
+      "51": "Veikkausliiga",
+      "53": "Ligue 1",
+      "54": "Bundesliga",
+      "57": "Eredivisie",
+      "58": "Eredivisie",
+      "64": "Premiership",
+      "65": "Summer Olympics (Women)",
+      "66": "Summer Olympics",
+      "67": "Allsvenskan",
+      "68": "Allsvenskan",
+      "69": "Super League",
+      "71": "Süper Lig",
+      "73": "Europa League",
+      "85": "1. Division",
+      "86": "Serie B",
+      "108": "League One",
+      "109": "League Two",
+      "112": "Liga Profesional",
+      "113": "A-League",
+      "114": "Friendlies",
+      "116": "Cymru Premier",
+      "117": "National League",
+      "119": "2. Liga",
+      "120": "Super League",
+      "121": "Primera Division",
+      "122": "1. Liga",
+      "123": "Championship",
+      "124": "League One",
+      "125": "League Two",
+      "127": "Ligat ha'Al",
+      "128": "Leumit League"
+     },
+     "Words": {
+      "Relegation": "Descenso",
+      "(Women)": "(Femenil)",
+      "FIFA World Cup Qualification": "Clasificación del Mundial",
+      "Group": "Grupo",
+      "Group Stage": "Fase de Grupos",
+      "Qualification": "Clasificación",
+      "Africa Cup of Nations": "Copa Africana de Naciones",
+      "EURO U19": "EURO sub-19",
+      "EURO U21": "EURO sub-21",
+      "FIFA World Cup U20": "Mundial sub-20",
+      "Women's World Cup": "Mundial Femenil",
+      "FIFA World Cup U17": "Mundial sub-17",
+      "Preliminary Round": "Ronda preliminar",
+      "Division": "División",
+      "Best 3rd placed teams": "Mejores equipos en 3.ª posición",
+      "Champions League Qualification": "Liga de Campeones - Clasificación",
+      "Europa League Qualification": "Europa League - Clasificación",
+      "Conference League Qualification": "Conference League - Clasificación",
+      "Promotion Group": "Grupo de Promoción",
+      "Relegation Group": "Grupo de Descenso"
+     },
+     "LeagueMapping": {
+      "41": "40",
+      "52": "51",
+      "58": "57",
+      "60": "59",
+      "68": "67",
+      "70": "69",
+      "172": "168",
+      "181": "64",
+      "221": "126",
+      "492": "173",
+      "8979": "129",
+      "9081": "54",
+      "9170": "8965",
+      "9173": "260",
+      "9174": "229",
+      "9177": "249",
+      "9178": "232",
+      "9255": "263",
+      "9310": "439",
+      "9332": "261",
+      "9333": "63",
+      "9334": "144",
+      "9382": "331",
+      "9409": "523",
+      "9410": "256",
+      "9422": "9080",
+      "9555": "540",
+      "9584": "270",
+      "9587": "189",
+      "9628": "9088",
+      "9632": "228",
+      "9634": "169",
+      "9661": "535",
+      "9666": "53",
+      "9667": "110",
+      "9668": "185",
+      "9669": "544",
+      "9734": "146",
+      "9735": "128",
+      "9737": "123"
+     },
+     "Shortened": {
+      "1677": "Arsenal",
+      "1838": "Progreso",
+      "1839": "Celaya",
+      "1841": "León",
+      "1842": "Necaxa",
+      "1926": "Demirspor",
+      "1942": "Atlante",
+      "1943": "Querétaro",
+      "1946": "Pumas",
+      "2034": "Dorados",
+      "2088": "Karagümrük",
+      "6001": "Columbus",
+      "6358": "San Luis",
+      "6382": "Veracruz",
+      "6397": "Chicago",
+      "6399": "Dallas",
+      "6514": "NY Red Bulls",
+      "6574": "Mineros",
+      "6576": "América",
+      "6577": "Atlas",
+      "6578": "Cruz Azul",
+      "6580": "New England",
+      "6602": "DC United",
+      "6603": "San Jose",
+      "6604": "Sporting KC",
+      "6606": "Salt Lake",
+      "6618": "Toluca",
+      "6637": "LA Galaxy",
+      "7807": "Chivas",
+      "7847": "Puebla",
+      "7848": "Pachuca",
+      "7849": "Monterrey",
+      "7857": "Santos",
+      "7988": "Odd",
+      "8066": "Inverness",
+      "8119": "Rotherham",
+      "8149": "Union Berlin",
+      "8164": "Central Coast",
+      "8178": "Leverkusen",
+      "8194": "Düsseldorf"
+     },
+     "RemoteLocalizableStrings": {
+      "championsleague": "Champions League",
+      "europaleague": "Europa League",
+      "clqual": "Clasificación para la Champions League",
+      "euroqual": "Clasificación al Europa League",
+      "relegation": "Descenso",
+      "relegationqual": "Clasificación al descenso",
+      "promotion": "Promoción",
+      "promotionqual": "Clasificación de promoción",
+      "qualification_next_stage": "Clasificación a la siguiente fase",
+      "possible_qualification_next_stage": "Clasificación a la siguiente fase posible",
+      "world_cup": "Mundial",
+      "h2h_undefeated": "{0} no ha perdido contra {1} en sus {2} últimos enfrentamien",
+      "h2h_winstreak": "{0} ha ganado los {2} partidos anteriores contra {1}.",
+      "championship_playoff": "Eliminatorias del campeonato",
+      "concacaf_championsleague": "Liga de Campeones de la CONCACAF",
+      "h2h_draw_streak_v2": "{0} y {1} han empatado en los {2} últimos partidos en los qu",
+      "h2h_no_draws_v2": "{0} y {1} no han empatado en los {2} últimos partidos en los",
+      "copaLibertadores": "Copa Libertadores",
+      "copaLibertadoresQual": "Clasificación de Copa Libertadores",
+      "copaSudAmericana": "Copa Sudamericana",
+      "euroqual_playoff": "Ronda clasificatoria de Europa League",
+      "europa_conference_league": "Clasificación a la Conference League",
+      "insights_clean_sheets": "Mayor número de redes vacías en la competición ({0})",
+      "insights_penalties_awarded": "Tiene el mayor número de penaltis a favor esta temporada ({0",
+      "insights_penalties_conceded": "Tiene el mayor número de penaltis en contra esta temporada (",
+      "insights_undefeated": "No ha perdido en {0} partidos",
+      "insights_lost_last_matches": "Ha perdido los últimos {0} partidos",
+      "insights_not_clean_sheet": "No ha mantenido la portería a cero en {0} partidos",
+      "insights_unbeaten_at_home": "No ha perdido en {0} partidos en casa",
+      "insights_unbeaten_away": "No ha perdido en {0} partidos como visitantes",
+      "insights_gone_without_win": "Ha jugado {0} partidos sin ganar",
+      "insights_player_goals_scored": "{0} es el máximo goleador de la competición ({1})",
+      "insights_best_home": "Puesto {0} en casa esta temporada",
+      "insights_best_away": "Puesto {0} como visitante esta temporada",
+      "insights_player_scored_x_in_y": "{0} ha marcado en {1} de los últimos {3} partidos de {2}",
+      "insights_player_scored_consecutive": "{0} ha marcado en {1} partidos seguidos",
+      "insights_good_form_team": "ha ganado sus {0} últimos partidos.",
+      "insights_undefeated_team": "no ha perdido en {0} partidos.",
+      "insights_not_won_team": "no ha ganado un partido en {0} intentos.",
+      "insights_not_won_at_home": "no ha ganado en casa en sus {0} últimos partidos."
+     }
+    }
+   }
+  },
+  "tamano_next": 227829,
   "marcas": {
    "\"lineup\"": 1,
    "\"homeTeam\"": 196,
