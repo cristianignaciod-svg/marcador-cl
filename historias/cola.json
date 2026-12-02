@@ -1,58 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401874808",
-  "creado": "2026-11-08T16:56:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/ita1-inter-como.png"
-  ],
-  "titulo": "Inter 2–0 Como",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "17957532210289180",
-  "publicado": "2026-11-08T19:57:12+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850691",
-  "creado": "2026-11-08T17:16:37-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/chi1-nublense-colo-colo.png"
-  ],
-  "titulo": "Ñublense 1–2 Colo-Colo",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18190478860420404",
-  "publicado": "2026-11-08T20:17:18+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850686",
-  "creado": "2026-11-08T17:16:37-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/chi1-u-de-chile-cobresal.png"
-  ],
-  "titulo": "U. de Chile 2–1 Cobresal",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17949172878075747",
-  "publicado": "2026-11-08T20:17:18+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884742",
-  "creado": "2026-11-08T17:56:19-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/ger1-tsg-hoffenheim-schalke-04.png"
-  ],
-  "titulo": "TSG Hoffenheim 2–1 Schalke 04",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17999098299039478",
-  "publicado": "2026-11-08T20:56:47+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882816",
   "creado": "2026-11-08T19:03:58-03:00",
   "archivos": [
@@ -5408,5 +5356,49 @@
   "enviado": true,
   "ig_id": "17968831230214406",
   "publicado": "2026-12-02T20:22:49+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879222",
+  "creado": "2026-12-02T18:40:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-chelsea-crystal-palace.png"
+  ],
+  "titulo": "Chelsea 2–1 Crystal Palace",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879220",
+  "creado": "2026-12-02T18:40:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-hull-city-nottingham-f.png"
+  ],
+  "titulo": "Hull City 1–1 Nottingham F.",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879219",
+  "creado": "2026-12-02T18:40:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-liverpool-sunderland.png"
+  ],
+  "titulo": "Liverpool 2–1 Sunderland",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879218",
+  "creado": "2026-12-02T18:40:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-man-city-leeds.png"
+  ],
+  "titulo": "Man. City 2–0 Leeds",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

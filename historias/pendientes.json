@@ -1,1 +1,197 @@
-[]
+[
+ {
+  "id": "eng1-chelsea-crystal-palace",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Chelsea",
+  "visita": "Crystal Palace",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "49'",
+    "jugador": "Jean-Philippe Mateta",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Levi Colwill",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Estêvão",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "28'",
+    "jugador": "Adam Wharton",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "43'",
+    "jugador": "Chris Richards",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Moisés Caicedo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Ben Chilwell",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Jørgen Strand Larsen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "eng1-hull-city-nottingham-f",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Hull City",
+  "visita": "Nottingham F.",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "43'",
+    "jugador": "Ryan Yates",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+10'",
+    "jugador": "Oliver McBurnie",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "45+3'",
+    "jugador": "Nobel Mendy",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+10'",
+    "jugador": "Liam Delap",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Matt Crooks",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Oliver McBurnie",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "eng1-liverpool-sunderland",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Liverpool",
+  "visita": "Sunderland",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "9'",
+    "jugador": "Florian Wirtz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "33'",
+    "jugador": "Wilson Isidor",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Bradley Barcola",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "21'",
+    "jugador": "Trey Nyoni",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Noah Sadiki",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "eng1-man-city-leeds",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Man. City",
+  "visita": "Leeds",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "28'",
+    "jugador": "Enzo Fernández",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "40'",
+    "jugador": "Erling Haaland",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": []
+ }
+]
