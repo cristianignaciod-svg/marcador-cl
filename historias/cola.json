@@ -5226,7 +5226,9 @@
   ],
   "titulo": "Aston Villa 2–1 Everton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18149590183567142",
+  "publicado": "2026-12-02T22:32:57+00:00"
  },
  {
   "tipo": "historia",
@@ -5237,7 +5239,9 @@
   ],
   "titulo": "Arosa 1–0 Celta",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17931946857429340",
+  "publicado": "2026-12-02T22:32:57+00:00"
  },
  {
   "tipo": "historia",
@@ -5248,7 +5252,9 @@
   ],
   "titulo": "Sestao 1–2 Villarreal",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18654448420052801",
+  "publicado": "2026-12-02T22:32:57+00:00"
  },
  {
   "tipo": "historia",
@@ -5259,6 +5265,8 @@
   ],
   "titulo": "Como 0–2 Cremonese",
   "liga": "ita.coppa_italia",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18077707724776746",
+  "publicado": "2026-12-02T22:32:57+00:00"
  }
 ]
