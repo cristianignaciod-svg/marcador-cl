@@ -1282,7 +1282,7 @@ def main():
                 return [len(o), arbol(o[0], prof + 1, maxp)] if o else [0]
             return o if isinstance(o, (int, float, bool)) or o is None else str(o)[:60]
         hoy_s = dt.datetime.now(CL).strftime("%Y%m%d")
-        for nombre_p, url in [("hoy", f"https://www.fotmob.com/?date={hoy_s}"),
+        for nombre_p, url in [("hoy", f"https://www.fotmob.com/?date={hoy_s}"), ("liga_fix", "https://www.fotmob.com/leagues/9126/fixtures/primera-b"),
                               ("liga", "https://www.fotmob.com/leagues/273/table/liga-de-primera"),
                               ("partido", "https://www.fotmob.com/match/5749761"),
                               ("tv", "https://www.fotmob.com/es/tv-guide/cl")]:
@@ -1290,10 +1290,12 @@ def main():
                 req = urllib.request.Request(url, headers=UA)
                 with urllib.request.urlopen(req, timeout=30) as r:
                     html_ = r.read().decode("utf8", "replace")
-                m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html_, re.S)
+                m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html_, re.S)
                 data = json.loads(m.group(1)) if m else None
                 out[nombre_p] = {"props_keys": list(((data or {}).get("props") or {}).keys()), "top": list((data or {}).keys()),
-                                 "arbol": arbol((data or {}).get("props", {}), 0, 7),
+                                 "fallback_keys": list((((data or {}).get("props") or {}).get("pageProps") or {}).get("fallback", {}).keys())[:30],
+                                 "pp_keys": list((((data or {}).get("props") or {}).get("pageProps") or {}).keys())[:30],
+                                 "arbol": arbol((data or {}).get("props", {}).get("pageProps", {}), 0, 6),
                                  "tamano_next": len(m.group(1)) if m else 0,
                                  "marcas": {k: html_.count(k) for k in ('"lineup"', '"homeTeam"', '"matches"', '"table"', 'tvListings', '__next_f', '"starters"', '"utcTime"')},
                                  "muestra": html_[html_.find('"utcTime"') - 300: html_.find('"utcTime"') + 300] if '"utcTime"' in html_ else ""}
