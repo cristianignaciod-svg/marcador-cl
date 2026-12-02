@@ -1,1 +1,233 @@
-[]
+[
+ {
+  "id": "esp1-real-sociedad-real-madrid",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Real Sociedad",
+  "visita": "Real Madrid",
+  "gl": 0,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "51'",
+    "jugador": "Eduardo Camavinga",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "65'",
+    "jugador": "Antonio Rüdiger",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Arda Güler",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "76'",
+    "jugador": "Vinícius Júnior",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "36'",
+    "jugador": "Héctor Fort",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "59'",
+    "jugador": "Igor Zubeldia",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Jon Martín",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Aurélien Tchouaméni",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "espcopa_del_rey-ceuta-cadiz",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Ceuta",
+  "visita": "Cádiz",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "20'",
+    "jugador": "Omar Sadik",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "76'",
+    "jugador": "Urko Izeta",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "119'",
+    "jugador": "Vladyslav Kopotun",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "3'",
+    "jugador": "Sergio Arribas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Gabriel Okoro",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Javi Ontiveros",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "72'",
+    "jugador": "Kuki Zalazar",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Capa",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "96'",
+    "jugador": "Jandro Orellana",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "97'",
+    "jugador": "Umaru",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "105'",
+    "jugador": "Raúl Martínez Martínez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "116'",
+    "jugador": "Edgar Sevikyan",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "120+2'",
+    "jugador": "Giorgi Gocholeishvili",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "espcopa_del_rey-portugalete-deportivo",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Portugalete",
+  "visita": "Deportivo",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "2'",
+    "jugador": "Riki Rodríguez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "3'",
+    "jugador": "Aimar Barrera",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "14'",
+    "jugador": "Lucas Noubi",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "36'",
+    "jugador": "Angeliño",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+7'",
+    "jugador": "Zakaria Eddahchouri",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "21'",
+    "jugador": "Imanol Aranburu",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Adama Traoré",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+5'",
+    "jugador": "Unai Lechosa Alonso",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]

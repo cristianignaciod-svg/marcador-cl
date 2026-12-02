@@ -1,123 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882807",
-  "creado": "2026-11-08T16:26:56-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/esp1-villarreal-getafe.png"
-  ],
-  "titulo": "Villarreal 2–0 Getafe",
-  "liga": "esp.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,132,921,124,759,825 cannot be found.\",\"fbtrace_id\":\"A7h2JXaKEk94OTCAHfYR1sO\"}}",
-  "intentos": 1,
-  "ig_id": "17883469671628717",
-  "publicado": "2026-11-08T19:37:10+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "eng.1:2026-11-06",
-  "creado": "2026-11-08T16:26:56-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/eng1-20261106-1.png",
-   "historias/img/2026-11-08/eng1-20261106-2.png"
-  ],
-  "titulo": "eng.1 6 al 8 de noviembre",
-  "liga": "eng.1",
-  "fase": "",
-  "rango": "6 al 8 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 6",
-    "local": "Everton",
-    "visita": "Coventry",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Leeds",
-    "visita": "Tottenham",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Arsenal",
-    "visita": "Hull City",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Fulham",
-    "visita": "Newcastle",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Nottingham F.",
-    "visita": "Man. City",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Brighton",
-    "visita": "Brentford",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Crystal Palace",
-    "visita": "Liverpool",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Ipswich",
-    "visita": "Bournemouth",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Sunderland",
-    "visita": "Chelsea",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Man. United",
-    "visita": "Aston Villa",
-    "gl": 4,
-    "gv": 4
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": "vencido",
-  "texto": "¡Partidazo en Old Trafford! Man. United y Aston Villa empataron 4-4 en el duelo más loco de la fecha de Premier 🔥\nNottingham Forest dio el golpe y le ganó 3-1 al Man. City, mientras Liverpool se impuso 3-1 de visita ante Crystal Palace.\nArsenal sufrió pero sacó un 1-0 ante Hull City, y Sunderland sorprendió 1-0 al Chelsea.\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #PremierLeague #EPL #FutbolInglés",
-  "avisado": true
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882815",
-  "creado": "2026-11-08T16:36:52-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/esp1-celta-levante.png"
-  ],
-  "titulo": "Celta 0–0 Levante",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18120091841061984",
-  "publicado": "2026-11-08T19:37:10+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401874808",
   "creado": "2026-11-08T16:56:44-03:00",
   "archivos": [
@@ -5486,5 +5369,38 @@
   "enviado": true,
   "ig_id": "18002204894829357",
   "publicado": "2026-12-02T19:53:35+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882698",
+  "creado": "2026-12-02T17:22:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/esp1-real-sociedad-real-madrid.png"
+  ],
+  "titulo": "Real Sociedad 0–4 Real Madrid",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936412",
+  "creado": "2026-12-02T17:22:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/espcopa_del_rey-ceuta-cadiz.png"
+  ],
+  "titulo": "Ceuta 1–2 Cádiz",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936415",
+  "creado": "2026-12-02T17:22:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/espcopa_del_rey-portugalete-deportivo.png"
+  ],
+  "titulo": "Portugalete 2–3 Deportivo",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
  }
 ]
