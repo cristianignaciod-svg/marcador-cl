@@ -365,9 +365,120 @@ def detalle(liga, ev):
     return goles, tarjetas, [a for a in anulados if a["jugador"]]
 
 
+# ---------------------------------------------------------------------------
+# FotMob: desde el 30-11-2026 su API exige una firma; se leen sus páginas públicas, que traen los mismos datos
+# embebidos (__NEXT_DATA__ → props.pageProps).
+_FM_PAGINAS = {}
+UA_WEB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+          "Accept": "text/html,application/xhtml+xml", "Accept-Language": "es-CL,es;q=0.9"}
+
+
+def fm_page(ruta):
+    if ruta not in _FM_PAGINAS:
+        req = urllib.request.Request("https://www.fotmob.com" + ruta, headers=UA_WEB)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            h = r.read().decode("utf8", "replace")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+        if not m:
+            raise RuntimeError(f"FotMob {ruta}: página sin datos")
+        _FM_PAGINAS[ruta] = json.loads(m.group(1)).get("props", {}).get("pageProps", {}) or {}
+    return _FM_PAGINAS[ruta]
+
+
+def fm_league(fm_id):
+    """Equivalente a la antigua API leagues?id= (tabla, fixtures, details)."""
+    return fm_page(f"/leagues/{fm_id}/overview/liga")
+
+
+def fm_match(mid):
+    """Equivalente a la antigua API matchDetails (general, header, content)."""
+    return fm_page(f"/match/{str(mid).replace('fm', '')}")
+
+
+# Ligas de FotMob que se usan para armar "los partidos del día" (antes salían de matches?date=)
+FM_DIA = [273, 9126, 9091, 87, 47, 54, 55, 53, 112, 268, 42, 73, 45, 299, 9806, 114,
+          138, 132, 133, 209, 141, 134, 9305]
+
+
+def _score(m):
+    st = m.get("status") or {}
+    gl, gv = (m.get("home") or {}).get("score"), (m.get("away") or {}).get("score")
+    if gl is None and isinstance(st.get("scoreStr"), str) and "-" in st["scoreStr"]:
+        try:
+            gl, gv = [int(x) for x in st["scoreStr"].replace(" ", "").split("-")[:2]]
+        except ValueError:
+            pass
+    return gl, gv
+
+
+def fm_partidos_dia(d):
+    """Partidos de FotMob de un día (hora de Chile) en el formato de la antigua API matches?date=."""
+    ligas = []
+    for lid in FM_DIA:
+        try:
+            pg = fm_league(lid)
+        except Exception as ex:
+            DIAG["errores"].append(f"FotMob liga {lid}: {str(ex)[:80]}")
+            continue
+        det = pg.get("details") or {}
+        fx = pg.get("fixtures") or {}
+        todos = fx.get("allMatches") if isinstance(fx, dict) else None
+        ms = []
+        for m in todos or []:
+            st = m.get("status") or {}
+            try:
+                ini = dt.datetime.fromisoformat((st.get("utcTime") or "").replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if ini.astimezone(CL).date() != d:
+                continue
+            m2 = json.loads(json.dumps(m))
+            gl, gv = _score(m2)
+            if gl is not None and (st.get("started") or st.get("finished")):
+                m2["home"]["score"], m2["away"]["score"] = gl, gv
+            try:
+                m2["id"] = int(m2["id"])
+                for k in ("home", "away"):
+                    m2[k]["id"] = int(m2[k]["id"])
+            except (ValueError, KeyError, TypeError):
+                pass
+            m2["leagueId"] = lid
+            ms.append(m2)
+        if ms:
+            ligas.append({"primaryId": lid, "id": lid, "name": det.get("name"), "ccode": det.get("country"), "matches": ms})
+    return {"leagues": ligas}
+
+
+# Canales en Chile según la guía de TV de FotMob (segunda fuente automática de canales)
+CANALES_CL = re.compile(r"TNT|HBO|ESPN|Disney|DSports|DGO|DirecTV|Chilevisi|CHV|TVN|Mega|Canal 13|13C|Fanatiz|Zapping|TV\+|Max\b", re.I)
+
+
+def tv_fotmob(d):
+    """[{local, visita, inicio_utc, canales:[...]}] del día d según fotmob.com/es/tv-guide/cl, solo canales chilenos."""
+    try:
+        g = (fm_page("/es/tv-guide/cl").get("fallback") or {}).get("tvguide-groups:cl") or {}
+    except Exception as ex:
+        DIAG["errores"].append(f"guía TV FotMob: {str(ex)[:80]}")
+        return []
+    out = []
+    for grupo in g.get(d.strftime("%Y%m%d")) or []:
+        for m in grupo.get("matches") or []:
+            can = []
+            for c in m.get("channels") or []:
+                n = (c.get("name") or "").strip()
+                if n and CANALES_CL.search(n):
+                    n = {"HBO MAX": "HBO Max", "ChileVisión": "Chilevisión"}.get(n, n)
+                    if n not in can:
+                        can.append(n)
+            if can:
+                out.append({"local": (m.get("home") or {}).get("name", ""), "visita": (m.get("away") or {}).get("name", ""),
+                            "inicio_utc": m.get("utcTime"), "canales": can, "liga": grupo.get("leagueId")})
+    return out
+
+
 def fotmob_detalle(mid):
     """Goles, tarjetas y anulados por VAR desde FotMob (matchDetails)."""
-    data = get(f"https://www.fotmob.com/api/data/matchDetails?matchId={mid}")
+    data = fm_match(mid)
     evs = (((data.get("content") or {}).get("matchFacts") or {}).get("events") or {}).get("events") or []
     goles, tarjetas, anulados = [], [], []
     for e in evs:
@@ -459,7 +570,7 @@ def _buscar_tabla(obj):
 
 
 def tabla_fotmob(liga):
-    data = get(f"https://www.fotmob.com/api/data/leagues?id={FM_LIGA[liga]}&ccode3=CHL")
+    data = fm_league(FM_LIGA[liga])
     filas = _buscar_tabla(data.get("table", data)) or []
     out = []
     for i, f in enumerate(filas):
@@ -542,7 +653,7 @@ def _web_espn(liga):
 
 
 def _web_fotmob(fm_id):
-    data = get(f"https://www.fotmob.com/api/data/leagues?id={fm_id}&ccode3=CHL")
+    data = fm_league(fm_id)
     grupos = []
 
     def fila(f, i):
@@ -753,7 +864,7 @@ def primera_b_resumen(hoy, ahora, resumenes, pendientes, cola, espera):
             continue
         fase = ""
         try:
-            raw = get(f"https://www.fotmob.com/api/data/matchDetails?matchId={jugados[-1]['id']}")
+            raw = fm_match(jugados[-1]['id'])
             rnd = (raw.get("general") or {}).get("matchRound")
             fase = fase_pb(rnd)
         except Exception:
@@ -819,7 +930,11 @@ TV_DEFECTO = {"chi.1": "TNT Sports Premium · HBO Max", "chi.pb": "TNT Sports ·
               "uefa.nations": "ESPN · Disney+ Premium", "fifa.friendly": "",
               "ger.1": "Disney+ Premium", "ita.1": "ESPN · Disney+ Premium", "fra.1": "Disney+ Premium",
               "arg.1": "ESPN · Disney+ Premium"}
-CHILENOS_AG = {"chi.1", "chi.pb"}
+# Solo el fútbol chileno tiene un canal seguro sin confirmar (TNT Sports tiene los derechos hasta 2033).
+# En el resto, si ninguna fuente lo confirma, se muestra "Por confirmar" en vez de adivinar.
+TV_DEFECTO = {k: (v if k in ("chi.1", "chi.pb") else "Por confirmar") for k, v in TV_DEFECTO.items()}
+TV_DEFECTO["chi.copa_chi"] = "TNT Sports Premium · HBO Max"
+CHILENOS_AG = {"chi.1", "chi.pb", "chi.copa_chi"}
 # "Hoy se juega" muestra las mismas ligas que tienen historia por partido
 ORDEN_AGENDA = ["chi.1", "chi.pb", "chi.copa_chi", "fifa.friendly", "conmebol.libertadores", "conmebol.sudamericana",
                 "uefa.champions", "uefa.europa", "esp.1", "esp.copa_del_rey", "esp.super_cup", "eng.1", "eng.fa",
@@ -832,6 +947,62 @@ def _parecido(a, b):
     return bool(a and b) and (a in b or b in a or a.split("-")[0] == b.split("-")[0])
 
 
+def _familias(tv):
+    t = (tv or "").upper()
+    return {f for f, pat in (("TNT", "TNT"), ("HBO", "HBO"), ("ESPN", "ESPN"), ("DISNEY", "DISNEY"), ("DSPORTS", "DSPORTS"),
+                             ("DGO", "DGO"), ("DIRECTV", "DIRECTV"), ("CHV", "CHILEVISI"), ("CHV", "CHV"), ("TVN", "TVN"),
+                             ("MEGA", "MEGA"), ("13", "CANAL 13"), ("FANATIZ", "FANATIZ")) if pat in t}
+
+
+def canales_combinados(d, canales=None):
+    """Canales del día cruzando dos fuentes independientes:
+    RedGol + segunda fuente (canales_hoy.json, revisión diaria) y la guía de TV de Chile de FotMob (cada pasada).
+    Si coinciden o solo una informa → se usa; si se contradicen → queda fuera (se muestra "Por confirmar")."""
+    canales = canales if canales is not None else cargar("canales_hoy.json", {})
+    rg = canales.get("partidos", []) if canales.get("fecha") == d.isoformat() else []
+    fm = tv_fotmob(d)
+    usados, out, conflictos = set(), [], []
+
+    def par(a, b):
+        return min(max(_parecido(a.get("local", ""), b.get("local", "")), 1.0 if _mismo_equipo(a.get("local", ""), b.get("local", "")) else 0),
+                   max(_parecido(a.get("visita", ""), b.get("visita", "")), 1.0 if _mismo_equipo(a.get("visita", ""), b.get("visita", "")) else 0))
+    for r in rg:
+        mejor, j = 0.0, None
+        for i, f in enumerate(fm):
+            if i in usados:
+                continue
+            pp = max(par(r, f), par(r, {"local": f["visita"], "visita": f["local"]}))
+            if pp >= 0.6 and pp > mejor:
+                mejor, j = pp, i
+        if j is None:
+            out.append({**r, "fuentes": "redgol"})
+            continue
+        usados.add(j)
+        f = fm[j]
+        if _familias(r.get("tv")) & _familias(" ".join(f["canales"])):
+            out.append({**r, "fuentes": "redgol+fotmob"})
+        else:
+            conflictos.append(f"{r.get('local')}-{r.get('visita')}: RedGol {r.get('tv')} / FotMob {', '.join(f['canales'])}")
+    for i, f in enumerate(fm):
+        if i not in usados:
+            out.append({"local": f["local"], "visita": f["visita"], "tv": " · ".join(f["canales"]), "fuentes": "fotmob"})
+    DIAG["canales"] = {"redgol": len(rg), "fotmob": len(fm), "conflictos": conflictos + [
+        f"{c.get('local')}-{c.get('visita')}: {c.get('detalle')}" for c in canales.get("conflictos", [])]}
+    return out
+
+
+def guardar_canales_auto(ahora):
+    """Canales combinados de hoy y mañana para la página (historias/canales_auto.json)."""
+    dias = {}
+    for k in (0, 1):
+        d = ahora.date() + dt.timedelta(days=k)
+        dias[d.isoformat()] = [{"local": c["local"], "visita": c["visita"], "tv": c["tv"], "fuentes": c["fuentes"]}
+                               for c in canales_combinados(d) if c.get("tv")]
+    nuevo = {"dias": dias}
+    if cargar("canales_auto.json", {}) != nuevo:
+        guardar("canales_auto.json", nuevo)
+
+
 def agenda_del_dia(ahora, publicados, pendientes, cola):
     """Historia de la mañana 'Hoy se juega' con hora de Chile y canal.
     Sale entre 09:20 y 12:00; espera hasta las 10:15 a que exista canales_hoy.json de hoy."""
@@ -842,7 +1013,7 @@ def agenda_del_dia(ahora, publicados, pendientes, cola):
     canales = cargar("canales_hoy.json", {})
     if canales.get("fecha") != hoy.isoformat() and ahora.time() < dt.time(10, 15):
         return
-    tv_hoy = canales.get("partidos", []) if canales.get("fecha") == hoy.isoformat() else []
+    tv_hoy = canales_combinados(hoy, canales)
 
     def canal(liga, loc, vis):
         # _parecido devuelve un puntaje 0..1: se exige parecido real en ambos equipos y se toma el mejor
@@ -851,7 +1022,7 @@ def agenda_del_dia(ahora, publicados, pendientes, cola):
             pl, pv = _parecido(c.get("local", ""), loc), _parecido(c.get("visita", ""), vis)
             if min(pl, pv) >= 0.6 and pl + pv > mejor:
                 mejor, tv = pl + pv, c.get("tv")
-        return tv or TV_DEFECTO.get(liga, "")
+        return tv or TV_DEFECTO.get(liga, "Por confirmar")
 
     def entrada(loc, vis):
         mejor, idx = 0.0, None
@@ -921,13 +1092,13 @@ def agenda_del_dia(ahora, publicados, pendientes, cola):
             i = m.pop("_i")
             if i is not None and len(usos[i]) > 1:
                 chequeo.append(f"canal de {tv_hoy[i]['local']}-{tv_hoy[i]['visita']} calzaba con {usos[i]}")
-                m["tv"] = TV_DEFECTO.get(liga, "")
-            elif i is not None and m["tv"] != (tv_hoy[i].get("tv") or TV_DEFECTO.get(liga, "")):
+                m["tv"] = TV_DEFECTO.get(liga, "Por confirmar")
+            elif i is not None and m["tv"] != (tv_hoy[i].get("tv") or TV_DEFECTO.get(liga, "Por confirmar")):
                 chequeo.append(f"{m['local']}-{m['visita']}: canal no coincide con la fuente")
-                m["tv"] = tv_hoy[i].get("tv") or TV_DEFECTO.get(liga, "")
+                m["tv"] = tv_hoy[i].get("tv") or TV_DEFECTO.get(liga, "Por confirmar")
             if liga not in CHILENOS_AG and re.search(r"TNT|HBO", m["tv"] or "", re.I):
                 chequeo.append(f"{m['local']}-{m['visita']} ({liga}) salía por {m['tv']}")
-                m["tv"] = TV_DEFECTO.get(liga, "")
+                m["tv"] = TV_DEFECTO.get(liga, "Por confirmar")
     sin_usar = [f"{c.get('local')}-{c.get('visita')}" for i, c in enumerate(tv_hoy) if i not in usos]
     DIAG["agenda"] = {"corregidos": chequeo, "canales_sin_partido": sin_usar}
     gr = []
@@ -975,7 +1146,7 @@ def fm_data(d):
     un partido con fecha mal cargada se saca del día equivocado y se agrega al día correcto con la hora oficial."""
     def bajar(f):
         if f not in _FM_RAW:
-            _FM_RAW[f] = get(f"https://www.fotmob.com/api/data/matches?date={f:%Y%m%d}&timezone=America/Santiago&ccode3=CHL")
+            _FM_RAW[f] = fm_partidos_dia(f)
         return _FM_RAW[f]
     data = json.loads(json.dumps(bajar(d)))
     for c in _correcciones():
@@ -1081,7 +1252,7 @@ def formaciones_web(ahora):
                     if previo.get("final") or (not st.get("started") and edad < 1800) or edad < 540:
                         continue
                 try:
-                    raw = get(f"https://www.fotmob.com/api/data/matchDetails?matchId={m['id']}")
+                    raw = fm_match(m['id'])
                 except Exception as ex:
                     DIAG["errores"].append(f"formación {m['id']}: {str(ex)[:80]}")
                     continue
@@ -1413,7 +1584,7 @@ def main():
             fms = fotmob_dia(dt.date.fromisoformat(ev["date"][:10])) or []
             fm = next((m for m in fms if _parecido(m.get("home", {}).get("name", ""), loc) >= 0.6), None)
             if fm:
-                raw = get(f"https://www.fotmob.com/api/data/matchDetails?matchId={fm['id']}")
+                raw = fm_match(fm['id'])
                 lu = (raw.get("content") or {}).get("lineup") or {}
                 for lado in ("homeTeam", "awayTeam"):
                     t = lu.get(lado) or {}
@@ -1589,6 +1760,28 @@ def main():
 
     primera_b_resumen(hoy, ahora, resumenes, pendientes, cola, espera)
     agenda_del_dia(ahora, publicados, pendientes, cola)
+    try:
+        # copia de FotMob por día para la página (el navegador ya no puede consultar la API de FotMob)
+        os.makedirs(os.path.join(BASE, "fm"), exist_ok=True)
+        for k in range(-3, 8):
+            d = ahora.date() + dt.timedelta(days=k)
+            data = fm_data(d)
+            for lg in data.get("leagues", []):
+                for m in lg.get("matches", []):
+                    for x in ("tournament", "opponent", "pageUrl", "eliminatedTeamId"):
+                        m.pop(x, None)
+            ruta = f"fm/{d.isoformat()}.json"
+            if cargar(ruta, None) != data:
+                guardar(ruta, data)
+        for n in os.listdir(os.path.join(BASE, "fm")):
+            if n[:10] < (ahora.date() - dt.timedelta(days=4)).isoformat():
+                os.remove(os.path.join(BASE, "fm", n))
+    except Exception as ex:
+        DIAG["errores"].append(f"copia FotMob: {str(ex)[:150]}")
+    try:
+        guardar_canales_auto(ahora)
+    except Exception as ex:
+        DIAG["errores"].append(f"canales auto: {str(ex)[:150]}")
     try:
         formaciones_web(ahora)
     except Exception as ex:

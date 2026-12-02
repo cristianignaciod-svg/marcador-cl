@@ -336,17 +336,26 @@ function tvFor(p) {
   const k = dayKey(p._d);
   const c = CANALES.find(c => c.fecha === k &&
     (same(p.local, c.local) || same(p.altL, c.local)) && (same(p.visita, c.visita) || same(p.altV, c.visita)));
-  return c ? c.tv : p.tv;
+  // sin canal confirmado: solo el fútbol chileno tiene canal seguro (TNT Sports); el resto, "Por confirmar"
+  return c ? c.tv : (p.liga === "chile" ? p.tv : "Por confirmar");
 }
 fetch("canales.json", {cache:"no-store"}).then(r => r.ok ? r.json() : null)
   .then(j => { CANALES = CANALES.concat(Array.isArray(j) ? j : (j?.partidos || [])); queueRender(); }).catch(() => {});
 /* Canales verificados del día (RedGol + segunda fuente), los actualiza cada mañana una tarea automática.
    Se leen desde GitHub para no tener que volver a publicar el sitio cada día. Tienen prioridad. */
-fetch("https://raw.githubusercontent.com/cristianignaciod-svg/marcador-cl/main/historias/canales_hoy.json", {cache:"no-store"})
-  .then(r => r.ok ? r.json() : null)
-  .then(j => { if (!j?.fecha) return;
-    const hoy = (j.partidos || []).filter(c => c.tv).map(c => ({...c, fecha: j.fecha}));
-    CANALES = hoy.concat(CANALES); queueRender(); }).catch(() => {});
+/* Canales combinados (RedGol + guía de TV de FotMob para Chile), de hoy y mañana: los actualiza el proceso
+   automático en cada pasada. Si dos fuentes se contradicen, el partido no trae canal y se muestra "Por confirmar". */
+let CANALES_BASE = null;
+async function loadCanales() {
+  try {
+    const r = await fetch("https://raw.githubusercontent.com/cristianignaciod-svg/marcador-cl/main/historias/canales_auto.json?t=" + Math.floor(Date.now() / 60000), {cache:"no-store"});
+    const j = r.ok ? await r.json() : null;
+    if (CANALES_BASE === null) CANALES_BASE = CANALES.slice();
+    const auto = Object.entries(j?.dias || {}).flatMap(([fecha, l]) => l.filter(c => c.tv).map(c => ({...c, fecha})));
+    CANALES = auto.concat(CANALES_BASE); queueRender();
+  } catch (e) {}
+}
+loadCanales();
 
 const state = {liga:"todos", dia:null, cache:{}, lastOk:null, errors:0, open:new Set(), det:{}};
 try { const s = localStorage.getItem("mcl-liga"); if (s && LIGAS.some(l => l.id === s)) state.liga = s; } catch (e) {}
@@ -464,7 +473,8 @@ const esCorr = (m, c) => {
   return (ok(lo, c.local) && ok(vi, c.visita)) || (ok(lo, c.visita) && ok(vi, c.local));
 };
 async function fmRaw(key) {
-  const r = await fetch(`${FOTMOB}matches?date=${compact(key)}&timezone=${encodeURIComponent(TZ)}&ccode3=CHL`, {cache:"no-store"});
+  // FotMob ya no deja consultar su API desde el navegador: el proceso automático deja una copia por día en GitHub
+  const r = await fetch(`https://raw.githubusercontent.com/cristianignaciod-svg/marcador-cl/main/historias/fm/${key}.json?t=${Math.floor(Date.now() / 60000)}`, {cache:"no-store"});
   if (!r.ok) throw new Error("fotmob");
   return r.json();
 }
@@ -969,6 +979,7 @@ function schedule() {
   timer = setTimeout(async () => {
     if (!document.hidden) {
       if (state.vista === "tablas") loadTablas();
+      loadCanales();
       await loadDay(todayKey());
       if (state.dia !== todayKey()) await loadDay(state.dia);
     }
