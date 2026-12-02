@@ -1,26 +1,10 @@
 {
- "errores": [
-  "FotMob 2026-12-02: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-01: HTTP Error 401: Unauthorized",
-  "FotMob 2026-12-03: HTTP Error 401: Unauthorized",
-  "tabla FotMob esp.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob chi.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob chi.pb: HTTP Error 401: Unauthorized",
-  "tabla web FotMob esp.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob eng.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob ger.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob ita.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob fra.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob arg.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob bra.1: HTTP Error 401: Unauthorized",
-  "tabla web FotMob uefa.champions: HTTP Error 401: Unauthorized",
-  "tabla web FotMob uefa.europa: HTTP Error 401: Unauthorized"
- ],
+ "errores": [],
  "eventos": {
   "chi.1": [],
   "esp.1": [
    "401882698 STATUS_FULL_TIME 2026-12-02T18:00Z",
-   "401882700 STATUS_FULL_TIME 2026-12-02T20:30Z"
+   "401882700 STATUS_SECOND_HALF 2026-12-02T20:30Z"
   ],
   "eng.1": [
    "401879221 STATUS_FULL_TIME 2026-12-01T20:00Z",
@@ -36,7 +20,7 @@
   ],
   "conmebol.libertadores": [],
   "chi.copa_chi": [
-   "401936515 STATUS_HALFTIME 2026-12-02T22:00Z"
+   "401936515 STATUS_FIRST_HALF 2026-12-02T22:00Z"
   ],
   "esp.copa_del_rey": [
    "401936411 STATUS_FULL_TIME 2026-12-01T18:00Z",
@@ -69,25 +53,12 @@
    "401932277 STATUS_SCHEDULED 2026-12-02T23:00Z"
   ]
  },
- "cruce": {
-  "esp.1:401882700": [
-   "FotMob no respondió: sin segunda fuente"
-  ]
- },
- "tablas": {
-  "esp.1:2026-12-02": "falta una de las dos tablas"
+ "canales": {
+  "redgol": 0,
+  "fotmob": 19,
+  "conflictos": []
  },
  "tablas_web": {
-  "chi.1": "falta una de las dos fuentes",
-  "chi.pb": "FotMob sin tabla",
-  "esp.1": "falta una de las dos fuentes",
-  "eng.1": "falta una de las dos fuentes",
-  "ger.1": "falta una de las dos fuentes",
-  "ita.1": "falta una de las dos fuentes",
-  "fra.1": "falta una de las dos fuentes",
-  "arg.1": "falta una de las dos fuentes",
-  "bra.1": "falta una de las dos fuentes",
-  "uefa.champions": "falta una de las dos fuentes",
-  "uefa.europa": "falta una de las dos fuentes"
+  "esp.1": "Barcelona: ESPN 39 pts/14 PJ, FotMob 42 pts/15 PJ"
  }
 }

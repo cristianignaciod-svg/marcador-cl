@@ -1,0 +1,219 @@
+{
+ "leagues": [
+  {
+   "primaryId": 42,
+   "id": 42,
+   "name": "Champions League",
+   "ccode": "INT",
+   "matches": [
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106419,
+     "home": {
+      "name": "Viking",
+      "shortName": "Viking",
+      "id": 8478
+     },
+     "away": {
+      "name": "Feyenoord",
+      "shortName": "Feyenoord",
+      "id": 10235
+     },
+     "status": {
+      "utcTime": "2026-12-08T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106329,
+     "home": {
+      "name": "Villarreal",
+      "shortName": "Villarreal",
+      "id": 10205
+     },
+     "away": {
+      "name": "Sabah FK",
+      "shortName": "Sabah FK",
+      "id": 951893
+     },
+     "status": {
+      "utcTime": "2026-12-08T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106403,
+     "home": {
+      "name": "AEK Athens",
+      "shortName": "AEK Athens",
+      "id": 8563
+     },
+     "away": {
+      "name": "Galatasaray",
+      "shortName": "Galatasaray",
+      "id": 8637
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106282,
+     "home": {
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "id": 10252
+     },
+     "away": {
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "id": 9847
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106262,
+     "home": {
+      "name": "Barcelona",
+      "shortName": "Barcelona",
+      "id": 8634
+     },
+     "away": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106241,
+     "home": {
+      "name": "Bayern München",
+      "shortName": "Bayern München",
+      "id": 9823
+     },
+     "away": {
+      "name": "Slavia Prague",
+      "shortName": "Slavia Prague",
+      "id": 7787
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106292,
+     "home": {
+      "name": "Manchester United",
+      "shortName": "Man United",
+      "id": 10260
+     },
+     "away": {
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig",
+      "id": 178475
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106275,
+     "home": {
+      "name": "Roma",
+      "shortName": "Roma",
+      "id": 8686
+     },
+     "away": {
+      "name": "Sporting CP",
+      "shortName": "Sporting CP",
+      "id": 9768
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106319,
+     "home": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "id": 9875
+     },
+     "away": {
+      "name": "Club Brugge",
+      "shortName": "Club Brugge",
+      "id": 8342
+     },
+     "status": {
+      "utcTime": "2026-12-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    }
+   ]
+  }
+ ]
+}

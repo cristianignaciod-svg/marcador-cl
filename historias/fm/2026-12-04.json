@@ -1,0 +1,182 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5868151,
+     "home": {
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "id": 9866
+     },
+     "away": {
+      "name": "Espanyol",
+      "shortName": "Espanyol",
+      "id": 8558
+     },
+     "status": {
+      "utcTime": "2026-12-04T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "12",
+     "roundName": 12,
+     "id": 5881244,
+     "home": {
+      "name": "Bayern München",
+      "shortName": "Bayern München",
+      "id": 9823
+     },
+     "away": {
+      "name": "Paderborn",
+      "shortName": "Paderborn",
+      "id": 8460
+     },
+     "status": {
+      "utcTime": "2026-12-04T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5749771,
+     "home": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "away": {
+      "name": "Roma",
+      "shortName": "Roma",
+      "id": 8686
+     },
+     "status": {
+      "utcTime": "2026-12-04T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 53,
+   "id": 53,
+   "name": "Ligue 1",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "13",
+     "roundName": 13,
+     "id": 5803016,
+     "home": {
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "id": 9941
+     },
+     "away": {
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "id": 9847
+     },
+     "status": {
+      "utcTime": "2026-12-04T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    }
+   ]
+  },
+  {
+   "primaryId": 132,
+   "id": 132,
+   "name": "FA Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "2",
+     "roundName": 2,
+     "id": 6615132,
+     "home": {
+      "name": "Wimborne Town",
+      "shortName": "Wimborne Town",
+      "id": 282358
+     },
+     "away": {
+      "name": "Bradford City",
+      "shortName": "Bradford",
+      "id": 8484
+     },
+     "status": {
+      "utcTime": "2026-12-04T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "2",
+     "roundName": 2,
+     "id": 6615135,
+     "home": {
+      "name": "Wycombe Wanderers",
+      "shortName": "Wycombe",
+      "id": 8676
+     },
+     "away": {
+      "name": "Milton Keynes Dons",
+      "shortName": "MK Dons",
+      "id": 8645
+     },
+     "status": {
+      "utcTime": "2026-12-04T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    }
+   ]
+  }
+ ]
+}

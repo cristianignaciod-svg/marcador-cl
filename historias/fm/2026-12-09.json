@@ -1,0 +1,250 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "8",
+     "roundName": 8,
+     "id": 5868088,
+     "home": {
+      "name": "Rayo Vallecano",
+      "shortName": "Rayo Vallecano",
+      "id": 8370
+     },
+     "away": {
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "id": 8315
+     },
+     "status": {
+      "utcTime": "2026-12-09T19:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 42,
+   "id": 42,
+   "name": "Champions League",
+   "ccode": "INT",
+   "matches": [
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106301,
+     "home": {
+      "name": "Real Betis",
+      "shortName": "Real Betis",
+      "id": 8603
+     },
+     "away": {
+      "name": "Como",
+      "shortName": "Como",
+      "id": 10171
+     },
+     "status": {
+      "utcTime": "2026-12-09T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106395,
+     "home": {
+      "name": "Slovan Bratislava",
+      "shortName": "Slovan Bratislava",
+      "id": 6019
+     },
+     "away": {
+      "name": "Shakhtar Donetsk",
+      "shortName": "Shakhtar Donetsk",
+      "id": 9728
+     },
+     "status": {
+      "utcTime": "2026-12-09T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106258,
+     "home": {
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "id": 9825
+     },
+     "away": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106270,
+     "home": {
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "id": 9789
+     },
+     "away": {
+      "name": "Inter",
+      "shortName": "Inter",
+      "id": 8636
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106407,
+     "home": {
+      "name": "LASK",
+      "shortName": "LASK",
+      "id": 9977
+     },
+     "away": {
+      "name": "Fenerbahçe",
+      "shortName": "Fenerbahçe",
+      "id": 8695
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106415,
+     "home": {
+      "name": "Lens",
+      "shortName": "Lens",
+      "id": 8588
+     },
+     "away": {
+      "name": "Bodø/Glimt",
+      "shortName": "Bodø/Glimt",
+      "id": 8402
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106247,
+     "home": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "id": 8650
+     },
+     "away": {
+      "name": "FC Porto",
+      "shortName": "FC Porto",
+      "id": 9773
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106302,
+     "home": {
+      "name": "PSV Eindhoven",
+      "shortName": "PSV Eindhoven",
+      "id": 8640
+     },
+     "away": {
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "id": 9906
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6106399,
+     "home": {
+      "name": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "id": 10269
+     },
+     "away": {
+      "name": "Lille",
+      "shortName": "Lille",
+      "id": 8639
+     },
+     "status": {
+      "utcTime": "2026-12-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 42
+    }
+   ]
+  }
+ ]
+}
