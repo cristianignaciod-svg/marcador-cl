@@ -577,7 +577,9 @@ function merge(p, tw) {
   };
 }
 function build(raw) {
-  const prim = raw.espn.filter(p => !p.verif).concat(raw.fm.filter(p => p.mostrar));
+  // fútbol chileno: se muestra desde FotMob; si FotMob no tiene el partido (o no responde), se muestra el de ESPN
+  const huerfanos = raw.espn.filter(p => p.verif && !findTwin(p, raw.fm));
+  const prim = raw.espn.filter(p => !p.verif).concat(raw.fm.filter(p => p.mostrar), huerfanos);
   return prim.map(p => merge(p, findTwin(p, p.src === "espn" ? raw.fm : raw.espn))).sort((a,b) => a._d - b._d);
 }
 
