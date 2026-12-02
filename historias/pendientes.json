@@ -1,1 +1,170 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-02",
+  "fecha": "2026-12-02",
+  "grupos": [
+   {
+    "liga": "chi.copa_chi",
+    "partidos": [
+     {
+      "hora": "19:00",
+      "local": "O'Higgins",
+      "visita": "Colo-Colo",
+      "tv": ""
+     }
+    ]
+   },
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "15:00",
+      "local": "Real Sociedad",
+      "visita": "Real Madrid",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "17:30",
+      "local": "Barcelona",
+      "visita": "Atlético",
+      "tv": "DGO"
+     }
+    ]
+   },
+   {
+    "liga": "esp.copa_del_rey",
+    "partidos": [
+     {
+      "hora": "14:30",
+      "local": "Ceuta",
+      "visita": "Cádiz",
+      "tv": ""
+     },
+     {
+      "hora": "15:00",
+      "local": "Portugalete",
+      "visita": "Deportivo",
+      "tv": ""
+     },
+     {
+      "hora": "17:00",
+      "local": "Arosa",
+      "visita": "Celta",
+      "tv": ""
+     },
+     {
+      "hora": "17:00",
+      "local": "Sestao",
+      "visita": "Villarreal",
+      "tv": ""
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "16:30",
+      "local": "Chelsea",
+      "visita": "Crystal Palace",
+      "tv": "ESPN 2 · Disney+ Premium"
+     },
+     {
+      "hora": "16:30",
+      "local": "Hull City",
+      "visita": "Nottingham F.",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "16:30",
+      "local": "Liverpool",
+      "visita": "Sunderland",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "16:30",
+      "local": "Man. City",
+      "visita": "Leeds",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:15",
+      "local": "Bournemouth",
+      "visita": "Brighton",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "17:15",
+      "local": "Aston Villa",
+      "visita": "Everton",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "17:15",
+      "local": "Brentford",
+      "visita": "Arsenal",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "17:15",
+      "local": "Newcastle",
+      "visita": "Man. United",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.coppa_italia",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Como",
+      "visita": "Cremonese",
+      "tv": ""
+     }
+    ]
+   },
+   {
+    "liga": "ger.dfb_pokal",
+    "partidos": [
+     {
+      "hora": "14:00",
+      "local": "Leverkusen",
+      "visita": "RB Leipzig",
+      "tv": ""
+     },
+     {
+      "hora": "14:00",
+      "local": "Kaiserslautern",
+      "visita": "SC Freiburg",
+      "tv": ""
+     },
+     {
+      "hora": "16:45",
+      "local": "Eintracht",
+      "visita": "Borussia Dortmund",
+      "tv": ""
+     },
+     {
+      "hora": "16:45",
+      "local": "VfL Bochum",
+      "visita": "F. C. Augsburgo",
+      "tv": ""
+     }
+    ]
+   },
+   {
+    "liga": "arg.copa",
+    "partidos": [
+     {
+      "hora": "20:00",
+      "local": "Boca Juniors",
+      "visita": "Platense",
+      "tv": ""
+     }
+    ]
+   }
+  ]
+ }
+]

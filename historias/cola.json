@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876408",
-  "creado": "2026-11-08T15:26:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/fra1-le-mans-as-monaco.png"
-  ],
-  "titulo": "Le Mans 1–1 AS Mónaco",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18119512975790725",
-  "publicado": "2026-11-08T18:26:57+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884741",
   "creado": "2026-11-08T15:37:34-03:00",
   "archivos": [
@@ -5484,5 +5471,18 @@
   "enviado": true,
   "ig_id": "17964303471255580",
   "publicado": "2026-12-01T22:53:45+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-02",
+  "creado": "2026-12-02T09:21:20-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/agenda-2026-12-02-1.png",
+   "historias/img/2026-12-02/agenda-2026-12-02-2.png",
+   "historias/img/2026-12-02/agenda-2026-12-02-3.png"
+  ],
+  "titulo": "Hoy se juega (21 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
