@@ -5353,7 +5353,9 @@
   ],
   "titulo": "Bournemouth 0–0 Brighton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18024760436731410",
+  "publicado": "2026-12-02T22:21:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5364,7 +5366,9 @@
   ],
   "titulo": "Brentford 1–1 Arsenal",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18172295008483472",
+  "publicado": "2026-12-02T22:21:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5375,7 +5379,9 @@
   ],
   "titulo": "Newcastle 2–1 Man. United",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17872848801663369",
+  "publicado": "2026-12-02T22:21:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5386,7 +5392,9 @@
   ],
   "titulo": "Eintracht 5–2 Borussia Dortmund",
   "liga": "ger.dfb_pokal",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18006078878808259",
+  "publicado": "2026-12-02T22:21:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5397,6 +5405,8 @@
   ],
   "titulo": "VfL Bochum 1–2 F. C. Augsburgo",
   "liga": "ger.dfb_pokal",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18135913705865461",
+  "publicado": "2026-12-02T22:21:12+00:00"
  }
 ]
