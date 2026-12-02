@@ -20,7 +20,7 @@
   ],
   "conmebol.libertadores": [],
   "chi.copa_chi": [
-   "401936515 STATUS_FIRST_HALF 2026-12-02T22:00Z"
+   "401936515 STATUS_SECOND_HALF 2026-12-02T22:00Z"
   ],
   "esp.copa_del_rey": [
    "401936411 STATUS_FULL_TIME 2026-12-01T18:00Z",
@@ -50,12 +50,16 @@
    "401912495 STATUS_FULL_TIME 2026-12-02T20:00Z"
   ],
   "arg.copa": [
-   "401932277 STATUS_SCHEDULED 2026-12-02T23:00Z"
+   "401932277 STATUS_FIRST_HALF 2026-12-02T23:00Z"
   ]
  },
  "canales": {
   "redgol": 0,
   "fotmob": 19,
   "conflictos": []
+ },
+ "tablas_web": {
+  "esp.1": "Barcelona: ESPN 39 pts/14 PJ, FotMob 42 pts/15 PJ",
+  "eng.1": "Arsenal: ESPN 29 pts/12 PJ, FotMob 30 pts/13 PJ"
  }
 }
