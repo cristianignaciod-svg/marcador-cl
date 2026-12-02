@@ -1270,6 +1270,45 @@ def main():
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
         guardar("debug/tablas.json", out)
         return
+    if os.path.exists(os.path.join(BASE, "probar_fuentes")):
+        # diagnóstico: qué responde FotMob (API y páginas) y qué canales de TV entrega ESPN para Chile
+        out = {}
+        def prueba(nombre_p, url, headers=None, cuerpo=False):
+            try:
+                req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    b = r.read()
+                    out[nombre_p] = {"status": r.status, "bytes": len(b), "inicio": b[:300].decode("utf8", "replace") if cuerpo else None,
+                                     "next_data": b'__NEXT_DATA__' in b}
+            except urllib.error.HTTPError as ex:
+                out[nombre_p] = {"status": ex.code, "headers": dict(ex.headers or {}), "cuerpo": ex.read()[:300].decode("utf8", "replace")}
+            except Exception as ex:
+                out[nombre_p] = {"error": str(ex)[:200]}
+        hoy_s = dt.datetime.now(CL).strftime("%Y%m%d")
+        prueba("fm_matches", f"https://www.fotmob.com/api/data/matches?date={hoy_s}&timezone=America/Santiago&ccode3=CHL")
+        prueba("fm_matches_viejo", f"https://www.fotmob.com/api/matches?date={hoy_s}&timezone=America/Santiago&ccode3=CHL")
+        prueba("fm_league", "https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL")
+        prueba("fm_league_viejo", "https://www.fotmob.com/api/leagues?id=273&ccode3=CHL")
+        prueba("fm_html_liga", "https://www.fotmob.com/leagues/273/table/liga-de-primera")
+        prueba("fm_html_hoy", f"https://www.fotmob.com/?date={hoy_s}")
+        prueba("fm_html_match", "https://www.fotmob.com/match/5749761")
+        try:
+            sb = scoreboard("chi.copa_chi", dt.datetime.now(CL).date())
+            evs = sb.get("events") or []
+            if evs:
+                c = evs[0]["competitions"][0]
+                out["espn_tv_scoreboard"] = {"partido": evs[0].get("name"), "broadcasts": c.get("broadcasts"), "geoBroadcasts": c.get("geoBroadcasts")}
+                sm = get(f"https://site.web.api.espn.com/apis/site/v2/sports/soccer/chi.copa_chi/summary?event={evs[0]['id']}&lang=es&region=cl")
+                out["espn_tv_summary"] = {"broadcasts": sm.get("broadcasts"), "geo": (sm.get("header", {}).get("competitions") or [{}])[0].get("geoBroadcasts")}
+            sb2 = scoreboard("esp.1", dt.datetime.now(CL).date() + dt.timedelta(days=3))
+            for e in (sb2.get("events") or [])[:2]:
+                c = e["competitions"][0]
+                out.setdefault("espn_tv_laliga", []).append({"partido": e.get("name"), "geo": c.get("geoBroadcasts"), "b": c.get("broadcasts")})
+        except Exception as ex:
+            out["espn_tv_error"] = str(ex)[:200]
+        os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
+        guardar("debug/fuentes.json", out)
+        os.remove(os.path.join(BASE, "probar_fuentes"))
     if os.path.exists(os.path.join(BASE, "probar_slugs")):
         # qué códigos de ESPN existen para copas y supercopas (eventos de 2026)
         out = {}
