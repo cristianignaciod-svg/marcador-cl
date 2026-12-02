@@ -1,0 +1,109 @@
+{
+ "fm_matches": {
+  "status": 401,
+  "headers": {
+   "Content-Type": "application/json",
+   "Content-Length": "0",
+   "Connection": "close",
+   "Date": "Wed, 02 Dec 2026 19:53:07 GMT",
+   "X-Amzn-Trace-Id": "Root=1-6b107723-3e6a31f9224bcc7069818244;Parent=4917db1f38623eba;Sampled=0;Lineage=1:0dfaa591:0",
+   "x-amzn-RequestId": "923a0de1-5db7-4eb4-96cc-ade6745ec523",
+   "x-mas-rejected": "missing",
+   "x-robots-tag": "noindex",
+   "x-client-version": "production:2e6209295465638759b4e7bdbf103653b78d919c",
+   "Cache-Control": "no-store",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 ee8ac5103dc8ef9962c3dff0d3d279ea.cloudfront.net (CloudFront)",
+   "X-Amz-Cf-Pop": "IAD61-P12",
+   "X-Amz-Cf-Id": "VfgiPN6LcKwhoQCDty_mg7BUSU2lROhVbGJgApPHOQTGgF19AvhHWA=="
+  },
+  "cuerpo": ""
+ },
+ "fm_matches_viejo": {
+  "status": 404,
+  "headers": {
+   "Server": "CloudFront",
+   "Date": "Wed, 02 Dec 2026 19:53:07 GMT",
+   "Content-Length": "0",
+   "Connection": "close",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 ee8ac5103dc8ef9962c3dff0d3d279ea.cloudfront.net (CloudFront)",
+   "X-Amz-Cf-Pop": "IAD61-P12",
+   "X-Amz-Cf-Id": "Qfon4fU8sE077TwxDVhsPal7pYQ7J3dRBfTZZFPr5nYaxNoxK0r-2A=="
+  },
+  "cuerpo": ""
+ },
+ "fm_league": {
+  "status": 401,
+  "headers": {
+   "Content-Type": "application/json",
+   "Content-Length": "0",
+   "Connection": "close",
+   "Date": "Wed, 02 Dec 2026 19:53:07 GMT",
+   "X-Amzn-Trace-Id": "Root=1-6b107723-6812b0c241c7cc8e5cc9548f;Parent=35b5ce9c76932ca8;Sampled=0;Lineage=1:0dfaa591:0",
+   "x-amzn-RequestId": "d036f246-e943-488f-8856-9c5d57582d71",
+   "x-mas-rejected": "missing",
+   "x-robots-tag": "noindex",
+   "x-client-version": "production:2e6209295465638759b4e7bdbf103653b78d919c",
+   "Cache-Control": "no-store",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 5e868b55b502623cfa1c1fa31e1c91c8.cloudfront.net (CloudFront)",
+   "X-Amz-Cf-Pop": "IAD61-P12",
+   "X-Amz-Cf-Id": "RmP38nCg40-IJduDvEq8kQ0wiX0rwWCG1WdTJU8H4hZlbD_ahyKcPg=="
+  },
+  "cuerpo": ""
+ },
+ "fm_league_viejo": {
+  "status": 404,
+  "headers": {
+   "Server": "CloudFront",
+   "Date": "Wed, 02 Dec 2026 19:53:07 GMT",
+   "Content-Length": "0",
+   "Connection": "close",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 4647dc1c8001fa9f311935bafe4ec8c2.cloudfront.net (CloudFront)",
+   "X-Amz-Cf-Pop": "IAD61-P12",
+   "X-Amz-Cf-Id": "xh2QOFCjLmP5NGMUpt7bxIvsBtAKejCnV3vYYmdRNRjzwTnN6IQw8A=="
+  },
+  "cuerpo": ""
+ },
+ "fm_html_liga": {
+  "status": 200,
+  "bytes": 992980,
+  "inicio": null,
+  "next_data": true
+ },
+ "fm_html_hoy": {
+  "status": 200,
+  "bytes": 316823,
+  "inicio": null,
+  "next_data": true
+ },
+ "fm_html_match": {
+  "status": 200,
+  "bytes": 1116304,
+  "inicio": null,
+  "next_data": true
+ },
+ "espn_tv_scoreboard": {
+  "partido": "Colo Colo en O'Higgins",
+  "broadcasts": [],
+  "geoBroadcasts": []
+ },
+ "espn_tv_summary": {
+  "broadcasts": [],
+  "geo": null
+ },
+ "espn_tv_laliga": [
+  {
+   "partido": "Deportivo en Racing Santander",
+   "geo": [],
+   "b": []
+  },
+  {
+   "partido": "Levante en Rayo Vallecano",
+   "geo": [],
+   "b": []
+  }
+ ]
+}

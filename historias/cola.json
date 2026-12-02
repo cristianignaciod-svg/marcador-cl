@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879240",
-  "creado": "2026-11-08T15:47:40-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/eng1-man-united-aston-villa.png"
-  ],
-  "titulo": "Man. United 4–4 Aston Villa",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "17955978150337641",
-  "publicado": "2026-11-08T18:48:10+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882807",
   "creado": "2026-11-08T16:26:56-03:00",
   "archivos": [
@@ -5486,5 +5473,16 @@
   "enviado": true,
   "ig_id": "18140419928501515",
   "publicado": "2026-12-02T19:23:52+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.dfb_pokal:401932936",
+  "creado": "2026-12-02T16:53:09-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/gerdfb_pokal-leverkusen-rb-leipzig.png"
+  ],
+  "titulo": "Leverkusen 4–5 RB Leipzig",
+  "liga": "ger.dfb_pokal",
+  "enviado": false
  }
 ]

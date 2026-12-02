@@ -1,1 +1,122 @@
-[]
+[
+ {
+  "id": "gerdfb_pokal-leverkusen-rb-leipzig",
+  "liga": "ger.dfb_pokal",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Leverkusen",
+  "visita": "RB Leipzig",
+  "gl": 4,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "17'",
+    "jugador": "Patrik Schick",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "36'",
+    "jugador": "Antonio Nusa",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "38'",
+    "jugador": "Ezechiel Banzuzi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "53'",
+    "jugador": "Jarell Quansah",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "66'",
+    "jugador": "Ibrahim Maza",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "74'",
+    "jugador": "Rocco Reitz",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "105'",
+    "jugador": "Benjamin Henrichs",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "113'",
+    "jugador": "Christian Kofane",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "119'",
+    "jugador": "Christopher Nkunku",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "56'",
+    "jugador": "Jarell Quansah",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Moussa Diaby",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Christoph Baumgartner",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Miguel Gutiérrez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "117'",
+    "jugador": "Nathan Tella",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "120+1'",
+    "jugador": "Facundo Medina",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "120+1'",
+    "jugador": "Brajan Gruda",
+    "lado": "visita",
+    "tipo": "roja"
+   }
+  ],
+  "anulados": []
+ }
+]
