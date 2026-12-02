@@ -1292,7 +1292,11 @@ def main():
                     html_ = r.read().decode("utf8", "replace")
                 m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html_, re.S)
                 data = json.loads(m.group(1)) if m else None
-                out[nombre_p] = arbol((data or {}).get("props", {}).get("pageProps", {}), 0, 6)
+                out[nombre_p] = {"props_keys": list(((data or {}).get("props") or {}).keys()), "top": list((data or {}).keys()),
+                                 "arbol": arbol((data or {}).get("props", {}), 0, 7),
+                                 "tamano_next": len(m.group(1)) if m else 0,
+                                 "marcas": {k: html_.count(k) for k in ('"lineup"', '"homeTeam"', '"matches"', '"table"', 'tvListings', '__next_f', '"starters"', '"utcTime"')},
+                                 "muestra": html_[html_.find('"utcTime"') - 300: html_.find('"utcTime"') + 300] if '"utcTime"' in html_ else ""}
             except Exception as ex:
                 out[nombre_p] = {"error": str(ex)[:200]}
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
