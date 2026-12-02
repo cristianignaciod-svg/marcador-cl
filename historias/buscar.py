@@ -1270,6 +1270,34 @@ def main():
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
         guardar("debug/tablas.json", out)
         return
+    if os.path.exists(os.path.join(BASE, "probar_next")):
+        # estructura de __NEXT_DATA__ de las páginas públicas de FotMob (la API ahora exige una firma)
+        out = {}
+        def arbol(o, prof=0, maxp=5):
+            if prof >= maxp:
+                return type(o).__name__
+            if isinstance(o, dict):
+                return {k: arbol(v, prof + 1, maxp) for k, v in list(o.items())[:40]}
+            if isinstance(o, list):
+                return [len(o), arbol(o[0], prof + 1, maxp)] if o else [0]
+            return o if isinstance(o, (int, float, bool)) or o is None else str(o)[:60]
+        hoy_s = dt.datetime.now(CL).strftime("%Y%m%d")
+        for nombre_p, url in [("hoy", f"https://www.fotmob.com/?date={hoy_s}"),
+                              ("liga", "https://www.fotmob.com/leagues/273/table/liga-de-primera"),
+                              ("partido", "https://www.fotmob.com/match/5749761"),
+                              ("tv", "https://www.fotmob.com/es/tv-guide/cl")]:
+            try:
+                req = urllib.request.Request(url, headers=UA)
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    html_ = r.read().decode("utf8", "replace")
+                m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html_, re.S)
+                data = json.loads(m.group(1)) if m else None
+                out[nombre_p] = arbol((data or {}).get("props", {}).get("pageProps", {}), 0, 6)
+            except Exception as ex:
+                out[nombre_p] = {"error": str(ex)[:200]}
+        os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
+        guardar("debug/next.json", out)
+        os.remove(os.path.join(BASE, "probar_next"))
     if os.path.exists(os.path.join(BASE, "probar_fuentes")):
         # diagnóstico: qué responde FotMob (API y páginas) y qué canales de TV entrega ESPN para Chile
         out = {}
