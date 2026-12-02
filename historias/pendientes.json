@@ -1,56 +1,95 @@
 [
  {
-  "id": "eng1-bournemouth-brighton",
+  "id": "eng1-aston-villa-everton",
   "liga": "eng.1",
   "fase": "",
   "fecha": "2026-12-02",
-  "local": "Bournemouth",
-  "visita": "Brighton",
-  "gl": 0,
-  "gv": 0,
-  "goles": [],
+  "local": "Aston Villa",
+  "visita": "Everton",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "7'",
+    "jugador": "Jake O'Brien",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "60'",
+    "jugador": "João Gomes",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "75'",
+    "jugador": "Brian Madjo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
   "tarjetas": [
    {
-    "min": "31'",
-    "jugador": "Luka Vuskovic",
+    "min": "38'",
+    "jugador": "João Gomes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Emiliano Buendía",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "James Garner",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "51'",
-    "jugador": "Maxim De Cuyper",
+    "min": "88'",
+    "jugador": "Brennan Johnson",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
     "min": "90+2'",
-    "jugador": "Adrien Truffert",
+    "jugador": "Pau Torres",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Kiernan Dewsbury-Hall",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Jack Grealish",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],
   "anulados": []
  },
  {
-  "id": "eng1-brentford-arsenal",
-  "liga": "eng.1",
+  "id": "espcopa_del_rey-arosa-celta",
+  "liga": "esp.copa_del_rey",
   "fase": "",
   "fecha": "2026-12-02",
-  "local": "Brentford",
-  "visita": "Arsenal",
+  "local": "Arosa",
+  "visita": "Celta",
   "gl": 1,
-  "gv": 1,
+  "gv": 0,
   "goles": [
    {
-    "min": "29'",
-    "jugador": "Eberechi Eze",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "88'",
-    "jugador": "Dango Ouattara",
+    "min": "90+4'",
+    "jugador": "Lucas Castro Vilas",
     "lado": "local",
     "penal": false,
     "autogol": false
@@ -58,20 +97,32 @@
   ],
   "tarjetas": [
    {
-    "min": "13'",
-    "jugador": "Bruno Guimarães",
+    "min": "17'",
+    "jugador": "Hugo García Fernández",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Abdoulaye Faye",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "45+1'",
-    "jugador": "William Saliba",
+    "min": "63'",
+    "jugador": "Altay Bayindir",
     "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "79'",
+    "jugador": "José Rivera",
+    "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "90+1'",
-    "jugador": "Fábio Carvalho",
+    "min": "90+2'",
+    "jugador": "Hugo Torres Fernández",
     "lado": "local",
     "tipo": "amarilla"
    }
@@ -79,220 +130,143 @@
   "anulados": []
  },
  {
-  "id": "eng1-newcastle-man-united",
-  "liga": "eng.1",
+  "id": "espcopa_del_rey-sestao-villarreal",
+  "liga": "esp.copa_del_rey",
   "fase": "",
   "fecha": "2026-12-02",
-  "local": "Newcastle",
-  "visita": "Man. United",
-  "gl": 2,
-  "gv": 1,
+  "local": "Sestao",
+  "visita": "Villarreal",
+  "gl": 1,
+  "gv": 2,
   "goles": [
    {
-    "min": "30'",
-    "jugador": "Harvey Barnes",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "85'",
-    "jugador": "Harvey Barnes",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "88'",
-    "jugador": "Luke Shaw",
+    "min": "29'",
+    "jugador": "Ayoze Pérez",
     "lado": "visita",
     "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45'",
+    "jugador": "Ayoze Pérez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Paulino Miguélez",
+    "lado": "local",
+    "penal": true,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
     "min": "37'",
-    "jugador": "William Osula",
+    "jugador": "Paulino Miguélez",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "40'",
-    "jugador": "Jacob Ramsey",
+    "min": "42'",
+    "jugador": "Anton Efremov",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "46'",
+    "jugador": "Pau Navarro",
+    "lado": "visita",
     "tipo": "amarilla"
    },
    {
     "min": "47'",
-    "jugador": "Matthijs de Ligt",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "55'",
-    "jugador": "Lewis Hall",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "63'",
-    "jugador": "Bruno Fernandes",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "82'",
-    "jugador": "Andrey Santos",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": []
- },
- {
-  "id": "gerdfb_pokal-eintracht-borussia-dortmund",
-  "liga": "ger.dfb_pokal",
-  "fase": "",
-  "fecha": "2026-12-02",
-  "local": "Eintracht",
-  "visita": "Borussia Dortmund",
-  "gl": 5,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "15'",
-    "jugador": "Jonathan Burkardt",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "52'",
-    "jugador": "Fábio Silva",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "67'",
-    "jugador": "Younes Ebnoutalib",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "81'",
-    "jugador": "Younes Ebnoutalib",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "86'",
-    "jugador": "Felix Nmecha",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+2'",
-    "jugador": "Farès Chaïbi",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+4'",
-    "jugador": "Younes Ebnoutalib",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "43'",
-    "jugador": "Ayoube Amaimouni",
+    "jugador": "Josemi Castañeda",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
     "min": "66'",
-    "jugador": "Jonathan Burkardt",
+    "jugador": "Ander Castillo",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Logan Costa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Ayoze Pérez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Santiago Mouriño",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Sergi Cardona",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Tajon Buchanan",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],
   "anulados": []
  },
  {
-  "id": "gerdfb_pokal-vfl-bochum-f-c-augsburgo",
-  "liga": "ger.dfb_pokal",
+  "id": "itacoppa_italia-como-cremonese",
+  "liga": "ita.coppa_italia",
   "fase": "",
   "fecha": "2026-12-02",
-  "local": "VfL Bochum",
-  "visita": "F. C. Augsburgo",
-  "gl": 1,
+  "local": "Como",
+  "visita": "Cremonese",
+  "gl": 0,
   "gv": 2,
   "goles": [
    {
-    "min": "14'",
-    "jugador": "Koji Miyoshi",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "54'",
-    "jugador": "Michael Gregoritsch",
+    "min": "70'",
+    "jugador": "Fellipe Jack",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
     "min": "88'",
-    "jugador": "Fabian Rieder",
+    "jugador": "Tommaso Berti",
     "lado": "visita",
-    "penal": true,
+    "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "16'",
-    "jugador": "Calvin Brackelmann",
+    "min": "24'",
+    "jugador": "Dachi Lordkipanidze",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "27'",
-    "jugador": "Mats Pannewig",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "78'",
-    "jugador": "Mansour Ouro-Tagba",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "78'",
-    "jugador": "Hennes Behrens",
+    "min": "63'",
+    "jugador": "Adrian Lickunas",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "90'",
-    "jugador": "Michael Steinwender",
+    "min": "68'",
+    "jugador": "Jayden Addai",
     "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+4'",
-    "jugador": "Finn Dahmen",
-    "lado": "visita",
     "tipo": "amarilla"
    }
   ],

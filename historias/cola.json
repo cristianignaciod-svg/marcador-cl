@@ -1,197 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "especial:campeon-colo-colo-2026",
-  "creado": "2026-11-08T21:50:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/campeon-colo-colo-2026.png"
-  ],
-  "titulo": "Colo-Colo campeón 2026",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17881341078651501",
-  "publicado": "2026-11-09T01:00:06+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850685",
-  "creado": "2026-11-08T21:59:41-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/chi1-universidad-de-concepcion-o-higgins.png"
-  ],
-  "titulo": "Universidad de Concepción 3–2 O'Higgins",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18176516002458897",
-  "publicado": "2026-11-09T01:00:06+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "chi.1:2026-11-07",
-  "creado": "2026-11-08T22:09:59-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/chi1-20261107-1.png",
-   "historias/img/2026-11-08/chi1-20261107-2.png"
-  ],
-  "titulo": "chi.1 7 al 8 de noviembre",
-  "liga": "chi.1",
-  "fase": "",
-  "rango": "7 al 8 de noviembre",
-  "partidos": [
-   {
-    "dia": "Sáb 7",
-    "local": "La Serena",
-    "visita": "Palestino",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Everton",
-    "visita": "Deportes Concepción",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Audax Italiano",
-    "visita": "Coquimbo Unido",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 8",
-    "local": "U. Católica",
-    "visita": "Deportes Limache",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Ñublense",
-    "visita": "Colo-Colo",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 8",
-    "local": "U. de Chile",
-    "visita": "Cobresal",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Unión La Calera",
-    "visita": "Huachipato",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Universidad de Concepción",
-    "visita": "O'Higgins",
-    "gl": 3,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡COLO-COLO CAMPEÓN! 🏆⚪⚫ El Cacique ganó 2-1 en su visita a Ñublense, llegó a 61 puntos y le sacó 10 a la U con solo 3 fechas por jugar: ya nadie lo alcanza.\nLa U no soltó el segundo lugar con su 2-1 a Cobresal y la UC goleó 3-0 a Deportes Limache para seguir en la pelea.\n¿Merecido el título del Colo? 👇\n\n#MarcadorCL #Futbol #CampeonatoNacional #FutbolChileno #LigaDePrimera",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18101625041677811",
-  "publicado": "2026-11-09T02:46:23+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "esp.1:2026-11-06",
-  "creado": "2026-11-09T19:05:25-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/esp1-20261106-1.png"
-  ],
-  "titulo": "esp.1 6 al 8 de noviembre",
-  "liga": "esp.1",
-  "fase": "",
-  "rango": "6 al 8 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 6",
-    "local": "Sevilla",
-    "visita": "Alavés",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Málaga",
-    "visita": "Racing",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Espanyol",
-    "visita": "Deportivo",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Osasuna",
-    "visita": "Athletic",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 7",
-    "local": "Valencia",
-    "visita": "Real Madrid",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Elche",
-    "visita": "Betis",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Real Sociedad",
-    "visita": "Rayo",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Celta",
-    "visita": "Levante",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Villarreal",
-    "visita": "Getafe",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 8",
-    "local": "Atlético",
-    "visita": "Barcelona",
-    "gl": 1,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": true,
-  "enviado": "vencido",
-  "texto": "¡Barça ganó en el Metropolitano y el Madrid goleó en Mestalla! 🔥\nEl clásico del domingo se lo quedó el Barcelona: Atlético 1-2 Barcelona.\nReal Madrid no perdonó en Valencia: 0-3 de visita.\nAdemás, Villarreal 2-0 Getafe y Betis ganó 2-0 en Elche.\n¿Quién fue el gran ganador de la fecha para ustedes? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
-  "avisado": true
- },
- {
   "tipo": "resumen",
   "clave": "uefa.nations:2026-11-12",
   "creado": "2026-11-13T09:40:53-03:00",
@@ -5408,5 +5216,49 @@
   "enviado": true,
   "ig_id": "18135913705865461",
   "publicado": "2026-12-02T22:21:12+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878751",
+  "creado": "2026-12-02T19:32:27-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-aston-villa-everton.png"
+  ],
+  "titulo": "Aston Villa 2–1 Everton",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936416",
+  "creado": "2026-12-02T19:32:27-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/espcopa_del_rey-arosa-celta.png"
+  ],
+  "titulo": "Arosa 1–0 Celta",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936398",
+  "creado": "2026-12-02T19:32:27-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/espcopa_del_rey-sestao-villarreal.png"
+  ],
+  "titulo": "Sestao 1–2 Villarreal",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.coppa_italia:401912495",
+  "creado": "2026-12-02T19:32:27-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/itacoppa_italia-como-cremonese.png"
+  ],
+  "titulo": "Como 0–2 Cremonese",
+  "liga": "ita.coppa_italia",
+  "enviado": false
  }
 ]

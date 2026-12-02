@@ -1,6 +1,70 @@
 {
- "hoy": {},
- "liga": {},
- "partido": {},
- "tv": {}
+ "hoy": {
+  "props_keys": [],
+  "top": [],
+  "arbol": {},
+  "tamano_next": 0,
+  "marcas": {
+   "\"lineup\"": 1,
+   "\"homeTeam\"": 0,
+   "\"matches\"": 2,
+   "\"table\"": 1,
+   "tvListings": 0,
+   "__next_f": 0,
+   "\"starters\"": 0,
+   "\"utcTime\"": 0
+  },
+  "muestra": ""
+ },
+ "liga": {
+  "props_keys": [],
+  "top": [],
+  "arbol": {},
+  "tamano_next": 0,
+  "marcas": {
+   "\"lineup\"": 1,
+   "\"homeTeam\"": 160,
+   "\"matches\"": 3,
+   "\"table\"": 8,
+   "tvListings": 0,
+   "__next_f": 0,
+   "\"starters\"": 0,
+   "\"utcTime\"": 880
+  },
+  "muestra": "\"form\"],\"teamForm\":{\"1890\":[{\"result\":-1,\"resultString\":\"L\",\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/6310.png\",\"linkToMatch\":\"/matches/everton-cd-vs-universidad-de-chile/k0te2#1000013244\",\"date\":null,\"teamPageUrl\":\"/teams/6310/overview/universidad-de-chile\",\"tooltipText\":{\"utcTime\":\"2026-10-26T21:00:00Z\",\"timezone\":\"UTC\",\"homeTeam\":\"Universidad de Chile\",\"homeTeamId\":6310,\"homeScore\":4,\"awayTeam\":\"Everton CD\",\"awayTeamId\":1890,\"awayScore\":1},\"score\":\"4 - 1\",\"home\":{\"id\":\"6310\",\"name\":\"Universidad de Chile\",\"shortName\":\"Universidad de Chile\",\"isOurTeam\":false},\"away\":"
+ },
+ "partido": {
+  "props_keys": [],
+  "top": [],
+  "arbol": {},
+  "tamano_next": 0,
+  "marcas": {
+   "\"lineup\"": 7,
+   "\"homeTeam\"": 14,
+   "\"matches\"": 4,
+   "\"table\"": 7,
+   "tvListings": 0,
+   "__next_f": 0,
+   "\"starters\"": 2,
+   "\"utcTime\"": 82
+  },
+  "muestra": "0,\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/8529_small.png\",\"pageUrl\":\"/teams/8529/overview/cagliari\"},{\"name\":\"Milan\",\"id\":8564,\"score\":1,\"imageUrl\":\"https://images.fotmob.com/image_resources/logo/teamlogo/8564_small.png\",\"pageUrl\":\"/teams/8564/overview/milan\"}],\"status\":{\"utcTime\":\"2026-11-30T19:45:00.000Z\",\"timezone\":\"UTC\",\"numberOfHomeRedCards\":0,\"numberOfAwayRedCards\":0,\"halfs\":{\"firstHalfStarted\":\"30.11.2026 20:45:49\",\"firstHalfEnded\":\"30.11.2026 21:33:30\",\"secondHalfStarted\":\"30.11.2026 21:48:37\",\"secondHalfEnded\":\"30.11.2026 22:38:05\",\"firstExtraHalfStarted\":\""
+ },
+ "tv": {
+  "props_keys": [],
+  "top": [],
+  "arbol": {},
+  "tamano_next": 0,
+  "marcas": {
+   "\"lineup\"": 1,
+   "\"homeTeam\"": 196,
+   "\"matches\"": 84,
+   "\"table\"": 1,
+   "tvListings": 0,
+   "__next_f": 0,
+   "\"starters\"": 0,
+   "\"utcTime\"": 196
+  },
+  "muestra": "</rect></svg>Más</button></div></nav></div><script id=\"__NEXT_DATA__\" type=\"application/json\" crossorigin=\"anonymous\">{\"props\":{\"pageProps\":{\"fallback\":{\"tvguide-groups:cl\":{\"20261202\":[{\"key\":946196,\"leagueId\":9091,\"leagueName\":\"Cup\",\"leagueStage\":\"1/2\",\"leagueCcode\":\"CHI\",\"matches\":[{\"id\":6806759,\"utcTime\":\"2026-12-02T22:00:00.000Z\",\"home\":{\"id\":6296,\"name\":\"O'Higgins\"},\"away\":{\"id\":7815,\"name\":\"Colo Colo\"},\"leagueName\":\"Cup\",\"leagueCcode\":\"CHI\",\"leagueId\":9091,\"channels\":[{\"name\":\"TNT Sports Premium\",\"imageUrl\":null,\"affiliates\":[]},{\"name\":\"HBO MAX\",\"imageUrl\":null,\"affiliates\":[]}],\"isLiv"
+ }
 }
