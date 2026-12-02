@@ -1270,6 +1270,40 @@ def main():
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
         guardar("debug/tablas.json", out)
         return
+    if os.path.exists(os.path.join(BASE, "probar_next2")):
+        out = {}
+        def pp(url):
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                h = r.read().decode("utf8", "replace")
+            m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+            return json.loads(m.group(1))["props"]["pageProps"]
+        try:
+            lg = pp("https://www.fotmob.com/leagues/9091/overview/x")
+            fx = lg.get("fixtures") or {}
+            out["fixtures_keys"] = list(fx.keys()) if isinstance(fx, dict) else type(fx).__name__
+            am = fx.get("allMatches") if isinstance(fx, dict) else None
+            out["n_all"] = len(am or [])
+            out["muestra_match"] = (am or [None])[-1]
+            out["overview_keys"] = list((lg.get("overview") or {}).keys())
+            out["details"] = lg.get("details", {}).get("name")
+        except Exception as ex:
+            out["error_liga"] = repr(ex)[:200]
+        try:
+            tv = pp("https://www.fotmob.com/es/tv-guide/cl")
+            g = tv["fallback"]["tvguide-groups:cl"]
+            k = sorted(g)[0]
+            out["tv_muestra"] = g[k][0]
+        except Exception as ex:
+            out["error_tv"] = repr(ex)[:200]
+        for lid in (138, 132, 133, 209, 141, 134, 9097, 9305, 45, 299, 9806, 114):
+            try:
+                d_ = pp(f"https://www.fotmob.com/leagues/{lid}/overview/x").get("details", {})
+                out[f"liga_{lid}"] = [d_.get("name"), d_.get("country")]
+            except Exception as ex:
+                out[f"liga_{lid}"] = repr(ex)[:80]
+        guardar("debug/next2.json", out)
+        os.remove(os.path.join(BASE, "probar_next2"))
     if os.path.exists(os.path.join(BASE, "probar_next")):
         # estructura de __NEXT_DATA__ de las páginas públicas de FotMob (la API ahora exige una firma)
         out = {}
