@@ -5379,7 +5379,9 @@
   ],
   "titulo": "Real Sociedad 0–4 Real Madrid",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18345534907272781",
+  "publicado": "2026-12-02T20:22:49+00:00"
  },
  {
   "tipo": "historia",
@@ -5390,7 +5392,9 @@
   ],
   "titulo": "Ceuta 1–2 Cádiz",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17869986684676051",
+  "publicado": "2026-12-02T20:22:49+00:00"
  },
  {
   "tipo": "historia",
@@ -5401,6 +5405,8 @@
   ],
   "titulo": "Portugalete 2–3 Deportivo",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17968831230214406",
+  "publicado": "2026-12-02T20:22:49+00:00"
  }
 ]
