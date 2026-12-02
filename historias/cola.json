@@ -1,71 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882816",
-  "creado": "2026-11-08T19:03:58-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/esp1-atletico-barcelona.png"
-  ],
-  "titulo": "Atlético 1–2 Barcelona",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18149161534598792",
-  "publicado": "2026-11-08T22:04:41+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401875003",
-  "creado": "2026-11-08T19:03:58-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/ita1-fiorentina-juventus.png"
-  ],
-  "titulo": "Fiorentina 2–2 Juventus",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18139651849644198",
-  "publicado": "2026-11-08T22:04:41+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876404",
-  "creado": "2026-11-08T19:03:58-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/fra1-lens-marseille.png"
-  ],
-  "titulo": "Lens 1–2 Marseille",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "17959875567257422",
-  "publicado": "2026-11-08T22:04:41+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850684",
-  "creado": "2026-11-08T19:34:03-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/chi1-union-la-calera-huachipato.png"
-  ],
-  "titulo": "Unión La Calera 1–0 Huachipato",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18472464361191952",
-  "publicado": "2026-11-08T22:34:33+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401841668",
-  "creado": "2026-11-08T21:30:14-03:00",
-  "archivos": [
-   "historias/img/2026-11-08/arg1-central-cordoba-santiago-del-estero-lanus.png"
-  ],
-  "titulo": "Central Córdoba (Santiago del Estero) 1–1 Lanús",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18080019359729357",
-  "publicado": "2026-11-09T00:30:45+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "especial:campeon-colo-colo-2026",
   "creado": "2026-11-08T21:50:49-03:00",
   "archivos": [
@@ -5408,5 +5343,60 @@
   "enviado": true,
   "ig_id": "17956940796302957",
   "publicado": "2026-12-02T21:40:41+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879223",
+  "creado": "2026-12-02T19:20:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-bournemouth-brighton.png"
+  ],
+  "titulo": "Bournemouth 0–0 Brighton",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878750",
+  "creado": "2026-12-02T19:20:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-brentford-arsenal.png"
+  ],
+  "titulo": "Brentford 1–1 Arsenal",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879217",
+  "creado": "2026-12-02T19:20:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/eng1-newcastle-man-united.png"
+  ],
+  "titulo": "Newcastle 2–1 Man. United",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.dfb_pokal:401932916",
+  "creado": "2026-12-02T19:20:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/gerdfb_pokal-eintracht-borussia-dortmund.png"
+  ],
+  "titulo": "Eintracht 5–2 Borussia Dortmund",
+  "liga": "ger.dfb_pokal",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.dfb_pokal:401932918",
+  "creado": "2026-12-02T19:20:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/gerdfb_pokal-vfl-bochum-f-c-augsburgo.png"
+  ],
+  "titulo": "VfL Bochum 1–2 F. C. Augsburgo",
+  "liga": "ger.dfb_pokal",
+  "enviado": false
  }
 ]
