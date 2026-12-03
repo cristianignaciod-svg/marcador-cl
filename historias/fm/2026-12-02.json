@@ -47,13 +47,13 @@
       "name": "San Marcos",
       "shortName": "San Marcos",
       "id": 192433,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Antofagasta",
       "shortName": "Antofagasta",
       "id": 6201,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
@@ -62,19 +62,16 @@
        "secondHalfStarted": "03.12.2026 02:36:38"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:15",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 9126
@@ -492,23 +489,22 @@
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:03"
+       "firstHalfStarted": "03.12.2026 01:34:03",
+       "secondHalfStarted": "03.12.2026 02:41:40"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -521,7 +517,7 @@
       "name": "Bahia",
       "shortName": "Bahia",
       "id": 7877,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Atlético-MG",
@@ -532,22 +528,20 @@
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:08"
+       "firstHalfStarted": "03.12.2026 01:34:08",
+       "secondHalfStarted": "03.12.2026 02:41:40"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -560,33 +554,31 @@
       "name": "Cruzeiro",
       "shortName": "Cruzeiro",
       "id": 9781,
-      "score": 0
+      "score": 3
      },
      "away": {
       "name": "Internacional",
       "shortName": "Internacional",
       "id": 8702,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:02"
+       "firstHalfStarted": "03.12.2026 01:34:02",
+       "secondHalfStarted": "03.12.2026 02:41:34"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -614,19 +606,16 @@
        "secondHalfStarted": "03.12.2026 02:36:32"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -639,7 +628,7 @@
       "name": "Grêmio",
       "shortName": "Grêmio",
       "id": 9769,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Mirassol",
@@ -650,22 +639,20 @@
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:12"
+       "firstHalfStarted": "03.12.2026 01:34:12",
+       "secondHalfStarted": "03.12.2026 02:41:44"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -678,33 +665,31 @@
       "name": "Palmeiras",
       "shortName": "Palmeiras",
       "id": 10283,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Coritiba",
       "shortName": "Coritiba",
       "id": 9767,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:11"
+       "firstHalfStarted": "03.12.2026 01:34:11",
+       "secondHalfStarted": "03.12.2026 02:41:49"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -717,33 +702,31 @@
       "name": "RB Bragantino",
       "shortName": "RB Bragantino",
       "id": 109705,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Fluminense",
       "shortName": "Fluminense",
       "id": 9863,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:06"
+       "firstHalfStarted": "03.12.2026 01:34:06",
+       "secondHalfStarted": "03.12.2026 02:41:41"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -762,27 +745,25 @@
       "name": "Corinthians",
       "shortName": "Corinthians",
       "id": 9808,
-      "score": 0
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:33:58"
+       "firstHalfStarted": "03.12.2026 01:33:58",
+       "secondHalfStarted": "03.12.2026 02:41:36"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -795,7 +776,7 @@
       "name": "Santos",
       "shortName": "Santos",
       "id": 8514,
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Botafogo",
@@ -806,22 +787,20 @@
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:07"
+       "firstHalfStarted": "03.12.2026 01:34:07",
+       "secondHalfStarted": "03.12.2026 02:41:43"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "3 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
@@ -834,7 +813,7 @@
       "name": "Vasco da Gama",
       "shortName": "Vasco da Gama",
       "id": 10276,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Vitória",
@@ -845,22 +824,20 @@
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:34:02"
+       "firstHalfStarted": "03.12.2026 01:34:02",
+       "secondHalfStarted": "03.12.2026 02:41:35"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 268
