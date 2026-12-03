@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861154",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-luxemburgo-estonia.png"
-  ],
-  "titulo": "Luxemburgo 0–1 Estonia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17977968768141895",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861161",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-escocia-north-macedonia.png"
-  ],
-  "titulo": "Escocia 2–1 North Macedonia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18135284749665217",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861158",
   "creado": "2026-11-13T18:58:24-03:00",
   "archivos": [
@@ -5245,5 +5219,27 @@
   "enviado": true,
   "ig_id": "18142130452630480",
   "publicado": "2026-12-03T12:22:26+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936409",
+  "creado": "2026-12-03T17:00:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/espcopa_del_rey-atletico-paso-sevilla.png"
+  ],
+  "titulo": "Atlético Paso 1–8 Sevilla",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936420",
+  "creado": "2026-12-03T17:00:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/espcopa_del_rey-real-avila-getafe.png"
+  ],
+  "titulo": "Real Ávila 1–0 Getafe",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
  }
 ]

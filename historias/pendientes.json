@@ -1,1 +1,182 @@
-[]
+[
+ {
+  "id": "espcopa_del_rey-atletico-paso-sevilla",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Atlético Paso",
+  "visita": "Sevilla",
+  "gl": 1,
+  "gv": 8,
+  "goles": [
+   {
+    "min": "2'",
+    "jugador": "Manu Bueno",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "12'",
+    "jugador": "Isaac Romero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "23'",
+    "jugador": "Robbie Ure",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Matías Pezzolesi",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "Chidera Ejuke",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Peque",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "69'",
+    "jugador": "Robbie Ure",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Robbie Ure",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Tamiou Miguel Kpebane",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "55'",
+    "jugador": "Francisco Rivera",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Aridane Hernández",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Arouna Sangante",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Julio Díaz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Nico Guillén",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Matías Pezzolesi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Peque",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "espcopa_del_rey-real-avila-getafe",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Real Ávila",
+  "visita": "Getafe",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "53'",
+    "jugador": "Mouhamed Ndiaye Sarr",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "24'",
+    "jugador": "Boubacar Bonfing Diallo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "32'",
+    "jugador": "Jean Ives Valou",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Miguel De La Peña",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "51'",
+    "jugador": "Mady Macalou Soumano",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Asier Grande",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Diego González",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
