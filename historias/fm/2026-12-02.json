@@ -68,9 +68,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "59‎’‎",
+       "short": "70‎’‎",
        "shortKey": "",
-       "long": "58:55",
+       "long": "69:41",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -492,6 +492,7 @@
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "03.12.2026 01:34:03",
        "secondHalfStarted": "03.12.2026 02:41:40"
@@ -503,9 +504,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:04",
+       "long": "64:50",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -543,9 +544,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:04",
+       "long": "64:50",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -562,7 +563,7 @@
       "name": "Cruzeiro",
       "shortName": "Cruzeiro",
       "id": 9781,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Internacional",
@@ -581,11 +582,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:10",
+       "long": "64:56",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -623,9 +624,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "60‎’‎",
+       "short": "70‎’‎",
        "shortKey": "",
-       "long": "59:12",
+       "long": "69:58",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -663,9 +664,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:00",
+       "long": "64:46",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -703,9 +704,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "53:55",
+       "long": "64:41",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -722,7 +723,7 @@
       "name": "RB Bragantino",
       "shortName": "RB Bragantino",
       "id": 109705,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Fluminense",
@@ -741,11 +742,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:03",
+       "long": "64:49",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -783,9 +784,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:08",
+       "long": "64:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -823,9 +824,9 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:01",
+       "long": "64:47",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -863,9 +864,9 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "54:09",
+       "long": "64:55",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
