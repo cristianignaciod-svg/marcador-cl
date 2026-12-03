@@ -20,7 +20,7 @@
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
       "id": 6310,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T21:00:00.000Z",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "7‎’‎",
+       "short": "17‎’‎",
        "shortKey": "",
-       "long": "6:28",
+       "long": "16:31",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -61,7 +61,7 @@
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
       "id": 8586,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Fulham",
@@ -80,11 +80,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "51:24",
+       "long": "61:25",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -204,9 +204,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "53:14",
+       "long": "63:01",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -244,9 +244,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "60‎’‎",
        "shortKey": "",
-       "long": "49:18",
+       "long": "59:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -263,7 +263,7 @@
       "name": "Real Zaragoza",
       "shortName": "Real Zaragoza",
       "id": 8394,
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Burgos CF",
@@ -282,11 +282,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "4 - 0",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "61‎’‎",
        "shortKey": "",
-       "long": "51:10",
+       "long": "60:57",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -309,7 +309,7 @@
       "name": "Osasuna",
       "shortName": "Osasuna",
       "id": 8371,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -322,11 +322,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "51:30",
+       "long": "61:17",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -372,9 +372,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "60‎’‎",
        "shortKey": "",
-       "long": "49:21",
+       "long": "59:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,

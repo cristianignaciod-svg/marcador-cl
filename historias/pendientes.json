@@ -1,1 +1,224 @@
-[]
+[
+ {
+  "tipo": "resumen",
+  "id": "eng1-20261201",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "rango": "1 al 3 de diciembre",
+  "partidos": [
+   {
+    "dia": "Mar 1",
+    "local": "Coventry",
+    "visita": "Ipswich",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Chelsea",
+    "visita": "Crystal Palace",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Hull City",
+    "visita": "Nottingham F.",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Liverpool",
+    "visita": "Sunderland",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Man. City",
+    "visita": "Leeds",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Bournemouth",
+    "visita": "Brighton",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Aston Villa",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Brentford",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Newcastle",
+    "visita": "Man. United",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 3",
+    "local": "Tottenham",
+    "visita": "Fulham",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "tabla": [
+   {
+    "equipo": "Arsenal",
+    "pj": 13,
+    "dg": 10,
+    "pts": 30,
+    "pos": 1
+   },
+   {
+    "equipo": "Man. City",
+    "pj": 13,
+    "dg": 10,
+    "pts": 26,
+    "pos": 2
+   },
+   {
+    "equipo": "Liverpool",
+    "pj": 13,
+    "dg": 9,
+    "pts": 25,
+    "pos": 3
+   },
+   {
+    "equipo": "Brighton",
+    "pj": 13,
+    "dg": 16,
+    "pts": 23,
+    "pos": 4
+   },
+   {
+    "equipo": "Bournemouth",
+    "pj": 13,
+    "dg": 5,
+    "pts": 22,
+    "pos": 5
+   },
+   {
+    "equipo": "Brentford",
+    "pj": 13,
+    "dg": 13,
+    "pts": 21,
+    "pos": 6
+   },
+   {
+    "equipo": "Leeds",
+    "pj": 13,
+    "dg": 6,
+    "pts": 20,
+    "pos": 7
+   },
+   {
+    "equipo": "Tottenham",
+    "pj": 13,
+    "dg": 3,
+    "pts": 19,
+    "pos": 8
+   },
+   {
+    "equipo": "Chelsea",
+    "pj": 13,
+    "dg": 0,
+    "pts": 19,
+    "pos": 9
+   },
+   {
+    "equipo": "Newcastle",
+    "pj": 13,
+    "dg": -1,
+    "pts": 19,
+    "pos": 10
+   },
+   {
+    "equipo": "Hull City",
+    "pj": 13,
+    "dg": 3,
+    "pts": 18,
+    "pos": 11
+   },
+   {
+    "equipo": "Aston Villa",
+    "pj": 13,
+    "dg": -2,
+    "pts": 18,
+    "pos": 12
+   },
+   {
+    "equipo": "Everton",
+    "pj": 13,
+    "dg": -3,
+    "pts": 17,
+    "pos": 13
+   },
+   {
+    "equipo": "Coventry",
+    "pj": 13,
+    "dg": -9,
+    "pts": 15,
+    "pos": 14
+   },
+   {
+    "equipo": "Nottingham F.",
+    "pj": 13,
+    "dg": -5,
+    "pts": 13,
+    "pos": 15
+   },
+   {
+    "equipo": "Fulham",
+    "pj": 13,
+    "dg": -3,
+    "pts": 12,
+    "pos": 16
+   },
+   {
+    "equipo": "Ipswich",
+    "pj": 13,
+    "dg": -9,
+    "pts": 12,
+    "pos": 17
+   },
+   {
+    "equipo": "Sunderland",
+    "pj": 13,
+    "dg": -12,
+    "pts": 9,
+    "pos": 18
+   },
+   {
+    "equipo": "Man. United",
+    "pj": 13,
+    "dg": -14,
+    "pts": 8,
+    "pos": 19
+   },
+   {
+    "equipo": "Crystal Palace",
+    "pj": 13,
+    "dg": -17,
+    "pts": 7,
+    "pos": 20
+   }
+  ]
+ }
+]

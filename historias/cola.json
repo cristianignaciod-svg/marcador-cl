@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861158",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-serbia-alemania.png"
-  ],
-  "titulo": "Serbia 1–3 Alemania",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18115210052324194",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861160",
   "creado": "2026-11-13T18:58:24-03:00",
   "archivos": [
@@ -5245,5 +5232,92 @@
   "enviado": true,
   "ig_id": "18118884314112465",
   "publicado": "2026-12-03T20:01:06+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-12-01",
+  "creado": "2026-12-03T19:28:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/eng1-20261201-1.png",
+   "historias/img/2026-12-03/eng1-20261201-2.png"
+  ],
+  "titulo": "eng.1 1 al 3 de diciembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "1 al 3 de diciembre",
+  "partidos": [
+   {
+    "dia": "Mar 1",
+    "local": "Coventry",
+    "visita": "Ipswich",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Chelsea",
+    "visita": "Crystal Palace",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Hull City",
+    "visita": "Nottingham F.",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Liverpool",
+    "visita": "Sunderland",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Man. City",
+    "visita": "Leeds",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Bournemouth",
+    "visita": "Brighton",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Aston Villa",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Brentford",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 2",
+    "local": "Newcastle",
+    "visita": "Man. United",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 3",
+    "local": "Tottenham",
+    "visita": "Fulham",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]

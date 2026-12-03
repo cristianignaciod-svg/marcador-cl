@@ -995,10 +995,26 @@
        "color": null
       },
       {
+       "equipo": "Tottenham",
+       "largo": "Tottenham Hotspur",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+       "pos": 8,
+       "pj": 13,
+       "g": 5,
+       "e": 4,
+       "p": 4,
+       "gf": 15,
+       "gc": 12,
+       "dg": 3,
+       "pts": 19,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Chelsea",
        "largo": "Chelsea",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 13,
        "g": 6,
        "e": 1,
@@ -1014,7 +1030,7 @@
        "equipo": "Newcastle",
        "largo": "Newcastle United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 13,
        "g": 5,
        "e": 4,
@@ -1030,29 +1046,13 @@
        "equipo": "Hull City",
        "largo": "Hull City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-       "pos": 10,
+       "pos": 11,
        "pj": 13,
        "g": 4,
        "e": 6,
        "p": 3,
        "gf": 17,
        "gc": 14,
-       "dg": 3,
-       "pts": 18,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Tottenham",
-       "largo": "Tottenham Hotspur",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-       "pos": 11,
-       "pj": 12,
-       "g": 5,
-       "e": 3,
-       "p": 4,
-       "gf": 14,
-       "gc": 11,
        "dg": 3,
        "pts": 18,
        "zona": null,
@@ -1123,10 +1123,26 @@
        "color": null
       },
       {
+       "equipo": "Fulham",
+       "largo": "Fulham",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+       "pos": 16,
+       "pj": 13,
+       "g": 2,
+       "e": 6,
+       "p": 5,
+       "gf": 13,
+       "gc": 16,
+       "dg": -3,
+       "pts": 12,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Ipswich",
        "largo": "Ipswich Town",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-       "pos": 16,
+       "pos": 17,
        "pj": 13,
        "g": 3,
        "e": 3,
@@ -1135,22 +1151,6 @@
        "gc": 26,
        "dg": -9,
        "pts": 12,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Fulham",
-       "largo": "Fulham",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-       "pos": 17,
-       "pj": 12,
-       "g": 2,
-       "e": 5,
-       "p": 5,
-       "gf": 12,
-       "gc": 15,
-       "dg": -3,
-       "pts": 11,
        "zona": null,
        "color": null
       },
@@ -1205,12 +1205,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-02T20:03-03:00",
+   "actualizado": "2026-12-03T19:28-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Tottenham: ESPN 18 pts/12 PJ, FotMob 18 pts/13 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
