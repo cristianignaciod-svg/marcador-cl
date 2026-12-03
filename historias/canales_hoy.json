@@ -1,28 +1,16 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-03",
  "fuentes": [
-  "https://redgol.cl/chile/dos-seran-por-el-basico-confirman-senal-de-transmision-para-semifinales-de-la-liguilla-de-la-primera-b",
-  "https://www.encancha.cl/futbol-chileno/primera-b/2026/12/1/asi-transmitira-tnt-sports-las-semifinales-de-la-liguilla-de-ascenso-327340.html",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-miercoles-2-de-diciembre-2026/",
-  "https://www.t13.cl/noticia/deportes13/va-por-tv-asi-puedes-ver-partido-ohiggins-colo-colo-por-semifinales-copa-chile-1-12-2026",
-  "https://www.elrancaguino.cl/2026/12/02/ohiggins-vs-colo-colo-en-vivo-copa-chile-2026-semifinal-ida-relato-minuto-a-minuto/",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-man-city-vs-leeds-por-la-jornada-13-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-chelsea-vs-crystal-palace-por-la-jornada-13-de-la-premier-league-tv-y-streaming-online",
-  "https://www.alairelibre.cl/futbol/chelsea-vs-crystal-palace-horario-donde-ver-premier-league-2026/",
-  "https://www.goal.com/es-cl/noticias/newcastle-united-vs-manchester-united-en-directo-hoy-donde-ver-el-partido-por-television-y-streaming/bltd98762b876d33dbe",
-  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17583472/manchester-united-vs-newcastle-fecha-13-premier-league-equipo-fecha-hora-tv-vivo",
-  "https://www.tufutbolero.com/partido/real-sociedad-real-madrid-laliga-2026-27-jornada-23",
-  "https://depor.com/futbol-internacional/espana/barcelona-vs-atletico-de-madrid-en-vivo-fecha-horarios-canales-de-transmision-en-peru-argentina-espana-y-sudamerica-via-directv-dsports-dgo-espn-y-movistar-laliga-noticia/"
+  "https://redgol.cl/udechile/va-por-tnt-el-canal-que-transmite-en-vivo-por-tv-y-online-a-u-de-chile-vs-coquimbo-unido-por-copa-chile-2026",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-jueves-3-de-diciembre-2026/",
+  "https://larepublica.pe/deportes/2026/12/03/partidos-de-hoy-jueves-3-de-diciembre-horarios-y-canales-para-ver-futbol-en-vivo-75456",
+  "https://espndeportes.espn.com/futbol/italia/nota/_/id/17587198/juventus-vs-sassuolo-cuartos-de-final-copa-italia-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.goal.com/es-mx/noticias/ver-juventus-contra-sassuolo-en-directo-hoy-quien-retransmite-el-partido-por-television-y-en-streaming/blt8e7eb362cc80c461"
  ],
  "partidos": [
-  {"local": "O'Higgins", "visita": "Colo Colo", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
-  {"local": "Recoleta", "visita": "San Luis", "tv": "TNT Sports · HBO Max", "verificado": "2_fuentes"},
-  {"local": "San Marcos", "visita": "Antofagasta", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
-  {"local": "Real Sociedad", "visita": "Real Madrid", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Barcelona", "visita": "Atlético Madrid", "tv": "DGO", "verificado": "2_fuentes"},
-  {"local": "Man. City", "visita": "Leeds", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Chelsea", "visita": "Crystal Palace", "tv": "ESPN 2 · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Newcastle", "visita": "Man. United", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Coquimbo", "visita": "U. de Chile", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"}
  ],
- "conflictos": []
+ "conflictos": [
+  {"local": "Juventus", "visita": "Sassuolo", "detalle": "ESPN y Goal dicen DSports (DIRECTV Sports Chile), Al Aire Libre dice DAZN · Paramount+ · Prime Video; RedGol no informa"}
+ ]
 }
