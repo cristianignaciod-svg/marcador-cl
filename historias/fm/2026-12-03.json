@@ -82,7 +82,7 @@
       "name": "CD Atlético Paso",
       "shortName": "CD Atlético Paso",
       "id": 1394299,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Sevilla",
@@ -100,12 +100,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "1 - 3",
       "liveTime": {
-       "short": "33‎’‎",
-       "shortKey": "",
-       "long": "32:39",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -141,10 +141,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "31‎’‎",
-       "shortKey": "",
-       "long": "30:34",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
