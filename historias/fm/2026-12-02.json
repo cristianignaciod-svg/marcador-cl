@@ -46,35 +46,22 @@
      "home": {
       "name": "San Marcos",
       "shortName": "San Marcos",
-      "id": 192433,
-      "score": 0
+      "id": 192433
      },
      "away": {
       "name": "Antofagasta",
       "shortName": "Antofagasta",
-      "id": 6201,
-      "score": 0
+      "id": 6201
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:31:26"
+       "firstHalfStarted": "03.12.2026 01:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "2‎’‎",
-       "shortKey": "",
-       "long": "1:52",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 9126
     }
@@ -1355,9 +1342,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "71‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "70:43",
+       "long": "61:14",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
