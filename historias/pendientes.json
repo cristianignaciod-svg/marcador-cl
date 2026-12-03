@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-03",
+  "fecha": "2026-12-03",
+  "grupos": [
+   {
+    "liga": "chi.copa_chi",
+    "partidos": [
+     {
+      "hora": "18:00",
+      "local": "Coquimbo Unido",
+      "visita": "U. de Chile",
+      "tv": "TNT Sports Premium · HBO Max"
+     }
+    ]
+   },
+   {
+    "liga": "esp.copa_del_rey",
+    "partidos": [
+     {
+      "hora": "15:00",
+      "local": "Atlético Paso",
+      "visita": "Sevilla",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "15:00",
+      "local": "Real Ávila",
+      "visita": "Getafe",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "17:00",
+      "local": "Amorebieta",
+      "visita": "Osasuna",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "17:00",
+      "local": "Coria",
+      "visita": "Málaga",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "17:00",
+      "local": "Real Jaen CF",
+      "visita": "Valencia",
+      "tv": "Por confirmar"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Tottenham",
+      "visita": "Fulham",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.coppa_italia",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Juventus",
+      "visita": "Sassuolo",
+      "tv": "DSports · DGO"
+     }
+    ]
+   }
+  ]
+ }
+]

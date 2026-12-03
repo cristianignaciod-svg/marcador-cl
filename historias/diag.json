@@ -54,5 +54,16 @@
   "conflictos": [
    "Juventus-Sassuolo: ESPN y Goal dicen DSports (DIRECTV Sports Chile), Al Aire Libre dice DAZN · Paramount+ · Prime Video; RedGol no informa"
   ]
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Italy U17-Belgium U17",
+   "Croatia U17-Argentina U17",
+   "Brazil U17-Morocco U17",
+   "Spain U17-Ireland U17",
+   "Ajax-FC Den Bosch",
+   "Liverpool FC-Club Atletico Peñarol"
+  ]
  }
 }

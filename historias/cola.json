@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861153",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-liechtenstein-azerbaiyan.png"
-  ],
-  "titulo": "Liechtenstein 0–1 Azerbaiyán",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17955464769319765",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861154",
   "creado": "2026-11-13T18:58:24-03:00",
   "archivos": [
@@ -5242,5 +5229,16 @@
   "enviado": false,
   "texto": "¡Noche de visitas en la Liguilla de la Primera B! 🔥\nSan Luis se impuso 3-2 a Deportes Recoleta en un partidazo de cinco goles.\nAntofagasta también ganó afuera: 2-1 ante San Marcos.\n¿Quién creen que se queda con el ascenso? 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
   "avisado": true
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-03",
+  "creado": "2026-12-03T09:21:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/agenda-2026-12-03-1.png"
+  ],
+  "titulo": "Hoy se juega (8 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
