@@ -5186,7 +5186,9 @@
   ],
   "titulo": "Tottenham 1–1 Fulham",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18085515704452337",
+  "publicado": "2026-12-03T22:39:06+00:00"
  },
  {
   "tipo": "historia",
@@ -5197,7 +5199,9 @@
   ],
   "titulo": "Amorebieta 0–3 Osasuna",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18079710746581002",
+  "publicado": "2026-12-03T22:39:06+00:00"
  },
  {
   "tipo": "historia",
@@ -5208,7 +5212,9 @@
   ],
   "titulo": "Coria 0–2 Málaga",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18140487010679408",
+  "publicado": "2026-12-03T22:39:06+00:00"
  },
  {
   "tipo": "historia",
@@ -5219,7 +5225,9 @@
   ],
   "titulo": "Real Jaen CF 0–2 Valencia",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18151140475568465",
+  "publicado": "2026-12-03T22:39:06+00:00"
  },
  {
   "tipo": "historia",
@@ -5230,6 +5238,8 @@
   ],
   "titulo": "Juventus 2–1 Sassuolo",
   "liga": "ita.coppa_italia",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18129523717926517",
+  "publicado": "2026-12-03T22:39:06+00:00"
  }
 ]
