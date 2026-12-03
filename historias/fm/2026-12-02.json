@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-02T22:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.12.2026 23:00:17",
-       "secondHalfStarted": "03.12.2026 00:05:16"
+       "firstHalfStarted": "02.12.2026 23:00:17"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
-       "shortKey": "",
-       "long": "54:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -96,8 +95,7 @@
      "status": {
       "utcTime": "2026-12-02T22:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.12.2026 23:02:50",
-       "secondHalfStarted": "03.12.2026 00:07:30"
+       "firstHalfStarted": "02.12.2026 23:02:50"
       },
       "periodLength": 45,
       "finished": false,
@@ -106,12 +104,12 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "52‎’‎",
-       "shortKey": "",
-       "long": "51:49",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1424,35 +1422,22 @@
      "home": {
       "name": "Boca Juniors",
       "shortName": "Boca Juniors",
-      "id": 10077,
-      "score": 0
+      "id": 10077
      },
      "away": {
       "name": "Club Atlético Platense",
       "shortName": "Club Atlético Platense",
-      "id": 10089,
-      "score": 0
+      "id": 10089
      },
      "status": {
       "utcTime": "2026-12-02T23:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 00:04:46"
+       "firstHalfStarted": "03.12.2026 00:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "10‎’‎",
-       "shortKey": "",
-       "long": "9:53",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 9305
     }
