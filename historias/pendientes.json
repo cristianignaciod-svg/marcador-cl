@@ -1,224 +1,231 @@
 [
  {
-  "tipo": "resumen",
-  "id": "eng1-20261201",
+  "id": "eng1-tottenham-fulham",
   "liga": "eng.1",
   "fase": "",
   "fecha": "2026-12-03",
-  "rango": "1 al 3 de diciembre",
-  "partidos": [
+  "local": "Tottenham",
+  "visita": "Fulham",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
    {
-    "dia": "Mar 1",
-    "local": "Coventry",
-    "visita": "Ipswich",
-    "gl": 2,
-    "gv": 0
+    "min": "21'",
+    "jugador": "Rodrigo Muniz",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
    },
    {
-    "dia": "Mié 2",
-    "local": "Chelsea",
-    "visita": "Crystal Palace",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Hull City",
-    "visita": "Nottingham F.",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Liverpool",
-    "visita": "Sunderland",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Man. City",
-    "visita": "Leeds",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Bournemouth",
-    "visita": "Brighton",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Aston Villa",
-    "visita": "Everton",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Brentford",
-    "visita": "Arsenal",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Newcastle",
-    "visita": "Man. United",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 3",
-    "local": "Tottenham",
-    "visita": "Fulham",
-    "gl": 1,
-    "gv": 1
+    "min": "60'",
+    "jugador": "Lucas Bergvall",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    }
   ],
-  "tabla": [
+  "tarjetas": [
    {
-    "equipo": "Arsenal",
-    "pj": 13,
-    "dg": 10,
-    "pts": 30,
-    "pos": 1
+    "min": "10'",
+    "jugador": "Jan Paul van Hecke",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Man. City",
-    "pj": 13,
-    "dg": 10,
-    "pts": 26,
-    "pos": 2
+    "min": "32'",
+    "jugador": "David Affengruber",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Liverpool",
-    "pj": 13,
-    "dg": 9,
-    "pts": 25,
-    "pos": 3
-   },
-   {
-    "equipo": "Brighton",
-    "pj": 13,
-    "dg": 16,
-    "pts": 23,
-    "pos": 4
-   },
-   {
-    "equipo": "Bournemouth",
-    "pj": 13,
-    "dg": 5,
-    "pts": 22,
-    "pos": 5
-   },
-   {
-    "equipo": "Brentford",
-    "pj": 13,
-    "dg": 13,
-    "pts": 21,
-    "pos": 6
-   },
-   {
-    "equipo": "Leeds",
-    "pj": 13,
-    "dg": 6,
-    "pts": 20,
-    "pos": 7
-   },
-   {
-    "equipo": "Tottenham",
-    "pj": 13,
-    "dg": 3,
-    "pts": 19,
-    "pos": 8
-   },
-   {
-    "equipo": "Chelsea",
-    "pj": 13,
-    "dg": 0,
-    "pts": 19,
-    "pos": 9
-   },
-   {
-    "equipo": "Newcastle",
-    "pj": 13,
-    "dg": -1,
-    "pts": 19,
-    "pos": 10
-   },
-   {
-    "equipo": "Hull City",
-    "pj": 13,
-    "dg": 3,
-    "pts": 18,
-    "pos": 11
-   },
-   {
-    "equipo": "Aston Villa",
-    "pj": 13,
-    "dg": -2,
-    "pts": 18,
-    "pos": 12
-   },
-   {
-    "equipo": "Everton",
-    "pj": 13,
-    "dg": -3,
-    "pts": 17,
-    "pos": 13
-   },
-   {
-    "equipo": "Coventry",
-    "pj": 13,
-    "dg": -9,
-    "pts": 15,
-    "pos": 14
-   },
-   {
-    "equipo": "Nottingham F.",
-    "pj": 13,
-    "dg": -5,
-    "pts": 13,
-    "pos": 15
-   },
-   {
-    "equipo": "Fulham",
-    "pj": 13,
-    "dg": -3,
-    "pts": 12,
-    "pos": 16
-   },
-   {
-    "equipo": "Ipswich",
-    "pj": 13,
-    "dg": -9,
-    "pts": 12,
-    "pos": 17
-   },
-   {
-    "equipo": "Sunderland",
-    "pj": 13,
-    "dg": -12,
-    "pts": 9,
-    "pos": 18
-   },
-   {
-    "equipo": "Man. United",
-    "pj": 13,
-    "dg": -14,
-    "pts": 8,
-    "pos": 19
-   },
-   {
-    "equipo": "Crystal Palace",
-    "pj": 13,
-    "dg": -17,
-    "pts": 7,
-    "pos": 20
+    "min": "90+3'",
+    "jugador": "Bernd Leno",
+    "lado": "visita",
+    "tipo": "amarilla"
    }
-  ]
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "espcopa_del_rey-amorebieta-osasuna",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Amorebieta",
+  "visita": "Osasuna",
+  "gl": 0,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "32'",
+    "jugador": "Romain Del Castillo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Lucas Torró",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "53'",
+    "jugador": "Raúl García",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Javier Entrecanales Monasterio",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Iker Muñoz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Unai Santos",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "espcopa_del_rey-coria-malaga",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Coria",
+  "visita": "Málaga",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "48'",
+    "jugador": "Juani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Juani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "espcopa_del_rey-real-jaen-cf-valencia",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Real Jaen CF",
+  "visita": "Valencia",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "47'",
+    "jugador": "Harvey Elliott",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "68'",
+    "jugador": "Jaume Pol",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "90+1'",
+    "jugador": "Aaron Mayol",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Javi Moyano",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "itacoppa_italia-juventus-sassuolo",
+  "liga": "ita.coppa_italia",
+  "fase": "",
+  "fecha": "2026-12-03",
+  "local": "Juventus",
+  "visita": "Sassuolo",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "11'",
+    "jugador": "Douglas Luiz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "21'",
+    "jugador": "Juan Cabal",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "43'",
+    "jugador": "Randal Kolo Muani",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "54'",
+    "jugador": "Sebastiano Esposito",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Edon Zhegrova",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Cas Odenthal",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  }
 ]

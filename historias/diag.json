@@ -48,23 +48,10 @@
    "401932277 STATUS_FULL_TIME 2026-12-02T23:00Z"
   ]
  },
- "cruce": {
-  "eng.1:401878749": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401936418": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401936407": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401936410": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ita.coppa_italia:401912261": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
+ "sin_escudo": [
+  "esp.copa_del_rey: Coria",
+  "esp.copa_del_rey: Real Jaen CF"
+ ],
  "canales": {
   "redgol": 0,
   "fotmob": 10,

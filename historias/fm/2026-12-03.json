@@ -25,7 +25,8 @@
      "status": {
       "utcTime": "2026-12-03T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 22:03:14"
+       "firstHalfStarted": "03.12.2026 22:03:14",
+       "secondHalfStarted": "03.12.2026 23:10:42"
       },
       "periodLength": 45,
       "finished": false,
@@ -34,12 +35,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "17‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "16:31",
+       "long": "62:39",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -76,19 +77,16 @@
        "secondHalfStarted": "03.12.2026 22:03:21"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "62‎’‎",
-       "shortKey": "",
-       "long": "61:25",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -189,7 +187,7 @@
       "name": "Málaga",
       "shortName": "Málaga",
       "id": 9864,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -198,19 +196,16 @@
        "secondHalfStarted": "03.12.2026 22:01:46"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "64‎’‎",
-       "shortKey": "",
-       "long": "63:01",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -229,7 +224,7 @@
       "name": "Valencia",
       "shortName": "Valencia",
       "id": 10267,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -238,19 +233,16 @@
        "secondHalfStarted": "03.12.2026 22:05:42"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "60‎’‎",
-       "shortKey": "",
-       "long": "59:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -263,7 +255,7 @@
       "name": "Real Zaragoza",
       "shortName": "Real Zaragoza",
       "id": 8394,
-      "score": 4
+      "score": 5
      },
      "away": {
       "name": "Burgos CF",
@@ -278,19 +270,16 @@
        "secondHalfStarted": "03.12.2026 22:03:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "4 - 0",
-      "liveTime": {
-       "short": "61‎’‎",
-       "shortKey": "",
-       "long": "60:57",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "5 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -318,19 +307,16 @@
        "secondHalfStarted": "03.12.2026 22:03:30"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "62‎’‎",
-       "shortKey": "",
-       "long": "61:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -366,19 +352,16 @@
        "secondHalfStarted": "03.12.2026 22:05:42"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "60‎’‎",
-       "shortKey": "",
-       "long": "59:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 141

@@ -1,149 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861160",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-eslovaquia-islas-feroe.png"
-  ],
-  "titulo": "Eslovaquia 2–2 Islas Feroe",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17913791646592589",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861156",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-eslovenia-suiza.png"
-  ],
-  "titulo": "Eslovenia 0–0 Suiza",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18135444626500039",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "uefa.nations:2026-11-13",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-20261113-1.png"
-  ],
-  "titulo": "uefa.nations 13 de noviembre",
-  "liga": "uefa.nations",
-  "fase": "",
-  "rango": "13 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 13",
-    "local": "Moldavia",
-    "visita": "Kazajistán",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Andorra",
-    "visita": "Gibraltar",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Bulgaria",
-    "visita": "Islandia",
-    "gl": 0,
-    "gv": 5
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Liechtenstein",
-    "visita": "Azerbaiyán",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Luxemburgo",
-    "visita": "Estonia",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Países Bajos",
-    "visita": "Grecia",
-    "gl": 7,
-    "gv": 0
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Escocia",
-    "visita": "North Macedonia",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Serbia",
-    "visita": "Alemania",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Eslovaquia",
-    "visita": "Islas Feroe",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Eslovenia",
-    "visita": "Suiza",
-    "gl": 0,
-    "gv": 0
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Viernes de goleadas en la Nations League! 🔥 Países Bajos le pasó por encima a Grecia con un 7-0 que no deja dudas.\nIslandia también la rompió de visita: 0-5 ante Bulgaria. Y Alemania sacó carácter para ganarle 1-3 a Serbia en Belgrado.\nOjo con el 0-0 entre Eslovenia y Suiza y el 2-2 de Eslovaquia con Islas Feroe.\n¿Cuál fue el resultado que más los sorprendió? 👇\n\n#MarcadorCL #Futbol #NationsLeague #UNL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18079491416440948",
-  "publicado": "2026-11-13T22:49:22+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401930876",
-  "creado": "2026-11-13T22:04:19-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-argentina-uruguay.png"
-  ],
-  "titulo": "Argentina 1–2 Uruguay",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18104630960538300",
-  "publicado": "2026-11-14T01:05:27+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401921325",
-  "creado": "2026-11-13T23:12:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-colombia-chile.png"
-  ],
-  "titulo": "Colombia 1–0 Chile",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "17989391148118743",
-  "publicado": "2026-11-14T02:13:21+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fifa.friendly:401930898",
   "creado": "2026-11-13T23:12:49-03:00",
   "archivos": [
@@ -5318,6 +5175,61 @@
    }
   ],
   "sin_tabla": false,
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878749",
+  "creado": "2026-12-03T19:38:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/eng1-tottenham-fulham.png"
+  ],
+  "titulo": "Tottenham 1–1 Fulham",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936418",
+  "creado": "2026-12-03T19:38:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/espcopa_del_rey-amorebieta-osasuna.png"
+  ],
+  "titulo": "Amorebieta 0–3 Osasuna",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936407",
+  "creado": "2026-12-03T19:38:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/espcopa_del_rey-coria-malaga.png"
+  ],
+  "titulo": "Coria 0–2 Málaga",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401936410",
+  "creado": "2026-12-03T19:38:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/espcopa_del_rey-real-jaen-cf-valencia.png"
+  ],
+  "titulo": "Real Jaen CF 0–2 Valencia",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.coppa_italia:401912261",
+  "creado": "2026-12-03T19:38:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/itacoppa_italia-juventus-sassuolo.png"
+  ],
+  "titulo": "Juventus 2–1 Sassuolo",
+  "liga": "ita.coppa_italia",
   "enviado": false
  }
 ]
