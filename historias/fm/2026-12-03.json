@@ -54,7 +54,7 @@
       "name": "Fulham",
       "shortName": "Fulham",
       "id": 9879,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -66,11 +66,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "20:53",
+       "long": "10:58",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -189,9 +189,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "20:43",
+       "long": "10:33",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -228,9 +228,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "9‎’‎",
        "shortKey": "",
-       "long": "18:19",
+       "long": "8:09",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -267,9 +267,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "20:23",
+       "long": "10:13",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -306,9 +306,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "10‎’‎",
        "shortKey": "",
-       "long": "20:08",
+       "long": "9:58",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -333,13 +333,13 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -351,11 +351,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "22‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "21:02",
+       "long": "10:48",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
