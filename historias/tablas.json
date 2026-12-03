@@ -2417,7 +2417,7 @@
        "dg": 6,
        "pts": 58,
        "zona": null,
-       "color": "#0046A7"
+       "color": null
       },
       {
        "equipo": "Santos",
@@ -2433,7 +2433,7 @@
        "dg": 5,
        "pts": 56,
        "zona": null,
-       "color": "#0046A7"
+       "color": null
       },
       {
        "equipo": "Red Bull Bragantino",
@@ -2513,7 +2513,7 @@
        "dg": 3,
        "pts": 47,
        "zona": null,
-       "color": null
+       "color": "#0046A7"
       },
       {
        "equipo": "Coritiba",
@@ -2529,7 +2529,7 @@
        "dg": -11,
        "pts": 47,
        "zona": null,
-       "color": null
+       "color": "#0046A7"
       },
       {
        "equipo": "Vitória",
@@ -2646,7 +2646,7 @@
      ]
     }
    ],
-   "actualizado": "2026-12-03T05:29-03:00",
+   "actualizado": "2026-12-03T05:39-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
