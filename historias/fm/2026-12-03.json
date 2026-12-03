@@ -81,35 +81,22 @@
      "home": {
       "name": "CD Atlético Paso",
       "shortName": "CD Atlético Paso",
-      "id": 1394299,
-      "score": 0
+      "id": 1394299
      },
      "away": {
       "name": "Sevilla",
       "shortName": "Sevilla",
-      "id": 8302,
-      "score": 3
+      "id": 8302
      },
      "status": {
       "utcTime": "2026-12-03T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 19:00:14"
+       "firstHalfStarted": "03.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "33‎’‎",
-       "shortKey": "",
-       "long": "32:39",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -120,35 +107,22 @@
      "home": {
       "name": "Real Ávila",
       "shortName": "Real Ávila",
-      "id": 189689,
-      "score": 0
+      "id": 189689
      },
      "away": {
       "name": "Getafe",
       "shortName": "Getafe",
-      "id": 8305,
-      "score": 0
+      "id": 8305
      },
      "status": {
       "utcTime": "2026-12-03T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 19:02:19"
+       "firstHalfStarted": "03.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "31‎’‎",
-       "shortKey": "",
-       "long": "30:34",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
