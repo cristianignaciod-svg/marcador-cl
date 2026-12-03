@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fifa.friendly:401930898",
-  "creado": "2026-11-13T23:12:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-ecuador-costa-rica.png"
-  ],
-  "titulo": "Ecuador 2–0 Costa Rica",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18164807569544757",
-  "publicado": "2026-11-14T02:13:21+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fifa.friendly:401930878",
   "creado": "2026-11-14T00:11:08-03:00",
   "archivos": [
@@ -5244,5 +5231,16 @@
   "enviado": true,
   "ig_id": "18129523717926517",
   "publicado": "2026-12-03T22:39:06+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.copa_chi:401936514",
+  "creado": "2026-12-03T20:09:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-03/chicopa_chi-coquimbo-unido-u-de-chile.png"
+  ],
+  "titulo": "Coquimbo Unido 0–2 U. de Chile",
+  "liga": "chi.copa_chi",
+  "enviado": false
  }
 ]
