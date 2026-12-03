@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "id": "chicopa_chi-o-higgins-colo-colo",
+  "liga": "chi.copa_chi",
+  "fase": "Ida",
+  "fecha": "2026-12-02",
+  "local": "O'Higgins",
+  "visita": "Colo-Colo",
+  "gl": 2,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Maxi Romero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "13'",
+    "jugador": "Álvaro Madrid",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "Francisco Marchant",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Esteban Moreira",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "70'",
+    "jugador": "Ignacio Schor",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "73'",
+    "jugador": "Lautaro Pastran",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Lautaro Pastran",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "1'",
+    "jugador": "Thiago Vecino",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "28'",
+    "jugador": "Jeyson Rojas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Leandro Díaz",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Juan Leiva",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
