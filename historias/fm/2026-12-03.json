@@ -47,22 +47,35 @@
      "home": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586
+      "id": 8586,
+      "score": 0
      },
      "away": {
       "name": "Fulham",
       "shortName": "Fulham",
-      "id": 9879
+      "id": 9879,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:00:23"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:53",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -88,27 +101,25 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 3
+      "score": 8
      },
      "status": {
       "utcTime": "2026-12-03T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 19:00:14"
+       "firstHalfStarted": "03.12.2026 19:00:14",
+       "secondHalfStarted": "03.12.2026 20:09:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 3",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 8",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -121,7 +132,7 @@
       "name": "Real Ávila",
       "shortName": "Real Ávila",
       "id": 189689,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Getafe",
@@ -132,22 +143,20 @@
      "status": {
       "utcTime": "2026-12-03T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 19:02:19"
+       "firstHalfStarted": "03.12.2026 19:02:19",
+       "secondHalfStarted": "03.12.2026 20:03:11"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -159,22 +168,35 @@
      "home": {
       "name": "CD Coria",
       "shortName": "CD Coria",
-      "id": 189807
+      "id": 189807,
+      "score": 0
      },
      "away": {
       "name": "Málaga",
       "shortName": "Málaga",
-      "id": 9864
+      "id": 9864,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:00:50"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:43",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     },
@@ -185,22 +207,35 @@
      "home": {
       "name": "Real Jaén",
       "shortName": "Real Jaén",
-      "id": 7799
+      "id": 7799,
+      "score": 0
      },
      "away": {
       "name": "Valencia",
       "shortName": "Valencia",
-      "id": 10267
+      "id": 10267,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:03:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:19",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     },
@@ -211,22 +246,35 @@
      "home": {
       "name": "Real Zaragoza",
       "shortName": "Real Zaragoza",
-      "id": 8394
+      "id": 8394,
+      "score": 0
      },
      "away": {
       "name": "Burgos CF",
       "shortName": "Burgos CF",
-      "id": 7876
+      "id": 7876,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:01:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:23",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     },
@@ -237,22 +285,35 @@
      "home": {
       "name": "SD Amorebieta",
       "shortName": "SD Amorebieta",
-      "id": 189624
+      "id": 189624,
+      "score": 0
      },
      "away": {
       "name": "Osasuna",
       "shortName": "Osasuna",
-      "id": 8371
+      "id": 8371,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:01:25"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:08",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     }
@@ -271,22 +332,35 @@
      "home": {
       "name": "Juventus",
       "shortName": "Juventus",
-      "id": 9885
+      "id": 9885,
+      "score": 1
      },
      "away": {
       "name": "Sassuolo",
       "shortName": "Sassuolo",
-      "id": 7943
+      "id": 7943,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 21:00:00"
+       "firstHalfStarted": "03.12.2026 21:00:35"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "22‎’‎",
+       "shortKey": "",
+       "long": "21:02",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 141
     }
