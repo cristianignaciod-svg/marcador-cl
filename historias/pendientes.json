@@ -1,1 +1,87 @@
-[]
+[
+ {
+  "id": "argcopa-boca-juniors-platense",
+  "liga": "arg.copa",
+  "fase": "",
+  "fecha": "2026-12-02",
+  "local": "Boca Juniors",
+  "visita": "Platense",
+  "gl": 3,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "19'",
+    "jugador": "Sebastián Villa",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Alan Velasco",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Adam Bareiro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "14'",
+    "jugador": "Milton Delgado",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "49'",
+    "jugador": "Maximiliano Amarfil",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Adam Bareiro",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Martín Barrios",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Pablo Thomaz",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Ignacio Vázquez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Leandro Paredes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Franco Zapiola",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

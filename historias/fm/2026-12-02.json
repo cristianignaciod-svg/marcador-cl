@@ -53,26 +53,27 @@
       "name": "Antofagasta",
       "shortName": "Antofagasta",
       "id": 6201,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:31:26"
+       "firstHalfStarted": "03.12.2026 01:31:26",
+       "secondHalfStarted": "03.12.2026 02:36:38"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "59‎’‎",
        "shortKey": "",
-       "long": "1:52",
+       "long": "58:55",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -480,22 +481,36 @@
      "home": {
       "name": "Athletico Paranaense",
       "shortName": "Athletico Paranaense",
-      "id": 10273
+      "id": 10273,
+      "score": 1
      },
      "away": {
       "name": "São Paulo",
       "shortName": "São Paulo",
-      "id": 10277
+      "id": 10277,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:03",
+       "secondHalfStarted": "03.12.2026 02:41:40"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:04",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -506,22 +521,36 @@
      "home": {
       "name": "Bahia",
       "shortName": "Bahia",
-      "id": 7877
+      "id": 7877,
+      "score": 1
      },
      "away": {
       "name": "Atlético-MG",
       "shortName": "Atlético-MG",
-      "id": 10272
+      "id": 10272,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:08",
+       "secondHalfStarted": "03.12.2026 02:41:40"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:04",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -532,22 +561,36 @@
      "home": {
       "name": "Cruzeiro",
       "shortName": "Cruzeiro",
-      "id": 9781
+      "id": 9781,
+      "score": 0
      },
      "away": {
       "name": "Internacional",
       "shortName": "Internacional",
-      "id": 8702
+      "id": 8702,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:02",
+       "secondHalfStarted": "03.12.2026 02:41:34"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:10",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -558,22 +601,36 @@
      "home": {
       "name": "Flamengo",
       "shortName": "Flamengo",
-      "id": 9770
+      "id": 9770,
+      "score": 0
      },
      "away": {
       "name": "Chapecoense",
       "shortName": "Chapecoense",
-      "id": 197693
+      "id": 197693,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:05",
+       "secondHalfStarted": "03.12.2026 02:36:32"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "60‎’‎",
+       "shortKey": "",
+       "long": "59:12",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -584,22 +641,36 @@
      "home": {
       "name": "Grêmio",
       "shortName": "Grêmio",
-      "id": 9769
+      "id": 9769,
+      "score": 0
      },
      "away": {
       "name": "Mirassol",
       "shortName": "Mirassol",
-      "id": 163782
+      "id": 163782,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:12",
+       "secondHalfStarted": "03.12.2026 02:41:44"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:00",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -610,22 +681,36 @@
      "home": {
       "name": "Palmeiras",
       "shortName": "Palmeiras",
-      "id": 10283
+      "id": 10283,
+      "score": 0
      },
      "away": {
       "name": "Coritiba",
       "shortName": "Coritiba",
-      "id": 9767
+      "id": 9767,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:11",
+       "secondHalfStarted": "03.12.2026 02:41:49"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "54‎’‎",
+       "shortKey": "",
+       "long": "53:55",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -636,22 +721,36 @@
      "home": {
       "name": "RB Bragantino",
       "shortName": "RB Bragantino",
-      "id": 109705
+      "id": 109705,
+      "score": 0
      },
      "away": {
       "name": "Fluminense",
       "shortName": "Fluminense",
-      "id": 9863
+      "id": 9863,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:06",
+       "secondHalfStarted": "03.12.2026 02:41:41"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:03",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -662,22 +761,36 @@
      "home": {
       "name": "Remo",
       "shortName": "Remo",
-      "id": 1626
+      "id": 1626,
+      "score": 0
      },
      "away": {
       "name": "Corinthians",
       "shortName": "Corinthians",
-      "id": 9808
+      "id": 9808,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:33:58",
+       "secondHalfStarted": "03.12.2026 02:41:36"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:08",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -688,22 +801,36 @@
      "home": {
       "name": "Santos",
       "shortName": "Santos",
-      "id": 8514
+      "id": 8514,
+      "score": 3
      },
      "away": {
       "name": "Botafogo",
       "shortName": "Botafogo",
-      "id": 8517
+      "id": 8517,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:07",
+       "secondHalfStarted": "03.12.2026 02:41:43"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "3 - 0",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:01",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     },
@@ -714,22 +841,36 @@
      "home": {
       "name": "Vasco da Gama",
       "shortName": "Vasco da Gama",
-      "id": 10276
+      "id": 10276,
+      "score": 3
      },
      "away": {
       "name": "Vitória",
       "shortName": "Vitória",
-      "id": 7733
+      "id": 7733,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T00:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "03.12.2026 01:30:00"
+       "firstHalfStarted": "03.12.2026 01:34:02",
+       "secondHalfStarted": "03.12.2026 02:41:35"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "3 - 0",
+      "liveTime": {
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:09",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 268
     }
@@ -1334,7 +1475,7 @@
       "name": "Boca Juniors",
       "shortName": "Boca Juniors",
       "id": 10077,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Club Atlético Platense",
@@ -1343,25 +1484,18 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-02T23:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "03.12.2026 00:04:46",
-       "secondHalfStarted": "03.12.2026 01:07:36"
-      },
-      "periodLength": 45,
-      "finished": false,
+      "utcTime": "2026-12-02T23:00:00Z",
+      "timezone": "UTC",
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "71‎’‎",
-       "shortKey": "",
-       "long": "70:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 9305

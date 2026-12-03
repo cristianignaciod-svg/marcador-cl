@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861159",
-  "creado": "2026-11-13T18:38:37-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-paises-bajos-grecia.png"
-  ],
-  "titulo": "Países Bajos 7–0 Grecia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18110168090302339",
-  "publicado": "2026-11-13T21:39:09+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861155",
   "creado": "2026-11-13T18:58:24-03:00",
   "archivos": [
@@ -5224,5 +5211,16 @@
   "enviado": true,
   "ig_id": "18099115727484271",
   "publicado": "2026-12-03T00:43:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "arg.copa:401932277",
+  "creado": "2026-12-02T22:50:15-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/argcopa-boca-juniors-platense.png"
+  ],
+  "titulo": "Boca Juniors 3–0 Platense",
+  "liga": "arg.copa",
+  "enviado": false
  }
 ]
