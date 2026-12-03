@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861155",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-andorra-gibraltar.png"
-  ],
-  "titulo": "Andorra 2–0 Gibraltar",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,134,247,943,759,825 cannot be found.\",\"fbtrace_id\":\"ASxbdtuc9jLwzvewutks5zZ\"}}",
-  "intentos": 1,
-  "ig_id": "18203549182377965",
-  "publicado": "2026-11-13T22:10:49+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861157",
-  "creado": "2026-11-13T18:58:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/uefanations-bulgaria-islandia.png"
-  ],
-  "titulo": "Bulgaria 0–5 Islandia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18658673938049724",
-  "publicado": "2026-11-13T21:58:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861153",
   "creado": "2026-11-13T18:58:24-03:00",
   "archivos": [
@@ -5224,5 +5196,47 @@
   "enviado": true,
   "ig_id": "18128043275315364",
   "publicado": "2026-12-03T01:51:22+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000024892",
+  "creado": "2026-12-02T23:50:22-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/chipb-san-marcos-antofagasta.png"
+  ],
+  "titulo": "San Marcos 1–2 Antofagasta",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "chi.pb:2026-12-02",
+  "creado": "2026-12-02T23:50:22-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/chipb-20261202-1.png",
+   "historias/img/2026-12-02/chipb-20261202-2.png"
+  ],
+  "titulo": "Primera B Liguilla · Semifinal",
+  "liga": "chi.pb",
+  "fase": "Liguilla · Semifinal",
+  "rango": "2 al 2 de diciembre",
+  "partidos": [
+   {
+    "dia": "Mié 2",
+    "local": "Deportes Recoleta",
+    "visita": "San Luis",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Mié 2",
+    "local": "San Marcos",
+    "visita": "Antofagasta",
+    "gl": 1,
+    "gv": 2
+   }
+  ],
+  "enviado": false
  }
 ]
