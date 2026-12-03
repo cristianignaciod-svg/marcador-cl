@@ -2401,7 +2401,7 @@
        "dg": 6,
        "pts": 60,
        "zona": null,
-       "color": "#FFD908"
+       "color": "#2AD572"
       },
       {
        "equipo": "Athletico Paranaense",
@@ -2417,7 +2417,7 @@
        "dg": 6,
        "pts": 58,
        "zona": null,
-       "color": null
+       "color": "#FFD908"
       },
       {
        "equipo": "Santos",
@@ -2433,7 +2433,7 @@
        "dg": 5,
        "pts": 56,
        "zona": null,
-       "color": null
+       "color": "#FFD908"
       },
       {
        "equipo": "Red Bull Bragantino",
@@ -2577,7 +2577,7 @@
        "dg": -8,
        "pts": 44,
        "zona": null,
-       "color": null
+       "color": "#2AD572"
       },
       {
        "equipo": "Botafogo",
@@ -2646,7 +2646,7 @@
      ]
     }
    ],
-   "actualizado": "2026-12-03T05:39-03:00",
+   "actualizado": "2026-12-03T09:42-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
