@@ -1,55 +1,5 @@
 {
  "dias": {
-  "2026-12-02": [
-   {
-    "local": "O'Higgins",
-    "visita": "Colo Colo",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Recoleta",
-    "visita": "San Luis",
-    "tv": "TNT Sports · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "San Marcos",
-    "visita": "Antofagasta",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Real Sociedad",
-    "visita": "Real Madrid",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Barcelona",
-    "visita": "Atlético Madrid",
-    "tv": "DGO",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. City",
-    "visita": "Leeds",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Chelsea",
-    "visita": "Crystal Palace",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Newcastle",
-    "visita": "Man. United",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-03": [
    {
     "local": "Tottenham Hotspur",
@@ -94,6 +44,60 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Athletico Paranaense",
+    "visita": "São Paulo",
+    "tv": "Fanatiz",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bahia",
+    "visita": "Atlético-MG",
+    "tv": "Fanatiz",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Cruzeiro",
+    "visita": "Internacional",
+    "tv": "Fanatiz · Fanatiz YouTube",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Grêmio",
+    "visita": "Mirassol",
+    "tv": "Fanatiz YouTube · Fanatiz1",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Palmeiras",
+    "visita": "Coritiba",
+    "tv": "Fanatiz",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "RB Bragantino",
+    "visita": "Fluminense",
+    "tv": "Fanatiz",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Santos",
+    "visita": "Botafogo",
+    "tv": "Fanatiz · Fanatiz YouTube",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Vasco da Gama",
+    "visita": "Vitória",
+    "tv": "Fanatiz",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "San Marcos",
+    "visita": "Antofagasta",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "C.S. Cartaginés",
     "visita": "LD Alajuelense",
     "tv": "Disney+ Premium",
@@ -108,6 +112,62 @@
    {
     "local": "Liverpool FC",
     "visita": "Club Atletico Peñarol",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-04": [
+   {
+    "local": "Deportivo Alavés",
+    "visita": "Espanyol",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bologna",
+    "visita": "Roma",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayern München",
+    "visita": "Paderborn",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Toulouse",
+    "visita": "Paris Saint-Germain",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Japan U17",
+    "visita": "Colombia U17",
+    "tv": "DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arminia Bielefeld",
+    "visita": "Dynamo Dresden",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Energie Cottbus",
+    "visita": "VfL Osnabrück",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sporting CP",
+    "visita": "Marítimo",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Galatasaray",
+    "visita": "Rizespor",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
