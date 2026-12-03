@@ -21,7 +21,7 @@
   "conmebol.libertadores": [],
   "chi.copa_chi": [
    "401936515 STATUS_FULL_TIME 2026-12-02T22:00Z",
-   "401936514 STATUS_HALFTIME 2026-12-03T21:00Z"
+   "401936514 STATUS_SECOND_HALF 2026-12-03T21:00Z"
   ],
   "esp.copa_del_rey": [
    "401936412 STATUS_FINAL_AET 2026-12-02T17:30Z",
@@ -48,10 +48,6 @@
    "401932277 STATUS_FULL_TIME 2026-12-02T23:00Z"
   ]
  },
- "sin_escudo": [
-  "esp.copa_del_rey: Coria",
-  "esp.copa_del_rey: Real Jaen CF"
- ],
  "canales": {
   "redgol": 0,
   "fotmob": 10,
