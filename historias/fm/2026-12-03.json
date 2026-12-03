@@ -20,7 +20,7 @@
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
       "id": 6310,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-03T21:00:00.000Z",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "7‎’‎",
        "shortKey": "",
-       "long": "45:48",
+       "long": "6:28",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -61,7 +61,7 @@
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
       "id": 8586,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Fulham",
@@ -80,11 +80,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "91‎’‎",
+       "short": "52‎’‎",
        "shortKey": "",
-       "long": "90:44",
+       "long": "51:24",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -189,7 +189,7 @@
       "name": "Málaga",
       "shortName": "Málaga",
       "id": 9864,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -202,11 +202,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "93‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "92:37",
+       "long": "53:14",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -229,7 +229,7 @@
       "name": "Valencia",
       "shortName": "Valencia",
       "id": 10267,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -242,11 +242,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "89‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "88:41",
+       "long": "49:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -263,7 +263,7 @@
       "name": "Real Zaragoza",
       "shortName": "Real Zaragoza",
       "id": 8394,
-      "score": 5
+      "score": 3
      },
      "away": {
       "name": "Burgos CF",
@@ -278,16 +278,19 @@
        "secondHalfStarted": "03.12.2026 22:03:50"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "5 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "3 - 0",
+      "liveTime": {
+       "short": "52‎’‎",
+       "shortKey": "",
+       "long": "51:10",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 138
@@ -306,7 +309,7 @@
       "name": "Osasuna",
       "shortName": "Osasuna",
       "id": 8371,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -319,11 +322,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "91‎’‎",
+       "short": "52‎’‎",
        "shortKey": "",
-       "long": "90:53",
+       "long": "51:30",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -369,9 +372,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "89‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "88:45",
+       "long": "49:21",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
