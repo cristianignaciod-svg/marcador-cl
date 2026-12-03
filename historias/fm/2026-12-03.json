@@ -34,9 +34,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "27‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "26:08",
+       "long": "45:48",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -82,9 +82,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "72‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "71:04",
+       "long": "90:44",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -189,7 +189,7 @@
       "name": "Málaga",
       "shortName": "Málaga",
       "id": 9864,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-03T20:00:00.000Z",
@@ -202,11 +202,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "73‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "72:52",
+       "long": "92:37",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -244,9 +244,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "68:56",
+       "long": "88:41",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -263,7 +263,7 @@
       "name": "Real Zaragoza",
       "shortName": "Real Zaragoza",
       "id": 8394,
-      "score": 4
+      "score": 5
      },
      "away": {
       "name": "Burgos CF",
@@ -278,19 +278,16 @@
        "secondHalfStarted": "03.12.2026 22:03:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "4 - 0",
-      "liveTime": {
-       "short": "71‎’‎",
-       "shortKey": "",
-       "long": "70:48",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "5 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -324,9 +321,9 @@
       "ongoing": true,
       "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "72‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "71:08",
+       "long": "90:53",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -372,9 +369,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "68:59",
+       "long": "88:45",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
