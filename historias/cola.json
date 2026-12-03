@@ -5207,7 +5207,9 @@
   "titulo": "San Marcos 1–2 Antofagasta",
   "liga": "chi.pb",
   "sin_goleadores": false,
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17932707906177951",
+  "publicado": "2026-12-03T02:50:54+00:00"
  },
  {
   "tipo": "resumen",
