@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fifa.friendly:401916338",
-  "creado": "2026-11-13T11:19:32-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-singapur-paraguay.png"
-  ],
-  "titulo": "Singapur 1–4 Paraguay",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18128481364687422",
-  "publicado": "2026-11-13T14:20:21+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861162",
   "creado": "2026-11-13T15:53:18-03:00",
   "archivos": [
@@ -5223,5 +5210,17 @@
   "enviado": false,
   "texto": "¡Paliza merengue! 🔥 El Real Madrid visitó a la Real Sociedad y le metió 4 sin recibir ninguno.\n\nReal Sociedad 0-4 Real Madrid\nBarcelona 2-1 Atlético\n\nEl Barça se quedó con el duelo de grandes ante el Atlético en un partido apretado.\n\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
   "avisado": true
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000024891",
+  "creado": "2026-12-02T21:12:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-02/chipb-deportes-recoleta-san-luis.png"
+  ],
+  "titulo": "Deportes Recoleta 2–3 San Luis",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
  }
 ]
