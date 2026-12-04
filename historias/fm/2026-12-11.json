@@ -1,0 +1,128 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5868164,
+     "home": {
+      "name": "Elche",
+      "shortName": "Elche",
+      "id": 10268
+     },
+     "away": {
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "id": 8302
+     },
+     "status": {
+      "utcTime": "2026-12-11T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "13",
+     "roundName": 13,
+     "id": 5881254,
+     "home": {
+      "name": "Hamburger SV",
+      "shortName": "Hamburger SV",
+      "id": 9790
+     },
+     "away": {
+      "name": "Schalke 04",
+      "shortName": "Schalke 04",
+      "id": 10189
+     },
+     "status": {
+      "utcTime": "2026-12-11T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5749789,
+     "home": {
+      "name": "Udinese",
+      "shortName": "Udinese",
+      "id": 8600
+     },
+     "away": {
+      "name": "Frosinone",
+      "shortName": "Frosinone",
+      "id": 9891
+     },
+     "status": {
+      "utcTime": "2026-12-11T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 53,
+   "id": 53,
+   "name": "Ligue 1",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5803019,
+     "home": {
+      "name": "Auxerre",
+      "shortName": "Auxerre",
+      "id": 8583
+     },
+     "away": {
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "id": 9941
+     },
+     "status": {
+      "utcTime": "2026-12-11T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    }
+   ]
+  }
+ ]
+}
