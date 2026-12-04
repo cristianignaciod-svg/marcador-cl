@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fifa.friendly:401916337",
-  "creado": "2026-11-14T09:33:16-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/fifafriendly-japon-brasil.png"
-  ],
-  "titulo": "Japón 3–2 Brasil",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18121264976100790",
-  "publicado": "2026-11-14T12:33:59+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "agenda:2026-11-14",
   "creado": "2026-11-14T09:33:16-03:00",
   "archivos": [
@@ -5203,5 +5190,16 @@
   "enviado": true,
   "ig_id": "18463778221193898",
   "publicado": "2026-12-04T21:59:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874984",
+  "creado": "2026-12-04T19:08:51-03:00",
+  "archivos": [
+   "historias/img/2026-12-04/ita1-bolonia-as-roma.png"
+  ],
+  "titulo": "Bolonia 1–0 AS Roma",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

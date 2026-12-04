@@ -1,55 +1,61 @@
 [
  {
-  "id": "fra1-toulouse-psg",
-  "liga": "fra.1",
+  "id": "ita1-bolonia-as-roma",
+  "liga": "ita.1",
   "fase": "",
   "fecha": "2026-12-04",
-  "local": "Toulouse",
-  "visita": "PSG",
-  "gl": 0,
-  "gv": 2,
+  "local": "Bolonia",
+  "visita": "AS Roma",
+  "gl": 1,
+  "gv": 0,
   "goles": [
    {
-    "min": "15'",
-    "jugador": "Mark McKenzie",
-    "lado": "visita",
-    "penal": false,
-    "autogol": true
-   },
-   {
-    "min": "30'",
-    "jugador": "Ferran Torres",
-    "lado": "visita",
+    "min": "44'",
+    "jugador": "Tommaso Pobega",
+    "lado": "local",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "45+2'",
-    "jugador": "Niko Sigur",
+    "min": "47'",
+    "jugador": "Leonardo Balerdi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Marten de Roon",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Tommaso Pobega",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "64'",
-    "jugador": "Senny Mayulu",
+    "min": "73'",
+    "jugador": "Gianluca Mancini",
     "lado": "visita",
-    "tipo": "doble"
-   },
-   {
-    "min": "70'",
-    "jugador": "Ismail Diallo",
-    "lado": "local",
     "tipo": "amarilla"
    },
    {
     "min": "90'",
-    "jugador": "Lucas Beraldo",
+    "jugador": "Donyell Malen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Matìas Soulè",
     "lado": "visita",
     "tipo": "amarilla"
    }
   ],
-  "anulados": []
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  }
 ]
