@@ -1,16 +1,16 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "fuentes": [
-  "https://redgol.cl/udechile/va-por-tnt-el-canal-que-transmite-en-vivo-por-tv-y-online-a-u-de-chile-vs-coquimbo-unido-por-copa-chile-2026",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-jueves-3-de-diciembre-2026/",
-  "https://larepublica.pe/deportes/2026/12/03/partidos-de-hoy-jueves-3-de-diciembre-horarios-y-canales-para-ver-futbol-en-vivo-75456",
-  "https://espndeportes.espn.com/futbol/italia/nota/_/id/17587198/juventus-vs-sassuolo-cuartos-de-final-copa-italia-equipo-fecha-hora-y-tv-en-vivo",
-  "https://www.goal.com/es-mx/noticias/ver-juventus-contra-sassuolo-en-directo-hoy-quien-retransmite-el-partido-por-television-y-en-streaming/blt8e7eb362cc80c461"
+  "https://www.futbolenvivochile.com/",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-4-de-diciembre-2026/",
+  "https://www.goal.com/es-cl/noticias/ver-hoy-en-directo-el-toulouse-vs-paris-saint-germain-quien-emite-el-partido-por-television-y-streaming/blt35cf4db0d1d1c41f",
+  "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
-  {"local": "Coquimbo", "visita": "U. de Chile", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"}
+  {"local": "Bayern Múnich", "visita": "Paderborn", "tv": "ESPN Premium · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Bologna", "visita": "Roma", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Toulouse", "visita": "PSG", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Alavés", "visita": "Espanyol", "tv": "ESPN 3 · Disney+ Premium", "verificado": "2_fuentes"}
  ],
- "conflictos": [
-  {"local": "Juventus", "visita": "Sassuolo", "detalle": "ESPN y Goal dicen DSports (DIRECTV Sports Chile), Al Aire Libre dice DAZN · Paramount+ · Prime Video; RedGol no informa"}
- ]
+ "conflictos": []
 }
