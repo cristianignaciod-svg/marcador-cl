@@ -21,8 +21,11 @@
       "id": 8558
      },
      "status": {
-      "utcTime": "2026-12-04T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 21:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -52,8 +55,11 @@
       "id": 8460
      },
      "status": {
-      "utcTime": "2026-12-04T19:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T19:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 20:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -83,8 +89,11 @@
       "id": 8686
      },
      "status": {
-      "utcTime": "2026-12-04T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -114,8 +123,11 @@
       "id": 9847
      },
      "status": {
-      "utcTime": "2026-12-04T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -145,8 +157,11 @@
       "id": 8484
      },
      "status": {
-      "utcTime": "2026-12-04T19:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T19:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 20:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -168,8 +183,11 @@
       "id": 8645
      },
      "status": {
-      "utcTime": "2026-12-04T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-04T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "04.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false

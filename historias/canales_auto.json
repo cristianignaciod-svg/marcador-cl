@@ -6,12 +6,6 @@
     "visita": "U. de Chile",
     "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "redgol"
-   },
-   {
-    "local": "Liverpool FC",
-    "visita": "Club Atletico Peñarol",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    }
   ],
   "2026-12-04": [
@@ -72,6 +66,12 @@
    {
     "local": "Galatasaray",
     "visita": "Rizespor",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Liverpool FC",
+    "visita": "Club Atletico Peñarol",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
