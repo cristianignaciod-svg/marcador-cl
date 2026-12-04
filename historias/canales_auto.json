@@ -2,22 +2,28 @@
  "dias": {
   "2026-12-04": [
    {
-    "local": "Deportivo Alavés",
-    "visita": "Espanyol",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Bayern Múnich",
+    "visita": "Paderborn",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Bologna",
     "visita": "Roma",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Bayern München",
-    "visita": "Paderborn",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Toulouse",
+    "visita": "PSG",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol"
+   },
+   {
+    "local": "Alavés",
+    "visita": "Espanyol",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Toulouse",
