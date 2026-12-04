@@ -38,12 +38,6 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Sheffield United",
-    "visita": "West Ham United",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Arminia Bielefeld",
     "visita": "Dynamo Dresden",
     "tv": "Disney+ Premium",
@@ -246,13 +240,7 @@
    {
     "local": "Bolton Wanderers",
     "visita": "Blackburn Rovers",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Stoke City",
-    "visita": "Queens Park Rangers",
-    "tv": "Disney+ Premium",
+    "tv": "ESPN 5",
     "fuentes": "fotmob"
    },
    {
