@@ -34,9 +34,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "20‎’‎",
        "shortKey": "",
-       "long": "39:28",
+       "long": "19:33",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -72,8 +72,7 @@
      "status": {
       "utcTime": "2026-12-04T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:30:08",
-       "secondHalfStarted": "04.12.2026 21:34:24"
+       "firstHalfStarted": "04.12.2026 20:30:08"
       },
       "periodLength": 45,
       "finished": false,
@@ -82,12 +81,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "52‎’‎",
-       "shortKey": "",
-       "long": "51:06",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -109,7 +108,7 @@
       "name": "Bologna",
       "shortName": "Bologna",
       "id": 9857,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Roma",
@@ -127,12 +126,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "35‎’‎",
+       "shortKey": "",
+       "long": "34:47",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -176,10 +175,10 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:18",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -214,8 +213,7 @@
      "status": {
       "utcTime": "2026-12-04T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:31:08",
-       "secondHalfStarted": "04.12.2026 21:33:10"
+       "firstHalfStarted": "04.12.2026 20:31:08"
       },
       "periodLength": 45,
       "finished": false,
@@ -224,12 +222,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "53‎’‎",
-       "shortKey": "",
-       "long": "52:35",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -263,10 +261,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "35‎’‎",
+       "shortKey": "",
+       "long": "34:59",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
