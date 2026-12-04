@@ -5187,7 +5187,9 @@
   ],
   "titulo": "Alavés 2–2 Espanyol",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17872609929679022",
+  "publicado": "2026-12-04T22:20:02+00:00"
  },
  {
   "tipo": "historia",
@@ -5198,6 +5200,8 @@
   ],
   "titulo": "Bayern 1–0 SC Paderborn 07",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18125324731930556",
+  "publicado": "2026-12-04T22:20:02+00:00"
  }
 ]
