@@ -20,7 +20,7 @@
       "name": "Espanyol",
       "shortName": "Espanyol",
       "id": 8558,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-04T20:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "75‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "74:07",
+       "long": "84:23",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
