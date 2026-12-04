@@ -1,1 +1,55 @@
-[]
+[
+ {
+  "id": "fra1-toulouse-psg",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-04",
+  "local": "Toulouse",
+  "visita": "PSG",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "15'",
+    "jugador": "Mark McKenzie",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "30'",
+    "jugador": "Ferran Torres",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "45+2'",
+    "jugador": "Niko Sigur",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "64'",
+    "jugador": "Senny Mayulu",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "70'",
+    "jugador": "Ismail Diallo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Lucas Beraldo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]

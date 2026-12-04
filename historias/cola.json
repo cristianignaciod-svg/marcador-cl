@@ -1,61 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "fifa.friendly:2026-11-13",
-  "creado": "2026-11-14T00:11:08-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-20261113-1.png"
-  ],
-  "titulo": "fifa.friendly 13 de noviembre",
-  "liga": "fifa.friendly",
-  "fase": "",
-  "rango": "13 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 13",
-    "local": "Singapur",
-    "visita": "Paraguay",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Argentina",
-    "visita": "Uruguay",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Colombia",
-    "visita": "Chile",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Ecuador",
-    "visita": "Costa Rica",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Vie 13",
-    "local": "Perú",
-    "visita": "Bolívia",
-    "gl": 2,
-    "gv": 0
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Viernes de selecciones con sorpresa en el clásico del Río de la Plata! 🔥 Uruguay le ganó 2-1 a Argentina de visita.\nLa Roja no pudo de visita y cayó 1-0 ante Colombia.\nParaguay goleó 4-1 a Singapur, mientras Ecuador y Perú ganaron 2-0 ante Costa Rica y Bolivia.\n¿Qué le faltó a Chile? Los leemos 👇\n\n#MarcadorCL #Futbol #FechaFIFA #Selecciones #FutbolSudamericano",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18641529502031539",
-  "publicado": "2026-11-14T12:33:59+00:00"
- },
- {
   "tipo": "historia",
   "clave": "fifa.friendly:401916337",
   "creado": "2026-11-14T09:33:16-03:00",
@@ -5246,5 +5190,16 @@
   "enviado": true,
   "ig_id": "17949334191390780",
   "publicado": "2026-12-04T12:25:03+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876378",
+  "creado": "2026-12-04T18:58:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-04/fra1-toulouse-psg.png"
+  ],
+  "titulo": "Toulouse 0–2 PSG",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
