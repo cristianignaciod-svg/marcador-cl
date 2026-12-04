@@ -13,22 +13,35 @@
      "home": {
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
-      "id": 9866
+      "id": 9866,
+      "score": 1
      },
      "away": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558
+      "id": 8558,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-04T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 21:00:00"
+       "firstHalfStarted": "04.12.2026 21:01:00"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "40‎’‎",
+       "shortKey": "",
+       "long": "39:28",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -59,7 +72,8 @@
      "status": {
       "utcTime": "2026-12-04T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:30:08"
+       "firstHalfStarted": "04.12.2026 20:30:08",
+       "secondHalfStarted": "04.12.2026 21:34:24"
       },
       "periodLength": 45,
       "finished": false,
@@ -68,12 +82,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "31‎’‎",
+       "short": "52‎’‎",
        "shortKey": "",
-       "long": "30:52",
+       "long": "51:06",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -94,22 +108,35 @@
      "home": {
       "name": "Bologna",
       "shortName": "Bologna",
-      "id": 9857
+      "id": 9857,
+      "score": 1
      },
      "away": {
       "name": "Roma",
       "shortName": "Roma",
-      "id": 8686
+      "id": 8686,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-04T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:45:00"
+       "firstHalfStarted": "04.12.2026 20:45:50"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     }
@@ -135,7 +162,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-04T19:45:00.000Z",
@@ -147,12 +174,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "16‎’‎",
-       "shortKey": "",
-       "long": "15:39",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -182,26 +209,27 @@
       "name": "Bradford City",
       "shortName": "Bradford",
       "id": 8484,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-04T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:31:08"
+       "firstHalfStarted": "04.12.2026 20:31:08",
+       "secondHalfStarted": "04.12.2026 21:33:10"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "30‎’‎",
+       "short": "53‎’‎",
        "shortKey": "",
-       "long": "29:53",
+       "long": "52:35",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -235,10 +263,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
-       "shortKey": "",
-       "long": "15:06",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0

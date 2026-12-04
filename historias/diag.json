@@ -31,7 +31,7 @@
    "401874984 STATUS_FIRST_HALF 2026-12-04T19:45Z"
   ],
   "fra.1": [
-   "401876378 STATUS_IN_PROGRESS 2026-12-04T19:45Z"
+   "401876378 STATUS_FIRST_HALF 2026-12-04T19:45Z"
   ],
   "chi.copa_chi": [
    "401936514 STATUS_FULL_TIME 2026-12-03T21:00Z"
@@ -53,7 +53,9 @@
   "conflictos": []
  },
  "tablas_web": {
+  "esp.1": "Alavés: ESPN 19 pts/14 PJ, FotMob 22 pts/15 PJ",
   "ger.1": "Bayern: ESPN 23 pts/11 PJ, FotMob 26 pts/12 PJ",
+  "ita.1": "AS Roma: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ",
   "fra.1": "PSG: ESPN 29 pts/12 PJ, FotMob 32 pts/13 PJ"
  }
 }
