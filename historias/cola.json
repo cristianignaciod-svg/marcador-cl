@@ -1,18 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401930878",
-  "creado": "2026-11-14T00:11:08-03:00",
-  "archivos": [
-   "historias/img/2026-11-13/fifafriendly-peru-bolivia.png"
-  ],
-  "titulo": "Perú 2–0 Bolívia",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "17947251915380642",
-  "publicado": "2026-11-14T03:11:28+00:00"
- },
- {
   "tipo": "resumen",
   "clave": "fifa.friendly:2026-11-13",
   "creado": "2026-11-14T00:11:08-03:00",
@@ -5246,5 +5233,16 @@
   "enviado": true,
   "ig_id": "18131060965854829",
   "publicado": "2026-12-03T23:10:24+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-04",
+  "creado": "2026-12-04T09:24:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-04/agenda-2026-12-04-1.png"
+  ],
+  "titulo": "Hoy se juega (4 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
