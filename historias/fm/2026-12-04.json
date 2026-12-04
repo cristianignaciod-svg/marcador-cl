@@ -20,7 +20,7 @@
       "name": "Espanyol",
       "shortName": "Espanyol",
       "id": 8558,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-04T20:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "75‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "74:07",
+       "long": "84:23",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -77,19 +77,16 @@
        "secondHalfStarted": "04.12.2026 21:34:24"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "80‎’‎",
-       "shortKey": "",
-       "long": "79:40",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -125,19 +122,16 @@
        "secondHalfStarted": "04.12.2026 21:47:43"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "48‎’‎",
-       "shortKey": "",
-       "long": "47:39",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
