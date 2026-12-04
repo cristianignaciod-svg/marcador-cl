@@ -25,7 +25,7 @@
    "401879214 STATUS_SCHEDULED 2026-12-05T20:00Z"
   ],
   "ger.1": [
-   "401884718 STATUS_SCHEDULED 2026-12-04T19:30Z"
+   "401884718 STATUS_FIRST_HALF 2026-12-04T19:30Z"
   ],
   "ita.1": [
    "401874984 STATUS_SCHEDULED 2026-12-04T19:45Z"
@@ -51,5 +51,11 @@
   "redgol": 0,
   "fotmob": 42,
   "conflictos": []
+ },
+ "tablas_web": {
+  "esp.1": "Alavés: ESPN 19 pts/14 PJ, FotMob 22 pts/15 PJ",
+  "ger.1": "Bayern: ESPN 23 pts/11 PJ, FotMob 26 pts/12 PJ",
+  "ita.1": "AS Roma: ESPN 33 pts/13 PJ, FotMob 34 pts/14 PJ",
+  "fra.1": "PSG: ESPN 29 pts/12 PJ, FotMob 32 pts/13 PJ"
  }
 }
