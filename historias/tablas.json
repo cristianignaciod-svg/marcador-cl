@@ -1513,7 +1513,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Bayern: ESPN 23 pts/11 PJ, FotMob 26 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4169,7 +4170,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "AS Roma: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ"
   }
  },
  "orden": [

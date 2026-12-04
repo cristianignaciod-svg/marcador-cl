@@ -11,7 +11,7 @@
     "local": "Bologna",
     "visita": "Roma",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Toulouse",
@@ -23,7 +23,25 @@
     "local": "Alavés",
     "visita": "Espanyol",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Toulouse",
+    "visita": "Paris Saint-Germain",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sheffield United",
+    "visita": "West Ham United",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sporting CP",
+    "visita": "Marítimo",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-05": [
