@@ -8,7 +8,7 @@
    "401850713 STATUS_SCHEDULED 2026-12-05T21:00Z"
   ],
   "esp.1": [
-   "401882786 STATUS_HALFTIME 2026-12-04T20:00Z",
+   "401882786 STATUS_SECOND_HALF 2026-12-04T20:00Z",
    "401882780 STATUS_SCHEDULED 2026-12-05T13:00Z",
    "401882779 STATUS_SCHEDULED 2026-12-05T15:15Z",
    "401882777 STATUS_SCHEDULED 2026-12-05T17:30Z",
@@ -25,13 +25,13 @@
    "401879214 STATUS_SCHEDULED 2026-12-05T20:00Z"
   ],
   "ger.1": [
-   "401884718 STATUS_SECOND_HALF 2026-12-04T19:30Z"
+   "401884718 STATUS_FULL_TIME 2026-12-04T19:30Z"
   ],
   "ita.1": [
    "401874984 STATUS_SECOND_HALF 2026-12-04T19:45Z"
   ],
   "fra.1": [
-   "401876378 STATUS_SECOND_HALF 2026-12-04T19:45Z"
+   "401876378 STATUS_IN_PROGRESS 2026-12-04T19:45Z"
   ],
   "chi.copa_chi": [
    "401936514 STATUS_FULL_TIME 2026-12-03T21:00Z"
@@ -47,15 +47,20 @@
    "401912261 STATUS_FULL_TIME 2026-12-03T20:00Z"
   ]
  },
+ "cruce": {
+  "ger.1:401884718": [
+   "FotMob aún no lo da por terminado"
+  ]
+ },
  "canales": {
   "redgol": 0,
   "fotmob": 42,
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Alavés: ESPN 19 pts/14 PJ, FotMob 22 pts/15 PJ",
+  "esp.1": "Alavés: ESPN 19 pts/14 PJ, FotMob 20 pts/15 PJ",
   "ger.1": "Bayern: ESPN 23 pts/11 PJ, FotMob 26 pts/12 PJ",
-  "ita.1": "AS Roma: ESPN 33 pts/13 PJ, FotMob 34 pts/14 PJ",
+  "ita.1": "AS Roma: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ",
   "fra.1": "PSG: ESPN 29 pts/12 PJ, FotMob 32 pts/13 PJ"
  }
 }

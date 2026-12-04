@@ -5,13 +5,13 @@
     "local": "Bayern Múnich",
     "visita": "Paderborn",
     "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bologna",
     "visita": "Roma",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Toulouse",
@@ -24,12 +24,6 @@
     "visita": "Espanyol",
     "tv": "ESPN 3 · Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Toulouse",
-    "visita": "Paris Saint-Germain",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Sheffield United",
