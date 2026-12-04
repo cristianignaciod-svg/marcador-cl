@@ -1513,8 +1513,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Bayern: ESPN 23 pts/11 PJ, FotMob 26 pts/12 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1527,14 +1526,14 @@
        "largo": "Paris Saint-Germain",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
        "pos": 1,
-       "pj": 12,
-       "g": 9,
+       "pj": 13,
+       "g": 10,
        "e": 2,
        "p": 1,
-       "gf": 27,
+       "gf": 29,
        "gc": 12,
-       "dg": 15,
-       "pts": 29,
+       "dg": 17,
+       "pts": 32,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -1671,13 +1670,13 @@
        "largo": "Toulouse",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
        "pos": 10,
-       "pj": 12,
+       "pj": 13,
        "g": 4,
        "e": 5,
-       "p": 3,
+       "p": 4,
        "gf": 19,
-       "gc": 17,
-       "dg": 2,
+       "gc": 19,
+       "dg": 0,
        "pts": 17,
        "zona": null,
        "color": null
@@ -1813,12 +1812,11 @@
      ]
     }
    ],
-   "actualizado": "2026-11-29T19:34-03:00",
+   "actualizado": "2026-12-04T19:49-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "PSG: ESPN 29 pts/12 PJ, FotMob 32 pts/13 PJ"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4170,8 +4168,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "AS Roma: ESPN 33 pts/13 PJ, FotMob 33 pts/14 PJ"
+   ]
   }
  },
  "orden": [
