@@ -13,35 +13,22 @@
      "home": {
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
-      "id": 9866,
-      "score": 1
+      "id": 9866
      },
      "away": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558,
-      "score": 0
+      "id": 8558
      },
      "status": {
       "utcTime": "2026-12-04T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 21:01:00"
+       "firstHalfStarted": "04.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:33",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     }
@@ -81,10 +68,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "31‎’‎",
+       "shortKey": "",
+       "long": "30:52",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -107,35 +94,22 @@
      "home": {
       "name": "Bologna",
       "shortName": "Bologna",
-      "id": 9857,
-      "score": 0
+      "id": 9857
      },
      "away": {
       "name": "Roma",
       "shortName": "Roma",
-      "id": 8686,
-      "score": 0
+      "id": 8686
      },
      "status": {
       "utcTime": "2026-12-04T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "04.12.2026 20:45:50"
+       "firstHalfStarted": "04.12.2026 20:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "35‎’‎",
-       "shortKey": "",
-       "long": "34:47",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     }
@@ -161,7 +135,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-04T19:45:00.000Z",
@@ -173,11 +147,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "36‎’‎",
+       "short": "16‎’‎",
        "shortKey": "",
-       "long": "35:18",
+       "long": "15:39",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -208,7 +182,7 @@
       "name": "Bradford City",
       "shortName": "Bradford",
       "id": 8484,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-04T19:30:00.000Z",
@@ -220,12 +194,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "30‎’‎",
+       "shortKey": "",
+       "long": "29:53",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -261,9 +235,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "35‎’‎",
+       "short": "16‎’‎",
        "shortKey": "",
-       "long": "34:59",
+       "long": "15:06",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
