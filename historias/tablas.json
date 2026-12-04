@@ -644,10 +644,26 @@
        "color": "#c6d1e0"
       },
       {
+       "equipo": "Alavés",
+       "largo": "Alavés",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+       "pos": 7,
+       "pj": 15,
+       "g": 5,
+       "e": 5,
+       "p": 5,
+       "gf": 22,
+       "gc": 21,
+       "dg": 1,
+       "pts": 20,
+       "zona": "Conference League qualifying",
+       "color": "#B2BFD0"
+      },
+      {
        "equipo": "Racing",
        "largo": "Racing Santander",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 14,
        "g": 6,
        "e": 2,
@@ -656,14 +672,14 @@
        "gc": 33,
        "dg": -10,
        "pts": 20,
-       "zona": "Conference League qualifying",
-       "color": "#B2BFD0"
+       "zona": null,
+       "color": null
       },
       {
        "equipo": "Athletic",
        "largo": "Athletic Club",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 13,
        "g": 5,
        "e": 4,
@@ -671,22 +687,6 @@
        "gf": 19,
        "gc": 15,
        "dg": 4,
-       "pts": 19,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Alavés",
-       "largo": "Alavés",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-       "pos": 9,
-       "pj": 14,
-       "g": 5,
-       "e": 4,
-       "p": 5,
-       "gf": 20,
-       "gc": 19,
-       "dg": 1,
        "pts": 19,
        "zona": null,
        "color": null
@@ -712,14 +712,14 @@
        "largo": "Espanyol",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
        "pos": 11,
-       "pj": 14,
+       "pj": 15,
        "g": 4,
-       "e": 4,
+       "e": 5,
        "p": 6,
-       "gf": 14,
-       "gc": 14,
+       "gf": 16,
+       "gc": 16,
        "dg": 0,
-       "pts": 16,
+       "pts": 17,
        "zona": null,
        "color": null
       },
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-02T20:24-03:00",
+   "actualizado": "2026-12-04T20:08-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Alavés: ESPN 19 pts/14 PJ, FotMob 19 pts/15 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
