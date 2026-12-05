@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861169",
-  "creado": "2026-11-14T18:48:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/uefanations-irlanda-del-norte-ucrania.png"
-  ],
-  "titulo": "Irlanda del Norte 1–0 Ucrania",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18025779695723556",
-  "publicado": "2026-11-14T21:48:50+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861167",
   "creado": "2026-11-14T18:48:21-03:00",
   "archivos": [
@@ -5206,5 +5193,16 @@
   "enviado": true,
   "ig_id": "18104581406391795",
   "publicado": "2026-12-05T15:46:00+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884713",
+  "creado": "2026-12-05T13:35:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-f-c-augsburgo-fc-cologne.png"
+  ],
+  "titulo": "F. C. Augsburgo 2–0 FC Cologne",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

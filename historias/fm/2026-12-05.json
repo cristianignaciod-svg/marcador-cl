@@ -163,7 +163,7 @@
       "name": "Rayo Vallecano",
       "shortName": "Rayo Vallecano",
       "id": 8370,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Levante",
@@ -181,11 +181,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "15:27",
+       "long": "40:19",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -306,7 +306,7 @@
       "name": "Hull City",
       "shortName": "Hull",
       "id": 8667,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -318,12 +318,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:37",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -345,7 +345,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -357,12 +357,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:28",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -398,10 +398,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:16",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -424,20 +424,14 @@
       "id": 8669
      },
      "status": {
-      "utcTime": "2026-12-05T15:00:00.000Z",
+      "utcTime": "2026-12-05T16:35:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:00"
+       "firstHalfStarted": "05.12.2026 17:35:00"
       },
       "periodLength": 45,
       "started": false,
       "cancelled": false,
-      "finished": false,
-      "reason": {
-       "short": "",
-       "shortKey": "",
-       "long": "Delayed",
-       "longKey": "delayed"
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -520,7 +514,8 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:30:10"
+       "firstHalfStarted": "05.12.2026 15:30:10",
+       "secondHalfStarted": "05.12.2026 16:33:27"
       },
       "periodLength": 45,
       "finished": false,
@@ -529,12 +524,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "68‎’‎",
+       "shortKey": "",
+       "long": "67:36",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -559,7 +554,8 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:30:10"
+       "firstHalfStarted": "05.12.2026 15:30:10",
+       "secondHalfStarted": "05.12.2026 16:33:12"
       },
       "periodLength": 45,
       "finished": false,
@@ -568,12 +564,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "68‎’‎",
+       "shortKey": "",
+       "long": "67:51",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -598,7 +594,8 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:31:17"
+       "firstHalfStarted": "05.12.2026 15:31:17",
+       "secondHalfStarted": "05.12.2026 16:34:38"
       },
       "periodLength": 45,
       "finished": false,
@@ -607,12 +604,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "67‎’‎",
+       "shortKey": "",
+       "long": "66:25",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -637,7 +634,8 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:30:10"
+       "firstHalfStarted": "05.12.2026 15:30:10",
+       "secondHalfStarted": "05.12.2026 16:34:16"
       },
       "periodLength": 45,
       "finished": false,
@@ -646,12 +644,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "67‎’‎",
+       "shortKey": "",
+       "long": "66:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -676,7 +674,8 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:30:07"
+       "firstHalfStarted": "05.12.2026 15:30:07",
+       "secondHalfStarted": "05.12.2026 16:36:34"
       },
       "periodLength": 45,
       "finished": false,
@@ -685,12 +684,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "65‎’‎",
+       "shortKey": "",
+       "long": "64:29",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -759,9 +758,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "94‎’‎",
        "shortKey": "",
-       "long": "68:41",
+       "long": "93:59",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -987,8 +986,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:55",
-       "secondHalfStarted": "05.12.2026 17:03:44"
+       "firstHalfStarted": "05.12.2026 16:00:55"
       },
       "periodLength": 45,
       "finished": false,
@@ -997,12 +995,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1027,8 +1025,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:03:44"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -1037,12 +1034,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1067,8 +1064,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:05:47"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -1077,12 +1073,12 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "56‎’‎",
-       "shortKey": "",
-       "long": "55:30",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1096,7 +1092,7 @@
       "name": "Grimsby Town",
       "shortName": "Grimsby",
       "id": 10005,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Oldham Athletic",
@@ -1107,22 +1103,21 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:03:44"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1147,8 +1142,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:01:26",
-       "secondHalfStarted": "05.12.2026 17:09:25"
+       "firstHalfStarted": "05.12.2026 16:01:26"
       },
       "periodLength": 45,
       "finished": false,
@@ -1157,12 +1151,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "52‎’‎",
-       "shortKey": "",
-       "long": "51:52",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1176,7 +1170,7 @@
       "name": "Reading",
       "shortName": "Reading",
       "id": 9798,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Stockport County",
@@ -1187,22 +1181,21 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:03:08"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:09",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1227,8 +1220,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:02:11",
-       "secondHalfStarted": "05.12.2026 17:03:59"
+       "firstHalfStarted": "05.12.2026 16:02:11"
       },
       "periodLength": 45,
       "finished": false,
@@ -1237,12 +1229,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1267,8 +1259,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:02:34"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -1277,12 +1268,12 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1307,8 +1298,7 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:07:23"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -1317,12 +1307,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "54‎’‎",
-       "shortKey": "",
-       "long": "53:54",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1342,27 +1332,26 @@
       "name": "Barnsley",
       "shortName": "Barnsley",
       "id": 8283,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:00:44",
-       "secondHalfStarted": "05.12.2026 17:02:34"
+       "firstHalfStarted": "05.12.2026 16:00:44"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1376,7 +1365,7 @@
       "name": "York City",
       "shortName": "York City",
       "id": 9916,
-      "score": 5
+      "score": 3
      },
      "away": {
       "name": "Carlisle United",
@@ -1387,22 +1376,21 @@
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 16:02:11",
-       "secondHalfStarted": "05.12.2026 17:04:27"
+       "firstHalfStarted": "05.12.2026 16:02:11"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "5 - 0",
+      "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "57‎’‎",
-       "shortKey": "",
-       "long": "56:50",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
