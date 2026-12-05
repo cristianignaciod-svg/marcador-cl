@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Racing: ESPN 20 pts/14 PJ, FotMob 20 pts/15 PJ"
+   "pendiente": "Racing: ESPN 20 pts/14 PJ, FotMob 21 pts/15 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -4169,8 +4169,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Como: ESPN 29 pts/13 PJ, FotMob 30 pts/14 PJ"
+   ]
   }
  },
  "orden": [

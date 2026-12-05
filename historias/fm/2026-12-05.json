@@ -126,33 +126,32 @@
       "name": "Racing Santander",
       "shortName": "Racing Santander",
       "id": 8696,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
       "id": 9783,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 14:00:15",
-       "secondHalfStarted": "05.12.2026 15:03:06"
+       "firstHalfStarted": "05.12.2026 14:00:15"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "60‎’‎",
+       "short": "10‎’‎",
        "shortKey": "",
-       "long": "59:27",
+       "long": "9:06",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -252,7 +251,7 @@
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
@@ -262,24 +261,22 @@
      },
      "status": {
       "utcTime": "2026-12-05T12:30:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "05.12.2026 13:30:26",
-       "secondHalfStarted": "05.12.2026 14:36:25"
+       "firstHalfStarted": "05.12.2026 13:30:26"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "87‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "86:10",
+       "long": "38:56",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -385,13 +382,7 @@
       "periodLength": 45,
       "started": false,
       "cancelled": false,
-      "finished": false,
-      "reason": {
-       "short": "",
-       "shortKey": "",
-       "long": "Delayed",
-       "longKey": "delayed"
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -626,35 +617,22 @@
      "home": {
       "name": "Monza",
       "shortName": "Monza",
-      "id": 6504,
-      "score": 0
+      "id": 6504
      },
      "away": {
       "name": "Como",
       "shortName": "Como",
-      "id": 10171,
-      "score": 0
+      "id": 10171
      },
      "status": {
       "utcTime": "2026-12-05T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:04:14"
+       "firstHalfStarted": "05.12.2026 15:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "14‎’‎",
-       "shortKey": "",
-       "long": "13:24",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
