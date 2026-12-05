@@ -1514,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "SC Freiburg: ESPN 23 pts/11 PJ, FotMob 24 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,7 +4171,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Inter: ESPN 32 pts/13 PJ, FotMob 32 pts/14 PJ"
   }
  },
  "orden": [
