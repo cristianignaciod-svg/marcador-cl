@@ -102,6 +102,13 @@ def _clave_alias(s):
     return " ".join(re.sub(r"[^a-z0-9 ]+", " ", s).split())
 
 
+GENERICOS = {"united", "city", "town", "fc", "cf", "afc", "sc", "ac", "as", "cd", "ud", "sd", "rc", "club", "real", "atletico",
+             "deportivo", "deportes", "sporting", "athletic", "athletico", "olympique", "racing", "union", "inter", "borussia",
+             "rovers", "wanderers", "county", "albion", "hotspur", "de", "del", "la", "el", "los", "the", "and", "football",
+             "calcio", "sv", "vfb", "vfl", "tsg", "fsv", "spvgg", "1", "04", "05", "98", "stade", "esporte", "clube",
+             "ca", "cs", "ss", "us", "sl", "rcd", "ssc", "hellas"}
+
+
 def escudo(liga, nombre, solo_propia=False):
     """Busca el escudo del equipo; devuelve data URI o None.
     Primero en la carpeta de la propia liga; fuera de ella exige una coincidencia casi exacta,
@@ -120,6 +127,20 @@ def escudo(liga, nombre, solo_propia=False):
     clave = norm(nombre)
     alias = ALIAS.get(_clave_alias(nombre)) or ALIAS.get(clave)
 
+    def distintivo(texto):
+        return {t for t in texto.split() if t not in GENERICOS and len(t) > 1}
+
+    dist = distintivo(clave)
+
+    def mismo_nucleo(n):
+        # la palabra que identifica al club tiene que coincidir: "Colchester United" no es "Manchester United"
+        dn = distintivo(n)
+        if not dist or not dn:
+            return True
+        ja, jb = "".join(sorted(dist)), "".join(sorted(dn))
+        return any(a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a) or a in jb or b in ja))
+                   for a in dist for b in dn)
+
     def buscar(lista, propia):
         mejor, puntaje = None, 0.0
         for c in lista:
@@ -129,6 +150,8 @@ def escudo(liga, nombre, solo_propia=False):
                 if alias and slug == alias:
                     return os.path.join(d, f), 2.0
                 n = norm(slug.replace("-", " "))
+                if not mismo_nucleo(n):
+                    continue
                 r = difflib.SequenceMatcher(None, clave, n).ratio()
                 if clave and n and (clave in n or n in clave):
                     corto_, largo_ = sorted((len(clave), len(n)))
