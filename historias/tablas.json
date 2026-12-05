@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Racing: ESPN 20 pts/14 PJ, FotMob 20 pts/15 PJ"
+   "pendiente": "Rayo: ESPN 15 pts/13 PJ, FotMob 16 pts/14 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Bournemouth: ESPN 22 pts/13 PJ, FotMob 22 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1513,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "SC Freiburg: ESPN 23 pts/11 PJ, FotMob 24 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4169,7 +4171,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Como: ESPN 29 pts/13 PJ, FotMob 30 pts/14 PJ"
+   "pendiente": "Como: ESPN 29 pts/13 PJ, FotMob 29 pts/14 PJ"
   }
  },
  "orden": [

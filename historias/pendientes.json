@@ -1,1 +1,51 @@
-[]
+[
+ {
+  "id": "esp1-racing-deportivo",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Racing",
+  "visita": "Deportivo",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "26'",
+    "jugador": "Sergio Canales",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "38'",
+    "jugador": "Giacomo Quagliata",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "47'",
+    "jugador": "Pierre-Emerick Aubameyang",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "87'",
+    "jugador": "José María Giménez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Yeremay Hernández",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
