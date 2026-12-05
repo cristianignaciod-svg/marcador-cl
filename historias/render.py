@@ -52,7 +52,7 @@ TODAS = sorted(c for c in os.listdir(os.path.join(BASE, "escudos")) if c not in 
 
 STOP = {"fc", "cf", "cd", "sc", "ac", "afc", "club", "de", "del", "la", "el", "the",
         "deportes", "deportivo", "sd", "ud", "rc", "ca", "cs", "sv", "fk", "sk", "as", "us"}
-ALIAS = {
+ALIAS = {"genova": "genoa", 
     "man city": "manchester-city", "manchester city": "manchester-city",
     "man united": "manchester-united", "manchester united": "manchester-united",
     "spurs": "tottenham-hotspur", "wolves": "wolverhampton",
