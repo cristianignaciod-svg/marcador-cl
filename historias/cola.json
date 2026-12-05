@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861177",
-  "creado": "2026-11-15T18:40:32-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-francia-turquia.png"
-  ],
-  "titulo": "Francia 2–1 Turquía",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18148105384597590",
-  "publicado": "2026-11-15T21:41:26+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861176",
-  "creado": "2026-11-15T19:00:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-belgica-italia.png"
-  ],
-  "titulo": "Bélgica 4–1 Italia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18126713590721387",
-  "publicado": "2026-11-15T22:11:35+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861175",
   "creado": "2026-11-15T19:00:54-03:00",
   "archivos": [
@@ -5142,5 +5116,27 @@
   "enviado": true,
   "ig_id": "18293943025291970",
   "publicado": "2026-12-05T18:57:31+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879210",
+  "creado": "2026-12-05T16:16:48-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-man-united-coventry.png"
+  ],
+  "titulo": "Man. United 3–1 Coventry",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875023",
+  "creado": "2026-12-05T16:16:48-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ita1-frosinone-inter.png"
+  ],
+  "titulo": "Frosinone 4–4 Inter",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
