@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Racing: ESPN 20 pts/14 PJ, FotMob 21 pts/15 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1209,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Liverpool: ESPN 25 pts/13 PJ, FotMob 25 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",

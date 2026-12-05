@@ -125,22 +125,35 @@
      "home": {
       "name": "Racing Santander",
       "shortName": "Racing Santander",
-      "id": 8696
+      "id": 8696,
+      "score": 0
      },
      "away": {
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
-      "id": 9783
+      "id": 9783,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 14:00:00"
+       "firstHalfStarted": "05.12.2026 14:00:15"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "10‎’‎",
+       "shortKey": "",
+       "long": "9:06",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -237,22 +250,35 @@
      "home": {
       "name": "Chelsea",
       "shortName": "Chelsea",
-      "id": 8455
+      "id": 8455,
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
       "shortName": "Liverpool",
-      "id": 8650
+      "id": 8650,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T12:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 13:30:00"
+       "firstHalfStarted": "05.12.2026 13:30:26"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:56",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
