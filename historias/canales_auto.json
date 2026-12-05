@@ -41,19 +41,19 @@
     "local": "Leeds United",
     "visita": "Ipswich Town",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Aston Villa",
     "visita": "Crystal Palace",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bournemouth",
     "visita": "Hull City",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Nottingham Forest",
@@ -95,7 +95,7 @@
     "local": "Union Berlin",
     "visita": "Hamburgo",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Augsburgo",
@@ -107,19 +107,19 @@
     "local": "Friburgo",
     "visita": "Hoffenheim",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bayer Leverkusen",
     "visita": "Borussia Mönchengladbach",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "RB Leipzig",
     "visita": "Mainz",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Eintracht Frankfurt",
@@ -158,12 +158,6 @@
     "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Rayo Vallecano",
-    "visita": "Levante",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Villarreal",
     "visita": "Real Sociedad",
     "tv": "ESPN 3 · Disney+ Premium",
@@ -176,39 +170,15 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Augsburg",
-    "visita": "1. FC Köln",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Stoke City",
-    "visita": "Queens Park Rangers",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Hannover 96",
     "visita": "Hertha BSC",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
-    "local": "Willem II",
-    "visita": "Feyenoord",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "AZ Alkmaar",
     "visita": "PSV Eindhoven",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Nacional",
-    "visita": "Benfica",
-    "tv": "DSports · DGO",
     "fuentes": "fotmob"
    },
    {
