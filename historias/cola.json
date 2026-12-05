@@ -1,124 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861175",
-  "creado": "2026-11-15T19:00:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-espana-inglaterra.png"
-  ],
-  "titulo": "España 2–3 Inglaterra",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17917368225519677",
-  "publicado": "2026-11-15T22:11:35+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "uefa.nations:2026-11-15",
-  "creado": "2026-11-15T19:00:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-20261115-1.png"
-  ],
-  "titulo": "uefa.nations 15 de noviembre",
-  "liga": "uefa.nations",
-  "fase": "",
-  "rango": "15 de noviembre",
-  "partidos": [
-   {
-    "dia": "Dom 15",
-    "local": "Chipre",
-    "visita": "Montenegro",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Letonia",
-    "visita": "Armenia",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Bielorrusia",
-    "visita": "Albania",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Finlandia",
-    "visita": "San Marino",
-    "gl": 7,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Bélgica",
-    "visita": "Italia",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Croacia",
-    "visita": "Chequia",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Francia",
-    "visita": "Turquía",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 15",
-    "local": "España",
-    "visita": "Inglaterra",
-    "gl": 2,
-    "gv": 3
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Domingo de infarto en la Nations League! 🔥 Inglaterra le ganó 3-2 a España en un partidazo entre grandes.\nBélgica no tuvo piedad y goleó 4-1 a Italia, mientras Finlandia le hizo siete a San Marino (7-2).\nFrancia también sumó con un 2-1 sobre Turquía.\n¿Cuál fue el resultado que más los sorprendió? 👇\n\n#MarcadorCL #Futbol #NationsLeague #UNL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17992546587076258",
-  "publicado": "2026-11-16T00:18:10+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000007354",
-  "creado": "2026-11-15T20:09:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-cobreloa-puerto-montt.png"
-  ],
-  "titulo": "Cobreloa 3–0 Puerto Montt",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18090876986302255",
-  "publicado": "2026-11-15T23:09:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000007352",
-  "creado": "2026-11-15T20:09:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-deportes-santa-cruz-rangers.png"
-  ],
-  "titulo": "Deportes Santa Cruz 0–0 Rangers",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18004942913801973",
-  "publicado": "2026-11-15T23:09:44+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.pb:fm1000007348",
   "creado": "2026-11-15T20:09:15-03:00",
   "archivos": [
@@ -5142,5 +5024,49 @@
   "enviado": true,
   "ig_id": "18132926471491684",
   "publicado": "2026-12-05T19:17:10+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882777",
+  "creado": "2026-12-05T16:47:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/esp1-villarreal-real-sociedad.png"
+  ],
+  "titulo": "Villarreal 3–1 Real Sociedad",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878747",
+  "creado": "2026-12-05T16:47:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-nottingham-f-brighton.png"
+  ],
+  "titulo": "Nottingham F. 0–0 Brighton",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884714",
+  "creado": "2026-12-05T16:47:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-eintracht-werder-bremen.png"
+  ],
+  "titulo": "Eintracht 2–1 Werder Bremen",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.fa:401933789",
+  "creado": "2026-12-05T16:47:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/engfa-dover-athletic-leicester-city.png"
+  ],
+  "titulo": "Dover Athletic 0–5 Leicester City",
+  "liga": "eng.fa",
+  "enviado": false
  }
 ]

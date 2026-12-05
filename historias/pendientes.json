@@ -1,1 +1,227 @@
-[]
+[
+ {
+  "id": "esp1-villarreal-real-sociedad",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Villarreal",
+  "visita": "Real Sociedad",
+  "gl": 3,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "57'",
+    "jugador": "Carlos Romero",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "67'",
+    "jugador": "Georges Mikautadze",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "78'",
+    "jugador": "Luka Sucic",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Ayoze Pérez",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "19'",
+    "jugador": "Logan Costa",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "53'",
+    "jugador": "Igor Zubeldia",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-nottingham-f-brighton",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Nottingham F.",
+  "visita": "Brighton",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "81'",
+    "jugador": "Chema Andrés",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Jaouen Hadjam",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Ousmane Diomande",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-eintracht-werder-bremen",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Eintracht",
+  "visita": "Werder Bremen",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "20'",
+    "jugador": "Mick Schmetgens",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "29'",
+    "jugador": "Marco Friedl",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "64'",
+    "jugador": "Farès Chaïbi",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "11'",
+    "jugador": "Olivier Deman",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "14'",
+    "jugador": "Can Uzun",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Amos Pieper",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Mick Schmetgens",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "engfa-dover-athletic-leicester-city",
+  "liga": "eng.fa",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Dover Athletic",
+  "visita": "Leicester City",
+  "gl": 0,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "27'",
+    "jugador": "Emil Riis Jakobsen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "36'",
+    "jugador": "Emil Riis Jakobsen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "58'",
+    "jugador": "Caleb Okoli",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "61'",
+    "jugador": "Jalen Jones",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "89'",
+    "jugador": "Caleb Okoli",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "33'",
+    "jugador": "Harry Beadle",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Nazir Bakrin",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Jayden Joseph",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "84'",
+    "jugador": "Amir Bristric",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

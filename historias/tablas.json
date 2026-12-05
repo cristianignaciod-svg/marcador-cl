@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Real Sociedad: ESPN 22 pts/15 PJ, FotMob 23 pts/16 PJ"
+   "pendiente": "Real Sociedad: ESPN 22 pts/15 PJ, FotMob 22 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1515,7 +1515,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Werder Bremen: ESPN 19 pts/11 PJ, FotMob 20 pts/12 PJ"
+   "pendiente": "Werder Bremen: ESPN 19 pts/11 PJ, FotMob 19 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1818,7 +1818,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Paris FC: ESPN 23 pts/12 PJ, FotMob 24 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4171,7 +4172,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Inter: ESPN 32 pts/13 PJ, FotMob 32 pts/14 PJ"
+   "pendiente": "Inter: ESPN 32 pts/13 PJ, FotMob 33 pts/14 PJ"
   }
  },
  "orden": [
