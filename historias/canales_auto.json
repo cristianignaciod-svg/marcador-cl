@@ -158,6 +158,12 @@
     "fuentes": "redgol+fotmob"
    },
    {
+    "local": "Rayo Vallecano",
+    "visita": "Levante",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Villarreal",
     "visita": "Real Sociedad",
     "tv": "ESPN 3 · Disney+ Premium",
@@ -176,9 +182,21 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Willem II",
+    "visita": "Feyenoord",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "AZ Alkmaar",
     "visita": "PSV Eindhoven",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Nacional",
+    "visita": "Benfica",
+    "tv": "DSports · DGO",
     "fuentes": "fotmob"
    },
    {

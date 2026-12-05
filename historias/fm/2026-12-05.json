@@ -184,9 +184,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "92‎’‎",
+       "short": "82‎’‎",
        "shortKey": "",
-       "long": "91:29",
+       "long": "81:40",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -412,7 +412,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Coventry City",
@@ -430,12 +430,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:30",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -766,35 +766,22 @@
      "home": {
       "name": "Frosinone",
       "shortName": "Frosinone",
-      "id": 9891,
-      "score": 1
+      "id": 9891
      },
      "away": {
       "name": "Inter",
       "shortName": "Inter",
-      "id": 8636,
-      "score": 0
+      "id": 8636
      },
      "status": {
       "utcTime": "2026-12-05T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:01:55"
+       "firstHalfStarted": "05.12.2026 18:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:46",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
@@ -860,9 +847,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "50:31",
+       "long": "40:40",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -1151,9 +1138,7 @@
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "05.12.2026 16:01:26",
-       "secondHalfStarted": "05.12.2026 17:09:25",
-       "firstExtraHalfStarted": "05.12.2026 18:04:44",
-       "secondExtraHalfStarted": "05.12.2026 18:24:06"
+       "secondHalfStarted": "05.12.2026 17:09:25"
       },
       "periodLength": 45,
       "finished": false,
@@ -1162,12 +1147,12 @@
       "ongoing": true,
       "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "110‎’‎",
+       "short": "92‎’‎",
        "shortKey": "",
-       "long": "109:04",
+       "long": "91:27",
        "longKey": "",
-       "maxTime": 120,
-       "basePeriod": 120,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -1224,29 +1209,27 @@
       "name": "Newport County",
       "shortName": "Newport",
       "id": 10262,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "05.12.2026 16:02:11",
-       "secondHalfStarted": "05.12.2026 17:03:59",
-       "firstExtraHalfStarted": "05.12.2026 18:01:08",
-       "secondExtraHalfStarted": "05.12.2026 18:19:15"
+       "secondHalfStarted": "05.12.2026 17:03:59"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 3",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "114‎’‎",
-       "shortKey": "",
-       "long": "113:55",
-       "longKey": "",
-       "maxTime": 120,
-       "basePeriod": 120,
+       "short": "ET",
+       "shortKey": "extratime_short",
+       "long": "Waiting for extra time",
+       "longKey": "waiting_for_extratime",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -1312,16 +1295,19 @@
        "secondHalfStarted": "05.12.2026 17:07:23"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "94‎’‎",
+       "shortKey": "",
+       "long": "93:29",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 132
@@ -1407,35 +1393,22 @@
      "home": {
       "name": "Dover",
       "shortName": "Dover",
-      "id": 4454,
-      "score": 0
+      "id": 4454
      },
      "away": {
       "name": "Leicester City",
       "shortName": "Leicester",
-      "id": 8197,
-      "score": 0
+      "id": 8197
      },
      "status": {
       "utcTime": "2026-12-05T17:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:15:59"
+       "firstHalfStarted": "05.12.2026 18:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "13‎’‎",
-       "shortKey": "",
-       "long": "12:11",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 132
     },
