@@ -2,10 +2,10 @@
  "errores": [],
  "eventos": {
   "chi.1": [
-   "401850709 STATUS_FIRST_HALF 2026-12-05T21:00Z",
-   "401850710 STATUS_FIRST_HALF 2026-12-05T21:00Z",
-   "401850715 STATUS_FIRST_HALF 2026-12-05T21:00Z",
-   "401850713 STATUS_FIRST_HALF 2026-12-05T21:00Z",
+   "401850709 STATUS_SECOND_HALF 2026-12-05T21:00Z",
+   "401850710 STATUS_SECOND_HALF 2026-12-05T21:00Z",
+   "401850715 STATUS_SECOND_HALF 2026-12-05T21:00Z",
+   "401850713 STATUS_SECOND_HALF 2026-12-05T21:00Z",
    "401850711 STATUS_SCHEDULED 2026-12-06T15:00Z",
    "401850708 STATUS_SCHEDULED 2026-12-06T21:00Z",
    "401850712 STATUS_SCHEDULED 2026-12-06T21:00Z",
@@ -59,23 +59,6 @@
    "401876379 STATUS_FULL_TIME 2026-12-05T19:45Z"
   ]
  },
- "cruce": {
-  "eng.1:401879214": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ita.1:401874788": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "fra.1:401876382": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "fra.1:401876385": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "fra.1:401876381": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
  "canales": {
   "redgol": 0,
   "fotmob": 32,
@@ -84,8 +67,6 @@
  "tablas_web": {
   "chi.1": "Everton: ESPN 41 pts/29 PJ, FotMob 44 pts/30 PJ",
   "esp.1": "Barcelona: ESPN 42 pts/15 PJ, FotMob 45 pts/16 PJ",
-  "eng.1": "Man. City: ESPN 26 pts/13 PJ, FotMob 29 pts/14 PJ",
-  "ita.1": "Napoli: ESPN 19 pts/13 PJ, FotMob 19 pts/14 PJ",
-  "fra.1": "Paris FC: ESPN 23 pts/12 PJ, FotMob 24 pts/13 PJ"
+  "eng.1": "Man. City: ESPN 26 pts/13 PJ, FotMob 27 pts/14 PJ"
  }
 }

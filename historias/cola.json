@@ -1,132 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000007350",
-  "creado": "2026-11-15T20:09:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-san-marcos-san-luis.png"
-  ],
-  "titulo": "San Marcos 0–1 San Luis",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18121803281098382",
-  "publicado": "2026-11-15T23:09:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000007351",
-  "creado": "2026-11-15T20:09:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-union-san-felipe-union-espanola.png"
-  ],
-  "titulo": "Unión San Felipe 3–4 Unión Española",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18081608957729831",
-  "publicado": "2026-11-15T23:09:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000007347",
-  "creado": "2026-11-15T22:35:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-deportes-recoleta-deportes-iquique.png"
-  ],
-  "titulo": "Deportes Recoleta 1–1 Deportes Iquique",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "17967927057216848",
-  "publicado": "2026-11-16T01:35:28+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "chi.pb:2026-11-15",
-  "creado": "2026-11-15T22:35:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-20261115-1.png",
-   "historias/img/2026-11-15/chipb-20261115-2.png"
-  ],
-  "titulo": "Primera B Fecha 30",
-  "liga": "chi.pb",
-  "fase": "Fecha 30",
-  "rango": "15 al 15 de noviembre",
-  "partidos": [
-   {
-    "dia": "Dom 15",
-    "local": "Santiago Wanderers",
-    "visita": "Deportes Copiapó",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Cobreloa",
-    "visita": "Puerto Montt",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Deportes Santa Cruz",
-    "visita": "Rangers",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Magallanes",
-    "visita": "Antofagasta",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 15",
-    "local": "San Marcos",
-    "visita": "San Luis",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Unión San Felipe",
-    "visita": "Unión Española",
-    "gl": 3,
-    "gv": 4
-   },
-   {
-    "dia": "Dom 15",
-    "local": "Deportes Recoleta",
-    "visita": "Deportes Iquique",
-    "gl": 1,
-    "gv": 1
-   }
-  ],
-  "enviado": true,
-  "texto": "¡Habrá final! 🏆 Cobreloa y San Luis ganaron en la Fecha 30 de la Primera B y se verán las caras en un partido único para pelear el campeonato.\nCobreloa fue contundente y goleó 3-0 a Puerto Montt, mientras San Luis hizo la pega de visita y le ganó 1-0 a San Marcos.\nEn el resto de la fecha, Unión Española le ganó 4-3 a Unión San Felipe en un partidazo de siete goles.\n¿Quién se queda con el título: Cobreloa o San Luis? 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18171272311486796",
-  "publicado": "2026-11-16T09:57:22+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-16",
-  "creado": "2026-11-16T09:21:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/agenda-2026-11-16-1.png",
-   "historias/img/2026-11-16/agenda-2026-11-16-2.png"
-  ],
-  "titulo": "Hoy se juega (10 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "17893910565457404",
-  "publicado": "2026-11-16T12:22:04+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861180",
   "creado": "2026-11-16T14:26:23-03:00",
   "archivos": [
@@ -5073,5 +4947,60 @@
   "enviado": true,
   "ig_id": "18200312947360825",
   "publicado": "2026-12-05T21:58:06+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879214",
+  "creado": "2026-12-05T19:37:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-brentford-man-city.png"
+  ],
+  "titulo": "Brentford 1–1 Man. City",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874788",
+  "creado": "2026-12-05T19:37:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ita1-napoli-lecce.png"
+  ],
+  "titulo": "Napoli 0–1 Lecce",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876382",
+  "creado": "2026-12-05T19:37:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/fra1-as-monaco-angers.png"
+  ],
+  "titulo": "AS Mónaco 2–1 Angers",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876385",
+  "creado": "2026-12-05T19:37:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/fra1-lens-le-havre-ac.png"
+  ],
+  "titulo": "Lens 0–1 Le Havre AC",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876381",
+  "creado": "2026-12-05T19:37:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/fra1-paris-fc-le-mans.png"
+  ],
+  "titulo": "Paris FC 0–0 Le Mans",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

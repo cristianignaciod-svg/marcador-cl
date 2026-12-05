@@ -25,7 +25,8 @@
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 22:01:36"
+       "firstHalfStarted": "05.12.2026 22:01:36",
+       "secondHalfStarted": "05.12.2026 23:09:16"
       },
       "periodLength": 45,
       "finished": false,
@@ -34,12 +35,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "15:11",
+       "long": "63:23",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -53,7 +54,7 @@
       "name": "Huachipato",
       "shortName": "Huachipato",
       "id": 4056,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Ñublense",
@@ -64,21 +65,22 @@
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 22:02:51"
+       "firstHalfStarted": "05.12.2026 22:02:51",
+       "secondHalfStarted": "05.12.2026 23:09:18"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "14‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "13:56",
+       "long": "63:21",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -103,7 +105,8 @@
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 22:01:20"
+       "firstHalfStarted": "05.12.2026 22:01:20",
+       "secondHalfStarted": "05.12.2026 23:05:48"
       },
       "periodLength": 45,
       "finished": false,
@@ -112,12 +115,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "67‎’‎",
        "shortKey": "",
-       "long": "15:27",
+       "long": "66:51",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -141,8 +144,10 @@
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "05.12.2026 22:01:33"
+       "firstHalfStarted": "05.12.2026 22:01:33",
+       "secondHalfStarted": "05.12.2026 23:05:55"
       },
       "periodLength": 45,
       "finished": false,
@@ -151,12 +156,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "67‎’‎",
        "shortKey": "",
-       "long": "15:14",
+       "long": "66:44",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -289,13 +294,13 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 1
+      "score": 4
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
       "id": 9910,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T20:00:00.000Z",
@@ -304,19 +309,16 @@
        "secondHalfStarted": "05.12.2026 22:12:00"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:52",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -560,7 +562,7 @@
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Manchester City",
@@ -575,19 +577,16 @@
        "secondHalfStarted": "05.12.2026 22:03:11"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -927,19 +926,16 @@
        "secondHalfStarted": "05.12.2026 21:47:25"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -1012,19 +1008,16 @@
        "secondHalfStarted": "05.12.2026 21:47:23"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:36",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -1037,7 +1030,7 @@
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Angers",
@@ -1052,19 +1045,16 @@
        "secondHalfStarted": "05.12.2026 21:49:36"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "73‎’‎",
-       "shortKey": "",
-       "long": "72:23",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -1092,19 +1082,16 @@
        "secondHalfStarted": "05.12.2026 21:47:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:51",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -1132,19 +1119,16 @@
        "secondHalfStarted": "05.12.2026 21:46:05"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "76‎’‎",
-       "shortKey": "",
-       "long": "75:54",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -1613,33 +1597,35 @@
       "name": "Barrow",
       "shortName": "Barrow",
       "id": 6350,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Kidderminster Harriers",
       "shortName": "Kidderminster Harriers",
       "id": 10284,
-      "score": 0
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-05T20:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "05.12.2026 21:00:27",
-       "secondHalfStarted": "05.12.2026 22:03:43"
+       "secondHalfStarted": "05.12.2026 22:03:43",
+       "firstExtraHalfStarted": "05.12.2026 23:01:37",
+       "secondExtraHalfStarted": "05.12.2026 23:22:09"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "3 - 3",
       "liveTime": {
-       "short": "59‎’‎",
+       "short": "111‎’‎",
        "shortKey": "",
-       "long": "58:33",
+       "long": "110:31",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 120,
+       "basePeriod": 120,
        "addedTime": 0
       }
      },

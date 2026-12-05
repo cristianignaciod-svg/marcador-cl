@@ -65,7 +65,7 @@
     "local": "Brentford",
     "visita": "Man. City",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Racing Santander",
@@ -89,7 +89,7 @@
     "local": "Napoli",
     "visita": "Lecce",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Union Berlin",
@@ -137,43 +137,25 @@
     "local": "Strasbourg",
     "visita": "Lorient",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Paris FC",
     "visita": "Le Mans",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Monaco",
     "visita": "Angers",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lens",
     "visita": "Le Havre",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Barcelona",
-    "visita": "Celta Vigo",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Hannover 96",
-    "visita": "Hertha BSC",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Atenas",
-    "visita": "Colon",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Deportivo Táchira",
