@@ -236,22 +236,35 @@
      "home": {
       "name": "Barcelona",
       "shortName": "Barcelona",
-      "id": 8634
+      "id": 8634,
+      "score": 0
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910
+      "id": 9910,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 21:00:00"
+       "firstHalfStarted": "05.12.2026 21:04:42"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "4‎’‎",
+       "shortKey": "",
+       "long": "3:41",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -493,22 +506,35 @@
      "home": {
       "name": "Brentford",
       "shortName": "Brentford",
-      "id": 9937
+      "id": 9937,
+      "score": 0
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 21:00:00"
+       "firstHalfStarted": "05.12.2026 21:00:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "9‎’‎",
+       "shortKey": "",
+       "long": "8:07",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -838,7 +864,7 @@
       "name": "Lecce",
       "shortName": "Lecce",
       "id": 9888,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T19:45:00.000Z",
@@ -850,11 +876,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "23‎’‎",
        "shortKey": "",
-       "long": "1:17",
+       "long": "22:27",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -922,7 +948,7 @@
       "name": "Le Havre",
       "shortName": "Le Havre",
       "id": 9746,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T19:45:00.000Z",
@@ -934,11 +960,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "1:53",
+       "long": "23:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -961,7 +987,7 @@
       "name": "Angers",
       "shortName": "Angers",
       "id": 8121,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T19:45:00.000Z",
@@ -973,11 +999,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "2:00",
+       "long": "23:09",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -1014,9 +1040,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "2:03",
+       "long": "23:12",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -1053,9 +1079,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "1:54",
+       "long": "23:03",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -1527,22 +1553,35 @@
      "home": {
       "name": "Barrow",
       "shortName": "Barrow",
-      "id": 6350
+      "id": 6350,
+      "score": 0
      },
      "away": {
       "name": "Kidderminster Harriers",
       "shortName": "Kidderminster Harriers",
-      "id": 10284
+      "id": 10284,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 21:00:00"
+       "firstHalfStarted": "05.12.2026 21:00:27"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "8‎’‎",
+       "shortKey": "",
+       "long": "7:57",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 132
     }
