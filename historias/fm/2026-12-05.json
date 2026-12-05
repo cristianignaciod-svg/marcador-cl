@@ -163,7 +163,7 @@
       "name": "Rayo Vallecano",
       "shortName": "Rayo Vallecano",
       "id": 8370,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Levante",
@@ -181,11 +181,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "41‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "40:19",
+       "long": "20:18",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -320,10 +320,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:49",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -345,7 +345,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -357,12 +357,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:40",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -398,10 +398,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:28",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -424,14 +424,20 @@
       "id": 8669
      },
      "status": {
-      "utcTime": "2026-12-05T16:35:00.000Z",
+      "utcTime": "2026-12-05T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 17:35:00"
+       "firstHalfStarted": "05.12.2026 16:00:00"
       },
       "periodLength": 45,
       "started": false,
       "cancelled": false,
-      "finished": false
+      "finished": false,
+      "reason": {
+       "short": "",
+       "shortKey": "",
+       "long": "Delayed",
+       "longKey": "delayed"
+      }
      },
      "leagueId": 47
     },
@@ -524,9 +530,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "68‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "67:36",
+       "long": "47:31",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -564,9 +570,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "68‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "67:51",
+       "long": "47:46",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -604,9 +610,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "66:25",
+       "long": "46:20",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -644,9 +650,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "66:47",
+       "long": "46:42",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -674,8 +680,7 @@
      "status": {
       "utcTime": "2026-12-05T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:30:07",
-       "secondHalfStarted": "05.12.2026 16:36:34"
+       "firstHalfStarted": "05.12.2026 15:30:07"
       },
       "periodLength": 45,
       "finished": false,
@@ -684,12 +689,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "65‎’‎",
-       "shortKey": "",
-       "long": "64:29",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -758,9 +763,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "94‎’‎",
+       "short": "74‎’‎",
        "shortKey": "",
-       "long": "93:59",
+       "long": "73:53",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -975,7 +980,7 @@
       "name": "Chesterfield",
       "shortName": "Chesterfield",
       "id": 9786,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Cheltenham Town",
@@ -993,12 +998,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:04",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1034,10 +1039,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1053,7 +1058,7 @@
       "name": "Exeter City",
       "shortName": "Exeter",
       "id": 9833,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Stevenage",
@@ -1071,12 +1076,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1112,10 +1117,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1131,7 +1136,7 @@
       "name": "Port Vale",
       "shortName": "Port Vale",
       "id": 9799,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Leyton Orient",
@@ -1149,12 +1154,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "35‎’‎",
+       "shortKey": "",
+       "long": "34:33",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1190,10 +1195,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1229,10 +1234,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "34‎’‎",
+       "shortKey": "",
+       "long": "33:48",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1248,7 +1253,7 @@
       "name": "Rotherham United",
       "shortName": "Rotherham",
       "id": 8119,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Bristol Rovers",
@@ -1266,12 +1271,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1287,7 +1292,7 @@
       "name": "Shrewsbury Town",
       "shortName": "Shrewsbury",
       "id": 9896,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Burton Albion",
@@ -1305,12 +1310,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1326,7 +1331,7 @@
       "name": "Wigan Athletic",
       "shortName": "Wigan",
       "id": 8528,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Barnsley",
@@ -1344,12 +1349,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:15",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1365,7 +1370,7 @@
       "name": "York City",
       "shortName": "York City",
       "id": 9916,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Carlisle United",
@@ -1383,12 +1388,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "34‎’‎",
+       "shortKey": "",
+       "long": "33:48",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0

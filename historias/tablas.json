@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Rayo: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ"
+   "pendiente": "Rayo: ESPN 15 pts/13 PJ, FotMob 16 pts/14 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -3912,13 +3912,13 @@
        "largo": "Como",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
        "pos": 5,
-       "pj": 13,
+       "pj": 14,
        "g": 9,
        "e": 2,
-       "p": 2,
+       "p": 3,
        "gf": 23,
-       "gc": 10,
-       "dg": 13,
+       "gc": 12,
+       "dg": 11,
        "pts": 29,
        "zona": "Europa League",
        "color": "#B2BFD0"
@@ -4056,14 +4056,14 @@
        "largo": "Monza",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
        "pos": 14,
-       "pj": 13,
-       "g": 3,
+       "pj": 14,
+       "g": 4,
        "e": 1,
        "p": 9,
-       "gf": 20,
+       "gf": 22,
        "gc": 29,
-       "dg": -9,
-       "pts": 10,
+       "dg": -7,
+       "pts": 13,
        "zona": null,
        "color": null
       },
@@ -4166,12 +4166,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-04T19:18-03:00",
+   "actualizado": "2026-12-05T13:55-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Como: ESPN 29 pts/13 PJ, FotMob 29 pts/14 PJ"
+   ]
   }
  },
  "orden": [

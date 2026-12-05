@@ -24,10 +24,10 @@
   ],
   "eng.1": [
    "401879213 STATUS_FULL_TIME 2026-12-05T12:30Z",
-   "401879216 STATUS_IN_PROGRESS 2026-12-05T15:00Z",
+   "401879216 STATUS_SECOND_HALF 2026-12-05T15:00Z",
    "401879215 STATUS_SECOND_HALF 2026-12-05T15:00Z",
-   "401879211 STATUS_SECOND_HALF 2026-12-05T15:00Z",
-   "401879210 STATUS_IN_PROGRESS 2026-12-05T16:35Z",
+   "401879211 STATUS_FULL_TIME 2026-12-05T15:00Z",
+   "401879210 STATUS_FIRST_HALF 2026-12-05T16:35Z",
    "401878747 STATUS_SCHEDULED 2026-12-05T17:30Z",
    "401879214 STATUS_SCHEDULED 2026-12-05T20:00Z",
    "401879212 STATUS_SCHEDULED 2026-12-06T14:00Z",
@@ -59,11 +59,14 @@
    "401876379 STATUS_SCHEDULED 2026-12-05T19:45Z"
   ],
   "eng.fa": [
-   "401933790 STATUS_SECOND_HALF 2026-12-05T15:00Z",
+   "401933790 STATUS_FULL_TIME 2026-12-05T15:00Z",
    "401933789 STATUS_SCHEDULED 2026-12-05T17:15Z"
   ]
  },
  "cruce": {
+  "eng.1:401879211": [
+   "FotMob aún no lo da por terminado"
+  ],
   "ger.1:401884712": [
    "FotMob aún no lo da por terminado"
   ],
@@ -78,6 +81,9 @@
   ],
   "ita.1:401874975": [
    "FotMob aún no lo da por terminado"
+  ],
+  "eng.fa:401933790": [
+   "FotMob aún no lo da por terminado"
   ]
  },
  "canales": {
@@ -86,9 +92,8 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Rayo: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ",
+  "esp.1": "Rayo: ESPN 15 pts/13 PJ, FotMob 16 pts/14 PJ",
   "eng.1": "Bournemouth: ESPN 22 pts/13 PJ, FotMob 22 pts/14 PJ",
-  "ger.1": "SC Freiburg: ESPN 23 pts/11 PJ, FotMob 24 pts/12 PJ",
-  "ita.1": "Como: ESPN 29 pts/13 PJ, FotMob 29 pts/14 PJ"
+  "ger.1": "SC Freiburg: ESPN 23 pts/11 PJ, FotMob 24 pts/12 PJ"
  }
 }
