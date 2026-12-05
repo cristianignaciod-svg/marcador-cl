@@ -1,1 +1,87 @@
-[]
+[
+ {
+  "id": "eng1-chelsea-liverpool",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Chelsea",
+  "visita": "Liverpool",
+  "gl": 3,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "17'",
+    "jugador": "Moisés Caicedo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "82'",
+    "jugador": "Emmanuel Emegha",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Estêvão",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "13'",
+    "jugador": "Ronald Araujo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "27'",
+    "jugador": "Levi Colwill",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "32'",
+    "jugador": "Cole Palmer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Alexis Mac Allister",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Bradley Barcola",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "85'",
+    "jugador": "Emiliano Martínez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Emmanuel Emegha",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Víctor Muñoz",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
