@@ -874,8 +874,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Barcelona: ESPN 42 pts/15 PJ, FotMob 43 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,8 +1209,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Man. City: ESPN 26 pts/13 PJ, FotMob 27 pts/14 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -4171,7 +4169,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Napoli: ESPN 19 pts/13 PJ, FotMob 19 pts/14 PJ"
+   "pendiente": "Napoli: ESPN 19 pts/13 PJ, FotMob 20 pts/14 PJ"
   }
  },
  "orden": [
