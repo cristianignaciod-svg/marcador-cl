@@ -5034,7 +5034,9 @@
   ],
   "titulo": "Villarreal 3–1 Real Sociedad",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18225834088342728",
+  "publicado": "2026-12-05T19:48:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5045,7 +5047,9 @@
   ],
   "titulo": "Nottingham F. 0–0 Brighton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18159774205457963",
+  "publicado": "2026-12-05T19:48:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5056,7 +5060,9 @@
   ],
   "titulo": "Eintracht 2–1 Werder Bremen",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18027669170714744",
+  "publicado": "2026-12-05T19:48:12+00:00"
  },
  {
   "tipo": "historia",
@@ -5067,6 +5073,8 @@
   ],
   "titulo": "Dover Athletic 0–5 Leicester City",
   "liga": "eng.fa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17952642579358247",
+  "publicado": "2026-12-05T19:48:12+00:00"
  }
 ]
