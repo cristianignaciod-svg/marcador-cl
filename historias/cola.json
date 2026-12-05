@@ -4957,7 +4957,9 @@
   ],
   "titulo": "Brentford 1–1 Man. City",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17970118221237804",
+  "publicado": "2026-12-05T22:37:58+00:00"
  },
  {
   "tipo": "historia",
@@ -4968,7 +4970,9 @@
   ],
   "titulo": "Napoli 0–1 Lecce",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17972261244194850",
+  "publicado": "2026-12-05T22:37:58+00:00"
  },
  {
   "tipo": "historia",
@@ -4979,7 +4983,9 @@
   ],
   "titulo": "AS Mónaco 2–1 Angers",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18049602686833727",
+  "publicado": "2026-12-05T22:37:58+00:00"
  },
  {
   "tipo": "historia",
@@ -4990,7 +4996,9 @@
   ],
   "titulo": "Lens 0–1 Le Havre AC",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18126045797059123",
+  "publicado": "2026-12-05T22:37:58+00:00"
  },
  {
   "tipo": "historia",
@@ -5001,6 +5009,8 @@
   ],
   "titulo": "Paris FC 0–0 Le Mans",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18121092566113583",
+  "publicado": "2026-12-05T22:37:58+00:00"
  }
 ]
