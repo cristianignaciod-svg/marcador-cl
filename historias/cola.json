@@ -5126,7 +5126,9 @@
   ],
   "titulo": "Man. United 3–1 Coventry",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18110818898347295",
+  "publicado": "2026-12-05T19:17:10+00:00"
  },
  {
   "tipo": "historia",
@@ -5137,6 +5139,8 @@
   ],
   "titulo": "Frosinone 4–4 Inter",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18132926471491684",
+  "publicado": "2026-12-05T19:17:10+00:00"
  }
 ]
