@@ -270,7 +270,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Everton: ESPN 41 pts/29 PJ, FotMob 44 pts/30 PJ"
+   "pendiente": "Ñublense: ESPN 41 pts/29 PJ, FotMob 42 pts/30 PJ"
   },
   "chi.pb": {
    "nombre": "Primera B",
@@ -1211,8 +1211,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Man. City: ESPN 26 pts/13 PJ, FotMob 27 pts/14 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1818,8 +1817,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Paris FC: ESPN 23 pts/12 PJ, FotMob 24 pts/13 PJ"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4171,8 +4169,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Napoli: ESPN 19 pts/13 PJ, FotMob 19 pts/14 PJ"
+   ]
   }
  },
  "orden": [

@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861183",
-  "creado": "2026-11-16T16:11:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-estonia-bulgaria.png"
-  ],
-  "titulo": "Estonia 2–1 Bulgaria",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18119970727801531",
-  "publicado": "2026-11-16T19:11:35+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861182",
-  "creado": "2026-11-16T16:11:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-islandia-luxemburgo.png"
-  ],
-  "titulo": "Islandia 3–0 Luxemburgo",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18106615166567231",
-  "publicado": "2026-11-16T19:11:35+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861184",
-  "creado": "2026-11-16T16:11:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-lituania-liechtenstein.png"
-  ],
-  "titulo": "Lituania 2–1 Liechtenstein",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18002481689821709",
-  "publicado": "2026-11-16T19:11:35+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861185",
   "creado": "2026-11-16T18:46:28-03:00",
   "archivos": [
@@ -5012,5 +4973,38 @@
   "enviado": true,
   "ig_id": "17958804444321474",
   "publicado": "2026-12-05T23:01:19+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850709",
+  "creado": "2026-12-05T20:10:59-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/chi1-deportes-limache-deportes-concepcion.png"
+  ],
+  "titulo": "Deportes Limache 1–0 Deportes Concepción",
+  "liga": "chi.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850710",
+  "creado": "2026-12-05T20:10:59-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/chi1-huachipato-nublense.png"
+  ],
+  "titulo": "Huachipato 1–1 Ñublense",
+  "liga": "chi.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850715",
+  "creado": "2026-12-05T20:10:59-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/chi1-la-serena-audax-italiano.png"
+  ],
+  "titulo": "La Serena 0–0 Audax Italiano",
+  "liga": "chi.1",
+  "enviado": false
  }
 ]

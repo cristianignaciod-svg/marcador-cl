@@ -1,31 +1,95 @@
 [
  {
-  "id": "chi1-palestino-everton",
+  "id": "chi1-deportes-limache-deportes-concepcion",
   "liga": "chi.1",
   "fase": "",
   "fecha": "2026-12-05",
-  "local": "Palestino",
-  "visita": "Everton",
-  "gl": 0,
-  "gv": 3,
+  "local": "Deportes Limache",
+  "visita": "Deportes Concepción",
+  "gl": 1,
+  "gv": 0,
   "goles": [
    {
-    "min": "14'",
-    "jugador": "Emiliano Ramos",
+    "min": "65'",
+    "jugador": "Gonzalo Sosa",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "11'",
+    "jugador": "Jorge Henríquez",
     "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "22'",
+    "jugador": "Alfonso Parot",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Yonatan Rodríguez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Cristian Riquelme",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Fausto Grillo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Marcelo Flores",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Marcos Arturia",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Mario Sandoval",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "chi1-huachipato-nublense",
+  "liga": "chi.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Huachipato",
+  "visita": "Ñublense",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "56'",
+    "jugador": "Maximiliano Rodríguez",
+    "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "82'",
-    "jugador": "Braian Martínez",
-    "lado": "visita",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "90+1'",
-    "jugador": "Nicolás Montiel",
+    "min": "74'",
+    "jugador": "Gabriel Graciani",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -34,57 +98,72 @@
   "tarjetas": [
    {
     "min": "15'",
-    "jugador": "Nicolás Montiel",
+    "jugador": "Christian Mansilla",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "29'",
-    "jugador": "Sebastian Gallegos",
-    "lado": "local",
-    "tipo": "roja"
-   },
-   {
-    "min": "41'",
-    "jugador": "Francisco Montes",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "43'",
-    "jugador": "Joaquin Moya",
+    "min": "32'",
+    "jugador": "Sebastián Valencia",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "45'",
-    "jugador": "Emiliano Ramos",
+    "min": "47'",
+    "jugador": "Manuel Rivera",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "59'",
-    "jugador": "Diego Oyarzún",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "62'",
-    "jugador": "Josue Ovalle",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "85'",
-    "jugador": "Ian Gargues",
+    "min": "76'",
+    "jugador": "Claudio Torres",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "90+6'",
-    "jugador": "Hugo Magallanes",
+    "min": "90+9'",
+    "jugador": "Maicol León",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "chi1-la-serena-audax-italiano",
+  "liga": "chi.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "La Serena",
+  "visita": "Audax Italiano",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Francis Mac Allister",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "25'",
+    "jugador": "Paolo Guajardo",
     "lado": "visita",
-    "tipo": "roja"
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Sebastián Díaz",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "67'",
+    "jugador": "Rafael Delgado",
+    "lado": "local",
+    "tipo": "doble"
    }
   ],
   "anulados": [],
