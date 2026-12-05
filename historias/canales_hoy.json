@@ -1,16 +1,168 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "fuentes": [
-  "https://www.futbolenvivochile.com/",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-4-de-diciembre-2026/",
-  "https://www.goal.com/es-cl/noticias/ver-hoy-en-directo-el-toulouse-vs-paris-saint-germain-quien-emite-el-partido-por-television-y-streaming/blt35cf4db0d1d1c41f",
+  "https://redgol.cl/campeonato-nacional/ultima-fecha-de-la-liga-de-primera-cinco-partidos-que-solo-iran-en-exclusiva-por-hbo-max-y-asi-sera-la-transmision-tnt-streaming",
+  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-transmitira-la-fecha-final-de-la-liga-de-primera-2026/2026-12-03/222351.html",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-sabado-5-de-diciembre-2026/",
   "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
-  {"local": "Bayern Múnich", "visita": "Paderborn", "tv": "ESPN Premium · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Bologna", "visita": "Roma", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Toulouse", "visita": "PSG", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Alavés", "visita": "Espanyol", "tv": "ESPN 3 · Disney+ Premium", "verificado": "2_fuentes"}
+  {
+   "local": "La Serena",
+   "visita": "Audax Italiano",
+   "tv": "TNT Sports Premium · HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Limache",
+   "visita": "Deportes Concepción",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Palestino",
+   "visita": "Everton",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Huachipato",
+   "visita": "Ñublense",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Chelsea",
+   "visita": "Liverpool",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Man. United",
+   "visita": "Coventry City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Leeds United",
+   "visita": "Ipswich Town",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Aston Villa",
+   "visita": "Crystal Palace",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Bournemouth",
+   "visita": "Hull City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Nottingham Forest",
+   "visita": "Brighton",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Brentford",
+   "visita": "Man. City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Racing Santander",
+   "visita": "Deportivo La Coruña",
+   "tv": "DGO",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Monza",
+   "visita": "Como",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Frosinone",
+   "visita": "Inter",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Napoli",
+   "visita": "Lecce",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Union Berlin",
+   "visita": "Hamburgo",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Augsburgo",
+   "visita": "Colonia",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Friburgo",
+   "visita": "Hoffenheim",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Bayer Leverkusen",
+   "visita": "Borussia Mönchengladbach",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "RB Leipzig",
+   "visita": "Mainz",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Eintracht Frankfurt",
+   "visita": "Werder Bremen",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Lille",
+   "visita": "Auxerre",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Strasbourg",
+   "visita": "Lorient",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Paris FC",
+   "visita": "Le Mans",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Monaco",
+   "visita": "Angers",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Lens",
+   "visita": "Le Havre",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  }
  ],
  "conflictos": []
 }
