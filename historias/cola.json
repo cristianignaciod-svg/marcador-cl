@@ -4824,7 +4824,7 @@
    }
   ],
   "sin_tabla": false,
-  "enviado": false,
+  "enviado": "vencido",
   "texto": "¡Paliza merengue! 🔥 El Real Madrid visitó a la Real Sociedad y le metió 4 sin recibir ninguno.\n\nReal Sociedad 0-4 Real Madrid\nBarcelona 2-1 Atlético\n\nEl Barça se quedó con el duelo de grandes ante el Atlético en un partido apretado.\n\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
   "avisado": true
  },
@@ -5203,6 +5203,8 @@
   ],
   "titulo": "Hoy se juega (31 partidos)",
   "liga": "agenda",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18082331303458880",
+  "publicado": "2026-12-05T12:20:34+00:00"
  }
 ]
