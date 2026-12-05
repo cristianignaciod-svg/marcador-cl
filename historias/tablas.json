@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Barcelona: ESPN 42 pts/15 PJ, FotMob 43 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1209,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Man. City: ESPN 26 pts/13 PJ, FotMob 27 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1302,22 +1304,38 @@
        "largo": "Werder Bremen",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
        "pos": 6,
-       "pj": 11,
+       "pj": 12,
        "g": 5,
        "e": 4,
-       "p": 2,
-       "gf": 24,
-       "gc": 18,
-       "dg": 6,
+       "p": 3,
+       "gf": 25,
+       "gc": 20,
+       "dg": 5,
        "pts": 19,
        "zona": "Europa League",
+       "color": "#B2BFD0"
+      },
+      {
+       "equipo": "Eintracht",
+       "largo": "Eintracht Frankfurt",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+       "pos": 7,
+       "pj": 12,
+       "g": 5,
+       "e": 4,
+       "p": 3,
+       "gf": 20,
+       "gc": 23,
+       "dg": -3,
+       "pts": 19,
+       "zona": "Conference League qualifying",
        "color": "#B2BFD0"
       },
       {
        "equipo": "F. C. Augsburgo",
        "largo": "F. C. Augsburgo",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 12,
        "g": 5,
        "e": 3,
@@ -1326,14 +1344,14 @@
        "gc": 21,
        "dg": 8,
        "pts": 18,
-       "zona": "Conference League qualifying",
-       "color": "#B2BFD0"
+       "zona": null,
+       "color": null
       },
       {
        "equipo": "Mainz",
        "largo": "Mainz",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 12,
        "g": 5,
        "e": 1,
@@ -1341,22 +1359,6 @@
        "gf": 24,
        "gc": 24,
        "dg": 0,
-       "pts": 16,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Eintracht",
-       "largo": "Eintracht Frankfurt",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-       "pos": 9,
-       "pj": 11,
-       "g": 4,
-       "e": 4,
-       "p": 3,
-       "gf": 18,
-       "gc": 22,
-       "dg": -4,
        "pts": 16,
        "zona": null,
        "color": null
@@ -1508,12 +1510,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-05T14:15-03:00",
+   "actualizado": "2026-12-05T17:17-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Werder Bremen: ESPN 19 pts/11 PJ, FotMob 19 pts/12 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1816,7 +1817,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Paris FC: ESPN 23 pts/12 PJ, FotMob 24 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4168,7 +4170,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Napoli: ESPN 19 pts/13 PJ, FotMob 19 pts/14 PJ"
   }
  },
  "orden": [
