@@ -178,19 +178,16 @@
        "secondHalfStarted": "05.12.2026 17:19:10"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "92‎’‎",
-       "shortKey": "",
-       "long": "91:29",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -202,22 +199,35 @@
      "home": {
       "name": "Villarreal",
       "shortName": "Villarreal",
-      "id": 10205
+      "id": 10205,
+      "score": 0
      },
      "away": {
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
-      "id": 8560
+      "id": 8560,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:30:00"
+       "firstHalfStarted": "05.12.2026 18:30:35"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "37‎’‎",
+       "shortKey": "",
+       "long": "36:23",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -695,22 +705,35 @@
      "home": {
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
-      "id": 9810
+      "id": 9810,
+      "score": 1
      },
      "away": {
       "name": "Werder Bremen",
       "shortName": "Werder Bremen",
-      "id": 8697
+      "id": 8697,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:30:00"
+       "firstHalfStarted": "05.12.2026 18:30:12"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "37‎’‎",
+       "shortKey": "",
+       "long": "36:46",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 54
     }
@@ -767,32 +790,33 @@
       "name": "Frosinone",
       "shortName": "Frosinone",
       "id": 9891,
-      "score": 1
+      "score": 4
      },
      "away": {
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:01:55"
+       "firstHalfStarted": "05.12.2026 18:01:55",
+       "secondHalfStarted": "05.12.2026 19:05:47"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "4 - 1",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "3:46",
+       "long": "46:11",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -840,7 +864,7 @@
       "name": "Lille",
       "shortName": "Lille",
       "id": 8639,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Auxerre",
@@ -851,21 +875,22 @@
      "status": {
       "utcTime": "2026-12-05T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 17:15:11"
+       "firstHalfStarted": "05.12.2026 17:15:11",
+       "secondHalfStarted": "05.12.2026 18:22:17"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "90‎’‎",
        "shortKey": "",
-       "long": "50:31",
+       "long": "89:41",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },

@@ -27,7 +27,7 @@
    "401879216 STATUS_FULL_TIME 2026-12-05T15:00Z",
    "401879215 STATUS_FULL_TIME 2026-12-05T15:00Z",
    "401879211 STATUS_FULL_TIME 2026-12-05T15:00Z",
-   "401879210 STATUS_HALFTIME 2026-12-05T16:35Z",
+   "401879210 STATUS_IN_PROGRESS 2026-12-05T16:35Z",
    "401878747 STATUS_FIRST_HALF 2026-12-05T17:30Z",
    "401879214 STATUS_SCHEDULED 2026-12-05T20:00Z",
    "401879212 STATUS_SCHEDULED 2026-12-06T14:00Z",
@@ -63,19 +63,16 @@
    "401933789 STATUS_FIRST_HALF 2026-12-05T17:15Z"
   ]
  },
- "cruce": {
-  "esp.1:401882779": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
  "canales": {
   "redgol": 0,
   "fotmob": 32,
   "conflictos": []
  },
  "tablas_web": {
+  "esp.1": "Real Sociedad: ESPN 22 pts/15 PJ, FotMob 23 pts/16 PJ",
   "eng.1": "Coventry: ESPN 15 pts/13 PJ, FotMob 15 pts/14 PJ",
+  "ger.1": "Werder Bremen: ESPN 19 pts/11 PJ, FotMob 20 pts/12 PJ",
   "ita.1": "Inter: ESPN 32 pts/13 PJ, FotMob 32 pts/14 PJ",
-  "fra.1": "Lille: ESPN 21 pts/12 PJ, FotMob 21 pts/13 PJ"
+  "fra.1": "Lille: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
  }
 }
