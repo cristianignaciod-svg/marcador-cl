@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861181",
-  "creado": "2026-11-16T14:37:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-kazajistan-eslovaquia.png"
-  ],
-  "titulo": "Kazajistán 2–2 Eslovaquia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18116712773130801",
-  "publicado": "2026-11-16T17:39:16+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861183",
   "creado": "2026-11-16T16:11:01-03:00",
   "archivos": [
@@ -5012,5 +4999,16 @@
   "enviado": true,
   "ig_id": "18349631065262601",
   "publicado": "2026-12-05T22:50:17+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850713",
+  "creado": "2026-12-05T20:00:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/chi1-palestino-everton.png"
+  ],
+  "titulo": "Palestino 0–3 Everton",
+  "liga": "chi.1",
+  "enviado": false
  }
 ]

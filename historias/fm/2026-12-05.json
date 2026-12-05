@@ -36,9 +36,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "85‎’‎",
+       "short": "96‎’‎",
        "shortKey": "",
-       "long": "84:56",
+       "long": "95:48",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -76,9 +76,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "85‎’‎",
+       "short": "96‎’‎",
        "shortKey": "",
-       "long": "84:54",
+       "long": "95:46",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -111,19 +111,16 @@
        "secondHalfStarted": "05.12.2026 23:05:48"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:24",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 273
@@ -142,29 +139,27 @@
       "name": "Everton CD",
       "shortName": "Everton CD",
       "id": 1890,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
       "numberOfHomeRedCards": 1,
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "05.12.2026 22:01:33",
        "secondHalfStarted": "05.12.2026 23:05:55"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 273
@@ -1616,19 +1611,16 @@
        "secondExtraHalfStarted": "05.12.2026 23:22:09"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 3",
-      "liveTime": {
+      "reason": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "Penalties",
-       "longKey": "penalties",
-       "maxTime": 120,
-       "basePeriod": 120,
-       "addedTime": 0
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 132
