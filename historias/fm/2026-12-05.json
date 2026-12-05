@@ -184,9 +184,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "92‎’‎",
+       "short": "82‎’‎",
        "shortKey": "",
-       "long": "91:29",
+       "long": "81:40",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -316,19 +316,16 @@
        "secondHalfStarted": "05.12.2026 17:03:56"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "68‎’‎",
-       "shortKey": "",
-       "long": "67:20",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -341,7 +338,7 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 0
+      "score": 3
      },
      "away": {
       "name": "Crystal Palace",
@@ -356,19 +353,16 @@
        "secondHalfStarted": "05.12.2026 17:03:58"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "68‎’‎",
-       "shortKey": "",
-       "long": "67:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -381,13 +375,13 @@
       "name": "Leeds United",
       "shortName": "Leeds",
       "id": 8463,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Ipswich Town",
       "shortName": "Ipswich",
       "id": 9902,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -396,19 +390,16 @@
        "secondHalfStarted": "05.12.2026 17:04:07"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "68‎’‎",
-       "shortKey": "",
-       "long": "67:09",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -420,22 +411,35 @@
      "home": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 2
      },
      "away": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669
+      "id": 8669,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T16:35:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 17:35:00"
+       "firstHalfStarted": "05.12.2026 17:37:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:30",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -762,35 +766,22 @@
      "home": {
       "name": "Frosinone",
       "shortName": "Frosinone",
-      "id": 9891,
-      "score": 1
+      "id": 9891
      },
      "away": {
       "name": "Inter",
       "shortName": "Inter",
-      "id": 8636,
-      "score": 0
+      "id": 8636
      },
      "status": {
       "utcTime": "2026-12-05T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:01:55"
+       "firstHalfStarted": "05.12.2026 18:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:46",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
@@ -856,9 +847,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "50:31",
+       "long": "40:40",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -987,13 +978,13 @@
       "name": "Chesterfield",
       "shortName": "Chesterfield",
       "id": 9786,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Cheltenham Town",
       "shortName": "Cheltenham",
       "id": 8680,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1002,19 +993,16 @@
        "secondHalfStarted": "05.12.2026 17:03:44"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1042,19 +1030,16 @@
        "secondHalfStarted": "05.12.2026 17:03:44"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1067,7 +1052,7 @@
       "name": "Exeter City",
       "shortName": "Exeter",
       "id": 9833,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Stevenage",
@@ -1082,19 +1067,16 @@
        "secondHalfStarted": "05.12.2026 17:05:47"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "56‎’‎",
-       "shortKey": "",
-       "long": "55:30",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1107,13 +1089,13 @@
       "name": "Grimsby Town",
       "shortName": "Grimsby",
       "id": 10005,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Oldham Athletic",
       "shortName": "Oldham",
       "id": 9785,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1122,19 +1104,16 @@
        "secondHalfStarted": "05.12.2026 17:03:44"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1153,7 +1132,7 @@
       "name": "Leyton Orient",
       "shortName": "Leyton Orient",
       "id": 8351,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1166,11 +1145,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "92‎’‎",
        "shortKey": "",
-       "long": "51:52",
+       "long": "91:27",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -1193,7 +1172,7 @@
       "name": "Stockport County",
       "shortName": "Stockport County",
       "id": 10007,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1202,19 +1181,16 @@
        "secondHalfStarted": "05.12.2026 17:03:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:09",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1227,13 +1203,13 @@
       "name": "Rochdale",
       "shortName": "Rochdale",
       "id": 8493,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Newport County",
       "shortName": "Newport",
       "id": 10262,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1246,12 +1222,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:18",
-       "longKey": "",
+       "short": "ET",
+       "shortKey": "extratime_short",
+       "long": "Waiting for extra time",
+       "longKey": "waiting_for_extratime",
        "maxTime": 90,
        "basePeriod": 90,
        "addedTime": 0
@@ -1282,19 +1258,16 @@
        "secondHalfStarted": "05.12.2026 17:02:34"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 0",
-      "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1307,13 +1280,13 @@
       "name": "Shrewsbury Town",
       "shortName": "Shrewsbury",
       "id": 9896,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Burton Albion",
       "shortName": "Burton",
       "id": 9792,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1326,11 +1299,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "3 - 2",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "94‎’‎",
        "shortKey": "",
-       "long": "53:54",
+       "long": "93:29",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -1362,19 +1335,16 @@
        "secondHalfStarted": "05.12.2026 17:02:34"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "59‎’‎",
-       "shortKey": "",
-       "long": "58:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -1387,13 +1357,13 @@
       "name": "York City",
       "shortName": "York City",
       "id": 9916,
-      "score": 5
+      "score": 6
      },
      "away": {
       "name": "Carlisle United",
       "shortName": "Carlisle",
       "id": 10196,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T15:00:00.000Z",
@@ -1402,19 +1372,16 @@
        "secondHalfStarted": "05.12.2026 17:04:27"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "5 - 0",
-      "liveTime": {
-       "short": "57‎’‎",
-       "shortKey": "",
-       "long": "56:50",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "6 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132

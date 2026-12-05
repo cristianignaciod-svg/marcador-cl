@@ -1,1 +1,521 @@
-[]
+[
+ {
+  "id": "eng1-bournemouth-hull-city",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Bournemouth",
+  "visita": "Hull City",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "29'",
+    "jugador": "Lucas Gourna-Douath",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "67'",
+    "jugador": "Mohamed Belloumi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "11'",
+    "jugador": "Lucas Gourna-Douath",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "52'",
+    "jugador": "Alex Scott",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Matt Crooks",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-aston-villa-crystal-palace",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Aston Villa",
+  "visita": "Crystal Palace",
+  "gl": 3,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "13'",
+    "jugador": "Jean-Philippe Mateta",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Yéremy Pino",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "42'",
+    "jugador": "Jean-Philippe Mateta",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "79'",
+    "jugador": "Alysson",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "84'",
+    "jugador": "Brian Madjo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Ibrahim Mbaye",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "38'",
+    "jugador": "Yéremy Pino",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "52'",
+    "jugador": "Jaydee Canvot",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Darío Osorio",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Ben Chilwell",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Anan Khalaili",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Ian Maatsen",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-leeds-ipswich",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Leeds",
+  "visita": "Ipswich",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Dominic Calvert-Lewin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "68'",
+    "jugador": "Florentino",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Dominic Calvert-Lewin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "6'",
+    "jugador": "Abdoul Ouattara",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Julio Enciso",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+1'",
+    "jugador": "James Justin",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Sasa Lukic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Harry Wilson",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-1-fc-union-berlin-hamburg-sv",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "1. FC Union Berlin",
+  "visita": "Hamburg SV",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "17'",
+    "jugador": "Fabio Vieira",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "20'",
+    "jugador": "Andrej Ilić",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Nicolás Capaldo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "73'",
+    "jugador": "Alexander Røssing-Lelesiit",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Janik Haberer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Michel Aebischer",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-leverkusen-borussia-monchengladbach",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Leverkusen",
+  "visita": "Borussia Monchengladbach",
+  "gl": 3,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Wael Mohya",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Patrik Schick",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Patrik Schick",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Patrik Schick",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "55'",
+    "jugador": "Malik Tillman",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Philipp Sander",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-rb-leipzig-mainz",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "RB Leipzig",
+  "visita": "Mainz",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "2'",
+    "jugador": "Phillip Tietz",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "10'",
+    "jugador": "Rocco Reitz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "82'",
+    "jugador": "Lee Jae-Sung",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "85'",
+    "jugador": "Max Finkgrafe",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "23'",
+    "jugador": "Danny da Costa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Eric Martel",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-sc-freiburg-tsg-hoffenheim",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "SC Freiburg",
+  "visita": "TSG Hoffenheim",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "26'",
+    "jugador": "Vincenzo Grifo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "Adam Daghim",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "52'",
+    "jugador": "Vladimír Coufal",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Philipp Lienhart",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Rihito Yamamoto",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Igor Matanovic",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ita1-monza-como",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Monza",
+  "visita": "Como",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "29'",
+    "jugador": "Gustavo Varela",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "Ricardo Mangas",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "65'",
+    "jugador": "Eddy Kouadio",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "engfa-colchester-united-mansfield-town",
+  "liga": "eng.fa",
+  "fase": "",
+  "fecha": "2026-12-05",
+  "local": "Colchester United",
+  "visita": "Mansfield Town",
+  "gl": 0,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "34'",
+    "jugador": "Stephen McLaughlin",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "5'",
+    "jugador": "Ryan Sweeney",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "39'",
+    "jugador": "Stephen McLaughlin",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Jack Tucker",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "47'",
+    "jugador": "Nathan Moriah-Welsh",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Owen Dodgson",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

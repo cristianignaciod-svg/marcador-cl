@@ -1,189 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861167",
-  "creado": "2026-11-14T18:48:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/uefanations-portugal-dinamarca.png"
-  ],
-  "titulo": "Portugal 1–4 Dinamarca",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18166047013497595",
-  "publicado": "2026-11-14T21:48:50+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861168",
-  "creado": "2026-11-14T18:48:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/uefanations-rumania-polonia.png"
-  ],
-  "titulo": "Rumania 2–1 Polonia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18112146827192470",
-  "publicado": "2026-11-14T21:48:50+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861166",
-  "creado": "2026-11-14T18:48:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/uefanations-suecia-bosnia-y-herzegovina.png"
-  ],
-  "titulo": "Suecia 3–2 Bosnia y Herzegovina",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18104312708419962",
-  "publicado": "2026-11-14T21:48:50+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "uefa.nations:2026-11-14",
-  "creado": "2026-11-14T18:48:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-14/uefanations-20261114-1.png"
-  ],
-  "titulo": "uefa.nations 14 de noviembre",
-  "liga": "uefa.nations",
-  "fase": "",
-  "rango": "14 de noviembre",
-  "partidos": [
-   {
-    "dia": "Sáb 14",
-    "local": "Kosovo",
-    "visita": "Israel",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Georgia",
-    "visita": "Hungría",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Noruega",
-    "visita": "Gales",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Austria",
-    "visita": "Irlanda",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Irlanda del Norte",
-    "visita": "Ucrania",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Portugal",
-    "visita": "Dinamarca",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Rumania",
-    "visita": "Polonia",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 14",
-    "local": "Suecia",
-    "visita": "Bosnia y Herzegovina",
-    "gl": 3,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Portugal se fue goleado en casa! 😮 Dinamarca le pasó por encima 1-4 en la jornada del sábado de Nations League.\n\nNoruega también se lució con un 3-1 sobre Gales y Suecia ganó un partidazo 3-2 ante Bosnia y Herzegovina. Kosovo e Israel no se sacaron diferencias (0-0).\n\n¿Qué tan grave es lo de Portugal? ¿Sorpresa o Dinamarca viene en serio? 👇\n\n#MarcadorCL #Futbol #NationsLeague #UNL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17911661436576100",
-  "publicado": "2026-11-14T22:09:28+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-15",
-  "creado": "2026-11-15T09:25:27-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/agenda-2026-11-15-1.png",
-   "historias/img/2026-11-15/agenda-2026-11-15-2.png"
-  ],
-  "titulo": "Hoy se juega (15 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18083237048735964",
-  "publicado": "2026-11-15T12:25:59+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861172",
-  "creado": "2026-11-15T12:55:14-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-chipre-montenegro.png"
-  ],
-  "titulo": "Chipre 1–4 Montenegro",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18015514946965193",
-  "publicado": "2026-11-15T15:55:39+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861171",
-  "creado": "2026-11-15T12:55:14-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-letonia-armenia.png"
-  ],
-  "titulo": "Letonia 0–0 Armenia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17994452166111665",
-  "publicado": "2026-11-15T15:55:39+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000007349",
-  "creado": "2026-11-15T14:02:40-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-santiago-wanderers-deportes-copiapo.png"
-  ],
-  "titulo": "Santiago Wanderers 1–1 Deportes Copiapó",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "17957124618341758",
-  "publicado": "2026-11-15T17:03:00+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861173",
-  "creado": "2026-11-15T15:57:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/uefanations-bielorrusia-albania.png"
-  ],
-  "titulo": "Bielorrusia 0–2 Albania",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18118269308089738",
-  "publicado": "2026-11-15T18:58:10+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861174",
   "creado": "2026-11-15T15:57:44-03:00",
   "archivos": [
@@ -5206,5 +5023,104 @@
   "enviado": true,
   "ig_id": "18030420620865129",
   "publicado": "2026-12-05T16:36:16+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879216",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-bournemouth-hull-city.png"
+  ],
+  "titulo": "Bournemouth 0–2 Hull City",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879215",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-aston-villa-crystal-palace.png"
+  ],
+  "titulo": "Aston Villa 3–3 Crystal Palace",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879211",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/eng1-leeds-ipswich.png"
+  ],
+  "titulo": "Leeds 2–1 Ipswich",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884712",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-1-fc-union-berlin-hamburg-sv.png"
+  ],
+  "titulo": "1. FC Union Berlin 1–2 Hamburg SV",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884716",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-leverkusen-borussia-monchengladbach.png"
+  ],
+  "titulo": "Leverkusen 3–1 Borussia Monchengladbach",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884717",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-rb-leipzig-mainz.png"
+  ],
+  "titulo": "RB Leipzig 1–3 Mainz",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884715",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ger1-sc-freiburg-tsg-hoffenheim.png"
+  ],
+  "titulo": "SC Freiburg 1–1 TSG Hoffenheim",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874975",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/ita1-monza-como.png"
+  ],
+  "titulo": "Monza 2–0 Como",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.fa:401933790",
+  "creado": "2026-12-05T14:15:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/engfa-colchester-united-mansfield-town.png"
+  ],
+  "titulo": "Colchester United 0–1 Mansfield Town",
+  "liga": "eng.fa",
+  "enviado": false
  }
 ]
