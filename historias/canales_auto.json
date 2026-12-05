@@ -59,7 +59,7 @@
     "local": "Nottingham Forest",
     "visita": "Brighton",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Brentford",
@@ -125,7 +125,7 @@
     "local": "Eintracht Frankfurt",
     "visita": "Werder Bremen",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Lille",
@@ -156,6 +156,12 @@
     "visita": "Le Havre",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Villarreal",
+    "visita": "Real Sociedad",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
    },
    {
     "local": "Barcelona",
