@@ -14,7 +14,7 @@
       "name": "Deportes Limache",
       "shortName": "Deportes Limache",
       "id": 584840,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Deportes Concepción",
@@ -24,6 +24,7 @@
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "05.12.2026 22:01:36",
        "secondHalfStarted": "05.12.2026 23:09:16"
@@ -33,11 +34,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "64‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "63:23",
+       "long": "84:56",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -60,7 +61,7 @@
       "name": "Ñublense",
       "shortName": "Ñublense",
       "id": 49559,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
@@ -73,11 +74,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "64‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "63:21",
+       "long": "84:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -104,6 +105,7 @@
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "05.12.2026 22:01:20",
        "secondHalfStarted": "05.12.2026 23:05:48"
@@ -115,9 +117,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "66:51",
+       "long": "88:24",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -140,7 +142,7 @@
       "name": "Everton CD",
       "shortName": "Everton CD",
       "id": 1890,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T21:00:00.000Z",
@@ -154,11 +156,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "66:44",
+       "long": "88:17",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -1620,10 +1622,10 @@
       "ongoing": true,
       "scoreStr": "3 - 3",
       "liveTime": {
-       "short": "111‎’‎",
-       "shortKey": "",
-       "long": "110:31",
-       "longKey": "",
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "Penalties",
+       "longKey": "penalties",
        "maxTime": 120,
        "basePeriod": 120,
        "addedTime": 0

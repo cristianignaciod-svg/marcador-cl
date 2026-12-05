@@ -553,14 +553,14 @@
        "largo": "Barcelona",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
        "pos": 1,
-       "pj": 15,
-       "g": 14,
+       "pj": 16,
+       "g": 15,
        "e": 0,
        "p": 1,
-       "gf": 58,
-       "gc": 17,
-       "dg": 41,
-       "pts": 42,
+       "gf": 62,
+       "gc": 18,
+       "dg": 44,
+       "pts": 45,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -777,13 +777,13 @@
        "largo": "Celta Vigo",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
        "pos": 15,
-       "pj": 14,
+       "pj": 15,
        "g": 2,
        "e": 7,
-       "p": 5,
-       "gf": 12,
-       "gc": 14,
-       "dg": -2,
+       "p": 6,
+       "gf": 13,
+       "gc": 18,
+       "dg": -5,
        "pts": 13,
        "zona": null,
        "color": null
@@ -871,12 +871,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-05T17:08-03:00",
+   "actualizado": "2026-12-05T19:49-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Barcelona: ESPN 42 pts/15 PJ, FotMob 45 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -905,14 +904,14 @@
        "largo": "Manchester City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
        "pos": 2,
-       "pj": 13,
+       "pj": 14,
        "g": 8,
-       "e": 2,
+       "e": 3,
        "p": 3,
-       "gf": 26,
-       "gc": 16,
+       "gf": 27,
+       "gc": 17,
        "dg": 10,
-       "pts": 26,
+       "pts": 27,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -965,10 +964,26 @@
        "color": "##B5E7CE"
       },
       {
+       "equipo": "Brentford",
+       "largo": "Brentford",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+       "pos": 6,
+       "pj": 14,
+       "g": 5,
+       "e": 7,
+       "p": 2,
+       "gf": 26,
+       "gc": 13,
+       "dg": 13,
+       "pts": 22,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Chelsea",
        "largo": "Chelsea",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-       "pos": 6,
+       "pos": 7,
        "pj": 14,
        "g": 7,
        "e": 1,
@@ -984,7 +999,7 @@
        "equipo": "Bournemouth",
        "largo": "AFC Bournemouth",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 14,
        "g": 6,
        "e": 4,
@@ -993,22 +1008,6 @@
        "gc": 17,
        "dg": 3,
        "pts": 22,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Brentford",
-       "largo": "Brentford",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-       "pos": 8,
-       "pj": 13,
-       "g": 5,
-       "e": 6,
-       "p": 2,
-       "gf": 25,
-       "gc": 12,
-       "dg": 13,
-       "pts": 21,
        "zona": null,
        "color": null
       },
@@ -1207,12 +1206,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-05T17:08-03:00",
+   "actualizado": "2026-12-05T19:49-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Man. City: ESPN 26 pts/13 PJ, FotMob 27 pts/14 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",

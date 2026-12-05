@@ -1,143 +1,45 @@
 [
  {
-  "id": "eng1-brentford-man-city",
-  "liga": "eng.1",
+  "id": "esp1-barcelona-celta",
+  "liga": "esp.1",
   "fase": "",
   "fecha": "2026-12-05",
-  "local": "Brentford",
-  "visita": "Man. City",
-  "gl": 1,
+  "local": "Barcelona",
+  "visita": "Celta",
+  "gl": 4,
   "gv": 1,
   "goles": [
    {
-    "min": "45'",
-    "jugador": "Erling Haaland",
-    "lado": "visita",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "88'",
-    "jugador": "Igor Thiago",
+    "min": "42'",
+    "jugador": "Gavi",
     "lado": "local",
     "penal": false,
     "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "78'",
-    "jugador": "Elliot Anderson",
-    "lado": "visita",
-    "tipo": "amarilla"
    },
    {
-    "min": "90+6'",
-    "jugador": "Yehor Yarmoliuk",
+    "min": "57'",
+    "jugador": "Anthony Gordon",
     "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "ita1-napoli-lecce",
-  "liga": "ita.1",
-  "fase": "",
-  "fecha": "2026-12-05",
-  "local": "Napoli",
-  "visita": "Lecce",
-  "gl": 0,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "10'",
-    "jugador": "Willem Geubbels",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "8'",
-    "jugador": "Kialonda Gaspar",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-as-monaco-angers",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-12-05",
-  "local": "AS Mónaco",
-  "visita": "Angers",
-  "gl": 2,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "6'",
-    "jugador": "Amine El Ouazzani",
-    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "25'",
-    "jugador": "Matthis Abline",
+    "min": "68'",
+    "jugador": "Raphinha",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Raphinha",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
     "min": "89'",
-    "jugador": "Matthis Abline",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "26'",
-    "jugador": "Ousmane Camara",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "62'",
-    "jugador": "Vanderson",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "68'",
-    "jugador": "Emmanuel Biumla",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-lens-le-havre-ac",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-12-05",
-  "local": "Lens",
-  "visita": "Le Havre AC",
-  "gl": 0,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "10'",
-    "jugador": "Vincent Sasso",
+    "jugador": "Williot Swedberg",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -145,84 +47,39 @@
   ],
   "tarjetas": [
    {
-    "min": "8'",
-    "jugador": "Jean-Clair Todibo",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "20'",
-    "jugador": "Vincent Sasso",
+    "min": "45+4'",
+    "jugador": "Marcos Alonso",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "53'",
-    "jugador": "Saud Abdulhamid",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "56'",
-    "jugador": "Florian Thauvin",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-paris-fc-le-mans",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-12-05",
-  "local": "Paris FC",
-  "visita": "Le Mans",
-  "gl": 0,
-  "gv": 0,
-  "goles": [],
-  "tarjetas": [
-   {
-    "min": "33'",
-    "jugador": "Lassine Sinayoko",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "62'",
-    "jugador": "Kevin Trapp",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "64'",
-    "jugador": "Louis Mafouta",
+    "min": "65'",
+    "jugador": "Javi Galán",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "72'",
-    "jugador": "Maxime López",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "78'",
-    "jugador": "Zabi Gueu",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "85'",
-    "jugador": "Rayan Bamba",
+    "min": "67'",
+    "jugador": "Hugo Burcio",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "87'",
-    "jugador": "Luca Koleosho",
+    "min": "76'",
+    "jugador": "Javi Rueda",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Fermín López",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "84'",
+    "jugador": "Ilaix Moriba",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],
