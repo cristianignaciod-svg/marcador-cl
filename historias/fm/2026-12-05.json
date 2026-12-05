@@ -200,13 +200,13 @@
       "name": "Villarreal",
       "shortName": "Villarreal",
       "id": 10205,
-      "score": 2
+      "score": 0
      },
      "away": {
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
       "id": 8560,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
@@ -219,11 +219,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "81‎’‎",
+       "short": "51‎’‎",
        "shortKey": "",
-       "long": "80:23",
+       "long": "50:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -481,9 +481,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "80‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "79:13",
+       "long": "48:56",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -719,7 +719,7 @@
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "id": 9810,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Werder Bremen",
@@ -738,11 +738,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "76‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "75:58",
+       "long": "45:42",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -810,7 +810,7 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 4
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T17:00:00.000Z",
@@ -819,16 +819,19 @@
        "secondHalfStarted": "05.12.2026 19:05:47"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "4 - 4",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "4 - 2",
+      "liveTime": {
+       "short": "77‎’‎",
+       "shortKey": "",
+       "long": "76:11",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 55
@@ -1441,7 +1444,7 @@
       "name": "Leicester City",
       "shortName": "Leicester",
       "id": 8197,
-      "score": 5
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-05T17:15:00.000Z",
@@ -1454,11 +1457,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 5",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "92‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "91:36",
+       "long": "61:42",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
