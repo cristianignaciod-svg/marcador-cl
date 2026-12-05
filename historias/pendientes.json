@@ -1,1 +1,230 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-05",
+  "fecha": "2026-12-05",
+  "grupos": [
+   {
+    "liga": "chi.1",
+    "partidos": [
+     {
+      "hora": "18:00",
+      "local": "Deportes Limache",
+      "visita": "Deportes Concepción",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "18:00",
+      "local": "Huachipato",
+      "visita": "Ñublense",
+      "tv": "HBO Max"
+     },
+     {
+      "hora": "18:00",
+      "local": "La Serena",
+      "visita": "Audax Italiano",
+      "tv": "TNT Sports Premium · HBO Max"
+     },
+     {
+      "hora": "18:00",
+      "local": "Palestino",
+      "visita": "Everton",
+      "tv": "HBO Max"
+     }
+    ]
+   },
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "10:00",
+      "local": "Racing",
+      "visita": "Deportivo",
+      "tv": "DGO"
+     },
+     {
+      "hora": "12:15",
+      "local": "Rayo",
+      "visita": "Levante",
+      "tv": "ESPN 3 · Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Villarreal",
+      "visita": "Real Sociedad",
+      "tv": "ESPN 3 · Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Barcelona",
+      "visita": "Celta",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "09:30",
+      "local": "Chelsea",
+      "visita": "Liverpool",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Bournemouth",
+      "visita": "Hull City",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Aston Villa",
+      "visita": "Crystal Palace",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Leeds",
+      "visita": "Ipswich",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Man. United",
+      "visita": "Coventry",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Nottingham F.",
+      "visita": "Brighton",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Brentford",
+      "visita": "Man. City",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.fa",
+    "partidos": [
+     {
+      "hora": "12:00",
+      "local": "Colchester United",
+      "visita": "Mansfield Town",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "14:15",
+      "local": "Dover Athletic",
+      "visita": "Leicester City",
+      "tv": "Por confirmar"
+     }
+    ]
+   },
+   {
+    "liga": "ita.1",
+    "partidos": [
+     {
+      "hora": "11:00",
+      "local": "Monza",
+      "visita": "Como",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:00",
+      "local": "Frosinone",
+      "visita": "Inter",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "Napoli",
+      "visita": "Lecce",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ger.1",
+    "partidos": [
+     {
+      "hora": "11:30",
+      "local": "1. FC Union Berlin",
+      "visita": "Hamburg SV",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:30",
+      "local": "Leverkusen",
+      "visita": "Borussia Monchengladbach",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:30",
+      "local": "F. C. Augsburgo",
+      "visita": "FC Cologne",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "11:30",
+      "local": "RB Leipzig",
+      "visita": "Mainz",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:30",
+      "local": "SC Freiburg",
+      "visita": "TSG Hoffenheim",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Eintracht",
+      "visita": "Werder Bremen",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "fra.1",
+    "partidos": [
+     {
+      "hora": "13:15",
+      "local": "Lille",
+      "visita": "AJ Auxerre",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "AS Mónaco",
+      "visita": "Angers",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "Lens",
+      "visita": "Le Havre AC",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "Paris FC",
+      "visita": "Le Mans",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "Strasbourg",
+      "visita": "Lorient",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
