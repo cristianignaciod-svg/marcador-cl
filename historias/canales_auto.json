@@ -89,7 +89,7 @@
     "local": "Napoli",
     "visita": "Lecce",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Union Berlin",
@@ -137,7 +137,7 @@
     "local": "Strasbourg",
     "visita": "Lorient",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Paris FC",
@@ -161,24 +161,6 @@
     "local": "Barcelona",
     "visita": "Celta Vigo",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Hannover 96",
-    "visita": "Hertha BSC",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "AZ Alkmaar",
-    "visita": "PSV Eindhoven",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Atenas",
-    "visita": "Colon",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {

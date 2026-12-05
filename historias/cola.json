@@ -1,22 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000007348",
-  "creado": "2026-11-15T20:09:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-15/chipb-magallanes-antofagasta.png"
-  ],
-  "titulo": "Magallanes 2–3 Antofagasta",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,134,837,731,759,825 cannot be found.\",\"fbtrace_id\":\"AVeBo6wc4UHqHdu0UKV_VFr\"}}",
-  "intentos": 1,
-  "ig_id": "18112550309575628",
-  "publicado": "2026-11-15T23:20:48+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.pb:fm1000007350",
   "creado": "2026-11-15T20:09:15-03:00",
   "archivos": [
@@ -5076,5 +5060,16 @@
   "enviado": true,
   "ig_id": "17952642579358247",
   "publicado": "2026-12-05T19:48:12+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876379",
+  "creado": "2026-12-05T18:57:33-03:00",
+  "archivos": [
+   "historias/img/2026-12-05/fra1-strasbourg-lorient.png"
+  ],
+  "titulo": "Strasbourg 0–2 Lorient",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
