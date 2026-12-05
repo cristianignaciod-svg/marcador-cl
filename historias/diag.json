@@ -47,7 +47,7 @@
   "ita.1": [
    "401874984 STATUS_FULL_TIME 2026-12-04T19:45Z",
    "401874975 STATUS_FULL_TIME 2026-12-05T14:00Z",
-   "401875023 STATUS_SCHEDULED 2026-12-05T17:00Z",
+   "401875023 STATUS_FIRST_HALF 2026-12-05T17:00Z",
    "401874788 STATUS_SCHEDULED 2026-12-05T19:45Z"
   ],
   "fra.1": [
@@ -59,7 +59,7 @@
    "401876379 STATUS_SCHEDULED 2026-12-05T19:45Z"
   ],
   "eng.fa": [
-   "401933790 STATUS_SECOND_HALF 2026-12-05T15:00Z",
+   "401933790 STATUS_FULL_TIME 2026-12-05T15:00Z",
    "401933789 STATUS_SCHEDULED 2026-12-05T17:15Z"
   ]
  },
@@ -70,8 +70,7 @@
  },
  "tablas_web": {
   "esp.1": "Rayo: ESPN 15 pts/13 PJ, FotMob 18 pts/14 PJ",
-  "eng.1": "Bournemouth: ESPN 22 pts/13 PJ, FotMob 22 pts/14 PJ",
-  "ger.1": "SC Freiburg: ESPN 23 pts/11 PJ, FotMob 24 pts/12 PJ",
+  "eng.1": "Coventry: ESPN 15 pts/13 PJ, FotMob 15 pts/14 PJ",
   "ita.1": "Inter: ESPN 32 pts/13 PJ, FotMob 32 pts/14 PJ",
   "fra.1": "Lille: ESPN 21 pts/12 PJ, FotMob 21 pts/13 PJ"
  }
