@@ -211,8 +211,7 @@
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:30:35",
-       "secondHalfStarted": "05.12.2026 19:31:48"
+       "firstHalfStarted": "05.12.2026 18:30:35"
       },
       "periodLength": 45,
       "finished": false,
@@ -221,12 +220,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "50:05",
+       "long": "26:43",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -438,16 +437,19 @@
        "secondHalfStarted": "05.12.2026 18:42:29"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "60‎’‎",
+       "shortKey": "",
+       "long": "59:49",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -471,8 +473,7 @@
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:30:16",
-       "secondHalfStarted": "05.12.2026 19:32:58"
+       "firstHalfStarted": "05.12.2026 18:30:16"
       },
       "periodLength": 45,
       "finished": false,
@@ -481,12 +482,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "28‎’‎",
        "shortKey": "",
-       "long": "48:56",
+       "long": "27:02",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -719,7 +720,7 @@
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "id": 9810,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Werder Bremen",
@@ -730,22 +731,21 @@
      "status": {
       "utcTime": "2026-12-05T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:30:12",
-       "secondHalfStarted": "05.12.2026 19:36:14"
+       "firstHalfStarted": "05.12.2026 18:30:12"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "28‎’‎",
        "shortKey": "",
-       "long": "45:42",
+       "long": "27:07",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -810,27 +810,26 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-05T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:01:55",
-       "secondHalfStarted": "05.12.2026 19:05:47"
+       "firstHalfStarted": "05.12.2026 18:01:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "4 - 2",
+      "scoreStr": "4 - 1",
       "liveTime": {
-       "short": "77‎’‎",
-       "shortKey": "",
-       "long": "76:11",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -893,16 +892,19 @@
        "secondHalfStarted": "05.12.2026 18:22:17"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "81‎’‎",
+       "shortKey": "",
+       "long": "80:02",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 53
@@ -1444,27 +1446,26 @@
       "name": "Leicester City",
       "shortName": "Leicester",
       "id": 8197,
-      "score": 4
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-05T17:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 18:15:59",
-       "secondHalfStarted": "05.12.2026 19:20:36"
+       "firstHalfStarted": "05.12.2026 18:15:59"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 4",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "42‎’‎",
        "shortKey": "",
-       "long": "61:42",
+       "long": "41:20",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
