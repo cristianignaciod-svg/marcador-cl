@@ -147,9 +147,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "70‎’‎",
+       "short": "90‎’‎",
        "shortKey": "",
-       "long": "69:41",
+       "long": "89:30",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -252,7 +252,7 @@
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
@@ -262,22 +262,24 @@
      },
      "status": {
       "utcTime": "2026-12-05T12:30:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "05.12.2026 13:30:26",
        "secondHalfStarted": "05.12.2026 14:36:25"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "57‎’‎",
+       "shortKey": "",
+       "long": "56:21",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -382,13 +384,7 @@
       "periodLength": 45,
       "started": false,
       "cancelled": false,
-      "finished": false,
-      "reason": {
-       "short": "",
-       "shortKey": "",
-       "long": "Delayed",
-       "longKey": "delayed"
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -623,35 +619,22 @@
      "home": {
       "name": "Monza",
       "shortName": "Monza",
-      "id": 6504,
-      "score": 0
+      "id": 6504
      },
      "away": {
       "name": "Como",
       "shortName": "Como",
-      "id": 10171,
-      "score": 0
+      "id": 10171
      },
      "status": {
       "utcTime": "2026-12-05T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 15:04:14"
+       "firstHalfStarted": "05.12.2026 15:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "24‎’‎",
-       "shortKey": "",
-       "long": "23:33",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },

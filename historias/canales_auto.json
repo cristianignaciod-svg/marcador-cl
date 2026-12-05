@@ -29,7 +29,7 @@
     "local": "Chelsea",
     "visita": "Liverpool",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Man. United",
@@ -182,8 +182,32 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Bolton Wanderers",
+    "visita": "Blackburn Rovers",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Stoke City",
     "visita": "Queens Park Rangers",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Kaiserslautern",
+    "visita": "Greuther Fürth",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Karlsruher SC",
+    "visita": "Holstein Kiel",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "1. FC Nürnberg",
+    "visita": "Bochum",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
