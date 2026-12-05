@@ -67,25 +67,5 @@
   "redgol": 0,
   "fotmob": 32,
   "conflictos": []
- },
- "agenda": {
-  "corregidos": [],
-  "canales_sin_partido": [
-   "Augsburgo-Colonia",
-   "Augsburg-1. FC Köln",
-   "Bolton Wanderers-Blackburn Rovers",
-   "Stoke City-Queens Park Rangers",
-   "Kaiserslautern-Greuther Fürth",
-   "Karlsruher SC-Holstein Kiel",
-   "1. FC Nürnberg-Bochum",
-   "Hannover 96-Hertha BSC",
-   "Willem II-Feyenoord",
-   "AZ Alkmaar-PSV Eindhoven",
-   "Nacional-Benfica",
-   "Santa Clara-FC Porto",
-   "Başakşehir-Fenerbahçe",
-   "Atenas-Colon",
-   "Deportivo Táchira-Carabobo FC"
-  ]
  }
 }
