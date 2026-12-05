@@ -1,31 +1,5 @@
 {
  "dias": {
-  "2026-12-04": [
-   {
-    "local": "Bayern Múnich",
-    "visita": "Paderborn",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bologna",
-    "visita": "Roma",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Toulouse",
-    "visita": "PSG",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Alavés",
-    "visita": "Espanyol",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-05": [
    {
     "local": "Chelsea",
@@ -277,6 +251,200 @@
     "local": "Atenas",
     "visita": "Colon",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-06": [
+   {
+    "local": "Everton",
+    "visita": "Fulham",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Newcastle United",
+    "visita": "Sunderland",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Tottenham Hotspur",
+    "visita": "Arsenal",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Universidad de Concepción",
+    "visita": "Universidad Católica",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Cobresal",
+    "visita": "Colo Colo",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "O'Higgins",
+    "visita": "Coquimbo Unido",
+    "tv": "HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Universidad de Chile",
+    "visita": "Unión La Calera",
+    "tv": "HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Osasuna",
+    "visita": "Elche",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Athletic Club",
+    "visita": "Real Madrid",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Getafe",
+    "visita": "Valencia",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Atlético Madrid",
+    "visita": "Real Betis",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Genoa",
+    "visita": "Torino",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Milan",
+    "visita": "Parma",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Schalke 04",
+    "visita": "Borussia Dortmund",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Elversberg",
+    "visita": "VfB Stuttgart",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Troyes",
+    "visita": "Lyon",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rennes",
+    "visita": "Brest",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Marseille",
+    "visita": "Nice",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "River Plate",
+    "visita": "Independiente",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Grêmio",
+    "visita": "Palmeiras",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Antofagasta",
+    "visita": "San Marcos",
+    "tv": "TNT Sports · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "San Luis",
+    "visita": "Deportes Recoleta",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Burnley",
+    "visita": "Preston North End",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Darmstadt",
+    "visita": "Eintracht Braunschweig",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "St. Pauli",
+    "visita": "FC Heidenheim",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Wolfsburg",
+    "visita": "Magdeburg",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Ajax",
+    "visita": "FC Utrecht",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Go Ahead Eagles",
+    "visita": "FC Twente",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Beşiktaş",
+    "visita": "Samsunspor",
+    "tv": "ESPN 6 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Trabzonspor",
+    "visita": "Çorum FK",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Club Atletico Peñarol",
+    "visita": "Liverpool FC",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Nacional",
+    "visita": "Juventud de las Piedras",
+    "tv": "DGO · DSports 4",
     "fuentes": "fotmob"
    }
   ]
