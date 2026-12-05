@@ -125,22 +125,35 @@
      "home": {
       "name": "Racing Santander",
       "shortName": "Racing Santander",
-      "id": 8696
+      "id": 8696,
+      "score": 0
      },
      "away": {
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
-      "id": 9783
+      "id": 9783,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-05T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "05.12.2026 14:00:00"
+       "firstHalfStarted": "05.12.2026 14:00:15"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "10‎’‎",
+       "shortKey": "",
+       "long": "9:06",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -258,9 +271,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "20:02",
+       "long": "38:56",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
