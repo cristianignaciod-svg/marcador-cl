@@ -269,7 +269,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "U. Católica: ESPN 52 pts/29 PJ, FotMob 55 pts/30 PJ"
   },
   "chi.pb": {
    "nombre": "Primera B",
@@ -874,7 +875,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Real Madrid: ESPN 36 pts/15 PJ, FotMob 37 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1212,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Newcastle: ESPN 19 pts/13 PJ, FotMob 20 pts/14 PJ"
+   "pendiente": "Newcastle: ESPN 19 pts/13 PJ, FotMob 19 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -4171,7 +4173,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Lazio: ESPN 35 pts/13 PJ, FotMob 35 pts/14 PJ"
+   "pendiente": "Lazio: ESPN 35 pts/13 PJ, FotMob 36 pts/14 PJ"
   }
  },
  "orden": [
