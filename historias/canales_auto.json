@@ -29,7 +29,7 @@
     "local": "Genoa",
     "visita": "Torino",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Everton",
@@ -131,6 +131,12 @@
     "local": "San Luis",
     "visita": "Deportes Recoleta",
     "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Burnley",
+    "visita": "Preston North End",
+    "tv": "ESPN 7 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
