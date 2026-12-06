@@ -312,35 +312,22 @@
      "home": {
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
-      "id": 9906,
-      "score": 1
+      "id": 9906
      },
      "away": {
       "name": "Real Betis",
       "shortName": "Real Betis",
-      "id": 8603,
-      "score": 0
+      "id": 8603
      },
      "status": {
       "utcTime": "2026-12-06T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 21:02:28"
+       "firstHalfStarted": "06.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:42",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     }
@@ -673,35 +660,22 @@
      "home": {
       "name": "Milan",
       "shortName": "Milan",
-      "id": 8564,
-      "score": 0
+      "id": 8564
      },
      "away": {
       "name": "Parma",
       "shortName": "Parma",
-      "id": 10167,
-      "score": 0
+      "id": 10167
      },
      "status": {
       "utcTime": "2026-12-06T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 20:46:09"
+       "firstHalfStarted": "06.12.2026 20:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "38‎’‎",
-       "shortKey": "",
-       "long": "37:05",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     }
@@ -794,35 +768,22 @@
      "home": {
       "name": "Marseille",
       "shortName": "Marseille",
-      "id": 8592,
-      "score": 0
+      "id": 8592
      },
      "away": {
       "name": "Nice",
       "shortName": "Nice",
-      "id": 9831,
-      "score": 0
+      "id": 9831
      },
      "status": {
       "utcTime": "2026-12-06T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 20:45:20"
+       "firstHalfStarted": "06.12.2026 20:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "38‎’‎",
-       "shortKey": "",
-       "long": "37:56",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 53
     }
@@ -1019,27 +980,29 @@
       "name": "Barnet",
       "shortName": "Barnet",
       "id": 8175,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
       "halfs": {
        "firstHalfStarted": "06.12.2026 18:30:50",
        "secondHalfStarted": "06.12.2026 19:33:21",
-       "firstExtraHalfStarted": "06.12.2026 20:26:55",
-       "secondExtraHalfStarted": "06.12.2026 20:44:27"
+       "firstExtraHalfStarted": "06.12.2026 20:26:55"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "0 - 1",
-      "reason": {
-       "short": "AET",
-       "shortKey": "afterextratime_short",
-       "long": "After extra time",
-       "longKey": "afterextra"
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "PET",
+       "shortKey": "",
+       "long": "Pause extra time",
+       "longKey": "pauseextratime",
+       "maxTime": 105,
+       "basePeriod": 105,
+       "addedTime": 0
       }
      },
      "leagueId": 132
