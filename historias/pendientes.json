@@ -1,1 +1,49 @@
-[]
+[
+ {
+  "id": "ger1-schalke-04-borussia-dortmund",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Schalke 04",
+  "visita": "Borussia Dortmund",
+  "gl": 0,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "19'",
+    "jugador": "Serhou Guirassy",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "15'",
+    "jugador": "Mert Can Ayhan",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Vitalie Becker",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Felix Nmecha",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Hasan Kurucay",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

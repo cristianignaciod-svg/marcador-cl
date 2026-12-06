@@ -32,6 +32,12 @@
     "fuentes": "redgol"
    },
    {
+    "local": "Atlético Madrid",
+    "visita": "Betis",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
     "local": "Tottenham Hotspur",
     "visita": "Arsenal",
     "tv": "ESPN · Disney+ Premium",
@@ -50,21 +56,9 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Atlético Madrid",
-    "visita": "Real Betis",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Milan",
     "visita": "Parma",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Schalke 04",
-    "visita": "Borussia Dortmund",
-    "tv": "ESPN Premium · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
