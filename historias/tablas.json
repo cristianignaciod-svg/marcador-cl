@@ -568,14 +568,14 @@
        "largo": "Real Madrid",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
        "pos": 2,
-       "pj": 15,
+       "pj": 16,
        "g": 12,
-       "e": 0,
+       "e": 1,
        "p": 3,
-       "gf": 38,
-       "gc": 13,
+       "gf": 39,
+       "gc": 14,
        "dg": 25,
-       "pts": 36,
+       "pts": 37,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -660,10 +660,26 @@
        "color": "#B2BFD0"
       },
       {
+       "equipo": "Athletic",
+       "largo": "Athletic Club",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+       "pos": 8,
+       "pj": 14,
+       "g": 5,
+       "e": 5,
+       "p": 4,
+       "gf": 20,
+       "gc": 16,
+       "dg": 4,
+       "pts": 20,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Alavés",
        "largo": "Alavés",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 15,
        "g": 5,
        "e": 5,
@@ -679,7 +695,7 @@
        "equipo": "Racing",
        "largo": "Racing Santander",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 15,
        "g": 6,
        "e": 2,
@@ -688,22 +704,6 @@
        "gc": 35,
        "dg": -11,
        "pts": 20,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Athletic",
-       "largo": "Athletic Club",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-       "pos": 10,
-       "pj": 13,
-       "g": 5,
-       "e": 4,
-       "p": 4,
-       "gf": 19,
-       "gc": 15,
-       "dg": 4,
-       "pts": 19,
        "zona": "Europa League",
        "color": "##c6d1e0"
       },
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-06T12:58-03:00",
+   "actualizado": "2026-12-06T15:00-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Real Madrid: ESPN 36 pts/15 PJ, FotMob 37 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
