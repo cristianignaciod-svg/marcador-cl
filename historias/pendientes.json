@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "id": "esp1-osasuna-elche",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Osasuna",
+  "visita": "Elche",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "3'",
+    "jugador": "Aimar Oroz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "50'",
+    "jugador": "Ante Budimir",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Javier Morcillo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Lucas Torró",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
