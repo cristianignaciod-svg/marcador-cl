@@ -18,7 +18,7 @@
    "401882783 STATUS_FULL_TIME 2026-12-05T20:00Z",
    "401882781 STATUS_FULL_TIME 2026-12-06T13:00Z",
    "401882785 STATUS_FULL_TIME 2026-12-06T15:15Z",
-   "401882782 STATUS_SECOND_HALF 2026-12-06T17:30Z",
+   "401882782 STATUS_FULL_TIME 2026-12-06T17:30Z",
    "401882784 STATUS_SCHEDULED 2026-12-06T20:00Z",
    "401882778 STATUS_SCHEDULED 2026-12-07T20:00Z"
   ],
@@ -76,7 +76,8 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Valencia: ESPN 13 pts/14 PJ, FotMob 16 pts/15 PJ",
-  "ita.1": "Juventus: ESPN 21 pts/13 PJ, FotMob 24 pts/14 PJ"
+  "esp.1": "Atlético: ESPN 34 pts/15 PJ, FotMob 37 pts/16 PJ",
+  "ita.1": "Milan: ESPN 30 pts/13 PJ, FotMob 31 pts/14 PJ",
+  "fra.1": "Marseille: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
  }
 }

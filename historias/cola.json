@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861192",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-irlanda-kosovo.png"
-  ],
-  "titulo": "Irlanda 3–0 Kosovo",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18035537951912815",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861190",
   "creado": "2026-11-17T18:52:49-03:00",
   "archivos": [
@@ -5013,5 +5000,16 @@
   "enviado": true,
   "ig_id": "18030925079871585",
   "publicado": "2026-12-06T19:31:37+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882782",
+  "creado": "2026-12-06T17:11:35-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/esp1-getafe-valencia.png"
+  ],
+  "titulo": "Getafe 0–3 Valencia",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]
