@@ -38,6 +38,12 @@
     "fuentes": "redgol+fotmob"
    },
    {
+    "local": "Tottenham Hotspur",
+    "visita": "Arsenal",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Getafe",
     "visita": "Valencia",
     "tv": "DGO · DSports 2",
@@ -47,6 +53,12 @@
     "local": "Milan",
     "visita": "Parma",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Elversberg",
+    "visita": "VfB Stuttgart",
+    "tv": "ESPN Premium · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
