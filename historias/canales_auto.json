@@ -1,163 +1,5 @@
 {
  "dias": {
-  "2026-12-05": [
-   {
-    "local": "La Serena",
-    "visita": "Audax Italiano",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Limache",
-    "visita": "Deportes Concepción",
-    "tv": "HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Palestino",
-    "visita": "Everton",
-    "tv": "HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Huachipato",
-    "visita": "Ñublense",
-    "tv": "HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Chelsea",
-    "visita": "Liverpool",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. United",
-    "visita": "Coventry City",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Leeds United",
-    "visita": "Ipswich Town",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Aston Villa",
-    "visita": "Crystal Palace",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bournemouth",
-    "visita": "Hull City",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Nottingham Forest",
-    "visita": "Brighton",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Brentford",
-    "visita": "Man. City",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Racing Santander",
-    "visita": "Deportivo La Coruña",
-    "tv": "DGO",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Monza",
-    "visita": "Como",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Frosinone",
-    "visita": "Inter",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Napoli",
-    "visita": "Lecce",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Union Berlin",
-    "visita": "Hamburgo",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Augsburgo",
-    "visita": "Colonia",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Friburgo",
-    "visita": "Hoffenheim",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bayer Leverkusen",
-    "visita": "Borussia Mönchengladbach",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "RB Leipzig",
-    "visita": "Mainz",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Eintracht Frankfurt",
-    "visita": "Werder Bremen",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Lille",
-    "visita": "Auxerre",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Strasbourg",
-    "visita": "Lorient",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Paris FC",
-    "visita": "Le Mans",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Monaco",
-    "visita": "Angers",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Lens",
-    "visita": "Le Havre",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-06": [
    {
     "local": "Everton",
@@ -344,11 +186,43 @@
     "visita": "Liverpool FC",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "local": "Sevilla",
+    "visita": "Málaga",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
    },
    {
-    "local": "Nacional",
-    "visita": "Juventud de las Piedras",
-    "tv": "DGO · DSports 4",
+    "local": "Venezia",
+    "visita": "Sassuolo",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Fiorentina",
+    "visita": "Cagliari",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Al Qadsiah",
+    "visita": "Al-Shamal",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rosario Central",
+    "visita": "Boca Juniors",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "LD Alajuelense",
+    "visita": "C.S. Cartaginés",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
