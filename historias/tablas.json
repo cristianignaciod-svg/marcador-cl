@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Valencia: ESPN 13 pts/14 PJ, FotMob 16 pts/15 PJ"
+   "pendiente": "Atlético: ESPN 34 pts/15 PJ, FotMob 37 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1816,7 +1816,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Marseille: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4168,7 +4169,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Milan: ESPN 30 pts/13 PJ, FotMob 31 pts/14 PJ"
   }
  },
  "orden": [
