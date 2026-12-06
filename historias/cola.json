@@ -4981,7 +4981,9 @@
   ],
   "titulo": "Tottenham 1–1 Arsenal",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18063428159558558",
+  "publicado": "2026-12-06T19:31:37+00:00"
  },
  {
   "tipo": "historia",
@@ -4992,7 +4994,9 @@
   ],
   "titulo": "SV Elversberg 5–2 VfB Stuttgart",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17973201537195520",
+  "publicado": "2026-12-06T19:31:37+00:00"
  },
  {
   "tipo": "historia",
@@ -5003,6 +5007,8 @@
   ],
   "titulo": "Juventus 4–0 Udinese",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18030925079871585",
+  "publicado": "2026-12-06T19:31:37+00:00"
  }
 ]
