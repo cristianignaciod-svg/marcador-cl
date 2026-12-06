@@ -446,7 +446,7 @@
       "name": "Genoa",
       "shortName": "Genoa",
       "id": 10233,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Torino",
@@ -457,22 +457,21 @@
      "status": {
       "utcTime": "2026-12-06T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 12:31:29",
-       "secondHalfStarted": "06.12.2026 13:34:45"
+       "firstHalfStarted": "06.12.2026 12:31:29"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "63‎’‎",
-       "shortKey": "",
-       "long": "62:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -721,7 +720,7 @@
       "name": "Blackpool",
       "shortName": "Blackpool",
       "id": 8483,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T12:15:00.000Z",
@@ -733,11 +732,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "36‎’‎",
+       "short": "4‎’‎",
        "shortKey": "",
-       "long": "35:36",
+       "long": "3:25",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
