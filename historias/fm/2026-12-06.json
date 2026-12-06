@@ -446,7 +446,7 @@
       "name": "Genoa",
       "shortName": "Genoa",
       "id": 10233,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Torino",
@@ -457,21 +457,22 @@
      "status": {
       "utcTime": "2026-12-06T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 12:31:29"
+       "firstHalfStarted": "06.12.2026 12:31:29",
+       "secondHalfStarted": "06.12.2026 13:34:45"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "18:39",
+       "long": "62:05",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -713,22 +714,35 @@
      "home": {
       "name": "Salisbury",
       "shortName": "Salisbury",
-      "id": 1114695
+      "id": 1114695,
+      "score": 0
      },
      "away": {
       "name": "Blackpool",
       "shortName": "Blackpool",
-      "id": 8483
+      "id": 8483,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T12:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 13:15:00"
+       "firstHalfStarted": "06.12.2026 13:16:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:36",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 132
     },
