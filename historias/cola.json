@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fifa.friendly:401916336",
-  "creado": "2026-11-17T12:08:26-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-japon-paraguay.png"
-  ],
-  "titulo": "Japón 1–2 Paraguay",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,135,331,933,759,825 cannot be found.\",\"fbtrace_id\":\"ADXe6voR6NuAGtaSgSCQvzo\"}}",
-  "intentos": 1,
-  "ig_id": "18154742116543165",
-  "publicado": "2026-11-17T15:18:57+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401930978",
-  "creado": "2026-11-17T15:11:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-rusia-venezuela.png"
-  ],
-  "titulo": "Rusia 2–0 Venezuela",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18122015171516294",
-  "publicado": "2026-11-17T18:12:18+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861196",
   "creado": "2026-11-17T18:52:49-03:00",
   "archivos": [
@@ -4938,5 +4910,27 @@
   "enviado": true,
   "ig_id": "17996184174116112",
   "publicado": "2026-12-06T17:01:18+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850711",
+  "creado": "2026-12-06T14:30:30-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chi1-universidad-de-concepcion-u-catolica.png"
+  ],
+  "titulo": "Universidad de Concepción 0–3 U. Católica",
+  "liga": "chi.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882785",
+  "creado": "2026-12-06T14:30:30-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/esp1-athletic-real-madrid.png"
+  ],
+  "titulo": "Athletic 1–1 Real Madrid",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]

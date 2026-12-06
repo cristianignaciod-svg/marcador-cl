@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Arsenal: ESPN 30 pts/13 PJ, FotMob 30 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1513,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Borussia Dortmund: ESPN 24 pts/11 PJ, FotMob 27 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1817,7 +1819,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Brest: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
+   "pendiente": "Brest: ESPN 21 pts/12 PJ, FotMob 21 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4169,7 +4171,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Juventus: ESPN 21 pts/13 PJ, FotMob 24 pts/14 PJ"
   }
  },
  "orden": [

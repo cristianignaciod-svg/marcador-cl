@@ -11,7 +11,7 @@
     "local": "U. de Concepción",
     "visita": "U. Católica",
     "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "U. de Chile",
@@ -44,12 +44,6 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Athletic Club",
-    "visita": "Real Madrid",
-    "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Getafe",
     "visita": "Valencia",
     "tv": "DGO · DSports 2",
@@ -59,12 +53,6 @@
     "local": "Milan",
     "visita": "Parma",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Schalke 04",
-    "visita": "Borussia Dortmund",
-    "tv": "ESPN Premium · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
