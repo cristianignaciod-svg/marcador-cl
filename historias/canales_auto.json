@@ -2,6 +2,36 @@
  "dias": {
   "2026-12-06": [
    {
+    "local": "Cobresal",
+    "visita": "Colo Colo",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "U. de Concepción",
+    "visita": "U. Católica",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "U. de Chile",
+    "visita": "U. La Calera",
+    "tv": "HBO Max",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "O'Higgins",
+    "visita": "Coquimbo Unido",
+    "tv": "HBO Max · T13 En Vivo · 13Go",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Genoa",
+    "visita": "Torino",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
     "local": "Everton",
     "visita": "Fulham",
     "tv": "ESPN · Disney+ Premium",
@@ -17,30 +47,6 @@
     "local": "Tottenham Hotspur",
     "visita": "Arsenal",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Universidad de Concepción",
-    "visita": "Universidad Católica",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Cobresal",
-    "visita": "Colo Colo",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "O'Higgins",
-    "visita": "Coquimbo Unido",
-    "tv": "HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Universidad de Chile",
-    "visita": "Unión La Calera",
-    "tv": "HBO Max",
     "fuentes": "fotmob"
    },
    {
@@ -65,12 +71,6 @@
     "local": "Atlético Madrid",
     "visita": "Real Betis",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Genoa",
-    "visita": "Torino",
-    "tv": "ESPN 3 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
