@@ -44,7 +44,7 @@
    "401884715 STATUS_FULL_TIME 2026-12-05T14:30Z",
    "401884714 STATUS_FULL_TIME 2026-12-05T17:30Z",
    "401884711 STATUS_FULL_TIME 2026-12-06T14:30Z",
-   "401884710 STATUS_HALFTIME 2026-12-06T16:30Z"
+   "401884710 STATUS_SECOND_HALF 2026-12-06T16:30Z"
   ],
   "ita.1": [
    "401874975 STATUS_FULL_TIME 2026-12-05T14:00Z",
@@ -78,7 +78,7 @@
  "tablas_web": {
   "esp.1": "Real Madrid: ESPN 36 pts/15 PJ, FotMob 37 pts/16 PJ",
   "eng.1": "Arsenal: ESPN 30 pts/13 PJ, FotMob 30 pts/14 PJ",
-  "ger.1": "Borussia Dortmund: ESPN 24 pts/11 PJ, FotMob 27 pts/12 PJ",
+  "ger.1": "VfB Stuttgart: ESPN 14 pts/11 PJ, FotMob 14 pts/12 PJ",
   "ita.1": "Juventus: ESPN 21 pts/13 PJ, FotMob 24 pts/14 PJ",
   "fra.1": "Brest: ESPN 21 pts/12 PJ, FotMob 21 pts/13 PJ"
  }
