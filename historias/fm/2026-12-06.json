@@ -20,7 +20,7 @@
       "name": "Universidad Católica",
       "shortName": "Universidad Católica",
       "id": 6458,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T15:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "78‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "77:32",
+       "long": "57:32",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -239,34 +239,33 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T15:15:00.000Z",
       "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "06.12.2026 16:16:55",
-       "secondHalfStarted": "06.12.2026 17:22:43"
+       "firstHalfStarted": "06.12.2026 16:16:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "61‎’‎",
-       "shortKey": "",
-       "long": "60:57",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -414,35 +413,22 @@
      "home": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586,
-      "score": 0
+      "id": 8586
      },
      "away": {
       "name": "Arsenal",
       "shortName": "Arsenal",
-      "id": 9825,
-      "score": 0
+      "id": 9825
      },
      "status": {
       "utcTime": "2026-12-06T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 17:30:51"
+       "firstHalfStarted": "06.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "8‎’‎",
-       "shortKey": "",
-       "long": "7:50",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     }
@@ -477,16 +463,19 @@
        "secondHalfStarted": "06.12.2026 16:34:23"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "0 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "90‎’‎",
+       "shortKey": "",
+       "long": "89:22",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -498,35 +487,22 @@
      "home": {
       "name": "Elversberg",
       "shortName": "Elversberg",
-      "id": 8232,
-      "score": 0
+      "id": 8232
      },
      "away": {
       "name": "VfB Stuttgart",
       "shortName": "VfB Stuttgart",
-      "id": 10269,
-      "score": 0
+      "id": 10269
      },
      "status": {
       "utcTime": "2026-12-06T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 17:30:56"
+       "firstHalfStarted": "06.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "8‎’‎",
-       "shortKey": "",
-       "long": "7:47",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     }
@@ -724,7 +700,7 @@
       "name": "Brest",
       "shortName": "Brest",
       "id": 8521,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T16:15:00.000Z",
@@ -736,11 +712,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "24‎’‎",
+       "short": "4‎’‎",
        "shortKey": "",
-       "long": "23:32",
+       "long": "3:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -900,16 +876,19 @@
        "secondHalfStarted": "06.12.2026 16:36:40"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 4",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "88‎’‎",
+       "shortKey": "",
+       "long": "87:22",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 132
@@ -928,7 +907,7 @@
       "name": "Plymouth Argyle",
       "shortName": "Plymouth",
       "id": 8401,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T15:15:00.000Z",
@@ -941,11 +920,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "66:30",
+       "long": "46:33",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,

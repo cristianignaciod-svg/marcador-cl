@@ -6,7 +6,7 @@
    "401850710 STATUS_FULL_TIME 2026-12-05T21:00Z",
    "401850715 STATUS_FULL_TIME 2026-12-05T21:00Z",
    "401850713 STATUS_FULL_TIME 2026-12-05T21:00Z",
-   "401850711 STATUS_SECOND_HALF 2026-12-06T15:00Z",
+   "401850711 STATUS_FULL_TIME 2026-12-06T15:00Z",
    "401850708 STATUS_SCHEDULED 2026-12-06T21:00Z",
    "401850712 STATUS_SCHEDULED 2026-12-06T21:00Z",
    "401850714 STATUS_SCHEDULED 2026-12-06T21:00Z"
@@ -70,6 +70,11 @@
    "401937487 STATUS_SCHEDULED 2026-12-07T01:00Z"
   ]
  },
+ "cruce": {
+  "chi.1:401850711": [
+   "FotMob aún no lo da por terminado"
+  ]
+ },
  "canales": {
   "redgol": 0,
   "fotmob": 6,
@@ -77,8 +82,6 @@
  },
  "tablas_web": {
   "esp.1": "Real Madrid: ESPN 36 pts/15 PJ, FotMob 37 pts/16 PJ",
-  "eng.1": "Arsenal: ESPN 30 pts/13 PJ, FotMob 31 pts/14 PJ",
-  "ger.1": "VfB Stuttgart: ESPN 14 pts/11 PJ, FotMob 15 pts/12 PJ",
-  "fra.1": "Brest: ESPN 21 pts/12 PJ, FotMob 24 pts/13 PJ"
+  "fra.1": "Brest: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
  }
 }
