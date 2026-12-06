@@ -43,14 +43,14 @@
        "largo": "Universidad Católica",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
        "pos": 3,
-       "pj": 29,
-       "g": 16,
+       "pj": 30,
+       "g": 17,
        "e": 4,
        "p": 9,
-       "gf": 58,
+       "gf": 61,
        "gc": 41,
-       "dg": 17,
-       "pts": 52,
+       "dg": 20,
+       "pts": 55,
        "zona": null,
        "color": "#FFD908"
       },
@@ -251,13 +251,13 @@
        "largo": "Universidad de Concepción",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5362.png",
        "pos": 16,
-       "pj": 29,
+       "pj": 30,
        "g": 7,
        "e": 5,
-       "p": 17,
+       "p": 18,
        "gf": 25,
-       "gc": 54,
-       "dg": -29,
+       "gc": 57,
+       "dg": -32,
        "pts": 26,
        "zona": null,
        "color": "#FF4646"
@@ -265,12 +265,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-05T20:22-03:00",
+   "actualizado": "2026-12-06T14:11-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "U. Católica: ESPN 52 pts/29 PJ, FotMob 55 pts/30 PJ"
+   ]
   },
   "chi.pb": {
    "nombre": "Primera B",
@@ -1516,7 +1515,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Borussia Dortmund: ESPN 24 pts/11 PJ, FotMob 27 pts/12 PJ"
+   "pendiente": "VfB Stuttgart: ESPN 14 pts/11 PJ, FotMob 15 pts/12 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
