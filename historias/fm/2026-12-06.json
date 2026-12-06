@@ -274,22 +274,35 @@
      "home": {
       "name": "Getafe",
       "shortName": "Getafe",
-      "id": 8305
+      "id": 8305,
+      "score": 0
      },
      "away": {
       "name": "Valencia",
       "shortName": "Valencia",
-      "id": 10267
+      "id": 10267,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 18:30:00"
+       "firstHalfStarted": "06.12.2026 18:32:40"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -416,26 +429,27 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 17:30:51"
+       "firstHalfStarted": "06.12.2026 17:30:51",
+       "secondHalfStarted": "06.12.2026 18:32:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "93‎’‎",
+       "shortKey": "",
+       "long": "92:45",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -494,32 +508,33 @@
       "name": "Elversberg",
       "shortName": "Elversberg",
       "id": 8232,
-      "score": 3
+      "score": 5
      },
      "away": {
       "name": "VfB Stuttgart",
       "shortName": "VfB Stuttgart",
       "id": 10269,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 17:30:56"
+       "firstHalfStarted": "06.12.2026 17:30:56",
+       "secondHalfStarted": "06.12.2026 18:36:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "5 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "89‎’‎",
+       "shortKey": "",
+       "long": "88:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -616,7 +631,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Udinese",
@@ -627,21 +642,22 @@
      "status": {
       "utcTime": "2026-12-06T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 18:01:22"
+       "firstHalfStarted": "06.12.2026 18:01:22",
+       "secondHalfStarted": "06.12.2026 19:02:18"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "30‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "29:19",
+       "long": "63:24",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -726,13 +742,13 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Brest",
       "shortName": "Brest",
       "id": 8521,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-06T16:15:00.000Z",
@@ -741,19 +757,16 @@
        "secondHalfStarted": "06.12.2026 18:21:21"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "55‎’‎",
-       "shortKey": "",
-       "long": "54:22",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -941,26 +954,24 @@
      },
      "status": {
       "utcTime": "2026-12-06T15:15:00.000Z",
-      "numberOfAwayRedCards": 1,
+      "numberOfAwayRedCards": 2,
       "halfs": {
        "firstHalfStarted": "06.12.2026 16:15:36",
        "secondHalfStarted": "06.12.2026 17:17:29",
-       "firstExtraHalfStarted": "06.12.2026 18:18:01"
+       "firstExtraHalfStarted": "06.12.2026 18:18:01",
+       "secondExtraHalfStarted": "06.12.2026 18:31:22"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 2",
-      "liveTime": {
-       "short": "PET",
-       "shortKey": "",
-       "long": "Pause extra time",
-       "longKey": "pauseextratime",
-       "maxTime": 105,
-       "basePeriod": 105,
-       "addedTime": 0
+      "reason": {
+       "short": "AET",
+       "shortKey": "afterextratime_short",
+       "long": "After extra time",
+       "longKey": "afterextra"
       }
      },
      "leagueId": 132
@@ -984,7 +995,7 @@
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 18:30:00"
+       "firstHalfStarted": "06.12.2026 18:30:50"
       },
       "periodLength": 45,
       "finished": false,
@@ -993,10 +1004,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "1‎’‎",
-       "shortKey": "",
-       "long": "0:56",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
