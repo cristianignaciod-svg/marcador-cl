@@ -636,9 +636,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "30‎’‎",
        "shortKey": "",
-       "long": "19:30",
+       "long": "29:19",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -737,7 +737,8 @@
      "status": {
       "utcTime": "2026-12-06T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 17:15:13"
+       "firstHalfStarted": "06.12.2026 17:15:13",
+       "secondHalfStarted": "06.12.2026 18:21:21"
       },
       "periodLength": 45,
       "finished": false,
@@ -746,12 +747,12 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "55‎’‎",
+       "shortKey": "",
+       "long": "54:22",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -930,7 +931,7 @@
       "name": "Crewe Alexandra",
       "shortName": "Crewe",
       "id": 9784,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Plymouth Argyle",
@@ -951,12 +952,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 2",
+      "scoreStr": "3 - 2",
       "liveTime": {
-       "short": "93‎’‎",
+       "short": "PET",
        "shortKey": "",
-       "long": "92:51",
-       "longKey": "",
+       "long": "Pause extra time",
+       "longKey": "pauseextratime",
        "maxTime": 105,
        "basePeriod": 105,
        "addedTime": 0
@@ -971,12 +972,14 @@
      "home": {
       "name": "Plymouth Parkway",
       "shortName": "Plymouth Parkway",
-      "id": 674304
+      "id": 674304,
+      "score": 0
      },
      "away": {
       "name": "Barnet",
       "shortName": "Barnet",
-      "id": 8175
+      "id": 8175,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
@@ -984,9 +987,20 @@
        "firstHalfStarted": "06.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "1‎’‎",
+       "shortKey": "",
+       "long": "0:56",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 132
     }
