@@ -1,31 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861190",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-ucrania-georgia.png"
-  ],
-  "titulo": "Ucrania 1–0 Georgia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18471971584191846",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861189",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-gales-portugal.png"
-  ],
-  "titulo": "Gales 2–3 Portugal",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17901229413395438",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
   "tipo": "resumen",
   "clave": "uefa.nations:2026-11-17",
   "creado": "2026-11-17T18:52:49-03:00",
@@ -5015,5 +4989,27 @@
   "enviado": true,
   "ig_id": "18163870522506379",
   "publicado": "2026-12-06T20:12:46+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874995",
+  "creado": "2026-12-06T19:09:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/ita1-milan-parma.png"
+  ],
+  "titulo": "Milan 1–0 Parma",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876383",
+  "creado": "2026-12-06T19:09:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/fra1-marseille-nice.png"
+  ],
+  "titulo": "Marseille 1–0 Nice",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

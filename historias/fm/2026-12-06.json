@@ -51,22 +51,37 @@
      "home": {
       "name": "Cobresal",
       "shortName": "Cobresal",
-      "id": 4055
+      "id": 4055,
+      "score": 0
      },
      "away": {
       "name": "Colo Colo",
       "shortName": "Colo Colo",
-      "id": 7815
+      "id": 7815,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T21:00:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:00:00"
+       "firstHalfStarted": "06.12.2026 22:00:44",
+       "secondHalfStarted": "06.12.2026 23:06:07"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "49‎’‎",
+       "shortKey": "",
+       "long": "48:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 273
     },
@@ -77,22 +92,36 @@
      "home": {
       "name": "O'Higgins",
       "shortName": "O'Higgins",
-      "id": 6296
+      "id": 6296,
+      "score": 1
      },
      "away": {
       "name": "Coquimbo Unido",
       "shortName": "Coquimbo Unido",
-      "id": 4062
+      "id": 4062,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:00:00"
+       "firstHalfStarted": "06.12.2026 22:00:11",
+       "secondHalfStarted": "06.12.2026 23:04:32"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "51‎’‎",
+       "shortKey": "",
+       "long": "50:22",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 273
     },
@@ -103,22 +132,35 @@
      "home": {
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
-      "id": 6310
+      "id": 6310,
+      "score": 0
      },
      "away": {
       "name": "Unión La Calera",
       "shortName": "Unión La Calera",
-      "id": 192435
+      "id": 192435,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:00:00"
+       "firstHalfStarted": "06.12.2026 22:01:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 273
     }
@@ -313,32 +355,33 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 2
+      "score": 5
      },
      "away": {
       "name": "Real Betis",
       "shortName": "Real Betis",
       "id": 8603,
-      "score": 1
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-06T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 21:02:28"
+       "firstHalfStarted": "06.12.2026 21:02:28",
+       "secondHalfStarted": "06.12.2026 22:07:53"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "5 - 5",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "89‎’‎",
+       "shortKey": "",
+       "long": "88:54",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -674,7 +717,7 @@
       "name": "Milan",
       "shortName": "Milan",
       "id": 8564,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Parma",
@@ -684,24 +727,22 @@
      },
      "status": {
       "utcTime": "2026-12-06T19:45:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "06.12.2026 20:46:09",
        "secondHalfStarted": "06.12.2026 21:47:49"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:43",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -796,7 +837,7 @@
       "name": "Marseille",
       "shortName": "Marseille",
       "id": 8592,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Nice",
@@ -811,19 +852,16 @@
        "secondHalfStarted": "06.12.2026 21:47:48"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:45",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -843,22 +881,35 @@
      "home": {
       "name": "River Plate",
       "shortName": "River Plate",
-      "id": 10076
+      "id": 10076,
+      "score": 0
      },
      "away": {
       "name": "Independiente",
       "shortName": "Independiente",
-      "id": 10078
+      "id": 10078,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T22:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 23:00:00"
+       "firstHalfStarted": "06.12.2026 23:02:11"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "8‎’‎",
+       "shortKey": "",
+       "long": "7:51",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 112
     },

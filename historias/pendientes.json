@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "id": "ita1-milan-parma",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Milan",
+  "visita": "Parma",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "83'",
+    "jugador": "Ardon Jashari",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "49'",
+    "jugador": "Abdoulaye Ndiaye",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Giovanni Fabbian",
+    "lado": "visita",
+    "tipo": "doble"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-marseille-nice",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Marseille",
+  "visita": "Nice",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "90+4'",
+    "jugador": "Pierre-Emile Højbjerg",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "90+1'",
+    "jugador": "Djibril Coulibaly",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Ulisses Garcia",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Youssouf Ndayishimiye",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+8'",
+    "jugador": "Pierre-Emile Højbjerg",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+8'",
+    "jugador": "Alidu Seidu",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
