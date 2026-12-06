@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861179",
-  "creado": "2026-11-16T18:46:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-gibraltar-malta.png"
-  ],
-  "titulo": "Gibraltar 1–1 Malta",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17920072164468214",
-  "publicado": "2026-11-16T21:46:59+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861188",
   "creado": "2026-11-16T18:46:28-03:00",
   "archivos": [
@@ -5015,5 +5002,16 @@
   "enviado": true,
   "ig_id": "18119653156835010",
   "publicado": "2026-12-06T12:29:53+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875017",
+  "creado": "2026-12-06T11:00:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/ita1-genova-torino.png"
+  ],
+  "titulo": "Génova 2–2 Torino",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

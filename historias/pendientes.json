@@ -1,1 +1,70 @@
-[]
+[
+ {
+  "id": "ita1-genova-torino",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Génova",
+  "visita": "Torino",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "13'",
+    "jugador": "Cesare Casadei",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Hamed Traoré",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "61'",
+    "jugador": "Junior Messias",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Pietro Pellegri",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "18'",
+    "jugador": "Rolando Mandragora",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "34'",
+    "jugador": "Gvidas Gineitis",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Gaetano Oristanio",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Lorenzo Venturino",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

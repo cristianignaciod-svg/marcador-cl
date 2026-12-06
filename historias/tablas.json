@@ -4006,14 +4006,14 @@
        "largo": "Génova",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
        "pos": 11,
-       "pj": 13,
+       "pj": 14,
        "g": 5,
-       "e": 1,
+       "e": 2,
        "p": 7,
-       "gf": 13,
-       "gc": 20,
+       "gf": 15,
+       "gc": 22,
        "dg": -7,
-       "pts": 16,
+       "pts": 17,
        "zona": null,
        "color": null
       },
@@ -4038,14 +4038,14 @@
        "largo": "Torino",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
        "pos": 13,
-       "pj": 13,
+       "pj": 14,
        "g": 4,
-       "e": 2,
+       "e": 3,
        "p": 7,
-       "gf": 16,
-       "gc": 20,
+       "gf": 18,
+       "gc": 22,
        "dg": -4,
-       "pts": 14,
+       "pts": 15,
        "zona": null,
        "color": null
       },
@@ -4164,12 +4164,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-05T19:37-03:00",
+   "actualizado": "2026-12-06T11:00-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Génova: ESPN 16 pts/13 PJ, FotMob 17 pts/14 PJ"
+   ]
   }
  },
  "orden": [
