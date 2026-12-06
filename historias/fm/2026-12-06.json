@@ -445,22 +445,35 @@
      "home": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233
+      "id": 10233,
+      "score": 0
      },
      "away": {
       "name": "Torino",
       "shortName": "Torino",
-      "id": 9804
+      "id": 9804,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 12:30:00"
+       "firstHalfStarted": "06.12.2026 12:31:29"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:39",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
