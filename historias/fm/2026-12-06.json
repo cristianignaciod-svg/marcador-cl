@@ -209,9 +209,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "83‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "82:03",
+       "long": "62:48",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -320,7 +320,7 @@
       "name": "Fulham",
       "shortName": "Fulham",
       "id": 9879,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
@@ -332,11 +332,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "39:21",
+       "long": "20:06",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -373,9 +373,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "39:52",
+       "long": "20:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -425,35 +425,22 @@
      "home": {
       "name": "Schalke 04",
       "shortName": "Schalke 04",
-      "id": 10189,
-      "score": 0
+      "id": 10189
      },
      "away": {
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
-      "id": 9789,
-      "score": 0
+      "id": 9789
      },
      "status": {
       "utcTime": "2026-12-06T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:30:15"
+       "firstHalfStarted": "06.12.2026 15:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "10‎’‎",
-       "shortKey": "",
-       "long": "9:51",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     },
@@ -536,13 +523,13 @@
       "name": "Lazio",
       "shortName": "Lazio",
       "id": 8543,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Atalanta",
       "shortName": "Atalanta",
       "id": 8524,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
@@ -554,11 +541,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "39‎’‎",
+       "short": "20‎’‎",
        "shortKey": "",
-       "long": "38:26",
+       "long": "19:12",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -641,7 +628,7 @@
       "name": "Lyon",
       "shortName": "Lyon",
       "id": 9748,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
@@ -653,11 +640,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "39:49",
+       "long": "20:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,

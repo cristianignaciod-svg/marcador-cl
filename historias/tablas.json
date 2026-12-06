@@ -1514,8 +1514,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Borussia Dortmund: ESPN 24 pts/11 PJ, FotMob 25 pts/12 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1819,7 +1818,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Lyon: ESPN 20 pts/12 PJ, FotMob 23 pts/13 PJ"
+   "pendiente": "Lyon: ESPN 20 pts/12 PJ, FotMob 21 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4172,7 +4171,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Lazio: ESPN 35 pts/13 PJ, FotMob 35 pts/14 PJ"
+   "pendiente": "Lazio: ESPN 35 pts/13 PJ, FotMob 36 pts/14 PJ"
   }
  },
  "orden": [
