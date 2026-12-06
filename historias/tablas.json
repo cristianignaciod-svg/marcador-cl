@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Newcastle: ESPN 19 pts/13 PJ, FotMob 20 pts/14 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1816,7 +1817,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Lyon: ESPN 20 pts/12 PJ, FotMob 21 pts/13 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4168,7 +4170,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Lazio: ESPN 35 pts/13 PJ, FotMob 36 pts/14 PJ"
   }
  },
  "orden": [
