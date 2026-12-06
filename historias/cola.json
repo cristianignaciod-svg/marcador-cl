@@ -1,136 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861187",
-  "creado": "2026-11-16T18:46:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-north-macedonia-eslovenia.png"
-  ],
-  "titulo": "North Macedonia 0–3 Eslovenia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "17957226300284638",
-  "publicado": "2026-11-16T21:46:59+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861186",
-  "creado": "2026-11-16T18:46:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-suiza-escocia.png"
-  ],
-  "titulo": "Suiza 4–0 Escocia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18101572955098732",
-  "publicado": "2026-11-16T21:46:59+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "uefa.nations:2026-11-16",
-  "creado": "2026-11-16T18:46:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-20261116-1.png"
-  ],
-  "titulo": "uefa.nations 16 de noviembre",
-  "liga": "uefa.nations",
-  "fase": "",
-  "rango": "16 de noviembre",
-  "partidos": [
-   {
-    "dia": "Lun 16",
-    "local": "Islas Feroe",
-    "visita": "Moldavia",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Kazajistán",
-    "visita": "Eslovaquia",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Estonia",
-    "visita": "Bulgaria",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Islandia",
-    "visita": "Luxemburgo",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Lituania",
-    "visita": "Liechtenstein",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Alemania",
-    "visita": "Países Bajos",
-    "gl": 5,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Gibraltar",
-    "visita": "Malta",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Grecia",
-    "visita": "Serbia",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 16",
-    "local": "North Macedonia",
-    "visita": "Eslovenia",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "dia": "Lun 16",
-    "local": "Suiza",
-    "visita": "Escocia",
-    "gl": 4,
-    "gv": 0
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Alemania le pasó por encima a Países Bajos! 🇩🇪 Un 5-0 que nadie veía venir en la UEFA Nations League.\nSuiza también se lució con un 4-0 contundente sobre Escocia, mientras Islandia goleó 3-0 a Luxemburgo.\nY en Kazajistán, Eslovaquia rescató un 2-2 en un partidazo.\n¿Se esperaban una goleada así entre Alemania y Países Bajos? 👇\n\n#MarcadorCL #Futbol #NationsLeague #UNL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18203597473341010",
-  "publicado": "2026-11-16T22:17:50+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401916335",
-  "creado": "2026-11-17T08:54:22-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-singapur-brasil.png"
-  ],
-  "titulo": "Singapur 0–7 Brasil",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "17917269201472005",
-  "publicado": "2026-11-17T11:54:52+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "agenda:2026-11-17",
   "creado": "2026-11-17T09:23:56-03:00",
   "archivos": [
@@ -5015,5 +4885,49 @@
   "enviado": true,
   "ig_id": "18121663115609858",
   "publicado": "2026-12-06T15:49:09+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879212",
+  "creado": "2026-12-06T13:38:34-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/eng1-everton-fulham.png"
+  ],
+  "titulo": "Everton 2–2 Fulham",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878748",
+  "creado": "2026-12-06T13:38:34-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/eng1-newcastle-sunderland.png"
+  ],
+  "titulo": "Newcastle 0–1 Sunderland",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875029",
+  "creado": "2026-12-06T13:38:34-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/ita1-lazio-atalanta.png"
+  ],
+  "titulo": "Lazio 2–2 Atalanta",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876377",
+  "creado": "2026-12-06T13:38:34-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/fra1-troyes-lyon.png"
+  ],
+  "titulo": "Troyes 1–2 Lyon",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

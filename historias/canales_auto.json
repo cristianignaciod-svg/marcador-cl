@@ -32,18 +32,6 @@
     "fuentes": "redgol"
    },
    {
-    "local": "Everton",
-    "visita": "Fulham",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Newcastle United",
-    "visita": "Sunderland",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Tottenham Hotspur",
     "visita": "Arsenal",
     "tv": "ESPN · Disney+ Premium",
@@ -74,21 +62,9 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Schalke 04",
-    "visita": "Borussia Dortmund",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Elversberg",
     "visita": "VfB Stuttgart",
     "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Troyes",
-    "visita": "Lyon",
-    "tv": "ESPN 4 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
@@ -125,12 +101,6 @@
     "local": "San Luis",
     "visita": "Deportes Recoleta",
     "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Go Ahead Eagles",
-    "visita": "FC Twente",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
