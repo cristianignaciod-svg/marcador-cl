@@ -4934,8 +4934,10 @@
   ],
   "titulo": "Troyes 1–2 Lyon",
   "liga": "fra.1",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,006,786,759,825 cannot be found.\",\"fbtrace_id\":\"AtY40DXN_R9Dx4W4_H6qaC5\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18092594930299256",
+  "publicado": "2026-12-06T16:50:51+00:00"
  }
 ]
