@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861194",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-dinamarca-noruega.png"
-  ],
-  "titulo": "Dinamarca 2–3 Noruega",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18137346769791322",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861191",
   "creado": "2026-11-17T18:52:49-03:00",
   "archivos": [
@@ -4936,5 +4923,92 @@
   "enviado": true,
   "ig_id": "18163291405501481",
   "publicado": "2026-12-06T18:31:11+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-12-05",
+  "creado": "2026-12-06T16:11:09-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/eng1-20261205-1.png",
+   "historias/img/2026-12-06/eng1-20261205-2.png"
+  ],
+  "titulo": "eng.1 5 al 6 de diciembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "5 al 6 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 5",
+    "local": "Chelsea",
+    "visita": "Liverpool",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Bournemouth",
+    "visita": "Hull City",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Aston Villa",
+    "visita": "Crystal Palace",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Leeds",
+    "visita": "Ipswich",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Man. United",
+    "visita": "Coventry",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Nottingham F.",
+    "visita": "Brighton",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Brentford",
+    "visita": "Man. City",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Everton",
+    "visita": "Fulham",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Newcastle",
+    "visita": "Sunderland",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Tottenham",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
