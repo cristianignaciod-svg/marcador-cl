@@ -18,7 +18,7 @@
    "401882783 STATUS_FULL_TIME 2026-12-05T20:00Z",
    "401882781 STATUS_FULL_TIME 2026-12-06T13:00Z",
    "401882785 STATUS_FULL_TIME 2026-12-06T15:15Z",
-   "401882782 STATUS_SECOND_HALF 2026-12-06T17:30Z",
+   "401882782 STATUS_FULL_TIME 2026-12-06T17:30Z",
    "401882784 STATUS_SCHEDULED 2026-12-06T20:00Z",
    "401882778 STATUS_SCHEDULED 2026-12-07T20:00Z"
   ],
@@ -71,13 +71,7 @@
   ]
  },
  "cruce": {
-  "eng.1:401879209": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ger.1:401884710": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ita.1:401875006": [
+  "esp.1:401882782": [
    "FotMob aún no lo da por terminado"
   ]
  },
@@ -87,6 +81,6 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Valencia: ESPN 13 pts/14 PJ, FotMob 14 pts/15 PJ"
+  "esp.1": "Valencia: ESPN 13 pts/14 PJ, FotMob 16 pts/15 PJ"
  }
 }

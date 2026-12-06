@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861191",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-hungria-irlanda-del-norte.png"
-  ],
-  "titulo": "Hungría 1–1 Irlanda del Norte",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18230101303327824",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861193",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-israel-austria.png"
-  ],
-  "titulo": "Israel 1–1 Austria",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18128056819898445",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.nations:401861195",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-polonia-suecia.png"
-  ],
-  "titulo": "Polonia 1–1 Suecia",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18136022050820273",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861192",
   "creado": "2026-11-17T18:52:49-03:00",
   "archivos": [
@@ -5009,6 +4970,39 @@
    }
   ],
   "sin_tabla": false,
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879209",
+  "creado": "2026-12-06T16:31:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/eng1-tottenham-arsenal.png"
+  ],
+  "titulo": "Tottenham 1–1 Arsenal",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884710",
+  "creado": "2026-12-06T16:31:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/ger1-sv-elversberg-vfb-stuttgart.png"
+  ],
+  "titulo": "SV Elversberg 5–2 VfB Stuttgart",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875006",
+  "creado": "2026-12-06T16:31:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/ita1-juventus-udinese.png"
+  ],
+  "titulo": "Juventus 4–0 Udinese",
+  "liga": "ita.1",
   "enviado": false
  }
 ]
