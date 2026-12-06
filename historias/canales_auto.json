@@ -50,6 +50,12 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Osasuna",
+    "visita": "Elche",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Athletic Club",
     "visita": "Real Madrid",
     "tv": "DSports · DGO",
@@ -128,9 +134,21 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Ajax",
+    "visita": "FC Utrecht",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Go Ahead Eagles",
     "visita": "FC Twente",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Beşiktaş",
+    "visita": "Samsunspor",
+    "tv": "ESPN 6 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
