@@ -74,5 +74,10 @@
   "redgol": 0,
   "fotmob": 6,
   "conflictos": []
+ },
+ "tablas_web": {
+  "esp.1": "Atlético: ESPN 34 pts/15 PJ, FotMob 37 pts/16 PJ",
+  "ita.1": "Milan: ESPN 30 pts/13 PJ, FotMob 31 pts/14 PJ",
+  "fra.1": "Marseille: ESPN 21 pts/12 PJ, FotMob 22 pts/13 PJ"
  }
 }
