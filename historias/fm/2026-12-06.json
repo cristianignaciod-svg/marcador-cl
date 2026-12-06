@@ -313,13 +313,13 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Real Betis",
       "shortName": "Real Betis",
       "id": 8603,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T20:00:00.000Z",
@@ -331,12 +331,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "31‎’‎",
-       "shortKey": "",
-       "long": "30:51",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -685,7 +685,8 @@
      "status": {
       "utcTime": "2026-12-06T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 20:46:09"
+       "firstHalfStarted": "06.12.2026 20:46:09",
+       "secondHalfStarted": "06.12.2026 21:47:49"
       },
       "periodLength": 45,
       "finished": false,
@@ -694,12 +695,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "50‎’‎",
+       "shortKey": "",
+       "long": "49:43",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -806,7 +807,8 @@
      "status": {
       "utcTime": "2026-12-06T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 20:45:20"
+       "firstHalfStarted": "06.12.2026 20:45:20",
+       "secondHalfStarted": "06.12.2026 21:47:48"
       },
       "periodLength": 45,
       "finished": false,
@@ -815,12 +817,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "50‎’‎",
+       "shortKey": "",
+       "long": "49:45",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
