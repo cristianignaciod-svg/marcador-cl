@@ -1,106 +1,57 @@
 [
  {
-  "id": "chi1-cobresal-colo-colo",
+  "id": "chi1-u-de-chile-union-la-calera",
   "liga": "chi.1",
   "fase": "",
   "fecha": "2026-12-06",
-  "local": "Cobresal",
-  "visita": "Colo-Colo",
-  "gl": 1,
-  "gv": 0,
-  "goles": [
-   {
-    "min": "74'",
-    "jugador": "Julián Brea",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "17'",
-    "jugador": "Javier Méndez",
-    "lado": "visita",
-    "tipo": "roja"
-   },
-   {
-    "min": "45+2'",
-    "jugador": "Lautaro Pastran",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "76'",
-    "jugador": "Julián Brea",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "chi1-o-higgins-coquimbo-unido",
-  "liga": "chi.1",
-  "fase": "",
-  "fecha": "2026-12-06",
-  "local": "O'Higgins",
-  "visita": "Coquimbo Unido",
-  "gl": 2,
+  "local": "U. de Chile",
+  "visita": "Unión La Calera",
+  "gl": 0,
   "gv": 1,
   "goles": [
    {
-    "min": "22'",
-    "jugador": "Tomás Avilés",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "49'",
-    "jugador": "Alan Robledo",
+    "min": "64'",
+    "jugador": "Camilo Moya",
     "lado": "visita",
     "penal": false,
-    "autogol": true
-   },
-   {
-    "min": "76'",
-    "jugador": "Arnaldo Castillo",
-    "lado": "local",
-    "penal": true,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "14'",
-    "jugador": "Joshua Arancibia",
+    "min": "38'",
+    "jugador": "Javier Altamirano",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Brian Nicolas Ferreyra",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "44'",
-    "jugador": "Matías Zepeda",
+    "min": "50'",
+    "jugador": "Octavio Rivero",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "Rodrigo Pérez",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "87'",
-    "jugador": "Luis Pavez",
+    "min": "77'",
+    "jugador": "Marcelo Morales",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
     "min": "88'",
-    "jugador": "Ignacio Schor",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90'",
-    "jugador": "Tomás Avilés",
-    "lado": "local",
+    "jugador": "Daniel Gutierrez",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],
@@ -108,108 +59,183 @@
   "verificado": "ESPN+FotMob"
  },
  {
-  "id": "esp1-atletico-betis",
-  "liga": "esp.1",
+  "tipo": "resumen",
+  "id": "chi1-20261205",
+  "liga": "chi.1",
   "fase": "",
   "fecha": "2026-12-06",
-  "local": "Atlético",
-  "visita": "Betis",
-  "gl": 5,
-  "gv": 6,
-  "goles": [
+  "rango": "5 al 6 de diciembre",
+  "partidos": [
    {
-    "min": "6'",
-    "jugador": "Marc Pubill",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
+    "dia": "Sáb 5",
+    "local": "Deportes Limache",
+    "visita": "Deportes Concepción",
+    "gl": 1,
+    "gv": 0
    },
    {
-    "min": "31'",
-    "jugador": "Giuliano Simeone",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
+    "dia": "Sáb 5",
+    "local": "Huachipato",
+    "visita": "Ñublense",
+    "gl": 1,
+    "gv": 1
    },
    {
-    "min": "39'",
-    "jugador": "Isco",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Sáb 5",
+    "local": "La Serena",
+    "visita": "Audax Italiano",
+    "gl": 0,
+    "gv": 0
    },
    {
-    "min": "46'",
-    "jugador": "Abde Ezzalzouli",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Sáb 5",
+    "local": "Palestino",
+    "visita": "Everton",
+    "gl": 0,
+    "gv": 3
    },
    {
-    "min": "51'",
-    "jugador": "Cucho Hernández",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Dom 6",
+    "local": "Universidad de Concepción",
+    "visita": "U. Católica",
+    "gl": 0,
+    "gv": 3
    },
    {
-    "min": "55'",
-    "jugador": "Nelson Deossa",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Dom 6",
+    "local": "Cobresal",
+    "visita": "Colo-Colo",
+    "gl": 1,
+    "gv": 0
    },
    {
-    "min": "64'",
-    "jugador": "Álex Baena",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
+    "dia": "Dom 6",
+    "local": "O'Higgins",
+    "visita": "Coquimbo Unido",
+    "gl": 2,
+    "gv": 1
    },
    {
-    "min": "67'",
-    "jugador": "Jonathan David",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "81'",
-    "jugador": "Alejandro Grimaldo",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "86'",
-    "jugador": "Troy Parrott",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+9'",
-    "jugador": "Abde Ezzalzouli",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Dom 6",
+    "local": "U. de Chile",
+    "visita": "Unión La Calera",
+    "gl": 0,
+    "gv": 1
    }
   ],
-  "tarjetas": [
+  "tabla": [
    {
-    "min": "78'",
-    "jugador": "Marc Bartra",
-    "lado": "visita",
-    "tipo": "amarilla"
+    "equipo": "Colo-Colo",
+    "pj": 30,
+    "dg": 31,
+    "pts": 65,
+    "pos": 1
    },
    {
-    "min": "90+5'",
-    "jugador": "Dani Ceballos",
-    "lado": "visita",
-    "tipo": "amarilla"
+    "equipo": "U. de Chile",
+    "pj": 30,
+    "dg": 29,
+    "pts": 57,
+    "pos": 2
+   },
+   {
+    "equipo": "U. Católica",
+    "pj": 30,
+    "dg": 20,
+    "pts": 55,
+    "pos": 3
+   },
+   {
+    "equipo": "Everton",
+    "pj": 30,
+    "dg": 10,
+    "pts": 44,
+    "pos": 4
+   },
+   {
+    "equipo": "Coquimbo Unido",
+    "pj": 30,
+    "dg": 5,
+    "pts": 44,
+    "pos": 5
+   },
+   {
+    "equipo": "Deportes Limache",
+    "pj": 30,
+    "dg": 6,
+    "pts": 43,
+    "pos": 6
+   },
+   {
+    "equipo": "La Serena",
+    "pj": 30,
+    "dg": -1,
+    "pts": 42,
+    "pos": 7
+   },
+   {
+    "equipo": "Ñublense",
+    "pj": 30,
+    "dg": -7,
+    "pts": 42,
+    "pos": 8
+   },
+   {
+    "equipo": "Deportes Concepción",
+    "pj": 30,
+    "dg": -5,
+    "pts": 39,
+    "pos": 9
+   },
+   {
+    "equipo": "Palestino",
+    "pj": 30,
+    "dg": -4,
+    "pts": 38,
+    "pos": 10
+   },
+   {
+    "equipo": "Huachipato",
+    "pj": 30,
+    "dg": -7,
+    "pts": 38,
+    "pos": 11
+   },
+   {
+    "equipo": "O'Higgins",
+    "pj": 30,
+    "dg": -10,
+    "pts": 35,
+    "pos": 12
+   },
+   {
+    "equipo": "Audax Italiano",
+    "pj": 30,
+    "dg": -8,
+    "pts": 34,
+    "pos": 13
+   },
+   {
+    "equipo": "Cobresal",
+    "pj": 30,
+    "dg": -11,
+    "pts": 33,
+    "pos": 14
+   },
+   {
+    "equipo": "Unión La Calera",
+    "pj": 30,
+    "dg": -16,
+    "pts": 33,
+    "pos": 15
+   },
+   {
+    "equipo": "Universidad de Concepción",
+    "pj": 30,
+    "dg": -32,
+    "pts": 26,
+    "pos": 16
    }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
+  ]
  }
 ]

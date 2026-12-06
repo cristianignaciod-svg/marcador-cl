@@ -1,31 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401932215",
-  "creado": "2026-11-17T22:27:19-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-uruguay-republica-dominicana.png"
-  ],
-  "titulo": "Uruguay 5–0 República Dominicana",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18124567067472876",
-  "publicado": "2026-11-18T01:27:43+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fifa.friendly:401930899",
-  "creado": "2026-11-17T23:06:47-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-ecuador-bolivia.png"
-  ],
-  "titulo": "Ecuador 2–0 Bolívia",
-  "liga": "fifa.friendly",
-  "enviado": true,
-  "ig_id": "18129904141904946",
-  "publicado": "2026-11-18T02:07:36+00:00"
- },
- {
   "tipo": "resumen",
   "clave": "fifa.friendly:2026-11-17",
   "creado": "2026-11-17T23:06:47-03:00",
@@ -4954,5 +4928,89 @@
   "enviado": true,
   "ig_id": "18648047281036489",
   "publicado": "2026-12-06T23:19:42+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.1:401850714",
+  "creado": "2026-12-06T20:30:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chi1-u-de-chile-union-la-calera.png"
+  ],
+  "titulo": "U. de Chile 0–1 Unión La Calera",
+  "liga": "chi.1",
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "chi.1:2026-12-05",
+  "creado": "2026-12-06T20:30:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chi1-20261205-1.png",
+   "historias/img/2026-12-06/chi1-20261205-2.png"
+  ],
+  "titulo": "chi.1 5 al 6 de diciembre",
+  "liga": "chi.1",
+  "fase": "",
+  "rango": "5 al 6 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 5",
+    "local": "Deportes Limache",
+    "visita": "Deportes Concepción",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Huachipato",
+    "visita": "Ñublense",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "La Serena",
+    "visita": "Audax Italiano",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Palestino",
+    "visita": "Everton",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Universidad de Concepción",
+    "visita": "U. Católica",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Cobresal",
+    "visita": "Colo-Colo",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 6",
+    "local": "O'Higgins",
+    "visita": "Coquimbo Unido",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 6",
+    "local": "U. de Chile",
+    "visita": "Unión La Calera",
+    "gl": 0,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
