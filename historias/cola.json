@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861185",
-  "creado": "2026-11-16T18:46:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-16/uefanations-alemania-paises-bajos.png"
-  ],
-  "titulo": "Alemania 5–0 Países Bajos",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18144187156615655",
-  "publicado": "2026-11-16T21:46:59+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861179",
   "creado": "2026-11-16T18:46:28-03:00",
   "archivos": [
@@ -5012,5 +4999,19 @@
   "enviado": true,
   "ig_id": "18134946422307262",
   "publicado": "2026-12-05T23:11:50+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-06",
+  "creado": "2026-12-06T09:29:14-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/agenda-2026-12-06-1.png",
+   "historias/img/2026-12-06/agenda-2026-12-06-2.png",
+   "historias/img/2026-12-06/agenda-2026-12-06-3.png",
+   "historias/img/2026-12-06/agenda-2026-12-06-4.png"
+  ],
+  "titulo": "Hoy se juega (24 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
