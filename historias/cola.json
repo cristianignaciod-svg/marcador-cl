@@ -4895,7 +4895,9 @@
   ],
   "titulo": "Everton 2–2 Fulham",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18080236832474061",
+  "publicado": "2026-12-06T16:39:40+00:00"
  },
  {
   "tipo": "historia",
@@ -4906,7 +4908,9 @@
   ],
   "titulo": "Newcastle 0–1 Sunderland",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18611307916071762",
+  "publicado": "2026-12-06T16:39:40+00:00"
  },
  {
   "tipo": "historia",
@@ -4917,7 +4921,9 @@
   ],
   "titulo": "Lazio 2–2 Atalanta",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17892881343477765",
+  "publicado": "2026-12-06T16:39:40+00:00"
  },
  {
   "tipo": "historia",
@@ -4928,6 +4934,8 @@
   ],
   "titulo": "Troyes 1–2 Lyon",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,006,786,759,825 cannot be found.\",\"fbtrace_id\":\"AtY40DXN_R9Dx4W4_H6qaC5\"}}",
+  "intentos": 1
  }
 ]
