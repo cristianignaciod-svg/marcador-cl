@@ -171,22 +171,35 @@
      "home": {
       "name": "Antofagasta",
       "shortName": "Antofagasta",
-      "id": 6201
+      "id": 6201,
+      "score": 0
      },
      "away": {
       "name": "San Marcos",
       "shortName": "San Marcos",
-      "id": 192433
+      "id": 192433,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T23:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 00:30:00"
+       "firstHalfStarted": "07.12.2026 00:31:50"
       },
       "periodLength": 45,
-      "started": false,
-      "cancelled": false,
       "finished": false,
+      "started": true,
+      "cancelled": false,
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:50",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      },
       "aggregatedStr": "2 - 1"
      },
      "leagueId": 9126
@@ -198,23 +211,36 @@
      "home": {
       "name": "San Luis",
       "shortName": "San Luis",
-      "id": 191607
+      "id": 191607,
+      "score": 0
      },
      "away": {
       "name": "Deportes Recoleta",
       "shortName": "Deportes Recoleta",
-      "id": 1264972
+      "id": 1264972,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T23:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 00:30:00"
+       "firstHalfStarted": "07.12.2026 00:31:31"
       },
       "periodLength": 45,
-      "started": false,
-      "cancelled": false,
       "finished": false,
-      "aggregatedStr": "3 - 2"
+      "started": true,
+      "cancelled": false,
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:09",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      },
+      "aggregatedStr": "3 - 3"
      },
      "leagueId": 9126
     }
@@ -871,13 +897,13 @@
       "name": "River Plate",
       "shortName": "River Plate",
       "id": 10076,
-      "score": 2
+      "score": 6
      },
      "away": {
       "name": "Independiente",
       "shortName": "Independiente",
       "id": 10078,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T22:00:00.000Z",
@@ -890,11 +916,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "6 - 1",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "47:15",
+       "long": "88:22",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
