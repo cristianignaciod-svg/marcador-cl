@@ -286,7 +286,8 @@
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 18:32:40"
+       "firstHalfStarted": "06.12.2026 18:32:40",
+       "secondHalfStarted": "06.12.2026 19:34:42"
       },
       "periodLength": 45,
       "finished": false,
@@ -295,12 +296,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "52‎’‎",
+       "shortKey": "",
+       "long": "51:35",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -438,19 +439,16 @@
        "secondHalfStarted": "06.12.2026 18:32:54"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "93‎’‎",
-       "shortKey": "",
-       "long": "92:45",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -523,19 +521,16 @@
        "secondHalfStarted": "06.12.2026 18:36:54"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "5 - 2",
-      "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:47",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -631,7 +626,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Udinese",
@@ -650,11 +645,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "4 - 0",
       "liveTime": {
-       "short": "64‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "63:24",
+       "long": "84:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -995,7 +990,8 @@
      "status": {
       "utcTime": "2026-12-06T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 18:30:50"
+       "firstHalfStarted": "06.12.2026 18:30:50",
+       "secondHalfStarted": "06.12.2026 19:33:21"
       },
       "periodLength": 45,
       "finished": false,
@@ -1004,12 +1000,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "54‎’‎",
+       "shortKey": "",
+       "long": "53:30",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
