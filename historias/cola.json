@@ -4920,7 +4920,9 @@
   ],
   "titulo": "Universidad de Concepción 0–3 U. Católica",
   "liga": "chi.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18186394027442211",
+  "publicado": "2026-12-06T17:31:34+00:00"
  },
  {
   "tipo": "historia",
@@ -4931,6 +4933,8 @@
   ],
   "titulo": "Athletic 1–1 Real Madrid",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17916401802570520",
+  "publicado": "2026-12-06T17:31:34+00:00"
  }
 ]
