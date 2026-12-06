@@ -187,22 +187,35 @@
      "home": {
       "name": "Osasuna",
       "shortName": "Osasuna",
-      "id": 8371
+      "id": 8371,
+      "score": 1
      },
      "away": {
       "name": "Elche",
       "shortName": "Elche",
-      "id": 10268
+      "id": 10268,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 14:00:00"
+       "firstHalfStarted": "06.12.2026 14:01:39"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "30‎’‎",
+       "shortKey": "",
+       "long": "29:03",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -446,33 +459,31 @@
       "name": "Genoa",
       "shortName": "Genoa",
       "id": 10233,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Torino",
       "shortName": "Torino",
       "id": 9804,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 12:31:29"
+       "firstHalfStarted": "06.12.2026 12:31:29",
+       "secondHalfStarted": "06.12.2026 13:34:45"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -720,26 +731,27 @@
       "name": "Blackpool",
       "shortName": "Blackpool",
       "id": 8483,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T12:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 13:16:16"
+       "firstHalfStarted": "06.12.2026 13:16:16",
+       "secondHalfStarted": "06.12.2026 14:20:53"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "3:25",
+       "long": "54:52",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
