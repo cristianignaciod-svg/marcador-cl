@@ -64,7 +64,8 @@
       "utcTime": "2026-12-06T21:00:00.000Z",
       "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:00:44"
+       "firstHalfStarted": "06.12.2026 22:00:44",
+       "secondHalfStarted": "06.12.2026 23:06:07"
       },
       "periodLength": 45,
       "finished": false,
@@ -73,12 +74,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "49‎’‎",
+       "shortKey": "",
+       "long": "48:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -98,26 +99,27 @@
       "name": "Coquimbo Unido",
       "shortName": "Coquimbo Unido",
       "id": 4062,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:00:11"
+       "firstHalfStarted": "06.12.2026 22:00:11",
+       "secondHalfStarted": "06.12.2026 23:04:32"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "51‎’‎",
+       "shortKey": "",
+       "long": "50:22",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -374,9 +376,9 @@
       "ongoing": true,
       "scoreStr": "5 - 5",
       "liveTime": {
-       "short": "98‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "97:28",
+       "long": "88:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -879,22 +881,35 @@
      "home": {
       "name": "River Plate",
       "shortName": "River Plate",
-      "id": 10076
+      "id": 10076,
+      "score": 0
      },
      "away": {
       "name": "Independiente",
       "shortName": "Independiente",
-      "id": 10078
+      "id": 10078,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T22:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 23:00:00"
+       "firstHalfStarted": "06.12.2026 23:02:11"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "8‎’‎",
+       "shortKey": "",
+       "long": "7:51",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 112
     },
