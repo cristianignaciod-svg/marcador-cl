@@ -74,9 +74,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "70‎’‎",
        "shortKey": "",
-       "long": "48:47",
+       "long": "69:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -114,9 +114,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "50:22",
+       "long": "70:47",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -144,7 +144,8 @@
      "status": {
       "utcTime": "2026-12-06T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 22:01:20"
+       "firstHalfStarted": "06.12.2026 22:01:20",
+       "secondHalfStarted": "06.12.2026 23:09:43"
       },
       "periodLength": 45,
       "finished": false,
@@ -153,12 +154,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "66‎’‎",
+       "shortKey": "",
+       "long": "65:36",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -376,9 +377,9 @@
       "ongoing": true,
       "scoreStr": "5 - 5",
       "liveTime": {
-       "short": "89‎’‎",
+       "short": "87‎’‎",
        "shortKey": "",
-       "long": "88:54",
+       "long": "86:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -882,7 +883,7 @@
       "name": "River Plate",
       "shortName": "River Plate",
       "id": 10076,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Independiente",
@@ -900,11 +901,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "8‎’‎",
+       "short": "29‎’‎",
        "shortKey": "",
-       "long": "7:51",
+       "long": "28:15",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
