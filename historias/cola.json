@@ -4999,7 +4999,9 @@
   ],
   "titulo": "Milan 1–0 Parma",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18079739255471547",
+  "publicado": "2026-12-06T22:10:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5010,6 +5012,8 @@
   ],
   "titulo": "Marseille 1–0 Nice",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17905729353612382",
+  "publicado": "2026-12-06T22:10:40+00:00"
  }
 ]
