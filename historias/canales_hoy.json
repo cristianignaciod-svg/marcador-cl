@@ -9,14 +9,46 @@
   "https://www.prensafutbol.cl/cobresal-vs-colo-colo-hora-los-xi-donde-verlo/",
   "https://www.t13.cl/noticia/deportes13/el-partido-podras-ver-gratis-del-futbol-chileno-este-domingo-6-5-12-2026",
   "https://goal.com/es-cl/noticias/genoa-contra-torino-en-directo-hoy-donde-ver-el-partido-por-television-y-streaming/bltcd2ff52bba375c44",
-  "historias/canales_auto.json (FotMob)"
+  "historias/canales_auto.json (FotMob)",
+  "https://www.alairelibre.cl/futbol/agenda-chilenos-extranjero-3-al-6-diciembre/"
  ],
  "partidos": [
-  {"local": "Cobresal", "visita": "Colo Colo", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
-  {"local": "U. de Concepción", "visita": "U. Católica", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
-  {"local": "U. de Chile", "visita": "U. La Calera", "tv": "HBO Max", "verificado": "2_fuentes"},
-  {"local": "O'Higgins", "visita": "Coquimbo Unido", "tv": "HBO Max · T13 En Vivo · 13Go", "verificado": "2_fuentes"},
-  {"local": "Genoa", "visita": "Torino", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {
+   "local": "Cobresal",
+   "visita": "Colo Colo",
+   "tv": "TNT Sports Premium · HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "U. de Concepción",
+   "visita": "U. Católica",
+   "tv": "TNT Sports Premium · HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "U. de Chile",
+   "visita": "U. La Calera",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "O'Higgins",
+   "visita": "Coquimbo Unido",
+   "tv": "HBO Max · T13 En Vivo · 13Go",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Genoa",
+   "visita": "Torino",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Atlético Madrid",
+   "visita": "Betis",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  }
  ],
  "conflictos": []
 }
