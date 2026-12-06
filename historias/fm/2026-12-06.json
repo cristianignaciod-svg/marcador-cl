@@ -188,7 +188,7 @@
       "name": "Osasuna",
       "shortName": "Osasuna",
       "id": 8371,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Elche",
@@ -199,21 +199,22 @@
      "status": {
       "utcTime": "2026-12-06T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 14:01:39"
+       "firstHalfStarted": "06.12.2026 14:01:39",
+       "secondHalfStarted": "06.12.2026 15:03:03"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "30‎’‎",
+       "short": "92‎’‎",
        "shortKey": "",
-       "long": "29:03",
+       "long": "91:58",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -312,22 +313,35 @@
      "home": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 1
      },
      "away": {
       "name": "Fulham",
       "shortName": "Fulham",
-      "id": 9879
+      "id": 9879,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:00:00"
+       "firstHalfStarted": "06.12.2026 15:00:45"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -338,22 +352,35 @@
      "home": {
       "name": "Newcastle United",
       "shortName": "Newcastle",
-      "id": 10261
+      "id": 10261,
+      "score": 0
      },
      "away": {
       "name": "Sunderland",
       "shortName": "Sunderland",
-      "id": 8472
+      "id": 8472,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:00:00"
+       "firstHalfStarted": "06.12.2026 15:00:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "50‎’‎",
+       "shortKey": "",
+       "long": "49:48",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -398,22 +425,35 @@
      "home": {
       "name": "Schalke 04",
       "shortName": "Schalke 04",
-      "id": 10189
+      "id": 10189,
+      "score": 0
      },
      "away": {
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
-      "id": 9789
+      "id": 9789,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:30:00"
+       "firstHalfStarted": "06.12.2026 15:30:15"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:48",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 54
     },
@@ -495,22 +535,35 @@
      "home": {
       "name": "Lazio",
       "shortName": "Lazio",
-      "id": 8543
+      "id": 8543,
+      "score": 1
      },
      "away": {
       "name": "Atalanta",
       "shortName": "Atalanta",
-      "id": 8524
+      "id": 8524,
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:00:00"
+       "firstHalfStarted": "06.12.2026 15:01:40"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 2",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
@@ -581,22 +634,35 @@
      "home": {
       "name": "Troyes",
       "shortName": "Troyes",
-      "id": 10242
+      "id": 10242,
+      "score": 0
      },
      "away": {
       "name": "Lyon",
       "shortName": "Lyon",
-      "id": 9748
+      "id": 9748,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-06T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:00:00"
+       "firstHalfStarted": "06.12.2026 15:00:17"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 53
     },
@@ -731,7 +797,7 @@
       "name": "Blackpool",
       "shortName": "Blackpool",
       "id": 8483,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-06T12:15:00.000Z",
@@ -740,19 +806,16 @@
        "secondHalfStarted": "06.12.2026 14:20:53"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "55‎’‎",
-       "shortKey": "",
-       "long": "54:52",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 132
@@ -764,22 +827,35 @@
      "home": {
       "name": "AFC Fylde",
       "shortName": "AFC Fylde",
-      "id": 282396
+      "id": 282396,
+      "score": 1
      },
      "away": {
       "name": "Luton Town",
       "shortName": "Luton",
-      "id": 8346
+      "id": 8346,
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-06T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "06.12.2026 15:30:00"
+       "firstHalfStarted": "06.12.2026 15:40:06"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 2",
+      "liveTime": {
+       "short": "11‎’‎",
+       "shortKey": "",
+       "long": "10:15",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 132
     },
