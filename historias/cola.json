@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.nations:401861196",
-  "creado": "2026-11-17T18:52:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/uefanations-bosnia-y-herzegovina-rumania.png"
-  ],
-  "titulo": "Bosnia y Herzegovina 2–1 Rumania",
-  "liga": "uefa.nations",
-  "enviado": true,
-  "ig_id": "18095527418667240",
-  "publicado": "2026-11-17T21:53:20+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.nations:401861194",
   "creado": "2026-11-17T18:52:49-03:00",
   "archivos": [
@@ -4936,5 +4923,16 @@
   "enviado": true,
   "ig_id": "17916401802570520",
   "publicado": "2026-12-06T17:31:34+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876380",
+  "creado": "2026-12-06T15:30:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/fra1-stade-rennais-brest.png"
+  ],
+  "titulo": "Stade Rennais 4–3 Brest",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]

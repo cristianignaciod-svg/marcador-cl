@@ -1,1 +1,84 @@
-[]
+[
+ {
+  "id": "fra1-stade-rennais-brest",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Stade Rennais",
+  "visita": "Brest",
+  "gl": 4,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "23'",
+    "jugador": "Giovani Versini",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Esteban Lepaul",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "Eliezer Mayenda",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "72'",
+    "jugador": "Esteban Lepaul",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "78'",
+    "jugador": "Ludovic Ajorque",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Arnaud Nordin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Gautier Lloris",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "57'",
+    "jugador": "Przemyslaw Frankowski",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Ludovic Ajorque",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Adrien Thomasson",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]
