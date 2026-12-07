@@ -1,54 +1,17 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "fuentes": [
-  "https://redgol.cl/colocolo/colo-colo-vs-cobresal-cuando-juegan-horario-y-donde-ver-la-fecha-30-de-la-liga-de-primera",
-  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-transmitira-la-fecha-final-de-la-liga-de-primera-2026/2026-12-03/222351.html",
-  "https://radiolasenal.cl/asi-se-transmitira-la-fecha-final-de-la-liga-de-primera-2026/",
-  "https://www.prensafutbol.cl/u-de-chile-vs-la-calera-hora-los-xi-donde-ver/",
-  "https://www.prensafutbol.cl/u-de-concepcion-u-catolica-ver-liga-de-primera/",
-  "https://www.prensafutbol.cl/cobresal-vs-colo-colo-hora-los-xi-donde-verlo/",
-  "https://www.t13.cl/noticia/deportes13/el-partido-podras-ver-gratis-del-futbol-chileno-este-domingo-6-5-12-2026",
-  "https://goal.com/es-cl/noticias/genoa-contra-torino-en-directo-hoy-donde-ver-el-partido-por-television-y-streaming/bltcd2ff52bba375c44",
-  "historias/canales_auto.json (FotMob)",
-  "https://www.alairelibre.cl/futbol/agenda-chilenos-extranjero-3-al-6-diciembre/"
+  "https://www.futbolenvivochile.com/",
+  "https://www.alairelibre.cl/futbol/agenda-chilenos-extranjero-7-al-13-diciembre/",
+  "https://www.alairelibre.cl/futbol/sevilla-vs-malaga-horario-donde-ver-laliga-2026/",
+  "https://www.prensafutbol.cl/sevilla-vs-malaga-pronostico-apuestas-la-liga-07-12-2026/",
+  "https://www.goal.com/es-cl/noticias/ver-venezia-contra-sassuolo-en-directo-hoy-quien-retransmite-el-partido-por-tv-y-streaming/blt3039bad3382c7042",
+  "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
-  {
-   "local": "Cobresal",
-   "visita": "Colo Colo",
-   "tv": "TNT Sports Premium · HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "U. de Concepción",
-   "visita": "U. Católica",
-   "tv": "TNT Sports Premium · HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "U. de Chile",
-   "visita": "U. La Calera",
-   "tv": "HBO Max",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "O'Higgins",
-   "visita": "Coquimbo Unido",
-   "tv": "HBO Max · T13 En Vivo · 13Go",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Genoa",
-   "visita": "Torino",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Atlético Madrid",
-   "visita": "Betis",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  }
+  {"local": "Venezia", "visita": "Sassuolo", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Fiorentina", "visita": "Cagliari", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Sevilla", "visita": "Málaga", "tv": "DSports · DGO", "verificado": "2_fuentes"}
  ],
  "conflictos": []
 }
