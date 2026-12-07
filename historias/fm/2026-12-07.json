@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 4
+      "score": 2
      },
      "away": {
       "name": "Málaga",
@@ -25,22 +25,21 @@
      "status": {
       "utcTime": "2026-12-07T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 21:03:07",
-       "secondHalfStarted": "07.12.2026 22:06:37"
+       "firstHalfStarted": "07.12.2026 21:03:07"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "4 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "71‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "70:51",
+       "long": "39:45",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -111,8 +110,7 @@
      "status": {
       "utcTime": "2026-12-07T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 20:48:51",
-       "secondHalfStarted": "07.12.2026 21:54:26"
+       "firstHalfStarted": "07.12.2026 20:48:51"
       },
       "periodLength": 45,
       "finished": false,
@@ -121,12 +119,12 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "84‎’‎",
-       "shortKey": "",
-       "long": "83:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -148,13 +146,13 @@
       "name": "Guiseley",
       "shortName": "Guiseley",
       "id": 4096,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Notts County",
       "shortName": "Notts County",
       "id": 9819,
-      "score": 4
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-07T19:30:00.000Z",
@@ -163,16 +161,19 @@
        "secondHalfStarted": "07.12.2026 21:32:05"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "2 - 4",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 3",
+      "liveTime": {
+       "short": "57‎’‎",
+       "shortKey": "",
+       "long": "56:01",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 132
