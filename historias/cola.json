@@ -1,20 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000024443",
-  "creado": "2026-11-20T20:06:59-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/chipb-deportes-recoleta-santiago-wanderers.png"
-  ],
-  "titulo": "Deportes Recoleta 3–1 Santiago Wanderers",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18107754269198151",
-  "publicado": "2026-11-20T23:07:37+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.1:401850695",
   "creado": "2026-11-20T22:32:47-03:00",
   "archivos": [
@@ -4981,5 +4967,16 @@
   "enviado": true,
   "ig_id": "18162855709448355",
   "publicado": "2026-12-07T12:23:23+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875011",
+  "creado": "2026-12-07T17:11:51-03:00",
+  "archivos": [
+   "historias/img/2026-12-07/ita1-venezia-sassuolo.png"
+  ],
+  "titulo": "Venezia 2–1 Sassuolo",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

@@ -13,22 +13,35 @@
      "home": {
       "name": "Sevilla",
       "shortName": "Sevilla",
-      "id": 8302
+      "id": 8302,
+      "score": 1
      },
      "away": {
       "name": "Málaga",
       "shortName": "Málaga",
-      "id": 9864
+      "id": 9864,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-07T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 21:00:00"
+       "firstHalfStarted": "07.12.2026 21:03:07"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "10‎’‎",
+       "shortKey": "",
+       "long": "9:07",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -92,7 +105,7 @@
       "name": "Cagliari",
       "shortName": "Cagliari",
       "id": 8529,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-07T19:45:00.000Z",
@@ -104,11 +117,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "14‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "13:03",
+       "long": "23:28",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -139,7 +152,7 @@
       "name": "Notts County",
       "shortName": "Notts County",
       "id": 9819,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-07T19:30:00.000Z",
@@ -151,11 +164,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "32‎’‎",
+       "short": "42‎’‎",
        "shortKey": "",
-       "long": "31:27",
+       "long": "41:51",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,

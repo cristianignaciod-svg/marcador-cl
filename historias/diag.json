@@ -41,7 +41,7 @@
    "401875029 STATUS_FULL_TIME 2026-12-06T14:00Z",
    "401875006 STATUS_FULL_TIME 2026-12-06T17:00Z",
    "401874995 STATUS_FULL_TIME 2026-12-06T19:45Z",
-   "401875011 STATUS_SECOND_HALF 2026-12-07T17:30Z",
+   "401875011 STATUS_FULL_TIME 2026-12-07T17:30Z",
    "401875107 STATUS_SCHEDULED 2026-12-07T19:45Z"
   ],
   "fra.1": [
@@ -60,6 +60,7 @@
   "conflictos": []
  },
  "tablas_web": {
-  "ita.1": "Cagliari: ESPN 16 pts/13 PJ, FotMob 17 pts/14 PJ"
+  "esp.1": "Sevilla: ESPN 22 pts/14 PJ, FotMob 25 pts/15 PJ",
+  "ita.1": "Cagliari: ESPN 16 pts/13 PJ, FotMob 19 pts/14 PJ"
  }
 }
