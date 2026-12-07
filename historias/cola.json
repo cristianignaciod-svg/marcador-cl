@@ -4932,7 +4932,9 @@
   "titulo": "Antofagasta 1–0 San Marcos",
   "liga": "chi.pb",
   "sin_goleadores": false,
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18123293267092127",
+  "publicado": "2026-12-07T01:58:46+00:00"
  },
  {
   "tipo": "historia",
@@ -4944,7 +4946,9 @@
   "titulo": "San Luis 1–1 Deportes Recoleta",
   "liga": "chi.pb",
   "sin_goleadores": false,
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17950842525363382",
+  "publicado": "2026-12-07T01:58:46+00:00"
  },
  {
   "tipo": "resumen",
