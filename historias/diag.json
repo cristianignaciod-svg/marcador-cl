@@ -58,5 +58,15 @@
   "redgol": 0,
   "fotmob": 13,
   "conflictos": []
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Guiseley-Notts County",
+   "Japan U17-France U17",
+   "Italy U17-Brazil U17",
+   "Spain U17-Argentina U17",
+   "Al Qadsiah-Al-Shamal"
+  ]
  }
 }

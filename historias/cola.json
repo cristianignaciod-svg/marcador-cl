@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.1:401850692",
-  "creado": "2026-11-20T20:06:59-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/chi1-cobresal-audax-italiano.png"
-  ],
-  "titulo": "Cobresal 3–2 Audax Italiano",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17989765593086657",
-  "publicado": "2026-11-20T23:07:37+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.pb:fm1000024443",
   "creado": "2026-11-20T20:06:59-03:00",
   "archivos": [
@@ -4981,5 +4968,16 @@
   "enviado": true,
   "ig_id": "18224839351347623",
   "publicado": "2026-12-07T03:18:03+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-07",
+  "creado": "2026-12-07T09:22:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-07/agenda-2026-12-07-1.png"
+  ],
+  "titulo": "Hoy se juega (3 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
