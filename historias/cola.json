@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401933760",
-  "creado": "2026-11-20T23:11:58-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/arg1-velez-sarsfield-belgrano-cordoba.png"
-  ],
-  "titulo": "Vélez Sarsfield 2–2 Belgrano (Córdoba)",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18136263340688774",
-  "publicado": "2026-11-21T02:12:29+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "agenda:2026-11-21",
   "creado": "2026-11-21T10:17:29-03:00",
   "archivos": [
@@ -4980,5 +4967,92 @@
   "enviado": true,
   "ig_id": "18362118769173875",
   "publicado": "2026-12-07T22:21:35+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "esp.1:2026-12-04",
+  "creado": "2026-12-07T20:00:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-07/esp1-20261204-1.png",
+   "historias/img/2026-12-07/esp1-20261204-2.png"
+  ],
+  "titulo": "esp.1 4 al 7 de diciembre",
+  "liga": "esp.1",
+  "fase": "",
+  "rango": "4 al 7 de diciembre",
+  "partidos": [
+   {
+    "dia": "Vie 4",
+    "local": "Alavés",
+    "visita": "Espanyol",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Racing",
+    "visita": "Deportivo",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Rayo",
+    "visita": "Levante",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Villarreal",
+    "visita": "Real Sociedad",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 5",
+    "local": "Barcelona",
+    "visita": "Celta",
+    "gl": 4,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Osasuna",
+    "visita": "Elche",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Athletic",
+    "visita": "Real Madrid",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Getafe",
+    "visita": "Valencia",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 6",
+    "local": "Atlético",
+    "visita": "Betis",
+    "gl": 5,
+    "gv": 6
+   },
+   {
+    "dia": "Lun 7",
+    "local": "Sevilla",
+    "visita": "Málaga",
+    "gl": 6,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]

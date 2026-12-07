@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 6
+      "score": 5
      },
      "away": {
       "name": "Málaga",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "6 - 1",
+      "scoreStr": "5 - 1",
       "liveTime": {
-       "short": "91‎’‎",
+       "short": "81‎’‎",
        "shortKey": "",
-       "long": "90:31",
+       "long": "80:59",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -116,16 +116,19 @@
        "secondHalfStarted": "07.12.2026 21:54:26"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "94‎’‎",
+       "shortKey": "",
+       "long": "93:13",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 55
