@@ -1,0 +1,120 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5868165,
+     "home": {
+      "name": "Espanyol",
+      "shortName": "Espanyol",
+      "id": 8558
+     },
+     "away": {
+      "name": "Celta Vigo",
+      "shortName": "Celta Vigo",
+      "id": 9910
+     },
+     "status": {
+      "utcTime": "2026-12-14T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5795560,
+     "home": {
+      "name": "Hull City",
+      "shortName": "Hull",
+      "id": 8667
+     },
+     "away": {
+      "name": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "id": 8586
+     },
+     "status": {
+      "utcTime": "2026-12-14T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5749780,
+     "home": {
+      "name": "Atalanta",
+      "shortName": "Atalanta",
+      "id": 8524
+     },
+     "away": {
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "id": 10233
+     },
+     "status": {
+      "utcTime": "2026-12-14T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5749784,
+     "home": {
+      "name": "Juventus",
+      "shortName": "Juventus",
+      "id": 9885
+     },
+     "away": {
+      "name": "Monza",
+      "shortName": "Monza",
+      "id": 6504
+     },
+     "status": {
+      "utcTime": "2026-12-14T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  }
+ ]
+}

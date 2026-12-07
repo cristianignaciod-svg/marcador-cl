@@ -1,43 +1,5 @@
 {
  "dias": {
-  "2026-12-06": [
-   {
-    "local": "Cobresal",
-    "visita": "Colo Colo",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "U. de Concepción",
-    "visita": "U. Católica",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "U. de Chile",
-    "visita": "U. La Calera",
-    "tv": "HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "O'Higgins",
-    "visita": "Coquimbo Unido",
-    "tv": "HBO Max · T13 En Vivo · 13Go",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Genoa",
-    "visita": "Torino",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Atlético Madrid",
-    "visita": "Betis",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-07": [
    {
     "local": "Sevilla",
@@ -85,6 +47,86 @@
     "local": "Rosario Central",
     "visita": "Boca Juniors",
     "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "local": "Viking",
+    "visita": "Feyenoord",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Villarreal",
+    "visita": "Sabah FK",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "AEK Athens",
+    "visita": "Galatasaray",
+    "tv": "ESPN 6 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Aston Villa",
+    "visita": "Paris Saint-Germain",
+    "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Barcelona",
+    "visita": "Manchester City",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayern München",
+    "visita": "Slavia Prague",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Manchester United",
+    "visita": "RB Leipzig",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Roma",
+    "visita": "Sporting CP",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Napoli",
+    "visita": "Club Brugge",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "West Ham United",
+    "visita": "Middlesbrough",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Universitario de Deportes",
+    "visita": "Alianza Lima",
+    "tv": "Fanatiz1",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "SSC Napoli U19",
+    "visita": "Club Brugge U19",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayern München U19",
+    "visita": "Slavia Prague U19",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
