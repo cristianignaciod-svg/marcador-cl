@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876395",
-  "creado": "2026-11-20T18:58:42-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/fra1-troyes-le-havre-ac.png"
-  ],
-  "titulo": "Troyes 3–1 Le Havre AC",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18113689778523003",
-  "publicado": "2026-11-20T21:59:11+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.1:401850692",
   "creado": "2026-11-20T20:06:59-03:00",
   "archivos": [
@@ -4981,5 +4968,16 @@
   "enviado": false,
   "texto": "¡Se jugaron las semifinales de la Liguilla de la Primera B! 🔥\nAntofagasta le ganó 1-0 a San Marcos en un partido cerrado.\nSan Luis y Deportes Recoleta no se sacaron diferencias: 1-1.\n¿Quién te convenció más en esta semi? Te leemos 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
   "avisado": true
+ },
+ {
+  "tipo": "historia",
+  "clave": "arg.1:401937487",
+  "creado": "2026-12-07T00:17:13-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/arg1-rosario-central-boca-juniors.png"
+  ],
+  "titulo": "Rosario Central 2–0 Boca Juniors",
+  "liga": "arg.1",
+  "enviado": false
  }
 ]
