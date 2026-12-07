@@ -874,8 +874,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Sevilla: ESPN 22 pts/14 PJ, FotMob 25 pts/15 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -4022,13 +4021,13 @@
        "largo": "Cagliari",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
        "pos": 12,
-       "pj": 13,
+       "pj": 14,
        "g": 5,
        "e": 1,
-       "p": 7,
-       "gf": 10,
-       "gc": 18,
-       "dg": -8,
+       "p": 8,
+       "gf": 11,
+       "gc": 21,
+       "dg": -10,
        "pts": 16,
        "zona": null,
        "color": null
@@ -4086,14 +4085,30 @@
        "largo": "Fiorentina",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
        "pos": 16,
-       "pj": 13,
-       "g": 2,
+       "pj": 14,
+       "g": 3,
        "e": 3,
        "p": 8,
-       "gf": 17,
-       "gc": 29,
-       "dg": -12,
-       "pts": 9,
+       "gf": 20,
+       "gc": 30,
+       "dg": -10,
+       "pts": 12,
+       "zona": null,
+       "color": null
+      },
+      {
+       "equipo": "Venezia",
+       "largo": "Venezia",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+       "pos": 17,
+       "pj": 14,
+       "g": 3,
+       "e": 1,
+       "p": 10,
+       "gf": 10,
+       "gc": 26,
+       "dg": -16,
+       "pts": 10,
        "zona": null,
        "color": null
       },
@@ -4101,23 +4116,23 @@
        "equipo": "Sassuolo",
        "largo": "Sassuolo",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-       "pos": 17,
-       "pj": 13,
+       "pos": 18,
+       "pj": 14,
        "g": 2,
        "e": 3,
-       "p": 8,
-       "gf": 16,
-       "gc": 31,
-       "dg": -15,
+       "p": 9,
+       "gf": 17,
+       "gc": 33,
+       "dg": -16,
        "pts": 9,
-       "zona": null,
-       "color": null
+       "zona": "Relegated",
+       "color": "#FF7F84"
       },
       {
        "equipo": "Udinese",
        "largo": "Udinese",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-       "pos": 18,
+       "pos": 19,
        "pj": 14,
        "g": 2,
        "e": 3,
@@ -4133,7 +4148,7 @@
        "equipo": "Parma",
        "largo": "Parma",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-       "pos": 19,
+       "pos": 20,
        "pj": 14,
        "g": 2,
        "e": 2,
@@ -4144,32 +4159,15 @@
        "pts": 8,
        "zona": "Relegated",
        "color": "#FF7F84"
-      },
-      {
-       "equipo": "Venezia",
-       "largo": "Venezia",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-       "pos": 20,
-       "pj": 13,
-       "g": 2,
-       "e": 1,
-       "p": 10,
-       "gf": 8,
-       "gc": 25,
-       "dg": -17,
-       "pts": 7,
-       "zona": "Relegated",
-       "color": "#FF7F84"
       }
      ]
     }
    ],
-   "actualizado": "2026-12-06T19:40-03:00",
+   "actualizado": "2026-12-07T19:50-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Cagliari: ESPN 16 pts/13 PJ, FotMob 16 pts/14 PJ"
+   ]
   }
  },
  "orden": [
