@@ -871,13 +871,13 @@
       "name": "River Plate",
       "shortName": "River Plate",
       "id": 10076,
-      "score": 5
+      "score": 2
      },
      "away": {
       "name": "Independiente",
       "shortName": "Independiente",
       "id": 10078,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-06T22:00:00.000Z",
@@ -890,11 +890,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "5 - 1",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "68‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "67:42",
+       "long": "47:15",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
