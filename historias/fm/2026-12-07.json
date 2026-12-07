@@ -54,7 +54,7 @@
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-07T17:30:00.000Z",
@@ -66,11 +66,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "5‎’‎",
+       "short": "15‎’‎",
        "shortKey": "",
-       "long": "4:32",
+       "long": "14:38",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
