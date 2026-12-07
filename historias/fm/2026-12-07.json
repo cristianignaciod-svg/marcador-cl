@@ -54,10 +54,11 @@
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-07T17:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "07.12.2026 18:31:19"
       },
@@ -66,12 +67,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "5‎’‎",
-       "shortKey": "",
-       "long": "4:32",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
