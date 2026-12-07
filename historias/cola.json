@@ -1,20 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-11-21",
-  "creado": "2026-11-21T10:17:29-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/agenda-2026-11-21-1.png",
-   "historias/img/2026-11-21/agenda-2026-11-21-2.png"
-  ],
-  "titulo": "Hoy se juega (17 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18108703283527193",
-  "publicado": "2026-11-21T13:17:56+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879233",
   "creado": "2026-11-21T11:54:54-03:00",
   "archivos": [
@@ -5056,5 +5042,16 @@
   "enviado": false,
   "texto": "¡Qué locura de fecha en LaLiga! 🤯 El Betis le ganó 6-5 al Atlético en el Metropolitano: 11 goles en un solo partido.\nEl Sevilla tampoco se quedó atrás y le pasó por encima al Málaga con un 6-1, mientras el Barcelona goleó 4-1 al Celta.\nEn San Mamés, Athletic y Real Madrid se repartieron los puntos con un 1-1.\n¿Qué partido te habría gustado ver en vivo? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
   "avisado": true
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882778",
+  "creado": "2026-12-07T20:20:25-03:00",
+  "archivos": [
+   "historias/img/2026-12-07/esp1-sevilla-malaga.png"
+  ],
+  "titulo": "Sevilla 6–1 Málaga",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]

@@ -1,1 +1,97 @@
-[]
+[
+ {
+  "id": "esp1-sevilla-malaga",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-07",
+  "local": "Sevilla",
+  "visita": "Málaga",
+  "gl": 6,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "8'",
+    "jugador": "Rubén Vargas",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "13'",
+    "jugador": "Enrique Salas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "30'",
+    "jugador": "Gabriel Suazo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "50'",
+    "jugador": "Youssouf Fofana",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "68'",
+    "jugador": "Rubén Vargas",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Peque",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "85'",
+    "jugador": "Isaac Romero",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "27'",
+    "jugador": "Rubén Vargas",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Ángel Recio",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "Diego Murillo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "59'",
+    "jugador": "Carlos Puga",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Giorgi Kochorashvili",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
