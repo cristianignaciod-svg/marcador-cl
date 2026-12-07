@@ -154,7 +154,7 @@
       "name": "Antofagasta",
       "shortName": "Antofagasta",
       "id": 6201,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "San Marcos",
@@ -165,24 +165,25 @@
      "status": {
       "utcTime": "2026-12-06T23:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 00:31:50"
+       "firstHalfStarted": "07.12.2026 00:31:50",
+       "secondHalfStarted": "07.12.2026 01:38:07"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "87‎’‎",
        "shortKey": "",
-       "long": "48:49",
+       "long": "86:31",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       },
-      "aggregatedStr": "2 - 1"
+      "aggregatedStr": "3 - 1"
      },
      "leagueId": 9126
     },
@@ -205,7 +206,8 @@
      "status": {
       "utcTime": "2026-12-06T23:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 00:31:31"
+       "firstHalfStarted": "07.12.2026 00:31:31",
+       "secondHalfStarted": "07.12.2026 01:36:40"
       },
       "periodLength": 45,
       "finished": false,
@@ -214,12 +216,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "49:08",
+       "long": "87:58",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       },
       "aggregatedStr": "4 - 3"
@@ -842,22 +844,35 @@
      "home": {
       "name": "Rosario Central",
       "shortName": "Rosario Central",
-      "id": 10084
+      "id": 10084,
+      "score": 1
      },
      "away": {
       "name": "Boca Juniors",
       "shortName": "Boca Juniors",
-      "id": 10077
+      "id": 10077,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-07T01:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 02:00:00"
+       "firstHalfStarted": "07.12.2026 01:59:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:28",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 112
     }
