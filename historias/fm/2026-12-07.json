@@ -58,6 +58,7 @@
      },
      "status": {
       "utcTime": "2026-12-07T17:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "07.12.2026 18:31:19"
       },
@@ -68,9 +69,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "25‎’‎",
        "shortKey": "",
-       "long": "14:38",
+       "long": "24:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
