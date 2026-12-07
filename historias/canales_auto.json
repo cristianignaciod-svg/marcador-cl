@@ -58,6 +58,24 @@
     "fuentes": "fotmob"
    },
    {
+    "local": "Japan U17",
+    "visita": "France U17",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Italy U17",
+    "visita": "Brazil U17",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Spain U17",
+    "visita": "Argentina U17",
+    "tv": "DGO · DSPORTS+ Plus",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Al Qadsiah",
     "visita": "Al-Shamal",
     "tv": "ESPN 4 · Disney+ Premium",
@@ -67,12 +85,6 @@
     "local": "Rosario Central",
     "visita": "Boca Juniors",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "LD Alajuelense",
-    "visita": "C.S. Cartaginés",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
