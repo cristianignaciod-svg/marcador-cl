@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Málaga",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 1",
+      "scoreStr": "4 - 1",
       "liveTime": {
-       "short": "61‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "60:35",
+       "long": "70:51",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -121,9 +121,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "73‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "72:50",
+       "long": "83:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
