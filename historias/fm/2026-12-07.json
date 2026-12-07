@@ -64,19 +64,16 @@
        "secondHalfStarted": "07.12.2026 19:37:11"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "83‎’‎",
-       "shortKey": "",
-       "long": "82:12",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -88,22 +85,35 @@
      "home": {
       "name": "Fiorentina",
       "shortName": "Fiorentina",
-      "id": 8535
+      "id": 8535,
+      "score": 0
      },
      "away": {
       "name": "Cagliari",
       "shortName": "Cagliari",
-      "id": 8529
+      "id": 8529,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-07T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 20:45:00"
+       "firstHalfStarted": "07.12.2026 20:48:51"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "14‎’‎",
+       "shortKey": "",
+       "long": "13:03",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     }
@@ -129,7 +139,7 @@
       "name": "Notts County",
       "shortName": "Notts County",
       "id": 9819,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-07T19:30:00.000Z",
@@ -141,12 +151,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "32‎’‎",
+       "shortKey": "",
+       "long": "31:27",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
