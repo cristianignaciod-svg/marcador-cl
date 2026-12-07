@@ -1,75 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "fifa.friendly:2026-11-17",
-  "creado": "2026-11-17T23:06:47-03:00",
-  "archivos": [
-   "historias/img/2026-11-17/fifafriendly-20261117-1.png"
-  ],
-  "titulo": "fifa.friendly 17 de noviembre",
-  "liga": "fifa.friendly",
-  "fase": "",
-  "rango": "17 de noviembre",
-  "partidos": [
-   {
-    "dia": "Mar 17",
-    "local": "Singapur",
-    "visita": "Brasil",
-    "gl": 0,
-    "gv": 7
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Japón",
-    "visita": "Paraguay",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Rusia",
-    "visita": "Venezuela",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Argentina",
-    "visita": "Costa Rica",
-    "gl": 7,
-    "gv": 0
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Chile",
-    "visita": "Colombia",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Ecuador",
-    "visita": "Bolívia",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Mar 17",
-    "local": "Uruguay",
-    "visita": "República Dominicana",
-    "gl": 5,
-    "gv": 0
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Noche de goleadas en la Fecha FIFA! 🔥 Brasil le hizo 7 a Singapur y Argentina también metió siete ante Costa Rica.\nUruguay no se quedó atrás: 5-0 a República Dominicana.\nLa Roja igualó 0-0 con Colombia, y Paraguay se trajo un triunfo de Japón (1-2).\n¿Qué les pareció el partido de Chile? 👇\n\n#MarcadorCL #Futbol #FechaFIFA #Selecciones #FutbolSudamericano",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18146580568594389",
-  "publicado": "2026-11-18T03:05:20+00:00"
- },
- {
   "tipo": "historia",
   "clave": "agenda:2026-11-20",
   "creado": "2026-11-20T09:29:21-03:00",
@@ -5019,5 +4949,16 @@
   "aprobado": true,
   "ig_id": "18086651750724436",
   "publicado": "2026-12-07T00:10:30+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "arg.1:401937453",
+  "creado": "2026-12-06T21:30:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/arg1-river-plate-independiente.png"
+  ],
+  "titulo": "River Plate 6–1 Independiente",
+  "liga": "arg.1",
+  "enviado": false
  }
 ]
