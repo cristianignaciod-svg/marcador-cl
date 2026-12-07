@@ -47,35 +47,22 @@
      "home": {
       "name": "Venezia",
       "shortName": "Venezia",
-      "id": 7881,
-      "score": 0
+      "id": 7881
      },
      "away": {
       "name": "Sassuolo",
       "shortName": "Sassuolo",
-      "id": 7943,
-      "score": 0
+      "id": 7943
      },
      "status": {
       "utcTime": "2026-12-07T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 18:31:19"
+       "firstHalfStarted": "07.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "5‎’‎",
-       "shortKey": "",
-       "long": "4:32",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
