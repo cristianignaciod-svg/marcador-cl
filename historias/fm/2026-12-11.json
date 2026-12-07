@@ -135,9 +135,9 @@
      "roundName": "Clausura - Final",
      "id": 1000025120,
      "home": {
-      "name": "Boca Juniors/Rosario Central",
-      "shortName": "Boca Juniors/Rosario Central",
-      "id": 1
+      "name": "Rosario Central",
+      "shortName": "Rosario Central",
+      "id": 10084
      },
      "away": {
       "name": "River Plate",
