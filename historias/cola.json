@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.1:401850695",
-  "creado": "2026-11-20T22:32:47-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/chi1-palestino-union-la-calera.png"
-  ],
-  "titulo": "Palestino 0–1 Unión La Calera",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17992057617077684",
-  "publicado": "2026-11-21T01:33:23+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401933760",
   "creado": "2026-11-20T23:11:58-03:00",
   "archivos": [
@@ -4980,5 +4967,16 @@
   "enviado": true,
   "ig_id": "17933332629182860",
   "publicado": "2026-12-07T20:13:04+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875107",
+  "creado": "2026-12-07T19:21:09-03:00",
+  "archivos": [
+   "historias/img/2026-12-07/ita1-fiorentina-cagliari.png"
+  ],
+  "titulo": "Fiorentina 3–1 Cagliari",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

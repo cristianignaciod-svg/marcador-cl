@@ -1,1 +1,70 @@
-[]
+[
+ {
+  "id": "ita1-fiorentina-cagliari",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-07",
+  "local": "Fiorentina",
+  "visita": "Cagliari",
+  "gl": 3,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "14'",
+    "jugador": "Michel Adopo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "39'",
+    "jugador": "Mateo Pellegrino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "44'",
+    "jugador": "Mateo Pellegrino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Christ Inao Oulaï",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "52'",
+    "jugador": "Alessandro Deiola",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Pedro Gonçalves",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Alessandro Romano",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Paul Mendy",
+    "lado": "visita",
+    "tipo": "roja"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
