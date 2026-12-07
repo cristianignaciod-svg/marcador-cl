@@ -829,7 +829,7 @@
       "name": "Rosario Central",
       "shortName": "Rosario Central",
       "id": 10084,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Boca Juniors",
@@ -840,21 +840,22 @@
      "status": {
       "utcTime": "2026-12-07T01:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "07.12.2026 01:59:20"
+       "firstHalfStarted": "07.12.2026 01:59:20",
+       "secondHalfStarted": "07.12.2026 03:11:50"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "49:30",
+       "long": "90:58",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
