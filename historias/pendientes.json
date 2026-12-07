@@ -1,1 +1,205 @@
-[]
+[
+ {
+  "id": "chipb-antofagasta-san-marcos",
+  "liga": "chi.pb",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "Antofagasta",
+  "visita": "San Marcos",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "78'",
+    "jugador": "Jose Monreal",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": []
+ },
+ {
+  "id": "chipb-san-luis-deportes-recoleta",
+  "liga": "chi.pb",
+  "fase": "",
+  "fecha": "2026-12-06",
+  "local": "San Luis",
+  "visita": "Deportes Recoleta",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "12'",
+    "jugador": "Branco Provoste",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "39'",
+    "jugador": "Yerald Pinilla",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": []
+ },
+ {
+  "tipo": "resumen",
+  "id": "chipb-20261206",
+  "liga": "chi.pb",
+  "fase": "Liguilla · Semifinal",
+  "fecha": "2026-12-06",
+  "rango": "6 al 6 de diciembre",
+  "partidos": [
+   {
+    "dia": "Dom 6",
+    "local": "Antofagasta",
+    "visita": "San Marcos",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 6",
+    "local": "San Luis",
+    "visita": "Deportes Recoleta",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "tabla": [
+   {
+    "equipo": "Cobreloa",
+    "largo": "Cobreloa",
+    "pj": 30,
+    "dg": 25,
+    "pts": 57,
+    "pos": 1
+   },
+   {
+    "equipo": "San Luis",
+    "largo": "San Luis",
+    "pj": 30,
+    "dg": 15,
+    "pts": 57,
+    "pos": 2
+   },
+   {
+    "equipo": "Antofagasta",
+    "largo": "Antofagasta",
+    "pj": 30,
+    "dg": 26,
+    "pts": 51,
+    "pos": 3
+   },
+   {
+    "equipo": "Santiago Wanderers",
+    "largo": "Santiago Wanderers",
+    "pj": 30,
+    "dg": 16,
+    "pts": 51,
+    "pos": 4
+   },
+   {
+    "equipo": "Magallanes",
+    "largo": "Magallanes",
+    "pj": 30,
+    "dg": 0,
+    "pts": 46,
+    "pos": 5
+   },
+   {
+    "equipo": "San Marcos",
+    "largo": "San Marcos",
+    "pj": 30,
+    "dg": 6,
+    "pts": 43,
+    "pos": 6
+   },
+   {
+    "equipo": "Deportes Recoleta",
+    "largo": "Deportes Recoleta",
+    "pj": 30,
+    "dg": -2,
+    "pts": 43,
+    "pos": 7
+   },
+   {
+    "equipo": "Deportes Copiapó",
+    "largo": "Deportes Copiapó",
+    "pj": 30,
+    "dg": 1,
+    "pts": 42,
+    "pos": 8
+   },
+   {
+    "equipo": "Unión Española",
+    "largo": "Unión Española",
+    "pj": 30,
+    "dg": -2,
+    "pts": 42,
+    "pos": 9
+   },
+   {
+    "equipo": "Deportes Iquique",
+    "largo": "Deportes Iquique",
+    "pj": 30,
+    "dg": 9,
+    "pts": 39,
+    "pos": 10
+   },
+   {
+    "equipo": "Puerto Montt",
+    "largo": "Puerto Montt",
+    "pj": 30,
+    "dg": -10,
+    "pts": 38,
+    "pos": 11
+   },
+   {
+    "equipo": "Deportes Temuco",
+    "largo": "Deportes Temuco",
+    "pj": 30,
+    "dg": 1,
+    "pts": 36,
+    "pos": 12
+   },
+   {
+    "equipo": "Curicó Unido",
+    "largo": "Curicó Unido",
+    "pj": 30,
+    "dg": -17,
+    "pts": 31,
+    "pos": 13
+   },
+   {
+    "equipo": "Deportes Santa Cruz",
+    "largo": "Deportes Santa Cruz",
+    "pj": 30,
+    "dg": -14,
+    "pts": 25,
+    "pos": 14
+   },
+   {
+    "equipo": "Unión San Felipe",
+    "largo": "Unión San Felipe",
+    "pj": 30,
+    "dg": -35,
+    "pts": 23,
+    "pos": 15
+   },
+   {
+    "equipo": "Rangers",
+    "largo": "Rangers",
+    "pj": 30,
+    "dg": -19,
+    "pts": 22,
+    "pos": 16
+   }
+  ]
+ }
+]

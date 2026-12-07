@@ -1,47 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-11-20",
-  "creado": "2026-11-20T09:29:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/agenda-2026-11-20-1.png"
-  ],
-  "titulo": "Hoy se juega (4 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,135,895,744,759,825 cannot be found.\",\"fbtrace_id\":\"AYn5oRmufOvPBbpRjMhBqhG\"}}",
-  "intentos": 1,
-  "ig_id": "17986861979900459",
-  "publicado": "2026-11-20T12:39:43+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884736",
-  "creado": "2026-11-20T18:48:26-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/ger1-bayern-fc-cologne.png"
-  ],
-  "titulo": "Bayern 1–1 FC Cologne",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17917613607501525",
-  "publicado": "2026-11-20T21:49:01+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882805",
-  "creado": "2026-11-20T18:58:42-03:00",
-  "archivos": [
-   "historias/img/2026-11-20/esp1-athletic-espanyol.png"
-  ],
-  "titulo": "Athletic 0–1 Espanyol",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18016312040970619",
-  "publicado": "2026-11-20T21:59:11+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876395",
   "creado": "2026-11-20T18:58:42-03:00",
   "archivos": [
@@ -4962,5 +4921,59 @@
   "enviado": true,
   "ig_id": "18129902246479101",
   "publicado": "2026-12-07T00:31:15+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000024894",
+  "creado": "2026-12-06T22:58:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chipb-antofagasta-san-marcos.png"
+  ],
+  "titulo": "Antofagasta 1–0 San Marcos",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000024893",
+  "creado": "2026-12-06T22:58:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chipb-san-luis-deportes-recoleta.png"
+  ],
+  "titulo": "San Luis 1–1 Deportes Recoleta",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "chi.pb:2026-12-06",
+  "creado": "2026-12-06T22:58:17-03:00",
+  "archivos": [
+   "historias/img/2026-12-06/chipb-20261206-1.png",
+   "historias/img/2026-12-06/chipb-20261206-2.png"
+  ],
+  "titulo": "Primera B Liguilla · Semifinal",
+  "liga": "chi.pb",
+  "fase": "Liguilla · Semifinal",
+  "rango": "6 al 6 de diciembre",
+  "partidos": [
+   {
+    "dia": "Dom 6",
+    "local": "Antofagasta",
+    "visita": "San Marcos",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 6",
+    "local": "San Luis",
+    "visita": "Deportes Recoleta",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "enviado": false
  }
 ]
