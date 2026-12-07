@@ -36,6 +36,30 @@
     "visita": "Betis",
     "tv": "Disney+ Premium",
     "fuentes": "redgol"
+   },
+   {
+    "local": "River Plate",
+    "visita": "Independiente",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Antofagasta",
+    "visita": "San Marcos",
+    "tv": "TNT Sports · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "San Luis",
+    "visita": "Deportes Recoleta",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Club Atletico Peñarol",
+    "visita": "Liverpool FC",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-07": [
@@ -67,18 +91,6 @@
     "local": "Rosario Central",
     "visita": "Boca Juniors",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Antofagasta",
-    "visita": "San Marcos",
-    "tv": "TNT Sports · HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "San Luis",
-    "visita": "Deportes Recoleta",
-    "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "fotmob"
    },
    {
