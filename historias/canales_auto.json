@@ -2,22 +2,22 @@
  "dias": {
   "2026-12-07": [
    {
-    "local": "Sevilla",
-    "visita": "Málaga",
-    "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Venezia",
     "visita": "Sassuolo",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Fiorentina",
     "visita": "Cagliari",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Sevilla",
+    "visita": "Málaga",
+    "tv": "DSports · DGO",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Guiseley",
