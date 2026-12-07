@@ -123,6 +123,37 @@
      "leagueId": 53
     }
    ]
+  },
+  {
+   "primaryId": 112,
+   "id": 112,
+   "name": "Liga Profesional",
+   "ccode": "ARG",
+   "matches": [
+    {
+     "round": "Clausura - Final",
+     "roundName": "Clausura - Final",
+     "id": 1000025120,
+     "home": {
+      "name": "Boca Juniors/Rosario Central",
+      "shortName": "Boca Juniors/Rosario Central",
+      "id": 1
+     },
+     "away": {
+      "name": "River Plate",
+      "shortName": "River Plate",
+      "id": 10076
+     },
+     "status": {
+      "utcTime": "2026-12-12T00:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 112
+    }
+   ]
   }
  ]
 }
