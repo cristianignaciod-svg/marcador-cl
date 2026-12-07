@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 6
+      "score": 3
      },
      "away": {
       "name": "Málaga",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "6 - 1",
+      "scoreStr": "3 - 1",
       "liveTime": {
-       "short": "91‎’‎",
+       "short": "61‎’‎",
        "shortKey": "",
-       "long": "90:31",
+       "long": "60:35",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -100,7 +100,7 @@
       "name": "Fiorentina",
       "shortName": "Fiorentina",
       "id": 8535,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Cagliari",
@@ -110,22 +110,24 @@
      },
      "status": {
       "utcTime": "2026-12-07T19:45:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "07.12.2026 20:48:51",
        "secondHalfStarted": "07.12.2026 21:54:26"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 1",
+      "liveTime": {
+       "short": "73‎’‎",
+       "shortKey": "",
+       "long": "72:50",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 55
