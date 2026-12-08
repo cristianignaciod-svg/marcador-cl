@@ -90,13 +90,13 @@
       "name": "AEK Athens",
       "shortName": "AEK Athens",
       "id": 8563,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Galatasaray",
       "shortName": "Galatasaray",
       "id": 8637,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
@@ -109,11 +109,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 3",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "47:51",
+       "long": "87:19",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -136,7 +136,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
@@ -149,11 +149,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "94‎’‎",
        "shortKey": "",
-       "long": "53:39",
+       "long": "93:07",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -170,13 +170,13 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
       "id": 8456,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
@@ -189,11 +189,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "53:04",
+       "long": "92:32",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -210,13 +210,13 @@
       "name": "Bayern München",
       "shortName": "Bayern München",
       "id": 9823,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Slavia Prague",
       "shortName": "Slavia Prague",
       "id": 7787,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
@@ -229,11 +229,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 3",
+      "scoreStr": "3 - 5",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "92‎’‎",
        "shortKey": "",
-       "long": "51:53",
+       "long": "91:21",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -256,7 +256,7 @@
       "name": "RB Leipzig",
       "shortName": "RB Leipzig",
       "id": 178475,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
@@ -269,11 +269,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "53‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "52:36",
+       "long": "92:04",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -311,9 +311,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "90‎’‎",
        "shortKey": "",
-       "long": "49:40",
+       "long": "89:08",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -330,7 +330,7 @@
       "name": "Napoli",
       "shortName": "Napoli",
       "id": 9875,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Club Brugge",
@@ -349,11 +349,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "53‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "52:36",
+       "long": "92:04",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
