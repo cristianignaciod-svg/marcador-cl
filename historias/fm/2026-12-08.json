@@ -13,35 +13,22 @@
      "home": {
       "name": "Viking",
       "shortName": "Viking",
-      "id": 8478,
-      "score": 2
+      "id": 8478
      },
      "away": {
       "name": "Feyenoord",
       "shortName": "Feyenoord",
-      "id": 10235,
-      "score": 1
+      "id": 10235
      },
      "status": {
       "utcTime": "2026-12-08T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 18:45:26"
+       "firstHalfStarted": "08.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "37‎’‎",
-       "shortKey": "",
-       "long": "36:22",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 42
     },
@@ -52,35 +39,22 @@
      "home": {
       "name": "Villarreal",
       "shortName": "Villarreal",
-      "id": 10205,
-      "score": 2
+      "id": 10205
      },
      "away": {
       "name": "Sabah FK",
       "shortName": "Sabah FK",
-      "id": 951893,
-      "score": 1
+      "id": 951893
      },
      "status": {
       "utcTime": "2026-12-08T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 18:45:02"
+       "firstHalfStarted": "08.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "37‎’‎",
-       "shortKey": "",
-       "long": "36:46",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 42
     },
