@@ -96,27 +96,26 @@
       "name": "Galatasaray",
       "shortName": "Galatasaray",
       "id": 8637,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:45",
-       "secondHalfStarted": "08.12.2026 22:07:35"
+       "firstHalfStarted": "08.12.2026 21:00:45"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "47:51",
+       "long": "40:24",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -141,8 +140,7 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:29",
-       "secondHalfStarted": "08.12.2026 22:01:47"
+       "firstHalfStarted": "08.12.2026 21:00:29"
       },
       "periodLength": 45,
       "finished": false,
@@ -151,12 +149,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "53:39",
+       "long": "40:40",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -181,8 +179,7 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:49",
-       "secondHalfStarted": "08.12.2026 22:02:22"
+       "firstHalfStarted": "08.12.2026 21:00:49"
       },
       "periodLength": 45,
       "finished": false,
@@ -191,12 +188,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "53:04",
+       "long": "40:20",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -210,33 +207,32 @@
       "name": "Bayern München",
       "shortName": "Bayern München",
       "id": 9823,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Slavia Prague",
       "shortName": "Slavia Prague",
       "id": 7787,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:17",
-       "secondHalfStarted": "08.12.2026 22:03:33"
+       "firstHalfStarted": "08.12.2026 21:00:17"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 3",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "51:53",
+       "long": "40:52",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -261,8 +257,7 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:02:01",
-       "secondHalfStarted": "08.12.2026 22:02:50"
+       "firstHalfStarted": "08.12.2026 21:02:01"
       },
       "periodLength": 45,
       "finished": false,
@@ -271,12 +266,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "53‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "52:36",
+       "long": "39:08",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -301,8 +296,7 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:01:35",
-       "secondHalfStarted": "08.12.2026 22:05:46"
+       "firstHalfStarted": "08.12.2026 21:01:35"
       },
       "periodLength": 45,
       "finished": false,
@@ -311,12 +305,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "49:40",
+       "long": "39:34",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -341,8 +335,7 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:01:09",
-       "secondHalfStarted": "08.12.2026 22:02:50"
+       "firstHalfStarted": "08.12.2026 21:01:09"
       },
       "periodLength": 45,
       "finished": false,
@@ -351,12 +344,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "53‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "52:36",
+       "long": "40:00",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
