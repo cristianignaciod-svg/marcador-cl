@@ -1,1 +1,55 @@
-[]
+[
+ {
+  "id": "uefachampions-aston-villa-psg",
+  "liga": "uefa.champions",
+  "fase": "",
+  "fecha": "2026-12-08",
+  "local": "Aston Villa",
+  "visita": "PSG",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "35'",
+    "jugador": "Leon Goretzka",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "88'",
+    "jugador": "Willian Pacho",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "60'",
+    "jugador": "Willian Pacho",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "John McGinn",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Boubacar Kamara",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Vitinha",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]
