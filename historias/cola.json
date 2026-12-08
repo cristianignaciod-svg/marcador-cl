@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882806",
-  "creado": "2026-11-21T12:34:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/esp1-alaves-deportivo.png"
-  ],
-  "titulo": "Alavés 3–1 Deportivo",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18122902232516892",
-  "publicado": "2026-11-21T15:34:36+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401874981",
   "creado": "2026-11-21T13:23:07-03:00",
   "archivos": [
@@ -5056,5 +5043,16 @@
   "enviado": true,
   "ig_id": "18120172469035915",
   "publicado": "2026-12-08T12:30:08+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915290",
+  "creado": "2026-12-08T17:09:34-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-viking-fk-feyenoord-rotterdam.png"
+  ],
+  "titulo": "Viking FK 3–2 Feyenoord Rotterdam",
+  "liga": "uefa.champions",
+  "enviado": false
  }
 ]

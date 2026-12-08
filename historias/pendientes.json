@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "id": "uefachampions-viking-fk-feyenoord-rotterdam",
+  "liga": "uefa.champions",
+  "fase": "",
+  "fecha": "2026-12-08",
+  "local": "Viking FK",
+  "visita": "Feyenoord Rotterdam",
+  "gl": 3,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "13'",
+    "jugador": "Kristoffer Askildsen",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "19'",
+    "jugador": "Peter Christiansen",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "25'",
+    "jugador": "Givairo Read",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "77'",
+    "jugador": "Gianni Stensness",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Luciano Valente",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "61'",
+    "jugador": "Charles Vanhoutte",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "75'",
+    "jugador": "Gianni Stensness",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Oussama Targhaline",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Luciano Valente",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

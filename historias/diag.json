@@ -8,7 +8,7 @@
   ],
   "eng.1": [],
   "uefa.champions": [
-   "401915290 STATUS_SECOND_HALF 2026-12-08T17:45Z",
+   "401915290 STATUS_FULL_TIME 2026-12-08T17:45Z",
    "401915372 STATUS_SECOND_HALF 2026-12-08T17:45Z",
    "401915289 STATUS_SCHEDULED 2026-12-08T20:00Z",
    "401915288 STATUS_SCHEDULED 2026-12-08T20:00Z",
@@ -42,8 +42,5 @@
   "conflictos": [
    "Aston Villa-PSG: Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN Premium · ESPN 5; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
   ]
- },
- "tablas_web": {
-  "uefa.champions": "Villarreal: ESPN 6 pts/5 PJ, FotMob 9 pts/6 PJ"
  }
 }
