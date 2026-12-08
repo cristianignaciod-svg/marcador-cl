@@ -4975,7 +4975,9 @@
   ],
   "titulo": "AEK Athens 3–3 Galatasaray",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18191151649417817",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "historia",
@@ -4986,7 +4988,9 @@
   ],
   "titulo": "AS Roma 0–0 Sporting CP",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17895858075525786",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "historia",
@@ -4997,7 +5001,9 @@
   ],
   "titulo": "Barcelona 2–1 Man. City",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18103596860396814",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "historia",
@@ -5008,7 +5014,9 @@
   ],
   "titulo": "Bayern 3–5 Slavia Prague",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17921471307551691",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "historia",
@@ -5019,7 +5027,9 @@
   ],
   "titulo": "Man. United 1–1 RB Leipzig",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18121623007823711",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "historia",
@@ -5030,7 +5040,9 @@
   ],
   "titulo": "Napoli 2–1 Club Brujas",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17912331303331001",
+  "publicado": "2026-12-08T22:50:02+00:00"
  },
  {
   "tipo": "resumen",
