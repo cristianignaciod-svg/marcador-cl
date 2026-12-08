@@ -14,32 +14,33 @@
       "name": "Viking",
       "shortName": "Viking",
       "id": 8478,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Feyenoord",
       "shortName": "Feyenoord",
       "id": 10235,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-08T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 18:45:26"
+       "firstHalfStarted": "08.12.2026 18:45:26",
+       "secondHalfStarted": "08.12.2026 19:47:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "3 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "88‎’‎",
+       "shortKey": "",
+       "long": "87:45",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -53,32 +54,33 @@
       "name": "Villarreal",
       "shortName": "Villarreal",
       "id": 10205,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Sabah FK",
       "shortName": "Sabah FK",
       "id": 951893,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-08T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 18:45:02"
+       "firstHalfStarted": "08.12.2026 18:45:02",
+       "secondHalfStarted": "08.12.2026 19:48:39"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "3 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "87‎’‎",
+       "shortKey": "",
+       "long": "86:39",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
