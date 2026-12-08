@@ -1,25 +1,5 @@
 {
  "dias": {
-  "2026-12-07": [
-   {
-    "local": "Venezia",
-    "visita": "Sassuolo",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Fiorentina",
-    "visita": "Cagliari",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Sevilla",
-    "visita": "Málaga",
-    "tv": "DSports · DGO",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-08": [
    {
     "local": "Viking",
@@ -96,6 +76,92 @@
    {
     "local": "Bayern München U19",
     "visita": "Slavia Prague U19",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "local": "Real Betis",
+    "visita": "Como",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Slovan Bratislava",
+    "visita": "Shakhtar Donetsk",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arsenal",
+    "visita": "Real Madrid",
+    "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Borussia Dortmund",
+    "visita": "Inter",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "LASK",
+    "visita": "Fenerbahçe",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lens",
+    "visita": "Bodø/Glimt",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Liverpool",
+    "visita": "FC Porto",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "PSV Eindhoven",
+    "visita": "Atlético Madrid",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "VfB Stuttgart",
+    "visita": "Lille",
+    "tv": "ESPN 6 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rayo Vallecano",
+    "visita": "Athletic Club",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Antofagasta",
+    "visita": "San Luis",
+    "tv": "HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Southampton",
+    "visita": "Burnley",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arsenal U19",
+    "visita": "Real Madrid U19",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "PSV Eindhoven U19",
+    "visita": "Atlético Madrid U19",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }

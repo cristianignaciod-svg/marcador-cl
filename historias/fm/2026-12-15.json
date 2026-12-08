@@ -1,0 +1,189 @@
+{
+ "leagues": [
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025107,
+     "home": {
+      "name": "CE Europa",
+      "shortName": "CE Europa",
+      "id": 189639
+     },
+     "away": {
+      "name": "Málaga",
+      "shortName": "Málaga",
+      "id": 9864
+     },
+     "status": {
+      "utcTime": "2026-12-15T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025108,
+     "home": {
+      "name": "Zamora",
+      "shortName": "Zamora",
+      "id": 4031
+     },
+     "away": {
+      "name": "Real Betis",
+      "shortName": "Real Betis",
+      "id": 8603
+     },
+     "status": {
+      "utcTime": "2026-12-15T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025097,
+     "home": {
+      "name": "Antequera",
+      "shortName": "Antequera",
+      "id": 161849
+     },
+     "away": {
+      "name": "Villarreal",
+      "shortName": "Villarreal",
+      "id": 10205
+     },
+     "status": {
+      "utcTime": "2026-12-15T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025099,
+     "home": {
+      "name": "Cartagena",
+      "shortName": "Cartagena",
+      "id": 8554
+     },
+     "away": {
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "id": 8302
+     },
+     "status": {
+      "utcTime": "2026-12-15T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025101,
+     "home": {
+      "name": "Real Zaragoza",
+      "shortName": "Real Zaragoza",
+      "id": 8394
+     },
+     "away": {
+      "name": "Barcelona",
+      "shortName": "Barcelona",
+      "id": 8634
+     },
+     "status": {
+      "utcTime": "2026-12-15T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  },
+  {
+   "primaryId": 133,
+   "id": 133,
+   "name": "EFL Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "1/4",
+     "roundName": "Quarter-Finals",
+     "id": 6532338,
+     "home": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "away": {
+      "name": "Bradford City",
+      "shortName": "Bradford",
+      "id": 8484
+     },
+     "status": {
+      "utcTime": "2026-12-15T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 133
+    }
+   ]
+  },
+  {
+   "primaryId": 141,
+   "id": 141,
+   "name": "Coppa Italia",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "1/8",
+     "roundName": "Round of 16",
+     "id": 6003676,
+     "home": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "away": {
+      "name": "Palermo",
+      "shortName": "Palermo",
+      "id": 8540
+     },
+     "status": {
+      "utcTime": "2026-12-15T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 141
+    }
+   ]
+  }
+ ]
+}
