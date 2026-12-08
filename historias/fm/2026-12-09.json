@@ -276,6 +276,35 @@
      "leagueId": 42
     }
    ]
+  },
+  {
+   "primaryId": 114,
+   "id": 114,
+   "name": "Friendlies",
+   "ccode": "INT",
+   "matches": [
+    {
+     "id": 6865468,
+     "home": {
+      "name": "Peru",
+      "shortName": "Peru",
+      "id": 5798
+     },
+     "away": {
+      "name": "Panama",
+      "shortName": "Panama",
+      "id": 5922
+     },
+     "status": {
+      "utcTime": "2026-12-09T23:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 114
+    }
+   ]
   }
  ]
 }
