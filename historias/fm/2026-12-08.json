@@ -29,19 +29,16 @@
        "secondHalfStarted": "08.12.2026 19:47:33"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 2",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:45",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -54,7 +51,7 @@
       "name": "Villarreal",
       "shortName": "Villarreal",
       "id": 10205,
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "Sabah FK",
@@ -64,6 +61,8 @@
      },
      "status": {
       "utcTime": "2026-12-08T17:45:00.000Z",
+      "numberOfHomeRedCards": 1,
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "08.12.2026 18:45:02",
        "secondHalfStarted": "08.12.2026 19:48:39"
@@ -73,11 +72,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 2",
+      "scoreStr": "4 - 2",
       "liveTime": {
-       "short": "87‎’‎",
+       "short": "97‎’‎",
        "shortKey": "",
-       "long": "86:39",
+       "long": "96:38",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
