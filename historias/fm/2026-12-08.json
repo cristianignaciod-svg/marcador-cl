@@ -68,19 +68,16 @@
        "secondHalfStarted": "08.12.2026 19:48:39"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "4 - 2",
-      "liveTime": {
-       "short": "97‎’‎",
-       "shortKey": "",
-       "long": "96:38",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -92,22 +89,35 @@
      "home": {
       "name": "AEK Athens",
       "shortName": "AEK Athens",
-      "id": 8563
+      "id": 8563,
+      "score": 0
      },
      "away": {
       "name": "Galatasaray",
       "shortName": "Galatasaray",
-      "id": 8637
+      "id": 8637,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:00:45"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:16",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -118,22 +128,35 @@
      "home": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252
+      "id": 10252,
+      "score": 0
      },
      "away": {
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
-      "id": 9847
+      "id": 9847,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:00:29"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:32",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -144,22 +167,35 @@
      "home": {
       "name": "Barcelona",
       "shortName": "Barcelona",
-      "id": 8634
+      "id": 8634,
+      "score": 0
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:00:49"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:12",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -170,22 +206,35 @@
      "home": {
       "name": "Bayern München",
       "shortName": "Bayern München",
-      "id": 9823
+      "id": 9823,
+      "score": 1
      },
      "away": {
       "name": "Slavia Prague",
       "shortName": "Slavia Prague",
-      "id": 7787
+      "id": 7787,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:00:17"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:44",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -196,22 +245,35 @@
      "home": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 0
      },
      "away": {
       "name": "RB Leipzig",
       "shortName": "RB Leipzig",
-      "id": 178475
+      "id": 178475,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:02:01"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:00",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -222,22 +284,35 @@
      "home": {
       "name": "Roma",
       "shortName": "Roma",
-      "id": 8686
+      "id": 8686,
+      "score": 0
      },
      "away": {
       "name": "Sporting CP",
       "shortName": "Sporting CP",
-      "id": 9768
+      "id": 9768,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:01:35"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:26",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -248,22 +323,35 @@
      "home": {
       "name": "Napoli",
       "shortName": "Napoli",
-      "id": 9875
+      "id": 9875,
+      "score": 1
      },
      "away": {
       "name": "Club Brugge",
       "shortName": "Club Brugge",
-      "id": 8342
+      "id": 8342,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:00"
+       "firstHalfStarted": "08.12.2026 21:01:09"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:52",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     }

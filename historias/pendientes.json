@@ -1,74 +1,81 @@
 [
  {
-  "id": "uefachampions-viking-fk-feyenoord-rotterdam",
+  "id": "uefachampions-villarreal-sabah-fk",
   "liga": "uefa.champions",
   "fase": "",
   "fecha": "2026-12-08",
-  "local": "Viking FK",
-  "visita": "Feyenoord Rotterdam",
-  "gl": 3,
+  "local": "Villarreal",
+  "visita": "Sabah FK",
+  "gl": 4,
   "gv": 2,
   "goles": [
    {
-    "min": "13'",
-    "jugador": "Kristoffer Askildsen",
+    "min": "10'",
+    "jugador": "Ayoze Pérez",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "19'",
-    "jugador": "Peter Christiansen",
+    "min": "12'",
+    "jugador": "Ayoze Pérez",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "25'",
-    "jugador": "Givairo Read",
+    "min": "27'",
+    "jugador": "Veljko Simic",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "77'",
-    "jugador": "Gianni Stensness",
+    "min": "65'",
+    "jugador": "Steve Solvet",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Pape Gueye",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "87'",
-    "jugador": "Luciano Valente",
-    "lado": "visita",
+    "min": "90+5'",
+    "jugador": "Georges Mikautadze",
+    "lado": "local",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "61'",
-    "jugador": "Charles Vanhoutte",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "75'",
-    "jugador": "Gianni Stensness",
+    "min": "11'",
+    "jugador": "Sergi Cardona",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "80'",
-    "jugador": "Oussama Targhaline",
-    "lado": "visita",
+    "min": "69'",
+    "jugador": "Tani Oluwaseyi",
+    "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "89'",
-    "jugador": "Luciano Valente",
+    "min": "87'",
+    "jugador": "Carlos Romero",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Júnior Almeida",
     "lado": "visita",
-    "tipo": "amarilla"
+    "tipo": "roja"
    }
   ],
   "anulados": [],
