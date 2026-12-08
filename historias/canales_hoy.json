@@ -1,17 +1,73 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "fuentes": [
-  "https://www.futbolenvivochile.com/",
-  "https://www.alairelibre.cl/futbol/agenda-chilenos-extranjero-7-al-13-diciembre/",
-  "https://www.alairelibre.cl/futbol/sevilla-vs-malaga-horario-donde-ver-laliga-2026/",
-  "https://www.prensafutbol.cl/sevilla-vs-malaga-pronostico-apuestas-la-liga-07-12-2026/",
-  "https://www.goal.com/es-cl/noticias/ver-venezia-contra-sassuolo-en-directo-hoy-quien-retransmite-el-partido-por-tv-y-streaming/blt3039bad3382c7042",
+  "https://redgol.cl/internacional/barcelona-vs-manchester-city-horario-y-donde-ver-en-vivo-por-champions-league-tv-y-streaming",
+  "https://www.prensafutbol.cl/barcelona-manchester-city-ver-champions-league/",
+  "https://www.prensafutbol.cl/aston-villa-psg-hora-ver-champions-league-2026/",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-martes-8-de-diciembre-2026/",
   "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
-  {"local": "Venezia", "visita": "Sassuolo", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Fiorentina", "visita": "Cagliari", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Sevilla", "visita": "Málaga", "tv": "DSports · DGO", "verificado": "2_fuentes"}
+  {
+   "local": "Viking FK",
+   "visita": "Feyenoord Rotterdam",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Villarreal",
+   "visita": "Sabah FK",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "AEK Athens",
+   "visita": "Galatasaray",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Aston Villa",
+   "visita": "PSG",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Barcelona",
+   "visita": "Man. City",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Bayern",
+   "visita": "Slavia Prague",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Man. United",
+   "visita": "RB Leipzig",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "AS Roma",
+   "visita": "Sporting CP",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Napoli",
+   "visita": "Club Brujas",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  }
  ],
- "conflictos": []
+ "conflictos": [
+  {
+   "local": "Aston Villa",
+   "visita": "PSG",
+   "detalle": "Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN Premium · ESPN 5; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
+  }
+ ]
 }
