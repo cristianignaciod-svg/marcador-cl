@@ -90,32 +90,33 @@
       "name": "AEK Athens",
       "shortName": "AEK Athens",
       "id": 8563,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Galatasaray",
       "shortName": "Galatasaray",
       "id": 8637,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:45"
+       "firstHalfStarted": "08.12.2026 21:00:45",
+       "secondHalfStarted": "08.12.2026 22:07:35"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "19:16",
+       "long": "47:51",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -129,7 +130,7 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Paris Saint-Germain",
@@ -140,21 +141,22 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:29"
+       "firstHalfStarted": "08.12.2026 21:00:29",
+       "secondHalfStarted": "08.12.2026 22:01:47"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "19:32",
+       "long": "53:39",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -168,7 +170,7 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Manchester City",
@@ -179,21 +181,22 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:49"
+       "firstHalfStarted": "08.12.2026 21:00:49",
+       "secondHalfStarted": "08.12.2026 22:02:22"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "19:12",
+       "long": "53:04",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -207,32 +210,33 @@
       "name": "Bayern München",
       "shortName": "Bayern München",
       "id": 9823,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Slavia Prague",
       "shortName": "Slavia Prague",
       "id": 7787,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:00:17"
+       "firstHalfStarted": "08.12.2026 21:00:17",
+       "secondHalfStarted": "08.12.2026 22:03:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 3",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "52‎’‎",
        "shortKey": "",
-       "long": "19:44",
+       "long": "51:53",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -246,7 +250,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "RB Leipzig",
@@ -257,21 +261,22 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:02:01"
+       "firstHalfStarted": "08.12.2026 21:02:01",
+       "secondHalfStarted": "08.12.2026 22:02:50"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "53‎’‎",
        "shortKey": "",
-       "long": "18:00",
+       "long": "52:36",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -296,7 +301,8 @@
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:01:35"
+       "firstHalfStarted": "08.12.2026 21:01:35",
+       "secondHalfStarted": "08.12.2026 22:05:46"
       },
       "periodLength": 45,
       "finished": false,
@@ -305,12 +311,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "18:26",
+       "long": "49:40",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -330,26 +336,27 @@
       "name": "Club Brugge",
       "shortName": "Club Brugge",
       "id": 8342,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "08.12.2026 21:01:09"
+       "firstHalfStarted": "08.12.2026 21:01:09",
+       "secondHalfStarted": "08.12.2026 22:02:50"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "53‎’‎",
        "shortKey": "",
-       "long": "18:52",
+       "long": "52:36",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
