@@ -10,7 +10,7 @@
   "uefa.champions": [
    "401915290 STATUS_FULL_TIME 2026-12-08T17:45Z",
    "401915372 STATUS_FULL_TIME 2026-12-08T17:45Z",
-   "401915289 STATUS_SECOND_HALF 2026-12-08T20:00Z",
+   "401915289 STATUS_FULL_TIME 2026-12-08T20:00Z",
    "401915288 STATUS_FULL_TIME 2026-12-08T20:00Z",
    "401915286 STATUS_FULL_TIME 2026-12-08T20:00Z",
    "401915285 STATUS_FULL_TIME 2026-12-08T20:00Z",
@@ -37,11 +37,11 @@
   ]
  },
  "cruce": {
-  "uefa.champions:401915288": [
+  "uefa.champions:401915289": [
    "FotMob aún no lo da por terminado"
   ],
-  "uefa.champions:401915286": [
-   "partido no encontrado en FotMob: sin segunda fuente"
+  "uefa.champions:401915288": [
+   "FotMob aún no lo da por terminado"
   ],
   "uefa.champions:401915285": [
    "FotMob aún no lo da por terminado"
@@ -55,6 +55,9 @@
   "uefa.champions:401915287": [
    "FotMob aún no lo da por terminado"
   ]
+ },
+ "tablas": {
+  "uefa.champions:2026-12-08": "PSG: ESPN 14 pts/6 PJ, FotMob 13 pts/6 PJ"
  },
  "canales": {
   "redgol": 0,
