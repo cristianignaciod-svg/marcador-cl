@@ -2,57 +2,63 @@
  "dias": {
   "2026-12-08": [
    {
-    "local": "Viking",
-    "visita": "Feyenoord",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Viking FK",
+    "visita": "Feyenoord Rotterdam",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Villarreal",
     "visita": "Sabah FK",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "AEK Athens",
     "visita": "Galatasaray",
-    "tv": "ESPN 6 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Aston Villa",
+    "visita": "PSG",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol"
+   },
+   {
+    "local": "Barcelona",
+    "visita": "Man. City",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bayern",
+    "visita": "Slavia Prague",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Man. United",
+    "visita": "RB Leipzig",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "AS Roma",
+    "visita": "Sporting CP",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Napoli",
+    "visita": "Club Brujas",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Aston Villa",
     "visita": "Paris Saint-Germain",
     "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Barcelona",
-    "visita": "Manchester City",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Bayern München",
-    "visita": "Slavia Prague",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Manchester United",
-    "visita": "RB Leipzig",
-    "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Roma",
-    "visita": "Sporting CP",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Napoli",
-    "visita": "Club Brugge",
-    "tv": "ESPN 4 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
