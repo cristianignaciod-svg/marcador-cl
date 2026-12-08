@@ -1,97 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.1:401884728",
-  "creado": "2026-11-21T13:33:20-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ger1-sv-elversberg-sc-freiburg.png"
-  ],
-  "titulo": "SV Elversberg 0–1 SC Freiburg",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18155030260527631",
-  "publicado": "2026-11-21T16:33:58+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401875056",
-  "creado": "2026-11-21T13:33:20-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ita1-como-cagliari.png"
-  ],
-  "titulo": "Como 2–0 Cagliari",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18094619714238915",
-  "publicado": "2026-11-21T16:33:58+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884735",
-  "creado": "2026-11-21T13:53:53-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ger1-leverkusen-sc-paderborn-07.png"
-  ],
-  "titulo": "Leverkusen 4–0 SC Paderborn 07",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18025071041945008",
-  "publicado": "2026-11-21T16:54:23+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884734",
-  "creado": "2026-11-21T13:53:53-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ger1-eintracht-tsg-hoffenheim.png"
-  ],
-  "titulo": "Eintracht 1–0 TSG Hoffenheim",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18382314172241390",
-  "publicado": "2026-11-21T16:54:23+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884732",
-  "creado": "2026-11-21T14:14:05-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ger1-1-fc-union-berlin-rb-leipzig.png"
-  ],
-  "titulo": "1. FC Union Berlin 1–5 RB Leipzig",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18090045977705587",
-  "publicado": "2026-11-21T17:14:31+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401879238",
-  "creado": "2026-11-21T14:24:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-bournemouth-nottingham-f.png"
-  ],
-  "titulo": "Bournemouth 2–0 Nottingham F.",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18130902808851679",
-  "publicado": "2026-11-21T17:25:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401878756",
-  "creado": "2026-11-21T14:24:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-aston-villa-sunderland.png"
-  ],
-  "titulo": "Aston Villa 0–0 Sunderland",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18077323748745984",
-  "publicado": "2026-11-21T17:25:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879236",
   "creado": "2026-11-21T14:24:17-03:00",
   "archivos": [
@@ -5056,5 +4965,152 @@
   "enviado": true,
   "ig_id": "18119195570155197",
   "publicado": "2026-12-08T22:00:18+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915289",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-aek-athens-galatasaray.png"
+  ],
+  "titulo": "AEK Athens 3–3 Galatasaray",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915288",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-as-roma-sporting-cp.png"
+  ],
+  "titulo": "AS Roma 0–0 Sporting CP",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915285",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-barcelona-man-city.png"
+  ],
+  "titulo": "Barcelona 2–1 Man. City",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915284",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-bayern-slavia-prague.png"
+  ],
+  "titulo": "Bayern 3–5 Slavia Prague",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915371",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-man-united-rb-leipzig.png"
+  ],
+  "titulo": "Man. United 1–1 RB Leipzig",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915287",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-napoli-club-brujas.png"
+  ],
+  "titulo": "Napoli 2–1 Club Brujas",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "uefa.champions:2026-12-08",
+  "creado": "2026-12-08T19:49:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-08/uefachampions-20261208-1.png",
+   "historias/img/2026-12-08/uefachampions-20261208-2.png",
+   "historias/img/2026-12-08/uefachampions-20261208-3.png"
+  ],
+  "titulo": "uefa.champions 8 de diciembre",
+  "liga": "uefa.champions",
+  "fase": "",
+  "rango": "8 de diciembre",
+  "partidos": [
+   {
+    "dia": "Mar 8",
+    "local": "Viking FK",
+    "visita": "Feyenoord Rotterdam",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Villarreal",
+    "visita": "Sabah FK",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "dia": "Mar 8",
+    "local": "AEK Athens",
+    "visita": "Galatasaray",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "dia": "Mar 8",
+    "local": "AS Roma",
+    "visita": "Sporting CP",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Aston Villa",
+    "visita": "PSG",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Barcelona",
+    "visita": "Man. City",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Bayern",
+    "visita": "Slavia Prague",
+    "gl": 3,
+    "gv": 5
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Man. United",
+    "visita": "RB Leipzig",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mar 8",
+    "local": "Napoli",
+    "visita": "Club Brujas",
+    "gl": 2,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]

@@ -90,7 +90,7 @@
       "name": "AEK Athens",
       "shortName": "AEK Athens",
       "id": 8563,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Galatasaray",
@@ -100,24 +100,22 @@
      },
      "status": {
       "utcTime": "2026-12-08T20:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "08.12.2026 21:00:45",
        "secondHalfStarted": "08.12.2026 22:07:35"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 3",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -145,19 +143,16 @@
        "secondHalfStarted": "08.12.2026 22:01:47"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "94‎’‎",
-       "shortKey": "",
-       "long": "93:07",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -185,19 +180,16 @@
        "secondHalfStarted": "08.12.2026 22:02:22"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "93‎’‎",
-       "shortKey": "",
-       "long": "92:32",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -225,19 +217,16 @@
        "secondHalfStarted": "08.12.2026 22:03:33"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 5",
-      "liveTime": {
-       "short": "92‎’‎",
-       "shortKey": "",
-       "long": "91:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -265,19 +254,16 @@
        "secondHalfStarted": "08.12.2026 22:02:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "93‎’‎",
-       "shortKey": "",
-       "long": "92:04",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -305,19 +291,16 @@
        "secondHalfStarted": "08.12.2026 22:05:46"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "90‎’‎",
-       "shortKey": "",
-       "long": "89:08",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
@@ -345,19 +328,16 @@
        "secondHalfStarted": "08.12.2026 22:02:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "93‎’‎",
-       "shortKey": "",
-       "long": "92:04",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 42
