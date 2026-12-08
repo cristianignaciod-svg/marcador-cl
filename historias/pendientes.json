@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-08",
+  "fecha": "2026-12-08",
+  "grupos": [
+   {
+    "liga": "uefa.champions",
+    "partidos": [
+     {
+      "hora": "14:45",
+      "local": "Viking FK",
+      "visita": "Feyenoord Rotterdam",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:45",
+      "local": "Villarreal",
+      "visita": "Sabah FK",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "AEK Athens",
+      "visita": "Galatasaray",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "AS Roma",
+      "visita": "Sporting CP",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Aston Villa",
+      "visita": "PSG",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Barcelona",
+      "visita": "Man. City",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Bayern",
+      "visita": "Slavia Prague",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Man. United",
+      "visita": "RB Leipzig",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Napoli",
+      "visita": "Club Brujas",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
