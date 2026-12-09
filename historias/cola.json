@@ -1,110 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882799",
-  "creado": "2026-11-21T14:35:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/esp1-rayo-valencia.png"
-  ],
-  "titulo": "Rayo 0–1 Valencia",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18137691223670217",
-  "publicado": "2026-11-21T17:36:29+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876398",
-  "creado": "2026-11-21T15:25:28-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/fra1-nice-psg.png"
-  ],
-  "titulo": "Nice 2–3 PSG",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18657141130009409",
-  "publicado": "2026-11-21T18:26:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874967",
-  "creado": "2026-11-21T16:14:18-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ita1-parma-as-roma.png"
-  ],
-  "titulo": "Parma 1–5 AS Roma",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "17866564584694961",
-  "publicado": "2026-11-21T19:14:55+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882797",
-  "creado": "2026-11-21T16:34:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/esp1-sevilla-betis.png"
-  ],
-  "titulo": "Sevilla 1–1 Betis",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18017224328993696",
-  "publicado": "2026-11-21T19:34:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401879232",
-  "creado": "2026-11-21T16:34:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-newcastle-arsenal.png"
-  ],
-  "titulo": "Newcastle 2–2 Arsenal",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18034355015685919",
-  "publicado": "2026-11-21T19:34:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884729",
-  "creado": "2026-11-21T16:34:15-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ger1-schalke-04-vfb-stuttgart.png"
-  ],
-  "titulo": "Schalke 04 0–0 VfB Stuttgart",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18292708450291650",
-  "publicado": "2026-11-21T19:34:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401933758",
-  "creado": "2026-11-21T17:23:52-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/arg1-defensa-y-justicia-barracas-central.png"
-  ],
-  "titulo": "Defensa y Justicia 0–1 Barracas Central",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "17955616137301924",
-  "publicado": "2026-11-21T20:24:20+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401933755",
-  "creado": "2026-11-21T19:00:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/arg1-argentinos-juniors-independiente.png"
-  ],
-  "titulo": "Argentinos Juniors 1–2 Independiente",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "17979419202141392",
-  "publicado": "2026-11-21T22:01:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882798",
   "creado": "2026-11-21T19:10:49-03:00",
   "archivos": [
@@ -5130,5 +5026,163 @@
   "enviado": true,
   "ig_id": "18153453778584130",
   "publicado": "2026-12-09T21:46:11+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915367",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-arsenal-real-madrid.png"
+  ],
+  "titulo": "Arsenal 2–4 Real Madrid",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915368",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-borussia-dortmund-inter.png"
+  ],
+  "titulo": "Borussia Dortmund 2–1 Inter",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915281",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-lask-linz-fenerbahce.png"
+  ],
+  "titulo": "LASK Linz 2–2 Fenerbahçe",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915370",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-lens-bodo-glimt.png"
+  ],
+  "titulo": "Lens 4–0 Bodo/Glimt",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915369",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-liverpool-fc-porto.png"
+  ],
+  "titulo": "Liverpool 1–2 FC Porto",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915366",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-psv-eindhoven-atletico.png"
+  ],
+  "titulo": "PSV Eindhoven 1–1 Atlético",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915365",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-vfb-stuttgart-lille.png"
+  ],
+  "titulo": "VfB Stuttgart 0–1 Lille",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "uefa.champions:2026-12-09",
+  "creado": "2026-12-09T19:45:37-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-20261209-1.png",
+   "historias/img/2026-12-09/uefachampions-20261209-2.png",
+   "historias/img/2026-12-09/uefachampions-20261209-3.png"
+  ],
+  "titulo": "uefa.champions 9 de diciembre",
+  "liga": "uefa.champions",
+  "fase": "",
+  "rango": "9 de diciembre",
+  "partidos": [
+   {
+    "dia": "Mié 9",
+    "local": "Betis",
+    "visita": "Como",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 9",
+    "local": "Slovan Bratislava",
+    "visita": "Shakhtar Donetsk",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Mié 9",
+    "local": "Arsenal",
+    "visita": "Real Madrid",
+    "gl": 2,
+    "gv": 4
+   },
+   {
+    "dia": "Mié 9",
+    "local": "Borussia Dortmund",
+    "visita": "Inter",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 9",
+    "local": "LASK Linz",
+    "visita": "Fenerbahçe",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Mié 9",
+    "local": "Lens",
+    "visita": "Bodo/Glimt",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 9",
+    "local": "Liverpool",
+    "visita": "FC Porto",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Mié 9",
+    "local": "PSV Eindhoven",
+    "visita": "Atlético",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Mié 9",
+    "local": "VfB Stuttgart",
+    "visita": "Lille",
+    "gl": 0,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
