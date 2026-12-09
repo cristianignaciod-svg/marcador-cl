@@ -4742,7 +4742,7 @@
     "gv": 1
    }
   ],
-  "enviado": false,
+  "enviado": "vencido",
   "texto": "¡Se jugaron las semifinales de la Liguilla de la Primera B! 🔥\nAntofagasta le ganó 1-0 a San Marcos en un partido cerrado.\nSan Luis y Deportes Recoleta no se sacaron diferencias: 1-1.\n¿Quién te convenció más en esta semi? Te leemos 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
   "avisado": true
  },
@@ -5127,6 +5127,8 @@
   ],
   "titulo": "Hoy se juega (12 partidos)",
   "liga": "agenda",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18108993116365636",
+  "publicado": "2026-12-09T12:21:49+00:00"
  }
 ]
