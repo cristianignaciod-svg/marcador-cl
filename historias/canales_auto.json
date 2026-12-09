@@ -54,6 +54,12 @@
     "visita": "Club Brujas",
     "tv": "Disney+ Premium",
     "fuentes": "redgol"
+   },
+   {
+    "local": "Universitario de Deportes",
+    "visita": "Alianza Lima",
+    "tv": "Fanatiz1",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-09": [
@@ -127,12 +133,6 @@
     "local": "Southampton",
     "visita": "Burnley",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Universitario de Deportes",
-    "visita": "Alianza Lima",
-    "tv": "Fanatiz1",
     "fuentes": "fotmob"
    },
    {
