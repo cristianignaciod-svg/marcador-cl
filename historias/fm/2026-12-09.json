@@ -54,7 +54,7 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-09T19:00:00.000Z",
@@ -63,19 +63,16 @@
        "secondHalfStarted": "09.12.2026 20:48:00"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "73‎’‎",
-       "shortKey": "",
-       "long": "72:51",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 5",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -170,32 +167,33 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 2
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:00:45"
+       "firstHalfStarted": "09.12.2026 21:00:45",
+       "secondHalfStarted": "09.12.2026 22:05:27"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "2 - 4",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "56‎’‎",
        "shortKey": "",
-       "long": "15:15",
+       "long": "55:06",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -215,26 +213,27 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:01:30"
+       "firstHalfStarted": "09.12.2026 21:01:30",
+       "secondHalfStarted": "09.12.2026 22:06:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "14:30",
+       "long": "53:39",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -248,32 +247,33 @@
       "name": "LASK",
       "shortName": "LASK",
       "id": 9977,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Fenerbahçe",
       "shortName": "Fenerbahçe",
       "id": 8695,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:00:22"
+       "firstHalfStarted": "09.12.2026 21:00:22",
+       "secondHalfStarted": "09.12.2026 22:02:49"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "15:38",
+       "long": "57:44",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -287,7 +287,7 @@
       "name": "Lens",
       "shortName": "Lens",
       "id": 8588,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Bodø/Glimt",
@@ -298,21 +298,22 @@
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:01:10"
+       "firstHalfStarted": "09.12.2026 21:01:10",
+       "secondHalfStarted": "09.12.2026 22:03:43"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "57‎’‎",
        "shortKey": "",
-       "long": "14:50",
+       "long": "56:50",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -337,7 +338,8 @@
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:01:53"
+       "firstHalfStarted": "09.12.2026 21:01:53",
+       "secondHalfStarted": "09.12.2026 22:03:54"
       },
       "periodLength": 45,
       "finished": false,
@@ -346,12 +348,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "57‎’‎",
        "shortKey": "",
-       "long": "14:07",
+       "long": "56:39",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -371,26 +373,27 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:00:14"
+       "firstHalfStarted": "09.12.2026 21:00:14",
+       "secondHalfStarted": "09.12.2026 22:05:26"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "56‎’‎",
        "shortKey": "",
-       "long": "15:46",
+       "long": "55:07",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -415,7 +418,8 @@
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 21:00:21"
+       "firstHalfStarted": "09.12.2026 21:00:21",
+       "secondHalfStarted": "09.12.2026 22:01:36"
       },
       "periodLength": 45,
       "finished": false,
@@ -424,12 +428,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "59‎’‎",
        "shortKey": "",
-       "long": "15:39",
+       "long": "58:57",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
