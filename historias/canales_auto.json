@@ -17,55 +17,49 @@
     "local": "Arsenal",
     "visita": "Real Madrid",
     "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Liverpool",
     "visita": "FC Porto",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Borussia Dortmund",
     "visita": "Inter",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "VfB Stuttgart",
     "visita": "Lille",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "PSV Eindhoven",
     "visita": "Atlético Madrid",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lens",
     "visita": "Bodø/Glimt",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "LASK",
     "visita": "Fenerbahçe",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Antofagasta",
     "visita": "San Luis",
     "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Southampton",
-    "visita": "Burnley",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    }
   ],
   "2026-12-10": [
