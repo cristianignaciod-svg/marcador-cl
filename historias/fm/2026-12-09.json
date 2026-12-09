@@ -54,7 +54,7 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-09T19:00:00.000Z",
@@ -63,19 +63,16 @@
        "secondHalfStarted": "09.12.2026 20:48:00"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "73‎’‎",
-       "shortKey": "",
-       "long": "72:51",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 5",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -176,7 +173,7 @@
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
@@ -188,11 +185,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 3",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "15:15",
+       "long": "35:20",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -229,9 +226,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "14:30",
+       "long": "34:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -254,7 +251,7 @@
       "name": "Fenerbahçe",
       "shortName": "Fenerbahçe",
       "id": 8695,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
@@ -266,11 +263,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "15:38",
+       "long": "35:43",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -287,7 +284,7 @@
       "name": "Lens",
       "shortName": "Lens",
       "id": 8588,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Bodø/Glimt",
@@ -305,11 +302,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "14:50",
+       "long": "34:55",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -346,9 +343,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "14:07",
+       "long": "34:12",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -371,7 +368,7 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
@@ -383,11 +380,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "15:46",
+       "long": "35:51",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -424,9 +421,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "15:39",
+       "long": "35:44",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
