@@ -1,0 +1,258 @@
+{
+ "leagues": [
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025105,
+     "home": {
+      "name": "Castellón",
+      "shortName": "Castellón",
+      "id": 10279
+     },
+     "away": {
+      "name": "Albacete",
+      "shortName": "Albacete",
+      "id": 8393
+     },
+     "status": {
+      "utcTime": "2026-12-16T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025110,
+     "home": {
+      "name": "Girona",
+      "shortName": "Girona",
+      "id": 7732
+     },
+     "away": {
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "id": 9866
+     },
+     "status": {
+      "utcTime": "2026-12-16T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025100,
+     "home": {
+      "name": "Reus",
+      "shortName": "Reus",
+      "id": 96927
+     },
+     "away": {
+      "name": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "id": 8560
+     },
+     "status": {
+      "utcTime": "2026-12-16T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025096,
+     "home": {
+      "name": "Arosa SC",
+      "shortName": "Arosa SC",
+      "id": 474525
+     },
+     "away": {
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "id": 9906
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025103,
+     "home": {
+      "name": "CD Mirandés",
+      "shortName": "CD Mirandés",
+      "id": 4032
+     },
+     "away": {
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "id": 9783
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025104,
+     "home": {
+      "name": "Rayo Majadahonda",
+      "shortName": "Rayo Majadahonda",
+      "id": 189674
+     },
+     "away": {
+      "name": "Osasuna",
+      "shortName": "Osasuna",
+      "id": 8371
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025102,
+     "home": {
+      "name": "Sant Andreu",
+      "shortName": "Sant Andreu",
+      "id": 8229
+     },
+     "away": {
+      "name": "Valencia",
+      "shortName": "Valencia",
+      "id": 10267
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  },
+  {
+   "primaryId": 133,
+   "id": 133,
+   "name": "EFL Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "1/4",
+     "roundName": "Quarter-Finals",
+     "id": 6532339,
+     "home": {
+      "name": "Crystal Palace",
+      "shortName": "Crystal Palace",
+      "id": 9826
+     },
+     "away": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "id": 8472
+     },
+     "status": {
+      "utcTime": "2026-12-16T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 133
+    },
+    {
+     "round": "1/4",
+     "roundName": "Quarter-Finals",
+     "id": 6532340,
+     "home": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "id": 8650
+     },
+     "away": {
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "id": 8678
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 133
+    }
+   ]
+  },
+  {
+   "primaryId": 141,
+   "id": 141,
+   "name": "Coppa Italia",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "1/8",
+     "roundName": "Round of 16",
+     "id": 6003682,
+     "home": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "id": 9875
+     },
+     "away": {
+      "name": "Fiorentina",
+      "shortName": "Fiorentina",
+      "id": 8535
+     },
+     "status": {
+      "utcTime": "2026-12-16T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 141
+    }
+   ]
+  }
+ ]
+}

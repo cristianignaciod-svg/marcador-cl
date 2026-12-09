@@ -1,61 +1,5 @@
 {
  "dias": {
-  "2026-12-08": [
-   {
-    "local": "Viking FK",
-    "visita": "Feyenoord Rotterdam",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Villarreal",
-    "visita": "Sabah FK",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "AEK Athens",
-    "visita": "Galatasaray",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Aston Villa",
-    "visita": "PSG",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Barcelona",
-    "visita": "Man. City",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bayern",
-    "visita": "Slavia Prague",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. United",
-    "visita": "RB Leipzig",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "AS Roma",
-    "visita": "Sporting CP",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Napoli",
-    "visita": "Club Brujas",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-09": [
    {
     "local": "Real Betis",
@@ -139,6 +83,236 @@
     "local": "PSV Eindhoven U19",
     "visita": "Atlético Madrid U19",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "local": "Anderlecht",
+    "visita": "Hoffenheim",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Ararat Armenia",
+    "visita": "NEC Nijmegen",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "AZ Alkmaar",
+    "visita": "Sturm Graz",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Hapoel Beer Sheva",
+    "visita": "Juventus",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Jagiellonia Białystok",
+    "visita": "Crystal Palace",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Marseille",
+    "visita": "Celta Vigo",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "NK Celje",
+    "visita": "Olympiacos",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Omonia Nicosia",
+    "visita": "Celtic",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rennes",
+    "visita": "Dinamo Zagreb",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Milan",
+    "visita": "Sunderland",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "AFC Bournemouth",
+    "visita": "Viktoria Plzeň",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayer Leverkusen",
+    "visita": "Beşiktaş",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Benfica",
+    "visita": "OFI Crete",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lech Poznań",
+    "visita": "Ferencváros",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Levski Sofia",
+    "visita": "Lillestrøm",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lyon",
+    "visita": "Union St.Gilloise",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Real Sociedad",
+    "visita": "Torreense",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Salzburg",
+    "visita": "Sparta Prague",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Kairat Almaty",
+    "visita": "Universitatea Craiova",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Brann",
+    "visita": "Braga",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "FC København",
+    "visita": "Lugano",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Freiburg",
+    "visita": "Panathinaikos",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Getafe",
+    "visita": "Inter Club d'Escaldes",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Iberia 1999",
+    "visita": "FK Crvena Zvezda",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "KuPS",
+    "visita": "CSKA Sofia",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lincoln Red Imps FC",
+    "visita": "FC Midtjylland",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Riga FC",
+    "visita": "Atalanta",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Trabzonspor",
+    "visita": "Jablonec",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "AGF",
+    "visita": "FC Twente",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Brighton & Hove Albion",
+    "visita": "Monaco",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Egnatia",
+    "visita": "FK Kauno Žalgiris",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Hajduk Split",
+    "visita": "Nordsjælland",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Heart of Midlothian",
+    "visita": "Borac Banja Luka",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Mjällby",
+    "visita": "Pafos FC",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "St.Truiden",
+    "visita": "Ajax",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Thun",
+    "visita": "Gent",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Colo Colo",
+    "visita": "O'Higgins",
+    "tv": "HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Universidad de Chile",
+    "visita": "Coquimbo Unido",
+    "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "fotmob"
    }
   ]
