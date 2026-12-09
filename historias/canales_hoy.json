@@ -1,73 +1,83 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "fuentes": [
-  "https://redgol.cl/internacional/barcelona-vs-manchester-city-horario-y-donde-ver-en-vivo-por-champions-league-tv-y-streaming",
-  "https://www.prensafutbol.cl/barcelona-manchester-city-ver-champions-league/",
-  "https://www.prensafutbol.cl/aston-villa-psg-hora-ver-champions-league-2026/",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-martes-8-de-diciembre-2026/",
+  "https://redgol.cl/championsleague/arsenal-vs-real-madrid-horario-y-donde-ver-en-vivo-por-tv-y-online-champions-league",
+  "https://redgol.cl/chile/san-luis-vs-deportes-antofagasta-confirman-fecha-y-horario-para-final-de-la-liguilla",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-miercoles-9-de-diciembre-2026/",
+  "https://www.alairelibre.cl/futbol/copa-chile/semana-definiciones-partidos-chilenos-copa-chile-ascenso/",
+  "https://www.t13.cl/noticia/deportes13/antofagasta-vs-san-luis-vivo-hora-donde-ver-final-ida-liguilla-ascenso-2026-8-12-2026",
+  "https://www.prensafutbol.cl/arsenal-real-madrid-hora-ver-champions-league/",
+  "https://www.prensafutbol.cl/borussia-inter-de-milan-ver-champions-league/",
+  "https://www.fotmob.com/es/tv-guide/cl/espn-2",
   "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
   {
-   "local": "Viking FK",
-   "visita": "Feyenoord Rotterdam",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Villarreal",
-   "visita": "Sabah FK",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "AEK Athens",
-   "visita": "Galatasaray",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Aston Villa",
-   "visita": "PSG",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Barcelona",
-   "visita": "Man. City",
+   "local": "Real Betis",
+   "visita": "Como",
    "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Bayern",
-   "visita": "Slavia Prague",
+   "local": "Slovan Bratislava",
+   "visita": "Shakhtar Donetsk",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Man. United",
-   "visita": "RB Leipzig",
+   "local": "Arsenal",
+   "visita": "Real Madrid",
+   "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Liverpool",
+   "visita": "FC Porto",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "AS Roma",
-   "visita": "Sporting CP",
+   "local": "Borussia Dortmund",
+   "visita": "Inter",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Napoli",
-   "visita": "Club Brujas",
+   "local": "VfB Stuttgart",
+   "visita": "Lille",
    "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "PSV Eindhoven",
+   "visita": "Atlético Madrid",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Lens",
+   "visita": "Bodø/Glimt",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "LASK",
+   "visita": "Fenerbahçe",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Antofagasta",
+   "visita": "San Luis",
+   "tv": "TNT Sports Premium · HBO Max",
    "verificado": "2_fuentes"
   }
  ],
  "conflictos": [
   {
-   "local": "Aston Villa",
-   "visita": "PSG",
-   "detalle": "Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN Premium · ESPN 5; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
+   "local": "Borussia Dortmund",
+   "visita": "Inter",
+   "detalle": "Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN 3; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
   }
  ]
 }
