@@ -102,9 +102,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "32‎’‎",
        "shortKey": "",
-       "long": "1:44",
+       "long": "31:16",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -127,7 +127,7 @@
       "name": "Shakhtar Donetsk",
       "shortName": "Shakhtar Donetsk",
       "id": 9728,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T17:45:00.000Z",
@@ -139,11 +139,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "32‎’‎",
        "shortKey": "",
-       "long": "2:11",
+       "long": "31:43",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
