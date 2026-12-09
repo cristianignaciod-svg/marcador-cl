@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879236",
-  "creado": "2026-11-21T14:24:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-chelsea-leeds.png"
-  ],
-  "titulo": "Chelsea 1–4 Leeds",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18017172428986649",
-  "publicado": "2026-11-21T17:25:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879235",
   "creado": "2026-11-21T14:24:17-03:00",
   "archivos": [
@@ -5129,5 +5116,17 @@
   "aprobado": true,
   "ig_id": "18120727235009682",
   "publicado": "2026-12-08T23:41:08+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-09",
+  "creado": "2026-12-09T09:21:22-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/agenda-2026-12-09-1.png",
+   "historias/img/2026-12-09/agenda-2026-12-09-2.png"
+  ],
+  "titulo": "Hoy se juega (12 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]

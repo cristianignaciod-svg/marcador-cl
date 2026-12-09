@@ -56,5 +56,13 @@
   "conflictos": [
    "Borussia Dortmund-Inter: Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN 3; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
   ]
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Southampton-Burnley",
+   "Arsenal U19-Real Madrid U19",
+   "PSV Eindhoven U19-Atlético Madrid U19"
+  ]
  }
 }
