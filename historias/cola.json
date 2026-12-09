@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.1:401850699",
-  "creado": "2026-11-21T14:35:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/chi1-coquimbo-unido-everton.png"
-  ],
-  "titulo": "Coquimbo Unido 2–1 Everton",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17983854672131293",
-  "publicado": "2026-11-21T17:36:29+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882799",
   "creado": "2026-11-21T14:35:54-03:00",
   "archivos": [
@@ -5130,5 +5117,16 @@
   "enviado": true,
   "ig_id": "18094416377246957",
   "publicado": "2026-12-09T19:45:49+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882849",
+  "creado": "2026-12-09T18:45:04-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/esp1-rayo-athletic.png"
+  ],
+  "titulo": "Rayo 0–5 Athletic",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]

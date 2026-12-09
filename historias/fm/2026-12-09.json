@@ -188,9 +188,9 @@
       "ongoing": true,
       "scoreStr": "2 - 4",
       "liveTime": {
-       "short": "56‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "55:06",
+       "long": "84:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -207,7 +207,7 @@
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "id": 9789,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Inter",
@@ -226,11 +226,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "53:39",
+       "long": "83:27",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -247,13 +247,13 @@
       "name": "LASK",
       "shortName": "LASK",
       "id": 9977,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Fenerbahçe",
       "shortName": "Fenerbahçe",
       "id": 8695,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
@@ -266,11 +266,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "57:44",
+       "long": "87:32",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -287,7 +287,7 @@
       "name": "Lens",
       "shortName": "Lens",
       "id": 8588,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Bodø/Glimt",
@@ -306,11 +306,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "4 - 0",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "87‎’‎",
        "shortKey": "",
-       "long": "56:50",
+       "long": "86:38",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -327,13 +327,13 @@
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "FC Porto",
       "shortName": "FC Porto",
       "id": 9773,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T20:00:00.000Z",
@@ -346,11 +346,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "87‎’‎",
        "shortKey": "",
-       "long": "56:39",
+       "long": "86:27",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -388,9 +388,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "56‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "55:07",
+       "long": "84:55",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -428,9 +428,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "59‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "58:57",
+       "long": "88:45",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
