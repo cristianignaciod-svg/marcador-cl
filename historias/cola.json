@@ -5114,7 +5114,9 @@
   ],
   "titulo": "Betis 0–0 Como",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17995902084077002",
+  "publicado": "2026-12-09T19:45:49+00:00"
  },
  {
   "tipo": "historia",
@@ -5125,6 +5127,8 @@
   ],
   "titulo": "Slovan Bratislava 0–3 Shakhtar Donetsk",
   "liga": "uefa.champions",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18094416377246957",
+  "publicado": "2026-12-09T19:45:49+00:00"
  }
 ]
