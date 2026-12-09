@@ -5,66 +5,66 @@
     "local": "Real Betis",
     "visita": "Como",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Slovan Bratislava",
     "visita": "Shakhtar Donetsk",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Arsenal",
     "visita": "Real Madrid",
     "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Borussia Dortmund",
-    "visita": "Inter",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "LASK",
-    "visita": "Fenerbahçe",
-    "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Lens",
-    "visita": "Bodø/Glimt",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Liverpool",
     "visita": "FC Porto",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "PSV Eindhoven",
-    "visita": "Atlético Madrid",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Borussia Dortmund",
+    "visita": "Inter",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "VfB Stuttgart",
     "visita": "Lille",
-    "tv": "ESPN 6 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Rayo Vallecano",
-    "visita": "Athletic Club",
+    "local": "PSV Eindhoven",
+    "visita": "Atlético Madrid",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Lens",
+    "visita": "Bodø/Glimt",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "LASK",
+    "visita": "Fenerbahçe",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Antofagasta",
     "visita": "San Luis",
     "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Rayo Vallecano",
+    "visita": "Athletic Club",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
