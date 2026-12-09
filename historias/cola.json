@@ -5036,9 +5036,11 @@
   ],
   "titulo": "Arsenal 2–4 Real Madrid",
   "liga": "uefa.champions",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,592,059,759,825 cannot be found.\",\"fbtrace_id\":\"ASSc75VAofP1OASxYDMVjlv\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "17924168454460912",
+  "publicado": "2026-12-09T22:58:19+00:00"
  },
  {
   "tipo": "historia",
@@ -5049,9 +5051,11 @@
   ],
   "titulo": "Borussia Dortmund 2–1 Inter",
   "liga": "uefa.champions",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,592,098,759,825 cannot be found.\",\"fbtrace_id\":\"ADqceoYBwOwvQQDQlsSnJ6v\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18126541388065694",
+  "publicado": "2026-12-09T22:58:19+00:00"
  },
  {
   "tipo": "historia",
