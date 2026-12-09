@@ -81,22 +81,35 @@
      "home": {
       "name": "Real Betis",
       "shortName": "Real Betis",
-      "id": 8603
+      "id": 8603,
+      "score": 0
      },
      "away": {
       "name": "Como",
       "shortName": "Como",
-      "id": 10171
+      "id": 10171,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-09T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 18:45:00"
+       "firstHalfStarted": "09.12.2026 18:45:37"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "32‎’‎",
+       "shortKey": "",
+       "long": "31:16",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
@@ -107,22 +120,35 @@
      "home": {
       "name": "Slovan Bratislava",
       "shortName": "Slovan Bratislava",
-      "id": 6019
+      "id": 6019,
+      "score": 0
      },
      "away": {
       "name": "Shakhtar Donetsk",
       "shortName": "Shakhtar Donetsk",
-      "id": 9728
+      "id": 9728,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "09.12.2026 18:45:00"
+       "firstHalfStarted": "09.12.2026 18:45:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "32‎’‎",
+       "shortKey": "",
+       "long": "31:43",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 42
     },
