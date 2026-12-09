@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879235",
-  "creado": "2026-11-21T14:24:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-coventry-crystal-palace.png"
-  ],
-  "titulo": "Coventry 3–2 Crystal Palace",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18182460661432224",
-  "publicado": "2026-11-21T17:25:02+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401878754",
-  "creado": "2026-11-21T14:24:17-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/eng1-tottenham-ipswich.png"
-  ],
-  "titulo": "Tottenham 2–0 Ipswich",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18112022711196344",
-  "publicado": "2026-11-21T17:25:02+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.1:401850699",
   "creado": "2026-11-21T14:35:54-03:00",
   "archivos": [
@@ -5130,5 +5104,27 @@
   "enviado": true,
   "ig_id": "18108993116365636",
   "publicado": "2026-12-09T12:21:49+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915283",
+  "creado": "2026-12-09T16:44:45-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-betis-como.png"
+  ],
+  "titulo": "Betis 0–0 Como",
+  "liga": "uefa.champions",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.champions:401915282",
+  "creado": "2026-12-09T16:44:45-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/uefachampions-slovan-bratislava-shakhtar-donetsk.png"
+  ],
+  "titulo": "Slovan Bratislava 0–3 Shakhtar Donetsk",
+  "liga": "uefa.champions",
+  "enviado": false
  }
 ]
