@@ -13,22 +13,35 @@
      "home": {
       "name": "Antofagasta",
       "shortName": "Antofagasta",
-      "id": 6201
+      "id": 6201,
+      "score": 1
      },
      "away": {
       "name": "San Luis",
       "shortName": "San Luis",
-      "id": 191607
+      "id": 191607,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-09T23:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 00:00:00"
+       "firstHalfStarted": "10.12.2026 00:01:18"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 9126
     }
@@ -431,22 +444,35 @@
      "home": {
       "name": "Peru",
       "shortName": "Peru",
-      "id": 5798
+      "id": 5798,
+      "score": 2
      },
      "away": {
       "name": "Panama",
       "shortName": "Panama",
-      "id": 5922
+      "id": 5922,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-09T23:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 00:00:00"
+       "firstHalfStarted": "10.12.2026 00:03:43"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 114
     }
