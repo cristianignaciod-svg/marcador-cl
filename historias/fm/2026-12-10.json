@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-10T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 22:02:44",
-       "secondHalfStarted": "10.12.2026 23:07:35"
+       "firstHalfStarted": "10.12.2026 22:02:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       },
       "aggregatedStr": "7 - 2"
@@ -55,7 +54,7 @@
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
       "id": 6310,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Coquimbo Unido",
@@ -66,25 +65,24 @@
      "status": {
       "utcTime": "2026-12-10T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 22:00:33",
-       "secondHalfStarted": "10.12.2026 23:05:00"
+       "firstHalfStarted": "10.12.2026 22:00:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "49‎’‎",
-       "shortKey": "",
-       "long": "48:54",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       },
-      "aggregatedStr": "5 - 0"
+      "aggregatedStr": "4 - 0"
      },
      "leagueId": 9091
     }
@@ -453,16 +451,19 @@
        "secondHalfStarted": "10.12.2026 22:07:41"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "77‎’‎",
+       "shortKey": "",
+       "long": "76:14",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -490,16 +491,19 @@
        "secondHalfStarted": "10.12.2026 22:03:26"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 3",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "81‎’‎",
+       "shortKey": "",
+       "long": "80:29",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -512,7 +516,7 @@
       "name": "Benfica",
       "shortName": "Benfica",
       "id": 9772,
-      "score": 6
+      "score": 5
      },
      "away": {
       "name": "OFI Crete",
@@ -527,16 +531,19 @@
        "secondHalfStarted": "10.12.2026 22:03:56"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "6 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "5 - 1",
+      "liveTime": {
+       "short": "80‎’‎",
+       "shortKey": "",
+       "long": "79:59",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -565,16 +572,19 @@
        "secondHalfStarted": "10.12.2026 22:02:31"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "82‎’‎",
+       "shortKey": "",
+       "long": "81:24",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -587,7 +597,7 @@
       "name": "Levski Sofia",
       "shortName": "Levski Sofia",
       "id": 8632,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Lillestrøm",
@@ -602,16 +612,19 @@
        "secondHalfStarted": "10.12.2026 22:03:44"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 3",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 3",
+      "liveTime": {
+       "short": "81‎’‎",
+       "shortKey": "",
+       "long": "80:11",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -630,7 +643,7 @@
       "name": "Union St.Gilloise",
       "shortName": "Union St.Gilloise",
       "id": 7978,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T20:00:00.000Z",
@@ -639,16 +652,19 @@
        "secondHalfStarted": "10.12.2026 22:04:59"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "2 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 1",
+      "liveTime": {
+       "short": "79‎’‎",
+       "shortKey": "",
+       "long": "78:56",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -661,7 +677,7 @@
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
       "id": 8560,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Torreense",
@@ -676,16 +692,19 @@
        "secondHalfStarted": "10.12.2026 22:04:07"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 2",
+      "liveTime": {
+       "short": "80‎’‎",
+       "shortKey": "",
+       "long": "79:48",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -713,16 +732,19 @@
        "secondHalfStarted": "10.12.2026 22:04:05"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "80‎’‎",
+       "shortKey": "",
+       "long": "79:50",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
@@ -735,7 +757,7 @@
       "name": "Bayer Leverkusen",
       "shortName": "Leverkusen",
       "id": 8178,
-      "score": 4
+      "score": 2
      },
      "away": {
       "name": "Beşiktaş",
@@ -750,16 +772,19 @@
        "secondHalfStarted": "10.12.2026 22:18:30"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "4 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "66‎’‎",
+       "shortKey": "",
+       "long": "65:25",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 73
