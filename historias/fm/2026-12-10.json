@@ -75,35 +75,22 @@
      "home": {
       "name": "Anderlecht",
       "shortName": "Anderlecht",
-      "id": 8635,
-      "score": 0
+      "id": 8635
      },
      "away": {
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
-      "id": 8226,
-      "score": 0
+      "id": 8226
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:04",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -114,35 +101,22 @@
      "home": {
       "name": "Ararat Armenia",
       "shortName": "Ararat Armenia",
-      "id": 866109,
-      "score": 1
+      "id": 866109
      },
      "away": {
       "name": "NEC Nijmegen",
       "shortName": "NEC Nijmegen",
-      "id": 8464,
-      "score": 0
+      "id": 8464
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:38"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:02",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -153,35 +127,22 @@
      "home": {
       "name": "AZ Alkmaar",
       "shortName": "AZ Alkmaar",
-      "id": 10229,
-      "score": 0
+      "id": 10229
      },
      "away": {
       "name": "Sturm Graz",
       "shortName": "Sturm Graz",
-      "id": 10014,
-      "score": 0
+      "id": 10014
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:18"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:22",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -192,35 +153,22 @@
      "home": {
       "name": "Hapoel Beer Sheva",
       "shortName": "Hapoel Beer Sheva",
-      "id": 9754,
-      "score": 0
+      "id": 9754
      },
      "away": {
       "name": "Juventus",
       "shortName": "Juventus",
-      "id": 9885,
-      "score": 2
+      "id": 9885
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:47:14"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "19‎’‎",
-       "shortKey": "",
-       "long": "18:26",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -231,35 +179,22 @@
      "home": {
       "name": "Jagiellonia Białystok",
       "shortName": "Jagiellonia Białystok",
-      "id": 1957,
-      "score": 0
+      "id": 1957
      },
      "away": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
-      "id": 9826,
-      "score": 1
+      "id": 9826
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:04",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -270,35 +205,22 @@
      "home": {
       "name": "Marseille",
       "shortName": "Marseille",
-      "id": 8592,
-      "score": 0
+      "id": 8592
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910,
-      "score": 0
+      "id": 9910
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:10"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:30",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -309,35 +231,22 @@
      "home": {
       "name": "NK Celje",
       "shortName": "NK Celje",
-      "id": 4622,
-      "score": 0
+      "id": 4622
      },
      "away": {
       "name": "Olympiacos",
       "shortName": "Olympiacos",
-      "id": 8638,
-      "score": 0
+      "id": 8638
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:26"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:14",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -348,35 +257,22 @@
      "home": {
       "name": "Omonia Nicosia",
       "shortName": "Omonia Nicosia",
-      "id": 8044,
-      "score": 1
+      "id": 8044
      },
      "away": {
       "name": "Celtic",
       "shortName": "Celtic",
-      "id": 9925,
-      "score": 0
+      "id": 9925
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:39"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:01",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -387,35 +283,22 @@
      "home": {
       "name": "Rennes",
       "shortName": "Rennes",
-      "id": 9851,
-      "score": 0
+      "id": 9851
      },
      "away": {
       "name": "Dinamo Zagreb",
       "shortName": "Dinamo Zagreb",
-      "id": 10156,
-      "score": 1
+      "id": 10156
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:23"
+       "firstHalfStarted": "10.12.2026 18:45:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "20‎’‎",
-       "shortKey": "",
-       "long": "19:17",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
