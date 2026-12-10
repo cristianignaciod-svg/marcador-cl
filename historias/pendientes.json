@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "id": "uefaeuropa-stade-rennais-dinamo-zagreb",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Stade Rennais",
+  "visita": "Dinamo Zagreb",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "15'",
+    "jugador": "Daniel Rodríguez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "60'",
+    "jugador": "Sebastian Szymanski",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Esteban Lepaul",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "56'",
+    "jugador": "Kirill Kravtsov",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Charlie Cresswell",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Arbër Hoxha",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Bruno Goda",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Djaoui Cissé",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Moris Valincic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+5'",
+    "jugador": "Ludovic Blas",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]

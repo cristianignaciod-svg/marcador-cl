@@ -82,27 +82,26 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 4
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36",
-       "secondHalfStarted": "10.12.2026 19:46:51"
+       "firstHalfStarted": "10.12.2026 18:45:36"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 4",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "64‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "63:02",
+       "long": "39:43",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -127,8 +126,7 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:38",
-       "secondHalfStarted": "10.12.2026 19:46:54"
+       "firstHalfStarted": "10.12.2026 18:45:38"
       },
       "periodLength": 45,
       "finished": false,
@@ -137,12 +135,12 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "63‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "62:59",
+       "long": "39:41",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -166,10 +164,8 @@
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:18",
-       "secondHalfStarted": "10.12.2026 19:48:17"
+       "firstHalfStarted": "10.12.2026 18:45:18"
       },
       "periodLength": 45,
       "finished": false,
@@ -178,12 +174,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "61:36",
+       "long": "40:01",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -203,27 +199,26 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 4
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:47:14",
-       "secondHalfStarted": "10.12.2026 19:49:27"
+       "firstHalfStarted": "10.12.2026 18:47:14"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 4",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "61‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "60:26",
+       "long": "38:05",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -237,7 +232,7 @@
       "name": "Jagiellonia Białystok",
       "shortName": "Jagiellonia Białystok",
       "id": 1957,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Crystal Palace",
@@ -248,22 +243,21 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36",
-       "secondHalfStarted": "10.12.2026 19:53:54"
+       "firstHalfStarted": "10.12.2026 18:45:36"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "56‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "55:59",
+       "long": "39:43",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -288,8 +282,7 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:10",
-       "secondHalfStarted": "10.12.2026 19:48:34"
+       "firstHalfStarted": "10.12.2026 18:46:10"
       },
       "periodLength": 45,
       "finished": false,
@@ -298,12 +291,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "61:19",
+       "long": "39:09",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -323,27 +316,26 @@
       "name": "Olympiacos",
       "shortName": "Olympiacos",
       "id": 8638,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:26",
-       "secondHalfStarted": "10.12.2026 19:47:49"
+       "firstHalfStarted": "10.12.2026 18:45:26"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "63‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "62:04",
+       "long": "39:53",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -363,27 +355,26 @@
       "name": "Celtic",
       "shortName": "Celtic",
       "id": 9925,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:39",
-       "secondHalfStarted": "10.12.2026 19:48:29"
+       "firstHalfStarted": "10.12.2026 18:45:39"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 2",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "40‎’‎",
        "shortKey": "",
-       "long": "61:24",
+       "long": "39:40",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -397,7 +388,7 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Dinamo Zagreb",
@@ -408,22 +399,21 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:23",
-       "secondHalfStarted": "10.12.2026 19:48:20"
+       "firstHalfStarted": "10.12.2026 18:46:23"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "61:33",
+       "long": "38:56",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },

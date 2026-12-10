@@ -19,15 +19,15 @@
    "401915365 STATUS_FULL_TIME 2026-12-09T20:00Z"
   ],
   "uefa.europa": [
-   "401915511 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915500 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915494 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915499 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915496 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915495 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915487 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915498 STATUS_SECOND_HALF 2026-12-10T17:45Z",
-   "401915497 STATUS_SECOND_HALF 2026-12-10T17:45Z",
+   "401915511 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915500 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915494 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915499 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915496 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915495 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915487 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915498 STATUS_FULL_TIME 2026-12-10T17:45Z",
+   "401915497 STATUS_FULL_TIME 2026-12-10T17:45Z",
    "401915493 STATUS_SCHEDULED 2026-12-10T20:00Z",
    "401915488 STATUS_SCHEDULED 2026-12-10T20:00Z",
    "401915492 STATUS_SCHEDULED 2026-12-10T20:00Z",
@@ -46,12 +46,41 @@
    "401936513 STATUS_SCHEDULED 2026-12-10T21:00Z"
   ]
  },
+ "cruce": {
+  "uefa.europa:401915511": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915500": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915494": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915499": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915496": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915495": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915487": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915498": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "uefa.europa:401915497": [
+   "partido no encontrado en FotMob: sin segunda fuente"
+  ]
+ },
  "canales": {
   "redgol": 0,
   "fotmob": 6,
   "conflictos": []
  },
  "tablas_web": {
-  "uefa.europa": "Juventus: ESPN 13 pts/5 PJ, FotMob 16 pts/6 PJ"
+  "uefa.europa": "NEC Nijmegen: ESPN 13 pts/6 PJ, FotMob 10 pts/6 PJ"
  }
 }
