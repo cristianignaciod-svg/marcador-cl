@@ -1,1 +1,622 @@
-[]
+[
+ {
+  "id": "uefaeuropa-milan-sunderland",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Milan",
+  "visita": "Sunderland",
+  "gl": 3,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "12'",
+    "jugador": "Gonçalo Ramos",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Ardon Jashari",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "38'",
+    "jugador": "Francesco Camarda",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "87'",
+    "jugador": "Tom Proctor",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-bournemouth-viktoria-plzen",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Bournemouth",
+  "visita": "Viktoria Plzen",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "7'",
+    "jugador": "Junior Kroupi",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "17'",
+    "jugador": "Christophe Kabongo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "40'",
+    "jugador": "Amine Adli",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "46'",
+    "jugador": "Filip Prebsl",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "66'",
+    "jugador": "Tobiás Paliscák",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "85'",
+    "jugador": "Amine Adli",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Florian Wiegele",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Sampson Dweh",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-leverkusen-besiktas",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Leverkusen",
+  "visita": "Besiktas",
+  "gl": 4,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "18'",
+    "jugador": "Afonso Moreira",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "Christian Kofane",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Jarell Quansah",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Jarell Quansah",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "40'",
+    "jugador": "Fabio Miretti",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Aleix García",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Loïc Badé",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-benfica-ofi-crete",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Benfica",
+  "visita": "OFI Crete",
+  "gl": 6,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "6'",
+    "jugador": "Vangelis Pavlidis",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "12'",
+    "jugador": "Claudio Echeverri",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "29'",
+    "jugador": "Alexander Bah",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Fredrik Aursnes",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "52'",
+    "jugador": "Andreas Schjelderup",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "66'",
+    "jugador": "Taxiarchis Fountas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "82'",
+    "jugador": "Dodi Lukébakio",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "32'",
+    "jugador": "Zisis Karachalios",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Anísio Cabral",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-lech-poznan-ferencvaros",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Lech Poznan",
+  "visita": "Ferencvaros",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Yannick Agnero",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "Lenny Joseph",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "Toon Raemaekers",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "58'",
+    "jugador": "Yannick Agnero",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Nathan Zohoré",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "80'",
+    "jugador": "Mateusz Skrzypczak",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Ádám Nagy",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Radoslaw Murawski",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Gustaf Beggren",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-levski-sofia-lillestrom",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Levski Sofia",
+  "visita": "Lillestrom",
+  "gl": 3,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "7'",
+    "jugador": "Serginho",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "21'",
+    "jugador": "Thomas Lehne Olsen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "El Mehdi El Moubarik",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Ylldren Ibrahimaj",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "76'",
+    "jugador": "Gustav Nyheim",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Kristian Dimitrov",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "37'",
+    "jugador": "Marko Grujic",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Ruben Gabrielsen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "58'",
+    "jugador": "Nikola Serafimov",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Stian Kristiansen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-lyon-union-st-gilloise",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Lyon",
+  "visita": "Union St.-Gilloise",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "22'",
+    "jugador": "Guilherme Smith",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "33'",
+    "jugador": "Kail Boudache",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "62'",
+    "jugador": "Corentin Tolisso",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "83'",
+    "jugador": "Massiré Sylla",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "9'",
+    "jugador": "Nicolás Tagliafico",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "10'",
+    "jugador": "Noah Nartey",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "43'",
+    "jugador": "Guilherme Smith",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+2'",
+    "jugador": "Corentin Tolisso",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Kevin Rodríguez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Moussa Niakhaté",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Nohim Chibani",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-rb-salzburg-sparta-prague",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "RB Salzburg",
+  "visita": "Sparta Prague",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "43'",
+    "jugador": "Nikolas Veratschnig",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Tobias Guddal",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Matej Rynes",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Adam Karabec",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Bartosz Mazurek",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-real-sociedad-torreense",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Real Sociedad",
+  "visita": "Torreense",
+  "gl": 3,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "43'",
+    "jugador": "Jorge Aguirre",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "67'",
+    "jugador": "Malik Abubakari",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "73'",
+    "jugador": "Takefusa Kubo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "75'",
+    "jugador": "Takefusa Kubo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Orri Óskarsson",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "38'",
+    "jugador": "Beñat Turrientes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Luka Sucic",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Alejandro Alfaro",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Amine Oudrhiri",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Volnei Feltes",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

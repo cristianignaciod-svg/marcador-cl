@@ -1,123 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401875008",
-  "creado": "2026-11-22T11:09:52-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ita1-juventus-venezia.png"
-  ],
-  "titulo": "Juventus 4–0 Venezia",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18120076601078727",
-  "publicado": "2026-11-22T14:10:21+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882804",
-  "creado": "2026-11-22T12:27:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/esp1-barcelona-villarreal.png"
-  ],
-  "titulo": "Barcelona 3–2 Villarreal",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18079928429444386",
-  "publicado": "2026-11-22T15:28:01+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876397",
-  "creado": "2026-11-22T13:16:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/fra1-paris-fc-angers.png"
-  ],
-  "titulo": "Paris FC 4–0 Angers",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "17958577047290770",
-  "publicado": "2026-11-22T16:17:09+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401875047",
-  "creado": "2026-11-22T13:26:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ita1-bolonia-udinese.png"
-  ],
-  "titulo": "Bolonia 1–1 Udinese",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18456067846127211",
-  "publicado": "2026-11-22T16:27:30+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874960",
-  "creado": "2026-11-22T13:26:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ita1-sassuolo-genova.png"
-  ],
-  "titulo": "Sassuolo 0–2 Génova",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18000379806102137",
-  "publicado": "2026-11-22T16:27:30+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401879234",
-  "creado": "2026-11-22T13:37:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/eng1-hull-city-brighton.png"
-  ],
-  "titulo": "Hull City 2–0 Brighton",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18106449869164699",
-  "publicado": "2026-11-22T16:37:57+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884733",
-  "creado": "2026-11-22T13:37:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ger1-f-c-augsburgo-mainz.png"
-  ],
-  "titulo": "F. C. Augsburgo 3–1 Mainz",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18071840948518930",
-  "publicado": "2026-11-22T16:37:57+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850697",
-  "creado": "2026-11-22T14:07:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chi1-huachipato-deportes-concepcion.png"
-  ],
-  "titulo": "Huachipato 0–0 Deportes Concepción",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18040521449853266",
-  "publicado": "2026-11-22T17:08:12+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882800",
-  "creado": "2026-11-22T14:17:56-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/esp1-racing-real-sociedad.png"
-  ],
-  "titulo": "Racing 3–2 Real Sociedad",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18143738167714179",
-  "publicado": "2026-11-22T17:18:31+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.pb:fm1000024445",
   "creado": "2026-11-22T14:17:56-03:00",
   "archivos": [
@@ -5211,5 +5094,104 @@
   "enviado": true,
   "ig_id": "18052076540830230",
   "publicado": "2026-12-10T20:17:03+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915493",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-milan-sunderland.png"
+  ],
+  "titulo": "Milan 3–0 Sunderland",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915488",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-bournemouth-viktoria-plzen.png"
+  ],
+  "titulo": "Bournemouth 2–3 Viktoria Plzen",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915492",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-leverkusen-besiktas.png"
+  ],
+  "titulo": "Leverkusen 4–0 Besiktas",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915491",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-benfica-ofi-crete.png"
+  ],
+  "titulo": "Benfica 6–1 OFI Crete",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915486",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-lech-poznan-ferencvaros.png"
+  ],
+  "titulo": "Lech Poznan 2–1 Ferencvaros",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915510",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-levski-sofia-lillestrom.png"
+  ],
+  "titulo": "Levski Sofia 3–3 Lillestrom",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915485",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-lyon-union-st-gilloise.png"
+  ],
+  "titulo": "Lyon 2–2 Union St.-Gilloise",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915489",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-rb-salzburg-sparta-prague.png"
+  ],
+  "titulo": "RB Salzburg 1–0 Sparta Prague",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915490",
+  "creado": "2026-12-10T19:29:02-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-real-sociedad-torreense.png"
+  ],
+  "titulo": "Real Sociedad 3–2 Torreense",
+  "liga": "uefa.europa",
+  "enviado": false
  }
 ]
