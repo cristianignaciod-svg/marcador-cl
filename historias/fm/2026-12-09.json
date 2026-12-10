@@ -14,7 +14,7 @@
       "name": "Antofagasta",
       "shortName": "Antofagasta",
       "id": 6201,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "San Luis",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "37‎’‎",
        "shortKey": "",
-       "long": "46:03",
+       "long": "36:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -445,7 +445,7 @@
       "name": "Peru",
       "shortName": "Peru",
       "id": 5798,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Panama",
@@ -463,11 +463,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "44‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "43:38",
+       "long": "34:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
