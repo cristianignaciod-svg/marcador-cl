@@ -410,7 +410,7 @@
       "name": "Milan",
       "shortName": "Milan",
       "id": 8564,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Sunderland",
@@ -428,11 +428,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "47:43",
+       "long": "33:40",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -449,7 +449,7 @@
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
       "id": 8678,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Viktoria Plzeň",
@@ -467,12 +467,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:30",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -508,10 +508,10 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:14",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -533,7 +533,7 @@
       "name": "Ferencváros",
       "shortName": "Ferencváros",
       "id": 8222,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T20:00:00.000Z",
@@ -545,12 +545,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:28",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -586,10 +586,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:13",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -625,10 +625,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:02",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -650,7 +650,7 @@
       "name": "Torreense",
       "shortName": "Torreense",
       "id": 212820,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T20:00:00.000Z",
@@ -662,12 +662,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:12",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -683,7 +683,7 @@
       "name": "Salzburg",
       "shortName": "Salzburg",
       "id": 10013,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Sparta Prague",
@@ -701,12 +701,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "35‎’‎",
+       "shortKey": "",
+       "long": "34:44",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -742,9 +742,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "35‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "34:19",
+       "long": "20:16",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
