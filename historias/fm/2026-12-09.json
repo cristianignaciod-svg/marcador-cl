@@ -34,10 +34,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:03",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -445,7 +445,7 @@
       "name": "Peru",
       "shortName": "Peru",
       "id": 5798,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Panama",
@@ -463,12 +463,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "44‎’‎",
+       "shortKey": "",
+       "long": "43:38",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
