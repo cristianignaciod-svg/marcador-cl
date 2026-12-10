@@ -5117,7 +5117,9 @@
   ],
   "titulo": "Anderlecht 1–4 TSG Hoffenheim",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17919705939496988",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5128,7 +5130,9 @@
   ],
   "titulo": "Ararat-Armenia 2–3 NEC Nijmegen",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18063716513803896",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5139,7 +5143,9 @@
   ],
   "titulo": "AZ Alkmaar 1–0 SK Sturm Graz",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18129277646018037",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5150,7 +5156,9 @@
   ],
   "titulo": "Hapoel Be'er 1–5 Juventus",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17926496505461424",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5161,7 +5169,9 @@
   ],
   "titulo": "Jagiellonia Bialystok 2–2 Crystal Palace",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18177408544496545",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5172,7 +5182,9 @@
   ],
   "titulo": "Marseille 1–1 Celta",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18139902352766365",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5183,7 +5195,9 @@
   ],
   "titulo": "NK Celje 1–1 Olympiacos",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18020420069978494",
+  "publicado": "2026-12-10T20:17:03+00:00"
  },
  {
   "tipo": "historia",
@@ -5194,6 +5208,8 @@
   ],
   "titulo": "Omonia Nicosia 2–3 Celtic",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18052076540830230",
+  "publicado": "2026-12-10T20:17:03+00:00"
  }
 ]
