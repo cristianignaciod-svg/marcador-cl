@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876399",
-  "creado": "2026-11-21T19:10:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/fra1-as-monaco-aj-auxerre.png"
-  ],
-  "titulo": "AS Mónaco 1–1 AJ Auxerre",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "17957951604036205",
-  "publicado": "2026-11-21T22:11:18+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876403",
   "creado": "2026-11-21T19:10:49-03:00",
   "archivos": [
@@ -5208,5 +5195,18 @@
   "enviado": true,
   "ig_id": "17912292063597712",
   "publicado": "2026-12-10T01:16:41+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-10",
+  "creado": "2026-12-10T09:28:14-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/agenda-2026-12-10-1.png",
+   "historias/img/2026-12-10/agenda-2026-12-10-2.png",
+   "historias/img/2026-12-10/agenda-2026-12-10-3.png"
+  ],
+  "titulo": "Hoy se juega (20 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
