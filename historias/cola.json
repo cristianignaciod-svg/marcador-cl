@@ -5104,7 +5104,9 @@
   ],
   "titulo": "Milan 3–0 Sunderland",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17914887603597491",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5115,7 +5117,9 @@
   ],
   "titulo": "Bournemouth 2–3 Viktoria Plzen",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18140387254630918",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5126,7 +5130,9 @@
   ],
   "titulo": "Leverkusen 4–0 Besiktas",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,795,375,759,825 cannot be found.\",\"fbtrace_id\":\"ALS1VZ_nD3gkIZwPGtMjjoG\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -5137,7 +5143,9 @@
   ],
   "titulo": "Benfica 6–1 OFI Crete",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18130832608901933",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5148,7 +5156,9 @@
   ],
   "titulo": "Lech Poznan 2–1 Ferencvaros",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18142043542637830",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5159,7 +5169,9 @@
   ],
   "titulo": "Levski Sofia 3–3 Lillestrom",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18005164773041518",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5170,7 +5182,9 @@
   ],
   "titulo": "Lyon 2–2 Union St.-Gilloise",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18132285635484538",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5181,7 +5195,9 @@
   ],
   "titulo": "RB Salzburg 1–0 Sparta Prague",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17989960536120878",
+  "publicado": "2026-12-10T22:29:40+00:00"
  },
  {
   "tipo": "historia",
@@ -5192,6 +5208,8 @@
   ],
   "titulo": "Real Sociedad 3–2 Torreense",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,795,654,759,825 cannot be found.\",\"fbtrace_id\":\"AX54oLpzmztdRRlDGo7u10C\"}}",
+  "intentos": 1
  }
 ]
