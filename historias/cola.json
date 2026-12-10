@@ -1,113 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876402",
-  "creado": "2026-11-21T19:10:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/fra1-lille-lyon.png"
-  ],
-  "titulo": "Lille 0–1 Lyon",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18115365548134965",
-  "publicado": "2026-11-21T22:11:18+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876396",
-  "creado": "2026-11-21T19:10:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/fra1-strasbourg-brest.png"
-  ],
-  "titulo": "Strasbourg 0–1 Brest",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18115806454893233",
-  "publicado": "2026-11-21T22:11:18+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850696",
-  "creado": "2026-11-21T20:40:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/chi1-o-higgins-u-de-chile.png"
-  ],
-  "titulo": "O'Higgins 0–1 U. de Chile",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17998212972052682",
-  "publicado": "2026-11-21T23:40:36+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000024432",
-  "creado": "2026-11-21T20:59:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/chipb-cobreloa-san-luis.png"
-  ],
-  "titulo": "Cobreloa 0–0 San Luis",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18121344100783035",
-  "publicado": "2026-11-22T00:00:33+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "conmebol.sudamericana:401913961",
-  "creado": "2026-11-21T21:39:14-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/conmebolsudamericana-atletico-mg-boca-juniors.png"
-  ],
-  "titulo": "Atlético-MG 0–2 Boca Juniors",
-  "liga": "conmebol.sudamericana",
-  "enviado": true,
-  "ig_id": "18118599485279688",
-  "publicado": "2026-11-22T00:39:41+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850694",
-  "creado": "2026-11-21T22:47:27-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/chi1-universidad-de-concepcion-nublense.png"
-  ],
-  "titulo": "Universidad de Concepción 2–3 Ñublense",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18011830220781677",
-  "publicado": "2026-11-22T01:48:00+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000024444",
-  "creado": "2026-11-21T23:07:20-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/chipb-deportes-copiapo-antofagasta.png"
-  ],
-  "titulo": "Deportes Copiapó 1–1 Antofagasta",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18186739693425664",
-  "publicado": "2026-11-22T02:07:49+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-22",
-  "creado": "2026-11-22T09:22:20-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/agenda-2026-11-22-1.png",
-   "historias/img/2026-11-22/agenda-2026-11-22-2.png"
-  ],
-  "titulo": "Hoy se juega (10 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18109677368570126",
-  "publicado": "2026-11-22T12:22:51+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401875008",
   "creado": "2026-11-22T11:09:52-03:00",
   "archivos": [
@@ -5214,5 +5107,93 @@
   "intentos": 1,
   "ig_id": "17975360390960818",
   "publicado": "2026-12-10T19:56:16+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915511",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-anderlecht-tsg-hoffenheim.png"
+  ],
+  "titulo": "Anderlecht 1–4 TSG Hoffenheim",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915500",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-ararat-armenia-nec-nijmegen.png"
+  ],
+  "titulo": "Ararat-Armenia 2–3 NEC Nijmegen",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915494",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-az-alkmaar-sk-sturm-graz.png"
+  ],
+  "titulo": "AZ Alkmaar 1–0 SK Sturm Graz",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915499",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-hapoel-be-er-juventus.png"
+  ],
+  "titulo": "Hapoel Be'er 1–5 Juventus",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915496",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-jagiellonia-bialystok-crystal-palace.png"
+  ],
+  "titulo": "Jagiellonia Bialystok 2–2 Crystal Palace",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915495",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-marseille-celta.png"
+  ],
+  "titulo": "Marseille 1–1 Celta",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915487",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-nk-celje-olympiacos.png"
+  ],
+  "titulo": "NK Celje 1–1 Olympiacos",
+  "liga": "uefa.europa",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "uefa.europa:401915498",
+  "creado": "2026-12-10T17:16:07-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-omonia-nicosia-celtic.png"
+  ],
+  "titulo": "Omonia Nicosia 2–3 Celtic",
+  "liga": "uefa.europa",
+  "enviado": false
  }
 ]

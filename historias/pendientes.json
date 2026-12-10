@@ -1,1 +1,478 @@
-[]
+[
+ {
+  "id": "uefaeuropa-anderlecht-tsg-hoffenheim",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Anderlecht",
+  "visita": "TSG Hoffenheim",
+  "gl": 1,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "22'",
+    "jugador": "Adam Hlozek",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "29'",
+    "jugador": "Fisnik Asllani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "43'",
+    "jugador": "Fisnik Asllani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "Fisnik Asllani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Ali Maamar",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "1'",
+    "jugador": "Koki Machida",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-ararat-armenia-nec-nijmegen",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Ararat-Armenia",
+  "visita": "NEC Nijmegen",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "6'",
+    "jugador": "Carlos França",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "32'",
+    "jugador": "Noé Lebreton",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Carlos França",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "72'",
+    "jugador": "Kaj Sierhuis",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Bryan Linssen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "39'",
+    "jugador": "Bruno Pereira",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Sandro Lima",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Noé Lebreton",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Yassin Moslih",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-az-alkmaar-sk-sturm-graz",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "AZ Alkmaar",
+  "visita": "SK Sturm Graz",
+  "gl": 1,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "82'",
+    "jugador": "Bendegúz Kovács",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "29'",
+    "jugador": "Valdemar Byskov",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "31'",
+    "jugador": "Peer Koopmeiners",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Jon Gorenc Stankovic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "51'",
+    "jugador": "Ro-Zangelo Daal",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "72'",
+    "jugador": "Paul-Friedrich Koller",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Filip Kucharczyk",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-hapoel-be-er-juventus",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Hapoel Be'er",
+  "visita": "Juventus",
+  "gl": 1,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "1'",
+    "jugador": "Jeff Ekhator",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "7'",
+    "jugador": "Nico González",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "32'",
+    "jugador": "Randal Kolo Muani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "53'",
+    "jugador": "Jeff Ekhator",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Randal Kolo Muani",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "João Victor",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "57'",
+    "jugador": "Miguel Vítor",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-jagiellonia-bialystok-crystal-palace",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Jagiellonia Bialystok",
+  "visita": "Crystal Palace",
+  "gl": 2,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "16'",
+    "jugador": "Jørgen Strand Larsen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "22'",
+    "jugador": "Ousmane Sow",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+5'",
+    "jugador": "Kajetan Szmyt",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Eddie Nketiah",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "30'",
+    "jugador": "Quinten Timber",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Apostolos Konstantopoulos",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-marseille-celta",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Marseille",
+  "visita": "Celta",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "70'",
+    "jugador": "Hugo Álvarez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "74'",
+    "jugador": "Igor Paixão",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "52'",
+    "jugador": "Tochukwu Nnadi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Kelyann Bezahaf",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-nk-celje-olympiacos",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "NK Celje",
+  "visita": "Olympiacos",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "25'",
+    "jugador": "Benjamin Verbic",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "48'",
+    "jugador": "Jota Silva",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Lorenzo Pirola",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "43'",
+    "jugador": "Gelson Martins",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Lukasz Bejger",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Gustavo Sá",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Blaz Kramer",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "uefaeuropa-omonia-nicosia-celtic",
+  "liga": "uefa.europa",
+  "fase": "",
+  "fecha": "2026-12-10",
+  "local": "Omonia Nicosia",
+  "visita": "Celtic",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "11'",
+    "jugador": "Muamer Tankovic",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "23'",
+    "jugador": "Camilo Durán",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Ewandro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "48'",
+    "jugador": "Yang Hyun-Jun",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Kasper Høgh",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "23'",
+    "jugador": "Jure Balkovec",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "39'",
+    "jugador": "Camilo Durán",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
