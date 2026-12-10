@@ -59,7 +59,7 @@
     "local": "Antofagasta",
     "visita": "San Luis",
     "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    }
   ],
   "2026-12-10": [
@@ -288,6 +288,12 @@
    {
     "local": "Universidad de Chile",
     "visita": "Coquimbo Unido",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Antofagasta",
+    "visita": "San Luis",
     "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "fotmob"
    }
