@@ -47,14 +47,11 @@
   ]
  },
  "tablas": {
-  "uefa.europa:2026-12-10": "Union St.-Gilloise: ESPN 12 pts/6 PJ, FotMob 11 pts/6 PJ"
+  "uefa.europa:2026-12-10": "Stade Rennais no está en FotMob"
  },
  "canales": {
   "redgol": 0,
   "fotmob": 6,
   "conflictos": []
- },
- "tablas_web": {
-  "uefa.europa": "Union St.-Gilloise: ESPN 12 pts/6 PJ, FotMob 11 pts/6 PJ"
  }
 }
