@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "id": "fifafriendly-peru-panama",
+  "liga": "fifa.friendly",
+  "fase": "",
+  "fecha": "2026-12-09",
+  "local": "Perú",
+  "visita": "Panamá",
+  "gl": 4,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "41'",
+    "jugador": "Matías Succar",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+2'",
+    "jugador": "Luiz Da Silva",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "60'",
+    "jugador": "Luiz Da Silva",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "84'",
+    "jugador": "Hernan Lupu",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "chipb-antofagasta-san-luis",
+  "liga": "chi.pb",
+  "fase": "",
+  "fecha": "2026-12-09",
+  "local": "Antofagasta",
+  "visita": "San Luis",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "10'",
+    "jugador": "Fabián Pastenes",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "40'",
+    "jugador": "Cristián Díaz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "88'",
+    "jugador": "Diego González",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": []
+ }
+]

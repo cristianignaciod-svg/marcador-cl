@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882798",
-  "creado": "2026-11-21T19:10:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/esp1-real-madrid-celta.png"
-  ],
-  "titulo": "Real Madrid 2–1 Celta",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18171714373468453",
-  "publicado": "2026-11-21T22:11:18+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401875067",
-  "creado": "2026-11-21T19:10:49-03:00",
-  "archivos": [
-   "historias/img/2026-11-21/ita1-napoli-torino.png"
-  ],
-  "titulo": "Napoli 1–0 Torino",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18103281164552998",
-  "publicado": "2026-11-21T22:11:18+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876399",
   "creado": "2026-11-21T19:10:49-03:00",
   "archivos": [
@@ -5207,5 +5181,28 @@
   "aprobado": true,
   "ig_id": "17937112902422050",
   "publicado": "2026-12-09T23:08:34+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "fifa.friendly:401936213",
+  "creado": "2026-12-09T22:15:57-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/fifafriendly-peru-panama.png"
+  ],
+  "titulo": "Perú 4–0 Panamá",
+  "liga": "fifa.friendly",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000025124",
+  "creado": "2026-12-09T22:15:57-03:00",
+  "archivos": [
+   "historias/img/2026-12-09/chipb-antofagasta-san-luis.png"
+  ],
+  "titulo": "Antofagasta 1–2 San Luis",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
  }
 ]
