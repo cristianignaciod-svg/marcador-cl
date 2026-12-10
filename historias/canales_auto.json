@@ -2,112 +2,124 @@
  "dias": {
   "2026-12-10": [
    {
-    "local": "Anderlecht",
-    "visita": "Hoffenheim",
-    "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Colo Colo",
+    "visita": "O'Higgins",
+    "tv": "HBO Max",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Ararat Armenia",
-    "visita": "NEC Nijmegen",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Universidad de Chile",
+    "visita": "Coquimbo Unido",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "AZ Alkmaar",
     "visita": "Sturm Graz",
     "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Hapoel Beer Sheva",
-    "visita": "Juventus",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Jagiellonia Białystok",
-    "visita": "Crystal Palace",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Marseille",
-    "visita": "Celta Vigo",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "NK Celje",
-    "visita": "Olympiacos",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Omonia Nicosia",
-    "visita": "Celtic",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Rennes",
     "visita": "Dinamo Zagreb",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Milan",
-    "visita": "Sunderland",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Ararat-Armenia",
+    "visita": "NEC",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "AFC Bournemouth",
-    "visita": "Viktoria Plzeň",
-    "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Celje",
+    "visita": "Olympiacos",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Bayer Leverkusen",
-    "visita": "Beşiktaş",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Benfica",
-    "visita": "OFI Crete",
+    "local": "Marseille",
+    "visita": "Celta",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Lech Poznań",
+    "local": "Anderlecht",
+    "visita": "Hoffenheim",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Hapoel Beer Sheva",
+    "visita": "Juventus",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Omonia",
+    "visita": "Celtic",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Jagiellonia",
+    "visita": "Crystal Palace",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Lech Poznan",
     "visita": "Ferencváros",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Salzburg",
+    "visita": "Sparta Praga",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Levski Sofia",
     "visita": "Lillestrøm",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bayer Leverkusen",
+    "visita": "Besiktas",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Milan",
+    "visita": "Sunderland",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bournemouth",
+    "visita": "Viktoria Plzen",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Lyon",
-    "visita": "Union St.Gilloise",
+    "visita": "Union St.-Gilloise",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Benfica",
+    "visita": "OFI",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Real Sociedad",
     "visita": "Torreense",
     "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Salzburg",
-    "visita": "Sparta Prague",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Kairat Almaty",
@@ -215,18 +227,6 @@
     "local": "Thun",
     "visita": "Gent",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Colo Colo",
-    "visita": "O'Higgins",
-    "tv": "HBO Max",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Universidad de Chile",
-    "visita": "Coquimbo Unido",
-    "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "fotmob"
    },
    {
