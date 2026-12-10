@@ -5207,8 +5207,10 @@
   ],
   "titulo": "Hoy se juega (20 partidos)",
   "liga": "agenda",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,698,817,759,825 cannot be found.\",\"fbtrace_id\":\"ASl8JGF8Jkeb0LH1pDVHjwG\"}}",
-  "intentos": 2
+  "intentos": 2,
+  "ig_id": "18158003161464165",
+  "publicado": "2026-12-10T12:49:14+00:00"
  }
 ]
