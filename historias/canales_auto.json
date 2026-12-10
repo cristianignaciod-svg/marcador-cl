@@ -71,103 +71,55 @@
     "local": "Lech Poznan",
     "visita": "Ferencváros",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Salzburg",
     "visita": "Sparta Praga",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Levski Sofia",
     "visita": "Lillestrøm",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bayer Leverkusen",
     "visita": "Besiktas",
     "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Milan",
     "visita": "Sunderland",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bournemouth",
     "visita": "Viktoria Plzen",
     "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lyon",
     "visita": "Union St.-Gilloise",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Benfica",
     "visita": "OFI",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Real Sociedad",
     "visita": "Torreense",
     "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "AGF",
-    "visita": "FC Twente",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Brighton & Hove Albion",
-    "visita": "Monaco",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Egnatia",
-    "visita": "FK Kauno Žalgiris",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Hajduk Split",
-    "visita": "Nordsjælland",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Heart of Midlothian",
-    "visita": "Borac Banja Luka",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Mjällby",
-    "visita": "Pafos FC",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "St.Truiden",
-    "visita": "Ajax",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Thun",
-    "visita": "Gent",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol"
    }
   ],
   "2026-12-11": [
