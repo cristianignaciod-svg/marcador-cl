@@ -409,35 +409,22 @@
      "home": {
       "name": "Milan",
       "shortName": "Milan",
-      "id": 8564,
-      "score": 1
+      "id": 8564
      },
      "away": {
       "name": "Sunderland",
       "shortName": "Sunderland",
-      "id": 8472,
-      "score": 0
+      "id": 8472
      },
      "status": {
       "utcTime": "2026-12-10T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 21:02:30"
+       "firstHalfStarted": "10.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "34‎’‎",
-       "shortKey": "",
-       "long": "33:40",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -448,269 +435,22 @@
      "home": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
-      "id": 8678,
-      "score": 1
+      "id": 8678
      },
      "away": {
       "name": "Viktoria Plzeň",
       "shortName": "Viktoria Plzeň",
-      "id": 6033,
-      "score": 1
+      "id": 6033
      },
      "status": {
       "utcTime": "2026-12-10T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:40"
+       "firstHalfStarted": "10.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:30",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112249,
-     "home": {
-      "name": "Benfica",
-      "shortName": "Benfica",
-      "id": 9772,
-      "score": 3
-     },
-     "away": {
-      "name": "OFI Crete",
-      "shortName": "OFI Crete",
-      "id": 7753,
-      "score": 0
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:56"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "3 - 0",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:14",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112319,
-     "home": {
-      "name": "Lech Poznań",
-      "shortName": "Lech Poznań",
-      "id": 2182,
-      "score": 1
-     },
-     "away": {
-      "name": "Ferencváros",
-      "shortName": "Ferencváros",
-      "id": 8222,
-      "score": 0
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:42"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:28",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112381,
-     "home": {
-      "name": "Levski Sofia",
-      "shortName": "Levski Sofia",
-      "id": 8632,
-      "score": 1
-     },
-     "away": {
-      "name": "Lillestrøm",
-      "shortName": "Lillestrøm",
-      "id": 8476,
-      "score": 1
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:57"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:13",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112259,
-     "home": {
-      "name": "Lyon",
-      "shortName": "Lyon",
-      "id": 9748,
-      "score": 1
-     },
-     "away": {
-      "name": "Union St.Gilloise",
-      "shortName": "Union St.Gilloise",
-      "id": 7978,
-      "score": 1
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:01:08"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:02",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112273,
-     "home": {
-      "name": "Real Sociedad",
-      "shortName": "Real Sociedad",
-      "id": 8560,
-      "score": 0
-     },
-     "away": {
-      "name": "Torreense",
-      "shortName": "Torreense",
-      "id": 212820,
-      "score": 0
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:58"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:12",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
-     },
-     "leagueId": 73
-    },
-    {
-     "round": "6",
-     "roundName": 6,
-     "id": 6112295,
-     "home": {
-      "name": "Salzburg",
-      "shortName": "Salzburg",
-      "id": 10013,
-      "score": 0
-     },
-     "away": {
-      "name": "Sparta Prague",
-      "shortName": "Sparta Prague",
-      "id": 10247,
-      "score": 0
-     },
-     "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:01:26"
-      },
-      "periodLength": 45,
-      "finished": false,
-      "started": true,
-      "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "35‎’‎",
-       "shortKey": "",
-       "long": "34:44",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 73
     },
@@ -721,35 +461,178 @@
      "home": {
       "name": "Bayer Leverkusen",
       "shortName": "Leverkusen",
-      "id": 8178,
-      "score": 1
+      "id": 8178
      },
      "away": {
       "name": "Beşiktaş",
       "shortName": "Beşiktaş",
-      "id": 10188,
-      "score": 0
+      "id": 10188
      },
      "status": {
-      "utcTime": "2026-12-10T20:15:00.000Z",
+      "utcTime": "2026-12-10T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 21:15:54"
+       "firstHalfStarted": "10.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "21‎’‎",
-       "shortKey": "",
-       "long": "20:16",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112249,
+     "home": {
+      "name": "Benfica",
+      "shortName": "Benfica",
+      "id": 9772
+     },
+     "away": {
+      "name": "OFI Crete",
+      "shortName": "OFI Crete",
+      "id": 7753
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112319,
+     "home": {
+      "name": "Lech Poznań",
+      "shortName": "Lech Poznań",
+      "id": 2182
+     },
+     "away": {
+      "name": "Ferencváros",
+      "shortName": "Ferencváros",
+      "id": 8222
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112381,
+     "home": {
+      "name": "Levski Sofia",
+      "shortName": "Levski Sofia",
+      "id": 8632
+     },
+     "away": {
+      "name": "Lillestrøm",
+      "shortName": "Lillestrøm",
+      "id": 8476
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112259,
+     "home": {
+      "name": "Lyon",
+      "shortName": "Lyon",
+      "id": 9748
+     },
+     "away": {
+      "name": "Union St.Gilloise",
+      "shortName": "Union St.Gilloise",
+      "id": 7978
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112273,
+     "home": {
+      "name": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "id": 8560
+     },
+     "away": {
+      "name": "Torreense",
+      "shortName": "Torreense",
+      "id": 212820
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 73
+    },
+    {
+     "round": "6",
+     "roundName": 6,
+     "id": 6112295,
+     "home": {
+      "name": "Salzburg",
+      "shortName": "Salzburg",
+      "id": 10013
+     },
+     "away": {
+      "name": "Sparta Prague",
+      "shortName": "Sparta Prague",
+      "id": 10247
+     },
+     "status": {
+      "utcTime": "2026-12-10T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 21:00:00"
+      },
+      "periodLength": 45,
+      "started": false,
+      "cancelled": false,
+      "finished": false
      },
      "leagueId": 73
     }
