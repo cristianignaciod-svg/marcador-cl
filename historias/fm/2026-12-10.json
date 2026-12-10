@@ -430,9 +430,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "28‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "27:07",
+       "long": "33:40",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -469,9 +469,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:57",
+       "long": "35:30",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -508,9 +508,9 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:41",
+       "long": "35:14",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -547,9 +547,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:55",
+       "long": "35:28",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -586,9 +586,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:40",
+       "long": "35:13",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -605,7 +605,7 @@
       "name": "Lyon",
       "shortName": "Lyon",
       "id": 9748,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Union St.Gilloise",
@@ -623,11 +623,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:29",
+       "long": "35:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -664,9 +664,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "28:39",
+       "long": "35:12",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -703,9 +703,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "29‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "28:11",
+       "long": "34:44",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -722,7 +722,7 @@
       "name": "Bayer Leverkusen",
       "shortName": "Leverkusen",
       "id": 8178,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Beşiktaş",
@@ -740,11 +740,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "14‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "13:43",
+       "long": "20:16",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
