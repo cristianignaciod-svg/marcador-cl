@@ -50,31 +50,5 @@
   "redgol": 0,
   "fotmob": 6,
   "conflictos": []
- },
- "agenda": {
-  "corregidos": [],
-  "canales_sin_partido": [
-   "Rennes-Dinamo Zagreb",
-   "Kairat Almaty-Universitatea Craiova",
-   "Brann-Braga",
-   "FC København-Lugano",
-   "Freiburg-Panathinaikos",
-   "Getafe-Inter Club d'Escaldes",
-   "Iberia 1999-FK Crvena Zvezda",
-   "KuPS-CSKA Sofia",
-   "Lincoln Red Imps FC-FC Midtjylland",
-   "Riga FC-Atalanta",
-   "Trabzonspor-Jablonec",
-   "AGF-FC Twente",
-   "Brighton & Hove Albion-Monaco",
-   "Egnatia-FK Kauno Žalgiris",
-   "Hajduk Split-Nordsjælland",
-   "Heart of Midlothian-Borac Banja Luka",
-   "Mjällby-Pafos FC",
-   "St.Truiden-Ajax",
-   "Thun-Gent",
-   "Spain U17-Senegal U17",
-   "France U17-Italy U17"
-  ]
  }
 }
