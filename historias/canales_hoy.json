@@ -1,83 +1,136 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "fuentes": [
-  "https://redgol.cl/championsleague/arsenal-vs-real-madrid-horario-y-donde-ver-en-vivo-por-tv-y-online-champions-league",
-  "https://redgol.cl/chile/san-luis-vs-deportes-antofagasta-confirman-fecha-y-horario-para-final-de-la-liguilla",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-miercoles-9-de-diciembre-2026/",
-  "https://www.alairelibre.cl/futbol/copa-chile/semana-definiciones-partidos-chilenos-copa-chile-ascenso/",
-  "https://www.t13.cl/noticia/deportes13/antofagasta-vs-san-luis-vivo-hora-donde-ver-final-ida-liguilla-ascenso-2026-8-12-2026",
-  "https://www.prensafutbol.cl/arsenal-real-madrid-hora-ver-champions-league/",
-  "https://www.prensafutbol.cl/borussia-inter-de-milan-ver-champions-league/",
-  "https://www.fotmob.com/es/tv-guide/cl/espn-2",
+  "https://redgol.cl/chile/copa-chile-define-a-sus-finalistas-programacion-y-horario-de-las-semifinales-de-vuelta",
+  "https://www.t13.cl/noticia/deportes13/va-por-tv-ver-vivo-partido-colo-colo-ohiggins-por-semifinales-copa-chile-9-12-2026",
+  "https://www.prensafutbol.cl/colo-colo-vs-ohiggins-hora-los-xi-donde-ver/",
+  "https://www.prensafutbol.cl/u-de-chile-vs-coquimbo-hora-los-xi-donde-verlo/",
+  "https://www.alairelibre.cl/futbol/copa-chile/colo-colo-ohiggins-copa-chile-semifinal-hbo-max/",
+  "https://www.alairelibre.cl/futbol/agenda-chilenos-extranjero-7-al-13-diciembre/",
+  "https://www.futbolenvivochile.com/competicion/europa-league",
   "historias/canales_auto.json (FotMob)"
  ],
  "partidos": [
   {
-   "local": "Real Betis",
-   "visita": "Como",
+   "local": "Colo Colo",
+   "visita": "O'Higgins",
+   "tv": "HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Universidad de Chile",
+   "visita": "Coquimbo Unido",
+   "tv": "TNT Sports Premium · HBO Max",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "AZ Alkmaar",
+   "visita": "Sturm Graz",
+   "tv": "ESPN 4 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Rennes",
+   "visita": "Dinamo Zagreb",
+   "tv": "ESPN 3 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Ararat-Armenia",
+   "visita": "NEC",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Celje",
+   "visita": "Olympiacos",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Marseille",
+   "visita": "Celta",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Anderlecht",
+   "visita": "Hoffenheim",
+   "tv": "ESPN 7 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Hapoel Beer Sheva",
+   "visita": "Juventus",
    "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Slovan Bratislava",
-   "visita": "Shakhtar Donetsk",
+   "local": "Omonia",
+   "visita": "Celtic",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Arsenal",
-   "visita": "Real Madrid",
-   "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
+   "local": "Jagiellonia",
+   "visita": "Crystal Palace",
+   "tv": "ESPN 5 · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Liverpool",
-   "visita": "FC Porto",
+   "local": "Lech Poznan",
+   "visita": "Ferencváros",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Borussia Dortmund",
-   "visita": "Inter",
+   "local": "Salzburg",
+   "visita": "Sparta Praga",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "VfB Stuttgart",
-   "visita": "Lille",
+   "local": "Levski Sofia",
+   "visita": "Lillestrøm",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "PSV Eindhoven",
-   "visita": "Atlético Madrid",
-   "tv": "Disney+ Premium",
+   "local": "Bayer Leverkusen",
+   "visita": "Besiktas",
+   "tv": "ESPN 4 · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Lens",
-   "visita": "Bodø/Glimt",
-   "tv": "Disney+ Premium",
+   "local": "Milan",
+   "visita": "Sunderland",
+   "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "LASK",
-   "visita": "Fenerbahçe",
-   "tv": "Disney+ Premium",
+   "local": "Bournemouth",
+   "visita": "Viktoria Plzen",
+   "tv": "ESPN 7 · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Antofagasta",
-   "visita": "San Luis",
-   "tv": "TNT Sports Premium · HBO Max",
+   "local": "Lyon",
+   "visita": "Union St.-Gilloise",
+   "tv": "ESPN 3 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Benfica",
+   "visita": "OFI",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Real Sociedad",
+   "visita": "Torreense",
+   "tv": "ESPN 5 · Disney+ Premium",
    "verificado": "2_fuentes"
   }
  ],
- "conflictos": [
-  {
-   "local": "Borussia Dortmund",
-   "visita": "Inter",
-   "detalle": "Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN 3; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
-  }
- ]
+ "conflictos": []
 }
