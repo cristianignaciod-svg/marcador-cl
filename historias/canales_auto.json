@@ -1,67 +1,5 @@
 {
  "dias": {
-  "2026-12-09": [
-   {
-    "local": "Real Betis",
-    "visita": "Como",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Slovan Bratislava",
-    "visita": "Shakhtar Donetsk",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Arsenal",
-    "visita": "Real Madrid",
-    "tv": "ESPN Premium · ESPN 5 · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Liverpool",
-    "visita": "FC Porto",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Borussia Dortmund",
-    "visita": "Inter",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "VfB Stuttgart",
-    "visita": "Lille",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "PSV Eindhoven",
-    "visita": "Atlético Madrid",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Lens",
-    "visita": "Bodø/Glimt",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "LASK",
-    "visita": "Fenerbahçe",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Antofagasta",
-    "visita": "San Luis",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-10": [
    {
     "local": "Anderlecht",
@@ -289,6 +227,44 @@
     "local": "Universidad de Chile",
     "visita": "Coquimbo Unido",
     "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "local": "Elche",
+    "visita": "Sevilla",
+    "tv": "ESPN",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Hamburger SV",
+    "visita": "Schalke 04",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Auxerre",
+    "visita": "Toulouse",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bolton Wanderers",
+    "visita": "Wrexham",
+    "tv": "ESPN 7",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arminia Bielefeld",
+    "visita": "Kaiserslautern",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Magdeburg",
+    "visita": "1. FC Nürnberg",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]

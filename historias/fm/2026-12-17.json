@@ -1,0 +1,135 @@
+{
+ "leagues": [
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025111,
+     "home": {
+      "name": "Cádiz",
+      "shortName": "Cádiz",
+      "id": 8385
+     },
+     "away": {
+      "name": "Sporting Gijón",
+      "shortName": "Sporting Gijón",
+      "id": 9869
+     },
+     "status": {
+      "utcTime": "2026-12-17T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025106,
+     "home": {
+      "name": "FC Andorra",
+      "shortName": "FC Andorra",
+      "id": 494050
+     },
+     "away": {
+      "name": "Tenerife",
+      "shortName": "Tenerife",
+      "id": 9867
+     },
+     "status": {
+      "utcTime": "2026-12-17T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025109,
+     "home": {
+      "name": "Granada",
+      "shortName": "Granada",
+      "id": 7878
+     },
+     "away": {
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "id": 8315
+     },
+     "status": {
+      "utcTime": "2026-12-17T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 1000025098,
+     "home": {
+      "name": "Real Ávila",
+      "shortName": "Real Ávila",
+      "id": 189689
+     },
+     "away": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "status": {
+      "utcTime": "2026-12-17T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  },
+  {
+   "primaryId": 133,
+   "id": 133,
+   "name": "EFL Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "1/4",
+     "roundName": "Quarter-Finals",
+     "id": 6532337,
+     "home": {
+      "name": "Fleetwood Town",
+      "shortName": "Fleetwood",
+      "id": 45723
+     },
+     "away": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "status": {
+      "utcTime": "2026-12-17T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 133
+    }
+   ]
+  }
+ ]
+}
