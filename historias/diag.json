@@ -47,12 +47,12 @@
    "401915490 STATUS_SCHEDULED 2026-12-10T20:00Z"
   ],
   "fifa.friendly": [
-   "401936213 STATUS_HALFTIME 2026-12-09T23:00Z"
+   "401936213 STATUS_SECOND_HALF 2026-12-09T23:00Z"
   ]
  },
  "canales": {
   "redgol": 0,
-  "fotmob": 38,
+  "fotmob": 39,
   "conflictos": [
    "Borussia Dortmund-Inter: Canal de TV: PrensaFútbol dice ESPN, FotMob dice ESPN 3; solo se publica Disney+ Premium (coinciden PrensaFútbol, Al Aire Libre y FotMob)"
   ]
