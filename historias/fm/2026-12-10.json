@@ -82,7 +82,7 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -94,11 +94,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "39:43",
+       "long": "10:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -115,13 +115,13 @@
       "name": "Ararat Armenia",
       "shortName": "Ararat Armenia",
       "id": 866109,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "NEC Nijmegen",
       "shortName": "NEC Nijmegen",
       "id": 8464,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -133,11 +133,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "39:41",
+       "long": "10:24",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -174,9 +174,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "41‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "40:01",
+       "long": "10:44",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -199,7 +199,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -211,11 +211,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "39‎’‎",
+       "short": "9‎’‎",
        "shortKey": "",
-       "long": "38:05",
+       "long": "8:48",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -232,13 +232,13 @@
       "name": "Jagiellonia Białystok",
       "shortName": "Jagiellonia Białystok",
       "id": 1957,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -250,11 +250,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "39:43",
+       "long": "10:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -291,9 +291,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "10‎’‎",
        "shortKey": "",
-       "long": "39:09",
+       "long": "9:52",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -310,7 +310,7 @@
       "name": "NK Celje",
       "shortName": "NK Celje",
       "id": 4622,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Olympiacos",
@@ -328,11 +328,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "39:53",
+       "long": "10:36",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -349,13 +349,13 @@
       "name": "Omonia Nicosia",
       "shortName": "Omonia Nicosia",
       "id": 8044,
-      "score": 2
+      "score": 0
      },
      "away": {
       "name": "Celtic",
       "shortName": "Celtic",
       "id": 9925,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -367,11 +367,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "40‎’‎",
+       "short": "11‎’‎",
        "shortKey": "",
-       "long": "39:40",
+       "long": "10:23",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -394,7 +394,7 @@
       "name": "Dinamo Zagreb",
       "shortName": "Dinamo Zagreb",
       "id": 10156,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -406,11 +406,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "39‎’‎",
+       "short": "10‎’‎",
        "shortKey": "",
-       "long": "38:56",
+       "long": "9:39",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
