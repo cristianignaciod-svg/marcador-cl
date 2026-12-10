@@ -5130,9 +5130,11 @@
   ],
   "titulo": "Leverkusen 4–0 Besiktas",
   "liga": "uefa.europa",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,795,375,759,825 cannot be found.\",\"fbtrace_id\":\"ALS1VZ_nD3gkIZwPGtMjjoG\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18355194292283044",
+  "publicado": "2026-12-10T22:42:00+00:00"
  },
  {
   "tipo": "historia",
@@ -5208,8 +5210,10 @@
   ],
   "titulo": "Real Sociedad 3–2 Torreense",
   "liga": "uefa.europa",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,795,654,759,825 cannot be found.\",\"fbtrace_id\":\"AX54oLpzmztdRRlDGo7u10C\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18226075108344203",
+  "publicado": "2026-12-10T22:42:00+00:00"
  }
 ]
