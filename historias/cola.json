@@ -5209,6 +5209,8 @@
   ],
   "titulo": "Stade Rennais 2–1 Dinamo Zagreb",
   "liga": "uefa.europa",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"AEtTlbDb6a6S6u0MqR9G-LR\"}}",
+  "intentos": 1
  }
 ]
