@@ -96,9 +96,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:26",
+       "long": "20:04",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -135,9 +135,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:24",
+       "long": "20:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -174,9 +174,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:44",
+       "long": "20:22",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -213,9 +213,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "9‎’‎",
+       "short": "19‎’‎",
        "shortKey": "",
-       "long": "8:48",
+       "long": "18:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -238,7 +238,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -250,11 +250,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:26",
+       "long": "20:04",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -291,9 +291,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "20‎’‎",
        "shortKey": "",
-       "long": "9:52",
+       "long": "19:30",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -330,9 +330,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:36",
+       "long": "20:14",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -349,7 +349,7 @@
       "name": "Omonia Nicosia",
       "shortName": "Omonia Nicosia",
       "id": 8044,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Celtic",
@@ -367,11 +367,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:23",
+       "long": "20:01",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -394,7 +394,7 @@
       "name": "Dinamo Zagreb",
       "shortName": "Dinamo Zagreb",
       "id": 10156,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
@@ -406,11 +406,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "20‎’‎",
        "shortKey": "",
-       "long": "9:39",
+       "long": "19:17",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
