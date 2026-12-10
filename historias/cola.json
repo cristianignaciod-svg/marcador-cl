@@ -5169,7 +5169,9 @@
   ],
   "titulo": "Colo-Colo 3–0 O'Higgins",
   "liga": "chi.copa_chi",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17930215722206069",
+  "publicado": "2026-12-10T23:22:04+00:00"
  },
  {
   "tipo": "historia",
@@ -5180,6 +5182,8 @@
   ],
   "titulo": "U. de Chile 3–0 Coquimbo Unido",
   "liga": "chi.copa_chi",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18123093674062091",
+  "publicado": "2026-12-10T23:22:04+00:00"
  }
 ]
