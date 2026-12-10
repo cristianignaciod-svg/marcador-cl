@@ -23,25 +23,18 @@
       "score": 2
      },
      "status": {
-      "utcTime": "2026-12-09T23:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 00:01:18",
-       "secondHalfStarted": "10.12.2026 01:07:37"
-      },
-      "periodLength": 45,
-      "finished": false,
+      "utcTime": "2026-12-09T23:00:00Z",
+      "timezone": "UTC",
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "94‎’‎",
-       "shortKey": "",
-       "long": "93:56",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 9126
@@ -415,25 +408,18 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-09T23:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 00:03:43",
-       "secondHalfStarted": "10.12.2026 01:07:40"
-      },
-      "periodLength": 45,
-      "finished": false,
+      "utcTime": "2026-12-09T23:00:00Z",
+      "timezone": "UTC",
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "4 - 0",
-      "liveTime": {
-       "short": "94‎’‎",
-       "shortKey": "",
-       "long": "93:56",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 114
