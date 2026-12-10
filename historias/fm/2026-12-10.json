@@ -82,26 +82,27 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 0
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36"
+       "firstHalfStarted": "10.12.2026 18:45:36",
+       "secondHalfStarted": "10.12.2026 19:46:51"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "20:04",
+       "long": "63:02",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -115,32 +116,33 @@
       "name": "Ararat Armenia",
       "shortName": "Ararat Armenia",
       "id": 866109,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "NEC Nijmegen",
       "shortName": "NEC Nijmegen",
       "id": 8464,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:38"
+       "firstHalfStarted": "10.12.2026 18:45:38",
+       "secondHalfStarted": "10.12.2026 19:46:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "20:02",
+       "long": "62:59",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -164,8 +166,10 @@
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:18"
+       "firstHalfStarted": "10.12.2026 18:45:18",
+       "secondHalfStarted": "10.12.2026 19:48:17"
       },
       "periodLength": 45,
       "finished": false,
@@ -174,12 +178,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "20:22",
+       "long": "61:36",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -199,26 +203,27 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 2
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:47:14"
+       "firstHalfStarted": "10.12.2026 18:47:14",
+       "secondHalfStarted": "10.12.2026 19:49:27"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "61‎’‎",
        "shortKey": "",
-       "long": "18:26",
+       "long": "60:26",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -232,7 +237,7 @@
       "name": "Jagiellonia Białystok",
       "shortName": "Jagiellonia Białystok",
       "id": 1957,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Crystal Palace",
@@ -243,21 +248,22 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36"
+       "firstHalfStarted": "10.12.2026 18:45:36",
+       "secondHalfStarted": "10.12.2026 19:53:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "56‎’‎",
        "shortKey": "",
-       "long": "20:04",
+       "long": "55:59",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -282,7 +288,8 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:10"
+       "firstHalfStarted": "10.12.2026 18:46:10",
+       "secondHalfStarted": "10.12.2026 19:48:34"
       },
       "periodLength": 45,
       "finished": false,
@@ -291,12 +298,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "19:30",
+       "long": "61:19",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -310,32 +317,33 @@
       "name": "NK Celje",
       "shortName": "NK Celje",
       "id": 4622,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Olympiacos",
       "shortName": "Olympiacos",
       "id": 8638,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:26"
+       "firstHalfStarted": "10.12.2026 18:45:26",
+       "secondHalfStarted": "10.12.2026 19:47:49"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "20:14",
+       "long": "62:04",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -349,32 +357,33 @@
       "name": "Omonia Nicosia",
       "shortName": "Omonia Nicosia",
       "id": 8044,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Celtic",
       "shortName": "Celtic",
       "id": 9925,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:39"
+       "firstHalfStarted": "10.12.2026 18:45:39",
+       "secondHalfStarted": "10.12.2026 19:48:29"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "20:01",
+       "long": "61:24",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -388,7 +397,7 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Dinamo Zagreb",
@@ -399,21 +408,22 @@
      "status": {
       "utcTime": "2026-12-10T17:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:23"
+       "firstHalfStarted": "10.12.2026 18:46:23",
+       "secondHalfStarted": "10.12.2026 19:48:20"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "20‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "19:17",
+       "long": "61:33",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
