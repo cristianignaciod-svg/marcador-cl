@@ -5191,7 +5191,9 @@
   ],
   "titulo": "Perú 4–0 Panamá",
   "liga": "fifa.friendly",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18085648739345579",
+  "publicado": "2026-12-10T01:16:41+00:00"
  },
  {
   "tipo": "historia",
@@ -5203,6 +5205,8 @@
   "titulo": "Antofagasta 1–2 San Luis",
   "liga": "chi.pb",
   "sin_goleadores": false,
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17912292063597712",
+  "publicado": "2026-12-10T01:16:41+00:00"
  }
 ]
