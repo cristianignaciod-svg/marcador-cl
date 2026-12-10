@@ -17,55 +17,55 @@
     "local": "AZ Alkmaar",
     "visita": "Sturm Graz",
     "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Rennes",
     "visita": "Dinamo Zagreb",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Ararat-Armenia",
     "visita": "NEC",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Celje",
     "visita": "Olympiacos",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Marseille",
     "visita": "Celta",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Anderlecht",
     "visita": "Hoffenheim",
     "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Hapoel Beer Sheva",
     "visita": "Juventus",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Omonia",
     "visita": "Celtic",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Jagiellonia",
     "visita": "Crystal Palace",
     "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lech Poznan",
@@ -120,60 +120,6 @@
     "visita": "Torreense",
     "tv": "ESPN 5 · Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Brann",
-    "visita": "Braga",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FC København",
-    "visita": "Lugano",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Freiburg",
-    "visita": "Panathinaikos",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Getafe",
-    "visita": "Inter Club d'Escaldes",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Iberia 1999",
-    "visita": "FK Crvena Zvezda",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "KuPS",
-    "visita": "CSKA Sofia",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Lincoln Red Imps FC",
-    "visita": "FC Midtjylland",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Riga FC",
-    "visita": "Atalanta",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Trabzonspor",
-    "visita": "Jablonec",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "AGF",
