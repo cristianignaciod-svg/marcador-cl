@@ -14,7 +14,7 @@
       "name": "Colo Colo",
       "shortName": "Colo Colo",
       "id": 7815,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "O'Higgins",
@@ -33,17 +33,17 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "90‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "89:57",
+       "long": "46:19",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
        "addedTime": 0
       },
-      "aggregatedStr": "8 - 2"
+      "aggregatedStr": "7 - 2"
      },
      "leagueId": 9091
     },
@@ -76,9 +76,9 @@
       "ongoing": true,
       "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "93‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "92:32",
+       "long": "48:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
