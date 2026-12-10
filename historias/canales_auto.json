@@ -5,13 +5,13 @@
     "local": "Colo Colo",
     "visita": "O'Higgins",
     "tv": "HBO Max",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Universidad de Chile",
     "visita": "Coquimbo Unido",
     "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "AZ Alkmaar",
@@ -89,7 +89,7 @@
     "local": "Bayer Leverkusen",
     "visita": "Besiktas",
     "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Milan",
@@ -101,7 +101,7 @@
     "local": "Bournemouth",
     "visita": "Viktoria Plzen",
     "tv": "ESPN 7 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lyon",

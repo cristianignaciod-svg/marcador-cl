@@ -14,7 +14,7 @@
       "name": "Colo Colo",
       "shortName": "Colo Colo",
       "id": 7815,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "O'Higgins",
@@ -25,24 +25,22 @@
      "status": {
       "utcTime": "2026-12-10T21:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "10.12.2026 22:02:44"
+       "firstHalfStarted": "10.12.2026 22:02:44",
+       "secondHalfStarted": "10.12.2026 23:07:35"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       },
-      "aggregatedStr": "7 - 2"
+      "aggregatedStr": "8 - 2"
      },
      "leagueId": 9091
     },
@@ -54,7 +52,7 @@
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
       "id": 6310,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Coquimbo Unido",
@@ -64,25 +62,24 @@
      },
      "status": {
       "utcTime": "2026-12-10T21:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "10.12.2026 22:00:33"
+       "firstHalfStarted": "10.12.2026 22:00:33",
+       "secondHalfStarted": "10.12.2026 23:05:00"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       },
-      "aggregatedStr": "4 - 0"
+      "aggregatedStr": "5 - 0"
      },
      "leagueId": 9091
     }

@@ -1,62 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000024445",
-  "creado": "2026-11-22T14:17:56-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chipb-san-marcos-magallanes.png"
-  ],
-  "titulo": "San Marcos 2–0 Magallanes",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "17986482137898971",
-  "publicado": "2026-11-22T17:18:31+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "chi.pb:2026-11-20",
-  "creado": "2026-11-22T14:17:56-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chipb-20261120-1.png",
-   "historias/img/2026-11-22/chipb-20261120-2.png"
-  ],
-  "titulo": "Primera B Liguilla · Cuartos de final (ida)",
-  "liga": "chi.pb",
-  "fase": "Liguilla · Cuartos de final (ida)",
-  "rango": "20 al 22 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 20",
-    "local": "Deportes Recoleta",
-    "visita": "Santiago Wanderers",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Deportes Copiapó",
-    "visita": "Antofagasta",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 22",
-    "local": "San Marcos",
-    "visita": "Magallanes",
-    "gl": 2,
-    "gv": 0
-   }
-  ],
-  "enviado": true,
-  "texto": "Arrancó la Liguilla de Ascenso de la Primera B y Deportes Recoleta pegó primero: 3-1 a Santiago Wanderers.\nSan Marcos hizo la pega en Arica y le ganó 2-0 a Magallanes, mientras Copiapó y Antofagasta igualaron 1-1.\nTodo se define en la vuelta. ¿Quién avanza? 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17991861807066587",
-  "publicado": "2026-11-23T22:51:25+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876401",
   "creado": "2026-11-22T15:36:49-03:00",
   "archivos": [
@@ -5215,5 +5159,27 @@
   "intentos": 1,
   "ig_id": "18226075108344203",
   "publicado": "2026-12-10T22:42:00+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.copa_chi:401936533",
+  "creado": "2026-12-10T20:21:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/chicopa_chi-colo-colo-o-higgins.png"
+  ],
+  "titulo": "Colo-Colo 3–0 O'Higgins",
+  "liga": "chi.copa_chi",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.copa_chi:401936513",
+  "creado": "2026-12-10T20:21:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/chicopa_chi-u-de-chile-coquimbo-unido.png"
+  ],
+  "titulo": "U. de Chile 3–0 Coquimbo Unido",
+  "liga": "chi.copa_chi",
+  "enviado": false
  }
 ]
