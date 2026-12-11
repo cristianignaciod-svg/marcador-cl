@@ -1,0 +1,281 @@
+{
+ "leagues": [
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5881262,
+     "home": {
+      "name": "Bayern München",
+      "shortName": "Bayern München",
+      "id": 9823
+     },
+     "away": {
+      "name": "Werder Bremen",
+      "shortName": "Werder Bremen",
+      "id": 8697
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749794,
+     "home": {
+      "name": "Frosinone",
+      "shortName": "Frosinone",
+      "id": 9891
+     },
+     "away": {
+      "name": "Lazio",
+      "shortName": "Lazio",
+      "id": 8543
+     },
+     "status": {
+      "utcTime": "2026-12-18T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749796,
+     "home": {
+      "name": "Lecce",
+      "shortName": "Lecce",
+      "id": 9888
+     },
+     "away": {
+      "name": "Inter",
+      "shortName": "Inter",
+      "id": 8636
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 134,
+   "id": 134,
+   "name": "Coupe de France",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839081,
+     "home": {
+      "name": "Nice",
+      "shortName": "Nice",
+      "id": 9831
+     },
+     "away": {
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "id": 9941
+     },
+     "status": {
+      "utcTime": "2026-12-18T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839084,
+     "home": {
+      "name": "Nîmes",
+      "shortName": "Nîmes",
+      "id": 6394
+     },
+     "away": {
+      "name": "Cannes",
+      "shortName": "Cannes",
+      "id": 7826
+     },
+     "status": {
+      "utcTime": "2026-12-18T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839089,
+     "home": {
+      "name": "Aviron Bayonnais FC",
+      "shortName": "Aviron Bayonnais FC",
+      "id": 4089
+     },
+     "away": {
+      "name": "Angers",
+      "shortName": "Angers",
+      "id": 8121
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839083,
+     "home": {
+      "name": "CA Pontarlier",
+      "shortName": "CA Pontarlier",
+      "id": 291993
+     },
+     "away": {
+      "name": "Saint-Étienne",
+      "shortName": "Saint-Étienne",
+      "id": 9853
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839087,
+     "home": {
+      "name": "Clermont Foot",
+      "shortName": "Clermont Foot",
+      "id": 8311
+     },
+     "away": {
+      "name": "Red Star",
+      "shortName": "Red Star",
+      "id": 6390
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839092,
+     "home": {
+      "name": "Stade Bordelais",
+      "shortName": "Stade Bordelais",
+      "id": 238901
+     },
+     "away": {
+      "name": "Lorient",
+      "shortName": "Lorient",
+      "id": 8689
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839091,
+     "home": {
+      "name": "Versailles",
+      "shortName": "Versailles",
+      "id": 191111
+     },
+     "away": {
+      "name": "Nantes",
+      "shortName": "Nantes",
+      "id": 9830
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839104,
+     "home": {
+      "name": "US Oberlauterbach/Eberbach",
+      "shortName": "US Oberlauterbach/Eberbach",
+      "id": 801217
+     },
+     "away": {
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "id": 9848
+     },
+     "status": {
+      "utcTime": "2026-12-18T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    }
+   ]
+  }
+ ]
+}
