@@ -1,1 +1,53 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-11",
+  "fecha": "2026-12-11",
+  "grupos": [
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Elche",
+      "visita": "Sevilla",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.1",
+    "partidos": [
+     {
+      "hora": "16:45",
+      "local": "Udinese",
+      "visita": "Frosinone",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ger.1",
+    "partidos": [
+     {
+      "hora": "16:30",
+      "local": "Hamburg SV",
+      "visita": "Schalke 04",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "fra.1",
+    "partidos": [
+     {
+      "hora": "16:45",
+      "local": "AJ Auxerre",
+      "visita": "Toulouse",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]

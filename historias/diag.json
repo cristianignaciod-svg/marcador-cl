@@ -60,5 +60,13 @@
   "conflictos": [
    "Elche-Sevilla: Canal de TV lineal sin confirmar: La Tercera dice ESPN + Disney+ Premium, AlAireLibre dice Disney+ y DSports; RedGol no informa canal. Se publica solo Disney+ Premium (coinciden La Tercera, AlAireLibre y LiveSoccerTV Chile)"
   ]
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Bolton Wanderers-Wrexham",
+   "Arminia Bielefeld-Kaiserslautern",
+   "Magdeburg-1. FC Nürnberg"
+  ]
  }
 }
