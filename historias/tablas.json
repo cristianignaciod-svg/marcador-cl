@@ -874,8 +874,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Sevilla: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -3926,14 +3925,14 @@
        "largo": "Frosinone",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
        "pos": 6,
-       "pj": 14,
-       "g": 7,
+       "pj": 15,
+       "g": 8,
        "e": 3,
        "p": 4,
-       "gf": 32,
-       "gc": 24,
-       "dg": 8,
-       "pts": 24,
+       "gf": 35,
+       "gc": 26,
+       "dg": 9,
+       "pts": 27,
        "zona": "Europa League",
        "color": "#B2BFD0"
       },
@@ -4134,13 +4133,13 @@
        "largo": "Udinese",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
        "pos": 19,
-       "pj": 14,
+       "pj": 15,
        "g": 2,
        "e": 3,
-       "p": 9,
-       "gf": 14,
-       "gc": 30,
-       "dg": -16,
+       "p": 10,
+       "gf": 16,
+       "gc": 33,
+       "dg": -17,
        "pts": 9,
        "zona": "Relegated",
        "color": "#FF7F84"
@@ -4164,12 +4163,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-07T19:50-03:00",
+   "actualizado": "2026-12-11T20:12-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
+   ]
   }
  },
  "orden": [
