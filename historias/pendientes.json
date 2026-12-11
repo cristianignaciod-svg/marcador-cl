@@ -1,1 +1,256 @@
-[]
+[
+ {
+  "id": "esp1-elche-sevilla",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-11",
+  "local": "Elche",
+  "visita": "Sevilla",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "42'",
+    "jugador": "Gabriel Suazo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Marc Aguado",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Federico Redondo",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-hamburg-sv-schalke-04",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-11",
+  "local": "Hamburg SV",
+  "visita": "Schalke 04",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "10'",
+    "jugador": "Kenan Karaman",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "11'",
+    "jugador": "Moussa Sylla",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Hwang Hee-Chan",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "83'",
+    "jugador": "Sebastiaan Bornauw",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "31'",
+    "jugador": "Martin Adeline",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "31'",
+    "jugador": "Nicolás Capaldo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Dejan Ljubicic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Zakaria El Ouahdi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Edin Dzeko",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ita1-udinese-frosinone",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-11",
+  "local": "Udinese",
+  "visita": "Frosinone",
+  "gl": 2,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "3'",
+    "jugador": "Farès Ghedjemis",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "10'",
+    "jugador": "Romano Schmid",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "32'",
+    "jugador": "James Abankwah",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "75'",
+    "jugador": "Nicolò Zaniolo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Ilario Monterisi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "42'",
+    "jugador": "Ilario Monterisi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Gabriele Bracaglia",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Giorgio Cittadini",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Omar Fayed",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "James Abankwah",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Nicolò Zaniolo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Patrizio Masini",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-aj-auxerre-toulouse",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-11",
+  "local": "AJ Auxerre",
+  "visita": "Toulouse",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "49'",
+    "jugador": "Ismail Diallo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "79'",
+    "jugador": "Christ Tapé",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "42'",
+    "jugador": "Mamoudou Cissokho",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "64'",
+    "jugador": "Thomas Jørgensen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Ilyas Azizi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Cristian Cásseres Jr.",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

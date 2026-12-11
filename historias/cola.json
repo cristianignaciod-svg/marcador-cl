@@ -1,60 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401878755",
-  "creado": "2026-11-22T15:47:05-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/eng1-liverpool-man-united.png"
-  ],
-  "titulo": "Liverpool 4–0 Man. United",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18074927369622531",
-  "publicado": "2026-11-22T18:47:48+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884730",
-  "creado": "2026-11-22T15:57:29-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ger1-werder-bremen-hamburg-sv.png"
-  ],
-  "titulo": "Werder Bremen 4–0 Hamburg SV",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17918388492512995",
-  "publicado": "2026-11-22T18:57:54+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874989",
-  "creado": "2026-11-22T16:07:37-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/ita1-milan-frosinone.png"
-  ],
-  "titulo": "Milan 5–1 Frosinone",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18117470648136276",
-  "publicado": "2026-11-22T19:08:01+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882801",
-  "creado": "2026-11-22T16:27:32-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/esp1-osasuna-malaga.png"
-  ],
-  "titulo": "Osasuna 1–0 Málaga",
-  "liga": "esp.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,136,371,055,759,825 cannot be found.\",\"fbtrace_id\":\"Avb_k_QVmg5d3nqhf0AJbUu\"}}",
-  "intentos": 1,
-  "ig_id": "18149580364596725",
-  "publicado": "2026-11-22T19:37:38+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401933759",
   "creado": "2026-11-22T17:55:24-03:00",
   "archivos": [
@@ -5185,5 +5131,49 @@
   "enviado": true,
   "ig_id": "18081597566733498",
   "publicado": "2026-12-11T12:28:52+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882773",
+  "creado": "2026-12-11T19:11:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-11/esp1-elche-sevilla.png"
+  ],
+  "titulo": "Elche 0–0 Sevilla",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884704",
+  "creado": "2026-12-11T19:11:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-11/ger1-hamburg-sv-schalke-04.png"
+  ],
+  "titulo": "Hamburg SV 1–3 Schalke 04",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874775",
+  "creado": "2026-12-11T19:11:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-11/ita1-udinese-frosinone.png"
+  ],
+  "titulo": "Udinese 2–3 Frosinone",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876375",
+  "creado": "2026-12-11T19:11:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-11/fra1-aj-auxerre-toulouse.png"
+  ],
+  "titulo": "AJ Auxerre 1–1 Toulouse",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
