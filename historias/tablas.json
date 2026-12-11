@@ -1682,10 +1682,26 @@
        "color": null
       },
       {
+       "equipo": "Toulouse",
+       "largo": "Toulouse",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+       "pos": 11,
+       "pj": 14,
+       "g": 4,
+       "e": 6,
+       "p": 4,
+       "gf": 20,
+       "gc": 20,
+       "dg": 0,
+       "pts": 18,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Lens",
        "largo": "Lens",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-       "pos": 11,
+       "pos": 12,
        "pj": 13,
        "g": 5,
        "e": 2,
@@ -1693,22 +1709,6 @@
        "gf": 23,
        "gc": 19,
        "dg": 4,
-       "pts": 17,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Toulouse",
-       "largo": "Toulouse",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-       "pos": 12,
-       "pj": 13,
-       "g": 4,
-       "e": 5,
-       "p": 4,
-       "gf": 19,
-       "gc": 19,
-       "dg": 0,
        "pts": 17,
        "zona": null,
        "color": null
@@ -1750,14 +1750,14 @@
        "largo": "AJ Auxerre",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
        "pos": 15,
-       "pj": 13,
+       "pj": 14,
        "g": 3,
-       "e": 3,
+       "e": 4,
        "p": 7,
-       "gf": 15,
-       "gc": 28,
+       "gf": 16,
+       "gc": 29,
        "dg": -13,
-       "pts": 12,
+       "pts": 13,
        "zona": null,
        "color": null
       },
@@ -1812,12 +1812,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-06T19:50-03:00",
+   "actualizado": "2026-12-11T19:33-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Toulouse: ESPN 17 pts/13 PJ, FotMob 18 pts/14 PJ"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4170,7 +4169,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Frosinone: ESPN 24 pts/14 PJ, FotMob 25 pts/15 PJ"
+   "pendiente": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
   }
  },
  "orden": [

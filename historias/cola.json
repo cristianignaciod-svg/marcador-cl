@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401933759",
-  "creado": "2026-11-22T17:55:24-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/arg1-rosario-central-gimnasia-mendoza.png"
-  ],
-  "titulo": "Rosario Central 3–1 Gimnasia (Mendoza)",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18218612314364433",
-  "publicado": "2026-11-22T20:55:57+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876400",
   "creado": "2026-11-22T19:04:04-03:00",
   "archivos": [
@@ -5185,5 +5172,148 @@
   "intentos": 1,
   "ig_id": "18116235647269914",
   "publicado": "2026-12-11T22:23:20+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "uefa.europa:2026-12-10",
+  "creado": "2026-12-11T19:33:16-03:00",
+  "archivos": [
+   "historias/img/2026-12-10/uefaeuropa-20261210-1.png",
+   "historias/img/2026-12-10/uefaeuropa-20261210-2.png"
+  ],
+  "titulo": "uefa.europa 10 de diciembre",
+  "liga": "uefa.europa",
+  "fase": "",
+  "rango": "10 de diciembre",
+  "partidos": [
+   {
+    "dia": "Jue 10",
+    "local": "Anderlecht",
+    "visita": "TSG Hoffenheim",
+    "gl": 1,
+    "gv": 4
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Ararat-Armenia",
+    "visita": "NEC Nijmegen",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Jue 10",
+    "local": "AZ Alkmaar",
+    "visita": "SK Sturm Graz",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Hapoel Be'er",
+    "visita": "Juventus",
+    "gl": 1,
+    "gv": 5
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Jagiellonia Bialystok",
+    "visita": "Crystal Palace",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Marseille",
+    "visita": "Celta",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 10",
+    "local": "NK Celje",
+    "visita": "Olympiacos",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Omonia Nicosia",
+    "visita": "Celtic",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Stade Rennais",
+    "visita": "Dinamo Zagreb",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Milan",
+    "visita": "Sunderland",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Bournemouth",
+    "visita": "Viktoria Plzen",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Leverkusen",
+    "visita": "Besiktas",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Benfica",
+    "visita": "OFI Crete",
+    "gl": 6,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Lech Poznan",
+    "visita": "Ferencvaros",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Levski Sofia",
+    "visita": "Lillestrom",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Lyon",
+    "visita": "Union St.-Gilloise",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Jue 10",
+    "local": "RB Salzburg",
+    "visita": "Sparta Prague",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Jue 10",
+    "local": "Real Sociedad",
+    "visita": "Torreense",
+    "gl": 3,
+    "gv": 2
+   }
+  ],
+  "sin_tabla": true,
+  "enviado": false
  }
 ]

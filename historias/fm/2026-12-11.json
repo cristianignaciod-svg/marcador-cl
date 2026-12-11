@@ -29,19 +29,16 @@
        "secondHalfStarted": "11.12.2026 22:05:29"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "67‎’‎",
-       "shortKey": "",
-       "long": "66:23",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -113,7 +110,7 @@
       "name": "Frosinone",
       "shortName": "Frosinone",
       "id": 9891,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-11T19:45:00.000Z",
@@ -122,19 +119,16 @@
        "secondHalfStarted": "11.12.2026 21:49:32"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 2",
-      "liveTime": {
-       "short": "83‎’‎",
-       "shortKey": "",
-       "long": "82:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -170,19 +164,16 @@
        "secondHalfStarted": "11.12.2026 21:45:51"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "87‎’‎",
-       "shortKey": "",
-       "long": "86:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
