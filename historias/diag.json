@@ -44,7 +44,7 @@
    "401874775 STATUS_SCHEDULED 2026-12-11T19:45Z"
   ],
   "fra.1": [
-   "401876375 STATUS_SCHEDULED 2026-12-11T19:45Z"
+   "401876375 STATUS_FIRST_HALF 2026-12-11T19:45Z"
   ],
   "chi.copa_chi": [
    "401936533 STATUS_FULL_TIME 2026-12-10T21:00Z",
@@ -60,5 +60,10 @@
   "conflictos": [
    "Elche-Sevilla: Canal de TV lineal sin confirmar: La Tercera dice ESPN + Disney+ Premium, AlAireLibre dice Disney+ y DSports; RedGol no informa canal. Se publica solo Disney+ Premium (coinciden La Tercera, AlAireLibre y LiveSoccerTV Chile)"
   ]
+ },
+ "tablas_web": {
+  "esp.1": "Sevilla: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ",
+  "ger.1": "Hamburg SV: ESPN 16 pts/12 PJ, FotMob 16 pts/13 PJ",
+  "ita.1": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
  }
 }
