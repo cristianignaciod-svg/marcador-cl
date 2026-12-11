@@ -4,20 +4,26 @@
    {
     "local": "Elche",
     "visita": "Sevilla",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Hamburger SV",
+    "local": "Hamburgo",
     "visita": "Schalke 04",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Udinese",
+    "visita": "Frosinone",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol"
    },
    {
     "local": "Auxerre",
     "visita": "Toulouse",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Bolton Wanderers",
