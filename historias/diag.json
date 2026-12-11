@@ -51,12 +51,6 @@
    "401936513 STATUS_FULL_TIME 2026-12-10T21:00Z"
   ]
  },
- "tablas": {
-  "uefa.europa:2026-12-10": "Stade Rennais no está en FotMob"
- },
- "sin_tabla": [
-  "uefa.europa:2026-12-10: Stade Rennais no está en FotMob"
- ],
  "canales": {
   "redgol": 0,
   "fotmob": 32,
@@ -65,7 +59,6 @@
   ]
  },
  "tablas_web": {
-  "esp.1": "Sevilla: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ",
-  "ita.1": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
+  "ita.1": "Frosinone: ESPN 27 pts/15 PJ, FotMob 25 pts/15 PJ"
  }
 }
