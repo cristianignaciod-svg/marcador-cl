@@ -23,12 +23,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T21:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 22:02:44",
-       "secondHalfStarted": "10.12.2026 23:07:35"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T21:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -39,8 +35,7 @@
        "shortKey": "fulltime_short",
        "long": "Full-Time",
        "longKey": "finished"
-      },
-      "aggregatedStr": "8 - 2"
+      }
      },
      "leagueId": 9091
     },
@@ -61,13 +56,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T21:00:00.000Z",
-      "numberOfHomeRedCards": 1,
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 22:00:33",
-       "secondHalfStarted": "10.12.2026 23:05:00"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T21:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -78,8 +68,7 @@
        "shortKey": "fulltime_short",
        "long": "Full-Time",
        "longKey": "finished"
-      },
-      "aggregatedStr": "5 - 0"
+      }
      },
      "leagueId": 9091
     }
@@ -108,12 +97,8 @@
       "score": 4
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36",
-       "secondHalfStarted": "10.12.2026 19:46:51"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -145,12 +130,8 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:38",
-       "secondHalfStarted": "10.12.2026 19:46:54"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -182,13 +163,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "numberOfHomeRedCards": 1,
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:18",
-       "secondHalfStarted": "10.12.2026 19:48:17"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -220,12 +196,8 @@
       "score": 5
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:47:14",
-       "secondHalfStarted": "10.12.2026 19:49:27"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -257,12 +229,8 @@
       "score": 2
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:36",
-       "secondHalfStarted": "10.12.2026 19:53:54"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -294,12 +262,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:10",
-       "secondHalfStarted": "10.12.2026 19:48:34"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -331,12 +295,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:26",
-       "secondHalfStarted": "10.12.2026 19:47:49"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -368,12 +328,8 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:45:39",
-       "secondHalfStarted": "10.12.2026 19:48:29"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -405,12 +361,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-10T17:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 18:46:23",
-       "secondHalfStarted": "10.12.2026 19:48:20"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T17:45:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -442,12 +394,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:02:30",
-       "secondHalfStarted": "10.12.2026 22:07:41"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -479,12 +427,8 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:40",
-       "secondHalfStarted": "10.12.2026 22:03:26"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -516,12 +460,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:56",
-       "secondHalfStarted": "10.12.2026 22:03:56"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -553,13 +493,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "numberOfAwayRedCards": 1,
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:42",
-       "secondHalfStarted": "10.12.2026 22:02:31"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -591,12 +526,8 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:57",
-       "secondHalfStarted": "10.12.2026 22:03:44"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -628,12 +559,8 @@
       "score": 2
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:01:08",
-       "secondHalfStarted": "10.12.2026 22:04:59"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -665,12 +592,8 @@
       "score": 2
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:00:58",
-       "secondHalfStarted": "10.12.2026 22:04:07"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -702,12 +625,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:01:26",
-       "secondHalfStarted": "10.12.2026 22:04:05"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -739,12 +658,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T20:15:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "10.12.2026 21:15:54",
-       "secondHalfStarted": "10.12.2026 22:18:30"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-10T20:15:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
