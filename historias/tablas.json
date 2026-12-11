@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Sevilla: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1512,7 +1513,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Hamburg SV: ESPN 16 pts/12 PJ, FotMob 16 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1815,7 +1817,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Toulouse: ESPN 17 pts/13 PJ, FotMob 18 pts/14 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4168,7 +4171,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Frosinone: ESPN 27 pts/15 PJ, FotMob 25 pts/15 PJ"
+   "pendiente": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
   }
  },
  "orden": [
