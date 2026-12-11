@@ -32,6 +32,37 @@
    ]
   },
   {
+   "primaryId": 9091,
+   "id": 9091,
+   "name": "Copa Chile",
+   "ccode": "CHI",
+   "matches": [
+    {
+     "round": "final",
+     "roundName": "Final",
+     "id": 6881007,
+     "home": {
+      "name": "Colo Colo",
+      "shortName": "Colo Colo",
+      "id": 7815
+     },
+     "away": {
+      "name": "Universidad de Chile",
+      "shortName": "Universidad de Chile",
+      "id": 6310
+     },
+     "status": {
+      "utcTime": "2026-12-13T21:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 9091
+    }
+   ]
+  },
+  {
    "primaryId": 87,
    "id": 87,
    "name": "LaLiga",
