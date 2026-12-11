@@ -5141,7 +5141,9 @@
   ],
   "titulo": "Elche 0–0 Sevilla",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18203821849385644",
+  "publicado": "2026-12-11T22:12:32+00:00"
  },
  {
   "tipo": "historia",
@@ -5152,7 +5154,9 @@
   ],
   "titulo": "Hamburg SV 1–3 Schalke 04",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18125281150943520",
+  "publicado": "2026-12-11T22:12:32+00:00"
  },
  {
   "tipo": "historia",
@@ -5163,7 +5167,9 @@
   ],
   "titulo": "Udinese 2–3 Frosinone",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17961029871291096",
+  "publicado": "2026-12-11T22:12:32+00:00"
  },
  {
   "tipo": "historia",
@@ -5174,6 +5180,8 @@
   ],
   "titulo": "AJ Auxerre 1–1 Toulouse",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,139,988,899,759,825 cannot be found.\",\"fbtrace_id\":\"AcdubaFkVdKRqItC6fEH1rU\"}}",
+  "intentos": 1
  }
 ]
