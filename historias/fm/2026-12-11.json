@@ -34,9 +34,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "44‎’‎",
+       "short": "14‎’‎",
        "shortKey": "",
-       "long": "43:10",
+       "long": "13:39",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -67,27 +67,26 @@
       "name": "Schalke 04",
       "shortName": "Schalke 04",
       "id": 10189,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-11T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "11.12.2026 20:30:08",
-       "secondHalfStarted": "11.12.2026 21:35:31"
+       "firstHalfStarted": "11.12.2026 20:30:08"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "56:15",
+       "long": "47:05",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -109,7 +108,7 @@
       "name": "Udinese",
       "shortName": "Udinese",
       "id": 8600,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Frosinone",
@@ -127,12 +126,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "31‎’‎",
+       "shortKey": "",
+       "long": "30:16",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -167,8 +166,7 @@
      "status": {
       "utcTime": "2026-12-11T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "11.12.2026 20:45:27",
-       "secondHalfStarted": "11.12.2026 21:45:51"
+       "firstHalfStarted": "11.12.2026 20:45:27"
       },
       "periodLength": 45,
       "finished": false,
@@ -177,12 +175,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "32‎’‎",
        "shortKey": "",
-       "long": "45:59",
+       "long": "31:46",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },

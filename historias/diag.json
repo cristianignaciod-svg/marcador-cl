@@ -3,7 +3,7 @@
  "eventos": {
   "chi.1": [],
   "esp.1": [
-   "401882773 STATUS_HALFTIME 2026-12-11T20:00Z",
+   "401882773 STATUS_FIRST_HALF 2026-12-11T20:00Z",
    "401882771 STATUS_SCHEDULED 2026-12-12T13:00Z",
    "401882767 STATUS_SCHEDULED 2026-12-12T15:15Z",
    "401882770 STATUS_SCHEDULED 2026-12-12T17:30Z",
@@ -38,13 +38,13 @@
   ],
   "fifa.friendly": [],
   "ger.1": [
-   "401884704 STATUS_SECOND_HALF 2026-12-11T19:30Z"
+   "401884704 STATUS_HALFTIME 2026-12-11T19:30Z"
   ],
   "ita.1": [
-   "401874775 STATUS_IN_PROGRESS 2026-12-11T19:45Z"
+   "401874775 STATUS_FIRST_HALF 2026-12-11T19:45Z"
   ],
   "fra.1": [
-   "401876375 STATUS_SECOND_HALF 2026-12-11T19:45Z"
+   "401876375 STATUS_HALFTIME 2026-12-11T19:45Z"
   ],
   "chi.copa_chi": [
    "401936533 STATUS_FULL_TIME 2026-12-10T21:00Z",
@@ -64,7 +64,6 @@
  "tablas_web": {
   "esp.1": "Sevilla: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ",
   "ger.1": "Hamburg SV: ESPN 16 pts/12 PJ, FotMob 16 pts/13 PJ",
-  "ita.1": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ",
-  "fra.1": "Toulouse: ESPN 17 pts/13 PJ, FotMob 18 pts/14 PJ"
+  "ita.1": "Frosinone: ESPN 24 pts/14 PJ, FotMob 27 pts/15 PJ"
  }
 }
