@@ -23,8 +23,12 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T21:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-10T21:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 22:02:44",
+       "secondHalfStarted": "10.12.2026 23:07:35"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -35,7 +39,8 @@
        "shortKey": "fulltime_short",
        "long": "Full-Time",
        "longKey": "finished"
-      }
+      },
+      "aggregatedStr": "8 - 2"
      },
      "leagueId": 9091
     },
@@ -56,8 +61,13 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-10T21:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-10T21:00:00.000Z",
+      "numberOfHomeRedCards": 1,
+      "halfs": {
+       "firstHalfStarted": "10.12.2026 22:00:33",
+       "secondHalfStarted": "10.12.2026 23:05:00"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -68,7 +78,8 @@
        "shortKey": "fulltime_short",
        "long": "Full-Time",
        "longKey": "finished"
-      }
+      },
+      "aggregatedStr": "5 - 0"
      },
      "leagueId": 9091
     }
