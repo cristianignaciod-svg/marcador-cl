@@ -5,7 +5,7 @@
     "local": "Elche",
     "visita": "Sevilla",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Hamburgo",
@@ -23,7 +23,13 @@
     "local": "Auxerre",
     "visita": "Toulouse",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bolton Wanderers",
+    "visita": "Wrexham",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-12": [
