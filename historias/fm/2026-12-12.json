@@ -96,7 +96,7 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -108,11 +108,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "14‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "13:08",
+       "long": "34:18",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -280,7 +280,7 @@
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -292,11 +292,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "14:40",
+       "long": "35:50",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -476,7 +476,7 @@
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "id": 9810,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -488,11 +488,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "37‎’‎",
        "shortKey": "",
-       "long": "15:44",
+       "long": "36:55",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -560,26 +560,27 @@
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:00:48"
+       "firstHalfStarted": "12.12.2026 18:00:48",
+       "secondHalfStarted": "12.12.2026 19:04:52"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "45:04",
+       "long": "47:11",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -648,9 +649,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "68:53",
+       "long": "90:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
