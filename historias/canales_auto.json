@@ -17,13 +17,13 @@
     "local": "Liverpool",
     "visita": "Leeds",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Ipswich",
     "visita": "Newcastle",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Málaga",
@@ -36,12 +36,6 @@
     "visita": "Racing Santander",
     "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Fulham",
-    "visita": "Brentford",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Villarreal",

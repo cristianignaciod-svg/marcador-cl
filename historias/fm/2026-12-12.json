@@ -62,6 +62,7 @@
      },
      "status": {
       "utcTime": "2026-12-12T15:15:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "12.12.2026 16:15:17",
        "secondHalfStarted": "12.12.2026 17:17:51"
@@ -73,9 +74,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "61‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "60:42",
+       "long": "90:30",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -167,19 +168,16 @@
        "secondHalfStarted": "12.12.2026 17:06:57"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "72‎’‎",
-       "shortKey": "",
-       "long": "71:38",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -207,19 +205,16 @@
        "secondHalfStarted": "12.12.2026 17:02:58"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "76‎’‎",
-       "shortKey": "",
-       "long": "75:37",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -247,19 +242,16 @@
        "secondHalfStarted": "12.12.2026 17:04:18"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -525,22 +517,35 @@
      "home": {
       "name": "Lecce",
       "shortName": "Lecce",
-      "id": 9888
+      "id": 9888,
+      "score": 0
      },
      "away": {
       "name": "Sassuolo",
       "shortName": "Sassuolo",
-      "id": 7943
+      "id": 7943,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-12T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:00:00"
+       "firstHalfStarted": "12.12.2026 18:00:48"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "3‎’‎",
+       "shortKey": "",
+       "long": "2:37",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
@@ -586,7 +591,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Paris FC",
@@ -604,11 +609,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "18:25",
+       "long": "48:11",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
