@@ -14,7 +14,7 @@
       "name": "Levante",
       "shortName": "Levante",
       "id": 8581,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Deportivo Alavés",
@@ -32,12 +32,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "15‎’‎",
-       "shortKey": "",
-       "long": "14:21",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
