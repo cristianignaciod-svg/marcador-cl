@@ -1,19 +1,26 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "fuentes": [
-  "https://redgol.cl/resultados/futbol",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-11-de-diciembre-2026/",
-  "https://www.alairelibre.cl/futbol/elche-vs-sevilla-horario-donde-ver-laliga-2026/",
-  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-elche-de-lucas-cepeda-vs-sevilla-de-gabriel-suazo-por-laliga-de-espana/",
-  "https://www.livesoccertv.com/channels/starpluscl/"
+  "https://redgol.cl/internacional/rosario-central-vs-river-plate-hora-y-donde-ver-en-vivo-a-vicente-pizarro-en-la-final-del-clausura-de-argentina",
+  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-rosario-central-de-vicente-pizarro-vs-river-plate-por-la-final-del-torneo-clausura-de-argentina/",
+  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-manchester-city-vs-chelsea-por-la-premier-league/",
+  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-liverpool-vs-leeds-united-por-la-premier-league/",
+  "https://www.alairelibre.cl/futbol/ipswich-vs-newcastle-horario-donde-ver-premier-league-2026/",
+  "https://www.alairelibre.cl/futbol/copa-chile/partidos-chilenos-tv-fin-de-semana-12-13-diciembre/",
+  "https://bolavip.com/premier-league/donde-ver-en-vivo-man-city-vs-chelsea-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
+  "https://bolavip.com/premier-league/donde-ver-en-vivo-liverpool-vs-leeds-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
+  "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-ipswich-town-vs-newcastle-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
+  "https://bolavip.com/laliga/donde-ver-en-vivo-malaga-vs-barcelona-por-la-jornada-17-de-la-laliga-tv-y-streaming-online",
+  "https://tecache.cl/futbol/barcelona-visita-al-malaga-cuando-juegan-y-donde-ver-en-vivo-por-laliga"
  ],
  "partidos": [
-  {"local": "Elche", "visita": "Sevilla", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Hamburgo", "visita": "Schalke 04", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Udinese", "visita": "Frosinone", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Auxerre", "visita": "Toulouse", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Rosario Central", "visita": "River Plate", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Man. City", "visita": "Chelsea", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Liverpool", "visita": "Leeds", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Ipswich", "visita": "Newcastle", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Málaga", "visita": "Barcelona", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
  "conflictos": [
-  {"local": "Elche", "visita": "Sevilla", "detalle": "Canal de TV lineal sin confirmar: La Tercera dice ESPN + Disney+ Premium, AlAireLibre dice Disney+ y DSports; RedGol no informa canal. Se publica solo Disney+ Premium (coinciden La Tercera, AlAireLibre y LiveSoccerTV Chile)"}
+  {"local": "Málaga", "visita": "Barcelona", "detalle": "Señal ESPN no publicada: Bolavip dice ESPN 2, Te Caché dice ESPN; ambas coinciden en Disney+ Premium"}
  ]
 }
