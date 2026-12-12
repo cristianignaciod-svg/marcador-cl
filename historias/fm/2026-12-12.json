@@ -14,7 +14,7 @@
       "name": "Levante",
       "shortName": "Levante",
       "id": 8581,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Deportivo Alavés",
@@ -25,22 +25,21 @@
      "status": {
       "utcTime": "2026-12-12T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 14:01:28",
-       "secondHalfStarted": "12.12.2026 15:05:12"
+       "firstHalfStarted": "12.12.2026 14:01:28"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "15‎’‎",
        "shortKey": "",
-       "long": "54:25",
+       "long": "14:21",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -389,35 +388,22 @@
      "home": {
       "name": "Cagliari",
       "shortName": "Cagliari",
-      "id": 8529,
-      "score": 0
+      "id": 8529
      },
      "away": {
       "name": "Venezia",
       "shortName": "Venezia",
-      "id": 7881,
-      "score": 0
+      "id": 7881
      },
      "status": {
       "utcTime": "2026-12-12T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 15:00:08"
+       "firstHalfStarted": "12.12.2026 15:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "15‎’‎",
-       "shortKey": "",
-       "long": "14:33",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
