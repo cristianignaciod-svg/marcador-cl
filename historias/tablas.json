@@ -1211,7 +1211,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Man. City: ESPN 27 pts/14 PJ, FotMob 27 pts/15 PJ"
+   "pendiente": "Man. City: ESPN 27 pts/14 PJ, FotMob 28 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1515,7 +1515,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Eintracht: ESPN 19 pts/12 PJ, FotMob 19 pts/13 PJ"
+   "pendiente": "Eintracht: ESPN 19 pts/12 PJ, FotMob 20 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -1528,14 +1528,14 @@
        "largo": "Paris Saint-Germain",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
        "pos": 1,
-       "pj": 13,
-       "g": 10,
+       "pj": 14,
+       "g": 11,
        "e": 2,
        "p": 1,
-       "gf": 29,
+       "gf": 31,
        "gc": 12,
-       "dg": 17,
-       "pts": 32,
+       "dg": 19,
+       "pts": 35,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -1560,13 +1560,13 @@
        "largo": "Paris FC",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
        "pos": 3,
-       "pj": 13,
+       "pj": 14,
        "g": 7,
        "e": 3,
-       "p": 3,
+       "p": 4,
        "gf": 21,
-       "gc": 11,
-       "dg": 10,
+       "gc": 13,
+       "dg": 8,
        "pts": 24,
        "zona": "Champions League",
        "color": "#81D6AC"
@@ -1814,12 +1814,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-11T19:33-03:00",
+   "actualizado": "2026-12-12T16:07-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "PSG: ESPN 32 pts/13 PJ, FotMob 35 pts/14 PJ"
+   ]
   },
   "arg.1": {
    "nombre": "Liga Profesional",
