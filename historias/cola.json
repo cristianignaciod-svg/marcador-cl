@@ -5185,7 +5185,9 @@
   ],
   "titulo": "Fulham 0–2 Brentford",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18480283666189728",
+  "publicado": "2026-12-12T17:04:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5196,7 +5198,9 @@
   ],
   "titulo": "Ipswich 0–3 Newcastle",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18246903034316007",
+  "publicado": "2026-12-12T17:04:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5207,7 +5211,9 @@
   ],
   "titulo": "Liverpool 0–0 Leeds",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17917319931666609",
+  "publicado": "2026-12-12T17:04:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5218,7 +5224,9 @@
   ],
   "titulo": "Borussia Dortmund 4–2 F. C. Augsburgo",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18079802384478536",
+  "publicado": "2026-12-12T17:04:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5229,7 +5237,9 @@
   ],
   "titulo": "SC Paderborn 07 1–4 SV Elversberg",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18123354085964378",
+  "publicado": "2026-12-12T17:04:30+00:00"
  },
  {
   "tipo": "historia",
@@ -5240,6 +5250,8 @@
   ],
   "titulo": "VfB Stuttgart 2–1 1. FC Union Berlin",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18110137007458248",
+  "publicado": "2026-12-12T17:04:30+00:00"
  }
 ]
