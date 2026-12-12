@@ -21,8 +21,11 @@
       "id": 9866
      },
      "status": {
-      "utcTime": "2026-12-12T13:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T13:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 14:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -44,8 +47,11 @@
       "id": 8370
      },
      "status": {
-      "utcTime": "2026-12-12T15:15:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T15:15:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 16:15:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -67,8 +73,11 @@
       "id": 8634
      },
      "status": {
-      "utcTime": "2026-12-12T17:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T17:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 18:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -90,8 +99,11 @@
       "id": 8696
      },
      "status": {
-      "utcTime": "2026-12-12T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 21:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -121,8 +133,11 @@
       "id": 9937
      },
      "status": {
-      "utcTime": "2026-12-12T15:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T15:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 16:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -144,8 +159,11 @@
       "id": 10261
      },
      "status": {
-      "utcTime": "2026-12-12T15:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T15:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 16:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -167,8 +185,11 @@
       "id": 8463
      },
      "status": {
-      "utcTime": "2026-12-12T15:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T15:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 16:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -190,8 +211,11 @@
       "id": 8455
      },
      "status": {
-      "utcTime": "2026-12-12T17:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T17:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 18:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -221,8 +245,11 @@
       "id": 178475
      },
      "status": {
-      "utcTime": "2026-12-12T14:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T14:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 15:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -244,8 +271,11 @@
       "id": 8406
      },
      "status": {
-      "utcTime": "2026-12-12T14:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T14:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 15:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -267,8 +297,11 @@
       "id": 8232
      },
      "status": {
-      "utcTime": "2026-12-12T14:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T14:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 15:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -290,8 +323,11 @@
       "id": 8149
      },
      "status": {
-      "utcTime": "2026-12-12T14:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T14:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 15:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -313,8 +349,11 @@
       "id": 9810
      },
      "status": {
-      "utcTime": "2026-12-12T17:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T17:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 18:30:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -344,8 +383,11 @@
       "id": 7881
      },
      "status": {
-      "utcTime": "2026-12-12T14:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T14:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 15:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -367,8 +409,11 @@
       "id": 7943
      },
      "status": {
-      "utcTime": "2026-12-12T17:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T17:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 18:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -390,8 +435,11 @@
       "id": 9857
      },
      "status": {
-      "utcTime": "2026-12-12T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -421,8 +469,11 @@
       "id": 6379
      },
      "status": {
-      "utcTime": "2026-12-12T16:15:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T16:15:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 17:15:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -444,8 +495,11 @@
       "id": 9848
      },
      "status": {
-      "utcTime": "2026-12-12T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -467,8 +521,11 @@
       "id": 10242
      },
      "status": {
-      "utcTime": "2026-12-12T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -490,8 +547,11 @@
       "id": 8682
      },
      "status": {
-      "utcTime": "2026-12-12T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -513,8 +573,11 @@
       "id": 8588
      },
      "status": {
-      "utcTime": "2026-12-12T19:45:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T19:45:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 20:45:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
@@ -544,8 +607,11 @@
       "id": 10076
      },
      "status": {
-      "utcTime": "2026-12-12T22:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-12T22:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 23:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
