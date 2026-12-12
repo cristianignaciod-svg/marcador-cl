@@ -1,98 +1,6 @@
 [
  {
   "tipo": "resumen",
-  "clave": "esp.1:2026-11-20",
-  "creado": "2026-11-23T19:50:48-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/esp1-20261120-1.png",
-   "historias/img/2026-11-23/esp1-20261120-2.png"
-  ],
-  "titulo": "esp.1 20 al 23 de noviembre",
-  "liga": "esp.1",
-  "fase": "",
-  "rango": "20 al 23 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 20",
-    "local": "Athletic",
-    "visita": "Espanyol",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Alavés",
-    "visita": "Deportivo",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Rayo",
-    "visita": "Valencia",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Sevilla",
-    "visita": "Betis",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Real Madrid",
-    "visita": "Celta",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Barcelona",
-    "visita": "Villarreal",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Racing",
-    "visita": "Real Sociedad",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Osasuna",
-    "visita": "Málaga",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Getafe",
-    "visita": "Atlético",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "dia": "Lun 23",
-    "local": "Levante",
-    "visita": "Elche",
-    "gl": 1,
-    "gv": 1
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Fecha cargada de goles en LaLiga! 🔥\nEl Atlético pasó por encima del Getafe: 0-3 de visita.\nEl Barça sufrió, pero le ganó 3-2 al Villarreal, y el Real Madrid superó 2-1 al Celta.\nEl derbi sevillano quedó en tablas: Sevilla 1-1 Betis.\n¿Quién te dejó mejor sensación este fin de semana?\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "18133119724885812",
-  "publicado": "2026-11-23T23:31:38+00:00"
- },
- {
-  "tipo": "resumen",
   "clave": "eng.1:2026-11-21",
   "creado": "2026-11-23T20:11:13-03:00",
   "archivos": [
@@ -5253,5 +5161,16 @@
   "enviado": true,
   "ig_id": "18234633190330902",
   "publicado": "2026-12-12T18:17:30+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874982",
+  "creado": "2026-12-12T16:37:18-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ita1-lecce-sassuolo.png"
+  ],
+  "titulo": "Lecce 0–1 Sassuolo",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
