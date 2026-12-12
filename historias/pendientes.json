@@ -1,1 +1,70 @@
-[]
+[
+ {
+  "id": "ger1-fc-cologne-rb-leipzig",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "FC Cologne",
+  "visita": "RB Leipzig",
+  "gl": 4,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Mikey Moore",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "32'",
+    "jugador": "Mikey Moore",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "36'",
+    "jugador": "Said El Mala",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "45'",
+    "jugador": "Christoph Baumgartner",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "72'",
+    "jugador": "Ragnar Ache",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "29'",
+    "jugador": "Rômulo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "51'",
+    "jugador": "Tom Krauss",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Mikey Moore",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]

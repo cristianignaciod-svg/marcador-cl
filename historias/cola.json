@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.1:401850693",
-  "creado": "2026-11-22T20:31:03-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chi1-colo-colo-u-catolica.png"
-  ],
-  "titulo": "Colo-Colo 3–0 U. Católica",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18085095440349308",
-  "publicado": "2026-11-22T23:31:37+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401933761",
   "creado": "2026-11-22T21:00:44-03:00",
   "archivos": [
@@ -5320,5 +5307,16 @@
   "enviado": true,
   "ig_id": "18032162804873053",
   "publicado": "2026-12-12T15:53:35+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884703",
+  "creado": "2026-12-12T13:22:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ger1-fc-cologne-rb-leipzig.png"
+  ],
+  "titulo": "FC Cologne 4–1 RB Leipzig",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]
