@@ -133,7 +133,7 @@
       "name": "Racing Santander",
       "shortName": "Racing Santander",
       "id": 8696,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T20:00:00.000Z",
@@ -145,11 +145,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "24‎’‎",
+       "short": "35‎’‎",
        "shortKey": "",
-       "long": "23:49",
+       "long": "34:15",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -618,10 +618,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "42‎’‎",
-       "shortKey": "",
-       "long": "41:22",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -682,7 +682,7 @@
       "name": "Angers",
       "shortName": "Angers",
       "id": 8121,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Strasbourg",
@@ -700,12 +700,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "43‎’‎",
-       "shortKey": "",
-       "long": "42:39",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -741,10 +741,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "43‎’‎",
-       "shortKey": "",
-       "long": "42:20",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -780,10 +780,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "43‎’‎",
-       "shortKey": "",
-       "long": "42:24",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -819,10 +819,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "44‎’‎",
-       "shortKey": "",
-       "long": "43:41",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
