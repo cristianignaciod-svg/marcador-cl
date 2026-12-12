@@ -13,22 +13,35 @@
      "home": {
       "name": "Levante",
       "shortName": "Levante",
-      "id": 8581
+      "id": 8581,
+      "score": 1
      },
      "away": {
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
-      "id": 9866
+      "id": 9866,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-12T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 14:00:00"
+       "firstHalfStarted": "12.12.2026 14:01:28"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "15‎’‎",
+       "shortKey": "",
+       "long": "14:21",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
