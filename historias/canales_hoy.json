@@ -11,16 +11,53 @@
   "https://bolavip.com/premier-league/donde-ver-en-vivo-liverpool-vs-leeds-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
   "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-ipswich-town-vs-newcastle-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
   "https://bolavip.com/laliga/donde-ver-en-vivo-malaga-vs-barcelona-por-la-jornada-17-de-la-laliga-tv-y-streaming-online",
-  "https://tecache.cl/futbol/barcelona-visita-al-malaga-cuando-juegan-y-donde-ver-en-vivo-por-laliga"
+  "https://tecache.cl/futbol/barcelona-visita-al-malaga-cuando-juegan-y-donde-ver-en-vivo-por-laliga",
+  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-real-betis-vs-racing-de-santander-en-tv-y-streaming/",
+  "https://bolavip.com/laliga/donde-ver-en-vivo-betis-vs-racing-de-santander-por-la-jornada-16-de-la-laliga-tv-y-streaming-online"
  ],
  "partidos": [
-  {"local": "Rosario Central", "visita": "River Plate", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Man. City", "visita": "Chelsea", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Liverpool", "visita": "Leeds", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Ipswich", "visita": "Newcastle", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Málaga", "visita": "Barcelona", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {
+   "local": "Rosario Central",
+   "visita": "River Plate",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Man. City",
+   "visita": "Chelsea",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Liverpool",
+   "visita": "Leeds",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Ipswich",
+   "visita": "Newcastle",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Málaga",
+   "visita": "Barcelona",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Real Betis",
+   "visita": "Racing Santander",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  }
  ],
  "conflictos": [
-  {"local": "Málaga", "visita": "Barcelona", "detalle": "Señal ESPN no publicada: Bolavip dice ESPN 2, Te Caché dice ESPN; ambas coinciden en Disney+ Premium"}
+  {
+   "local": "Málaga",
+   "visita": "Barcelona",
+   "detalle": "Señal ESPN no publicada: Bolavip dice ESPN 2, Te Caché dice ESPN; ambas coinciden en Disney+ Premium"
+  }
  ]
 }
