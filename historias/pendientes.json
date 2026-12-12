@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": "esp1-villarreal-rayo",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Villarreal",
+  "visita": "Rayo",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "18'",
+    "jugador": "Nicolas Pépé",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Pape Gueye",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "65'",
+    "jugador": "Sergio Camello",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "67'",
+    "jugador": "Sergi Cardona",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Pathé Ciss",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Luiz Júnior",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Pedro Díaz",
+    "lado": "visita",
+    "tipo": "doble"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

@@ -17,13 +17,13 @@
     "local": "Liverpool",
     "visita": "Leeds",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Ipswich",
     "visita": "Newcastle",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Málaga",
@@ -36,18 +36,6 @@
     "visita": "Racing Santander",
     "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Fulham",
-    "visita": "Brentford",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Villarreal",
-    "visita": "Rayo Vallecano",
-    "tv": "DSports · DGO",
-    "fuentes": "fotmob"
    },
    {
     "local": "Lecce",
@@ -113,12 +101,6 @@
     "local": "Gil Vicente",
     "visita": "Sporting CP",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Eyüpspor",
-    "visita": "Galatasaray",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {

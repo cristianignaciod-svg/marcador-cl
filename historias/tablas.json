@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Villarreal: ESPN 21 pts/15 PJ, FotMob 24 pts/16 PJ"
+   "pendiente": "Barcelona: ESPN 45 pts/16 PJ, FotMob 48 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1211,7 +1211,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Liverpool: ESPN 25 pts/14 PJ, FotMob 26 pts/15 PJ"
+   "pendiente": "Man. City: ESPN 27 pts/14 PJ, FotMob 27 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1514,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Eintracht: ESPN 19 pts/12 PJ, FotMob 19 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,7 +4171,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Lecce: ESPN 13 pts/14 PJ, FotMob 13 pts/15 PJ"
   }
  },
  "orden": [
