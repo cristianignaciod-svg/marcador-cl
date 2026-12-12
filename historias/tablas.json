@@ -552,14 +552,14 @@
        "largo": "Barcelona",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
        "pos": 1,
-       "pj": 16,
-       "g": 15,
+       "pj": 17,
+       "g": 16,
        "e": 0,
        "p": 1,
-       "gf": 62,
+       "gf": 68,
        "gc": 18,
-       "dg": 44,
-       "pts": 45,
+       "dg": 50,
+       "pts": 48,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -856,13 +856,13 @@
        "largo": "Málaga",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
        "pos": 20,
-       "pj": 15,
+       "pj": 16,
        "g": 0,
        "e": 5,
-       "p": 10,
+       "p": 11,
        "gf": 13,
-       "gc": 34,
-       "dg": -21,
+       "gc": 40,
+       "dg": -27,
        "pts": 5,
        "zona": "Relegation",
        "color": "#FF7F84"
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-12T15:06-03:00",
+   "actualizado": "2026-12-12T17:48-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Betis: ESPN 30 pts/15 PJ, FotMob 30 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1209,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Man. City: ESPN 27 pts/14 PJ, FotMob 28 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1817,7 +1817,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Brest: ESPN 21 pts/13 PJ, FotMob 22 pts/14 PJ"
+   "pendiente": "Nice: ESPN 20 pts/13 PJ, FotMob 21 pts/14 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4170,7 +4170,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Como: ESPN 29 pts/14 PJ, FotMob 29 pts/15 PJ"
+   "pendiente": "Como: ESPN 29 pts/14 PJ, FotMob 30 pts/15 PJ"
   }
  },
  "orden": [
