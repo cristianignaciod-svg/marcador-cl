@@ -5304,7 +5304,9 @@
   ],
   "titulo": "Levante 3–3 Alavés",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18115186022623993",
+  "publicado": "2026-12-12T15:53:35+00:00"
  },
  {
   "tipo": "historia",
@@ -5315,6 +5317,8 @@
   ],
   "titulo": "Cagliari 0–0 Venezia",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18032162804873053",
+  "publicado": "2026-12-12T15:53:35+00:00"
  }
 ]
