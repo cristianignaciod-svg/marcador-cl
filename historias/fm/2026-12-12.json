@@ -127,7 +127,7 @@
       "name": "Real Betis",
       "shortName": "Real Betis",
       "id": 8603,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Racing Santander",
@@ -138,21 +138,22 @@
      "status": {
       "utcTime": "2026-12-12T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 21:03:54"
+       "firstHalfStarted": "12.12.2026 21:03:54",
+       "secondHalfStarted": "12.12.2026 22:06:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "35‎’‎",
+       "short": "86‎’‎",
        "shortKey": "",
-       "long": "34:15",
+       "long": "85:57",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -598,7 +599,7 @@
       "name": "Como",
       "shortName": "Como",
       "id": 10171,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Bologna",
@@ -609,22 +610,20 @@
      "status": {
       "utcTime": "2026-12-12T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 20:46:28"
+       "firstHalfStarted": "12.12.2026 20:46:28",
+       "secondHalfStarted": "12.12.2026 21:49:01"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -693,22 +692,20 @@
      "status": {
       "utcTime": "2026-12-12T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 20:45:13"
+       "firstHalfStarted": "12.12.2026 20:45:13",
+       "secondHalfStarted": "12.12.2026 21:52:21"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -727,27 +724,25 @@
       "name": "Troyes",
       "shortName": "Troyes",
       "id": 10242,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 20:45:32"
+       "firstHalfStarted": "12.12.2026 20:45:32",
+       "secondHalfStarted": "12.12.2026 21:47:14"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -760,7 +755,7 @@
       "name": "Le Havre",
       "shortName": "Le Havre",
       "id": 9746,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Le Mans",
@@ -771,22 +766,20 @@
      "status": {
       "utcTime": "2026-12-12T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 20:45:28"
+       "firstHalfStarted": "12.12.2026 20:45:28",
+       "secondHalfStarted": "12.12.2026 21:49:30"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
@@ -799,33 +792,31 @@
       "name": "Nice",
       "shortName": "Nice",
       "id": 9831,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Lens",
       "shortName": "Lens",
       "id": 8588,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-12T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 20:44:11"
+       "firstHalfStarted": "12.12.2026 20:44:11",
+       "secondHalfStarted": "12.12.2026 21:46:58"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
