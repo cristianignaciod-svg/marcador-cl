@@ -96,26 +96,27 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:32:44"
+       "firstHalfStarted": "12.12.2026 18:32:44",
+       "secondHalfStarted": "12.12.2026 19:37:56"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "35‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "34:18",
+       "long": "54:16",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -274,7 +275,7 @@
       "name": "Manchester City",
       "shortName": "Man City",
       "id": 8456,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Chelsea",
@@ -285,21 +286,22 @@
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:31:12"
+       "firstHalfStarted": "12.12.2026 18:31:12",
+       "secondHalfStarted": "12.12.2026 19:38:10"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "36‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "35:50",
+       "long": "54:04",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -481,7 +483,8 @@
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:30:08"
+       "firstHalfStarted": "12.12.2026 18:30:08",
+       "secondHalfStarted": "12.12.2026 19:34:53"
       },
       "periodLength": 45,
       "finished": false,
@@ -490,12 +493,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "37‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "36:55",
+       "long": "57:22",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -575,9 +578,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "47:11",
+       "long": "87:25",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -643,19 +646,16 @@
        "secondHalfStarted": "12.12.2026 18:21:59"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "91‎’‎",
-       "shortKey": "",
-       "long": "90:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 53
