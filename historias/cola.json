@@ -1,124 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "eng.1:2026-11-21",
-  "creado": "2026-11-23T20:11:13-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/eng1-20261121-1.png",
-   "historias/img/2026-11-23/eng1-20261121-2.png"
-  ],
-  "titulo": "eng.1 21 al 23 de noviembre",
-  "liga": "eng.1",
-  "fase": "",
-  "rango": "21 al 23 de noviembre",
-  "partidos": [
-   {
-    "dia": "Sáb 21",
-    "local": "Man. City",
-    "visita": "Fulham",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Bournemouth",
-    "visita": "Nottingham F.",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Aston Villa",
-    "visita": "Sunderland",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Chelsea",
-    "visita": "Leeds",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Coventry",
-    "visita": "Crystal Palace",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Tottenham",
-    "visita": "Ipswich",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Newcastle",
-    "visita": "Arsenal",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Hull City",
-    "visita": "Brighton",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Liverpool",
-    "visita": "Man. United",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 23",
-    "local": "Brentford",
-    "visita": "Everton",
-    "gl": 4,
-    "gv": 0
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Fin de semana para el infarto en la Premier! 🔥 Liverpool aplastó 4-0 al Man. United en el clásico y el Leeds le metió un 1-4 al Chelsea en Stamford Bridge.\nAdemás, el Man. City no pasó del 1-1 con Fulham y Arsenal empató 2-2 en su visita a Newcastle.\nBrentford cerró la fecha con otro 4-0, esta vez ante Everton.\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #PremierLeague #EPL #FutbolInglés",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17986484417898428",
-  "publicado": "2026-11-24T00:10:48+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401933756",
-  "creado": "2026-11-23T20:21:12-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/arg1-gimnasia-la-plata-newell-s-old-boys.png"
-  ],
-  "titulo": "Gimnasia La Plata 4–2 Newell's Old Boys",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18141903712632779",
-  "publicado": "2026-11-23T23:21:37+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-24",
-  "creado": "2026-11-24T09:26:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/agenda-2026-11-24-1.png",
-   "historias/img/2026-11-24/agenda-2026-11-24-2.png"
-  ],
-  "titulo": "Hoy se juega (9 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18149574133668194",
-  "publicado": "2026-11-24T12:27:23+00:00"
- },
- {
   "tipo": "historia",
   "clave": "uefa.champions:401915380",
   "creado": "2026-11-24T16:54:30-03:00",
@@ -5174,5 +5055,38 @@
   "enviado": true,
   "ig_id": "18091046969318118",
   "publicado": "2026-12-12T19:37:43+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882770",
+  "creado": "2026-12-12T17:16:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/esp1-malaga-barcelona.png"
+  ],
+  "titulo": "Málaga 0–6 Barcelona",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878742",
+  "creado": "2026-12-12T17:16:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/eng1-man-city-chelsea.png"
+  ],
+  "titulo": "Man. City 3–3 Chelsea",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884705",
+  "creado": "2026-12-12T17:16:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ger1-borussia-monchengladbach-eintracht.png"
+  ],
+  "titulo": "Borussia Monchengladbach 2–2 Eintracht",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

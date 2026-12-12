@@ -11,7 +11,7 @@
     "local": "Man. City",
     "visita": "Chelsea",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Liverpool",
@@ -29,7 +29,7 @@
     "local": "Málaga",
     "visita": "Barcelona",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Real Betis",
@@ -40,12 +40,6 @@
    {
     "local": "Como",
     "visita": "Bologna",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Borussia Mönchengladbach",
-    "visita": "Eintracht Frankfurt",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
