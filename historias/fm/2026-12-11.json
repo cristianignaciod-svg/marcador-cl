@@ -64,12 +64,8 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-11T19:30:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "11.12.2026 20:30:08",
-       "secondHalfStarted": "11.12.2026 21:35:31"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-11T19:30:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
