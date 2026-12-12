@@ -1,84 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.champions:401915380",
-  "creado": "2026-11-24T16:54:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-bodo-glimt-lask-linz.png"
-  ],
-  "titulo": "Bodo/Glimt 1–0 LASK Linz",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "17962105983015229",
-  "publicado": "2026-11-24T19:55:15+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915300",
-  "creado": "2026-11-24T16:54:30-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-galatasaray-aston-villa.png"
-  ],
-  "titulo": "Galatasaray 1–0 Aston Villa",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "17954173122351322",
-  "publicado": "2026-11-24T19:55:15+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915295",
-  "creado": "2026-11-24T18:52:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-arsenal-borussia-dortmund.png"
-  ],
-  "titulo": "Arsenal 1–1 Borussia Dortmund",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "17901644709394038",
-  "publicado": "2026-11-24T21:53:17+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915379",
-  "creado": "2026-11-24T18:52:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-man-city-napoli.png"
-  ],
-  "titulo": "Man. City 2–2 Napoli",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "18085038068734161",
-  "publicado": "2026-11-24T21:53:17+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915299",
-  "creado": "2026-11-24T18:52:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-rb-leipzig-lens.png"
-  ],
-  "titulo": "RB Leipzig 3–1 Lens",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "18112820732208570",
-  "publicado": "2026-11-24T21:53:17+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915297",
-  "creado": "2026-11-24T18:52:36-03:00",
-  "archivos": [
-   "historias/img/2026-11-24/uefachampions-slovan-bratislava-betis.png"
-  ],
-  "titulo": "Slovan Bratislava 0–2 Betis",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "18123499258973979",
-  "publicado": "2026-11-24T21:53:17+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.champions:401915296",
   "creado": "2026-11-24T19:04:02-03:00",
   "archivos": [
@@ -5094,5 +5016,71 @@
   "enviado": true,
   "ig_id": "18111690026124609",
   "publicado": "2026-12-12T20:17:00+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882775",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/esp1-betis-racing.png"
+  ],
+  "titulo": "Betis 1–1 Racing",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874821",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ita1-como-bolonia.png"
+  ],
+  "titulo": "Como 2–1 Bolonia",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876376",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/fra1-angers-strasbourg.png"
+  ],
+  "titulo": "Angers 1–0 Strasbourg",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876374",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/fra1-brest-troyes.png"
+  ],
+  "titulo": "Brest 0–1 Troyes",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876373",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/fra1-le-havre-ac-le-mans.png"
+  ],
+  "titulo": "Le Havre AC 2–0 Le Mans",
+  "liga": "fra.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876371",
+  "creado": "2026-12-12T19:16:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/fra1-nice-lens.png"
+  ],
+  "titulo": "Nice 1–2 Lens",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
