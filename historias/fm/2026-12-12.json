@@ -840,7 +840,7 @@
       "name": "River Plate",
       "shortName": "River Plate",
       "id": 10076,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-12T22:00:00.000Z",
@@ -853,11 +853,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "78‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "77:24",
+       "long": "87:44",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
