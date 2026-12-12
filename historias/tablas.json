@@ -680,14 +680,14 @@
        "largo": "Alavés",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
        "pos": 9,
-       "pj": 15,
+       "pj": 16,
        "g": 5,
-       "e": 5,
+       "e": 6,
        "p": 5,
-       "gf": 22,
-       "gc": 21,
+       "gf": 25,
+       "gc": 24,
        "dg": 1,
-       "pts": 20,
+       "pts": 21,
        "zona": null,
        "color": null
       },
@@ -804,10 +804,26 @@
        "color": null
       },
       {
+       "equipo": "Levante",
+       "largo": "Levante",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+       "pos": 17,
+       "pj": 16,
+       "g": 2,
+       "e": 7,
+       "p": 7,
+       "gf": 22,
+       "gc": 30,
+       "dg": -8,
+       "pts": 13,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Getafe",
        "largo": "Getafe",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-       "pos": 17,
+       "pos": 18,
        "pj": 15,
        "g": 3,
        "e": 4,
@@ -816,22 +832,6 @@
        "gc": 24,
        "dg": -16,
        "pts": 13,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Levante",
-       "largo": "Levante",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-       "pos": 18,
-       "pj": 15,
-       "g": 2,
-       "e": 6,
-       "p": 7,
-       "gf": 19,
-       "gc": 27,
-       "dg": -8,
-       "pts": 12,
        "zona": "Relegation",
        "color": "#FF7F84"
       },
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-11T19:43-03:00",
+   "actualizado": "2026-12-12T12:42-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Alavés: ESPN 20 pts/15 PJ, FotMob 20 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1209,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Liverpool: ESPN 25 pts/14 PJ, FotMob 26 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1513,7 +1513,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Borussia Dortmund: ESPN 27 pts/12 PJ, FotMob 30 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
