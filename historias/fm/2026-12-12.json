@@ -52,7 +52,7 @@
       "name": "Villarreal",
       "shortName": "Villarreal",
       "id": 10205,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Rayo Vallecano",
@@ -68,16 +68,19 @@
        "secondHalfStarted": "12.12.2026 17:17:51"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "2 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "91‎’‎",
+       "shortKey": "",
+       "long": "90:30",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -89,35 +92,22 @@
      "home": {
       "name": "Málaga",
       "shortName": "Málaga",
-      "id": 9864,
-      "score": 0
+      "id": 9864
      },
      "away": {
       "name": "Barcelona",
       "shortName": "Barcelona",
-      "id": 8634,
-      "score": 1
+      "id": 8634
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:32:44"
+       "firstHalfStarted": "12.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "23‎’‎",
-       "shortKey": "",
-       "long": "22:56",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     },
@@ -273,35 +263,22 @@
      "home": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456,
-      "score": 0
+      "id": 8456
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
-      "id": 8455,
-      "score": 1
+      "id": 8455
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:31:12"
+       "firstHalfStarted": "12.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:29",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     }
@@ -469,35 +446,22 @@
      "home": {
       "name": "Borussia Mönchengladbach",
       "shortName": "M'gladbach",
-      "id": 9788,
-      "score": 1
+      "id": 9788
      },
      "away": {
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
-      "id": 9810,
-      "score": 0
+      "id": 9810
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 18:30:08"
+       "firstHalfStarted": "12.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "26‎’‎",
-       "shortKey": "",
-       "long": "25:35",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     }
@@ -560,7 +524,7 @@
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-12T17:00:00.000Z",
@@ -572,12 +536,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "3‎’‎",
+       "shortKey": "",
+       "long": "2:37",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -638,8 +602,7 @@
      "status": {
       "utcTime": "2026-12-12T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 17:15:16",
-       "secondHalfStarted": "12.12.2026 18:21:59"
+       "firstHalfStarted": "12.12.2026 17:15:16"
       },
       "periodLength": 45,
       "finished": false,
@@ -648,12 +611,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "79‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "78:47",
+       "long": "48:11",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
