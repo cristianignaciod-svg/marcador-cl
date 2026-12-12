@@ -5065,7 +5065,9 @@
   ],
   "titulo": "Málaga 0–6 Barcelona",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17916217869657789",
+  "publicado": "2026-12-12T20:17:00+00:00"
  },
  {
   "tipo": "historia",
@@ -5076,7 +5078,9 @@
   ],
   "titulo": "Man. City 3–3 Chelsea",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18029863502868890",
+  "publicado": "2026-12-12T20:17:00+00:00"
  },
  {
   "tipo": "historia",
@@ -5087,6 +5091,8 @@
   ],
   "titulo": "Borussia Monchengladbach 2–2 Eintracht",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18111690026124609",
+  "publicado": "2026-12-12T20:17:00+00:00"
  }
 ]
