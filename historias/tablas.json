@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Alavés: ESPN 20 pts/15 PJ, FotMob 20 pts/16 PJ"
+   "pendiente": "Alavés: ESPN 20 pts/15 PJ, FotMob 21 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Liverpool: ESPN 25 pts/14 PJ, FotMob 26 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1513,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Borussia Dortmund: ESPN 27 pts/12 PJ, FotMob 30 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4168,7 +4170,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Cagliari: ESPN 16 pts/14 PJ, FotMob 17 pts/15 PJ"
   }
  },
  "orden": [
