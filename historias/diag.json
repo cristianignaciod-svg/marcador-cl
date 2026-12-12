@@ -3,7 +3,7 @@
  "eventos": {
   "esp.1": [
    "401882773 STATUS_FULL_TIME 2026-12-11T20:00Z",
-   "401882771 STATUS_HALFTIME 2026-12-12T13:00Z",
+   "401882771 STATUS_SECOND_HALF 2026-12-12T13:00Z",
    "401882767 STATUS_SCHEDULED 2026-12-12T15:15Z",
    "401882770 STATUS_SCHEDULED 2026-12-12T17:30Z",
    "401882775 STATUS_SCHEDULED 2026-12-12T20:00Z",
@@ -60,6 +60,7 @@
   ]
  },
  "tablas_web": {
-  "esp.1": "Alavés: ESPN 20 pts/15 PJ, FotMob 20 pts/16 PJ"
+  "esp.1": "Alavés: ESPN 20 pts/15 PJ, FotMob 20 pts/16 PJ",
+  "ita.1": "Cagliari: ESPN 16 pts/14 PJ, FotMob 17 pts/15 PJ"
  }
 }
