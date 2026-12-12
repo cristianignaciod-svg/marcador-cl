@@ -38,6 +38,12 @@
     "fuentes": "redgol+fotmob"
    },
    {
+    "local": "Lecce",
+    "visita": "Sassuolo",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Como",
     "visita": "Bologna",
     "tv": "Disney+ Premium",
@@ -77,6 +83,12 @@
     "local": "Dynamo Dresden",
     "visita": "Energie Cottbus",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Juventus (W)",
+    "visita": "Como Women (W)",
+    "tv": "DGO · DSports 2",
     "fuentes": "fotmob"
    },
    {
