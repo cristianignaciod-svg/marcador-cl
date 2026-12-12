@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876400",
-  "creado": "2026-11-22T19:04:04-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/fra1-marseille-le-mans.png"
-  ],
-  "titulo": "Marseille 2–3 Le Mans",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18012372402006280",
-  "publicado": "2026-11-22T22:04:35+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.1:401882803",
   "creado": "2026-11-22T19:14:18-03:00",
   "archivos": [
@@ -5317,5 +5304,19 @@
   "enviado": false,
   "texto": "¡Jueves de goles en la Europa League! ⚽🔥\nBenfica no tuvo piedad y le metió 6-1 al OFI Crete, y la Juventus se lució con un 5-1 de visita ante Hapoel Be'er.\nLeverkusen aplastó 4-0 al Besiktas y el Milan despachó 3-0 al Sunderland.\nLa sorpresa: Bournemouth cayó 2-3 en casa ante el Viktoria Plzen 😮\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #EuropaLeague #UEL #FutbolEuropeo",
   "avisado": true
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-12",
+  "creado": "2026-12-12T09:26:15-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/agenda-2026-12-12-1.png",
+   "historias/img/2026-12-12/agenda-2026-12-12-2.png",
+   "historias/img/2026-12-12/agenda-2026-12-12-3.png",
+   "historias/img/2026-12-12/agenda-2026-12-12-4.png"
+  ],
+  "titulo": "Hoy se juega (22 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
