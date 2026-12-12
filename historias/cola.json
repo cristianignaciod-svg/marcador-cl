@@ -1,18 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "ita.1:401875009",
-  "creado": "2026-11-23T19:10:11-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/ita1-monza-fiorentina.png"
-  ],
-  "titulo": "Monza 3–0 Fiorentina",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "17957760936332753",
-  "publicado": "2026-11-23T22:10:34+00:00"
- },
- {
   "tipo": "resumen",
   "clave": "esp.1:2026-11-20",
   "creado": "2026-11-23T19:50:48-03:00",
@@ -5253,5 +5240,16 @@
   "enviado": true,
   "ig_id": "17923186290541275",
   "publicado": "2026-12-12T17:56:45+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876370",
+  "creado": "2026-12-12T15:16:47-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/fra1-psg-paris-fc.png"
+  ],
+  "titulo": "PSG 2–0 Paris FC",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
