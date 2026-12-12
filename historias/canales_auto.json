@@ -2,27 +2,39 @@
  "dias": {
   "2026-12-12": [
    {
-    "local": "Fulham",
-    "visita": "Brentford",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Rosario Central",
+    "visita": "River Plate",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Ipswich Town",
-    "visita": "Newcastle United",
+    "local": "Man. City",
+    "visita": "Chelsea",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Liverpool",
-    "visita": "Leeds United",
+    "visita": "Leeds",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Manchester City",
-    "visita": "Chelsea",
+    "local": "Ipswich",
+    "visita": "Newcastle",
     "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Málaga",
+    "visita": "Barcelona",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Fulham",
+    "visita": "Brentford",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
@@ -35,12 +47,6 @@
     "local": "Villarreal",
     "visita": "Rayo Vallecano",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Málaga",
-    "visita": "Barcelona",
-    "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
@@ -125,12 +131,6 @@
     "local": "Nice",
     "visita": "Lens",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Rosario Central",
-    "visita": "River Plate",
-    "tv": "ESPN · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
