@@ -1,1 +1,147 @@
-[]
+[
+ {
+  "id": "esp1-levante-alaves",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Levante",
+  "visita": "Alavés",
+  "gl": 3,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Petar Ratkov",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "18'",
+    "jugador": "Petar Ratkov",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Petar Ratkov",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "Toni Martínez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Toni Martínez",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "90+12'",
+    "jugador": "Toni Martínez",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "71'",
+    "jugador": "Alejandro Primo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Etta Eyong",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Ville Koski",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "89'",
+    "jugador": "Dani Requena",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Antonio Sivera",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Jon Ander Olasagasti",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+9'",
+    "jugador": "Hugo Sotelo",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+10'",
+    "jugador": "Mathew Ryan",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+14'",
+    "jugador": "Carlos Protesoni",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ita1-cagliari-venezia",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Cagliari",
+  "visita": "Venezia",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "60'",
+    "jugador": "Redouane Halhal",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "60'",
+    "jugador": "Daniel Maldini",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Toma Basic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

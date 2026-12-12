@@ -30,19 +30,16 @@
        "secondHalfStarted": "12.12.2026 15:05:12"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 3",
-      "liveTime": {
-       "short": "104‎’‎",
-       "shortKey": "",
-       "long": "103:09",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -54,22 +51,35 @@
      "home": {
       "name": "Villarreal",
       "shortName": "Villarreal",
-      "id": 10205
+      "id": 10205,
+      "score": 1
      },
      "away": {
       "name": "Rayo Vallecano",
       "shortName": "Rayo Vallecano",
-      "id": 8370
+      "id": 8370,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-12T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 16:15:00"
+       "firstHalfStarted": "12.12.2026 16:15:17"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "38‎’‎",
+       "shortKey": "",
+       "long": "37:10",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -147,7 +157,7 @@
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-12T15:00:00.000Z",
@@ -159,12 +169,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:27",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -186,7 +196,7 @@
       "name": "Newcastle United",
       "shortName": "Newcastle",
       "id": 10261,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-12T15:00:00.000Z",
@@ -198,12 +208,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:48",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -239,10 +249,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:02",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -292,32 +302,33 @@
       "name": "1. FC Köln",
       "shortName": "Köln",
       "id": 8722,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "RB Leipzig",
       "shortName": "RB Leipzig",
       "id": 178475,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 15:30:10"
+       "firstHalfStarted": "12.12.2026 15:30:10",
+       "secondHalfStarted": "12.12.2026 16:34:23"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "3 - 1",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "33:11",
+       "long": "63:08",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -331,32 +342,33 @@
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "id": 9789,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Augsburg",
       "shortName": "Augsburg",
       "id": 8406,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-12T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 15:30:09"
+       "firstHalfStarted": "12.12.2026 15:30:09",
+       "secondHalfStarted": "12.12.2026 16:35:59"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "4 - 1",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "33:12",
+       "long": "61:32",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -376,26 +388,27 @@
       "name": "Elversberg",
       "shortName": "Elversberg",
       "id": 8232,
-      "score": 0
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-12T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 15:30:05"
+       "firstHalfStarted": "12.12.2026 15:30:05",
+       "secondHalfStarted": "12.12.2026 16:38:19"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "60‎’‎",
        "shortKey": "",
-       "long": "33:16",
+       "long": "59:12",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -409,7 +422,7 @@
       "name": "VfB Stuttgart",
       "shortName": "VfB Stuttgart",
       "id": 10269,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Union Berlin",
@@ -419,22 +432,24 @@
      },
      "status": {
       "utcTime": "2026-12-12T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "12.12.2026 15:30:43"
+       "firstHalfStarted": "12.12.2026 15:30:43",
+       "secondHalfStarted": "12.12.2026 16:35:05"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "33‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "32:38",
+       "long": "62:26",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -497,19 +512,16 @@
        "secondHalfStarted": "12.12.2026 16:01:02"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "48‎’‎",
-       "shortKey": "",
-       "long": "47:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
