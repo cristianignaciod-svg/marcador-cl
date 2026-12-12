@@ -142,16 +142,19 @@
        "secondHalfStarted": "12.12.2026 22:06:33"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "86‎’‎",
+       "shortKey": "",
+       "long": "85:57",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -833,35 +836,22 @@
      "home": {
       "name": "Rosario Central",
       "shortName": "Rosario Central",
-      "id": 10084,
-      "score": 0
+      "id": 10084
      },
      "away": {
       "name": "River Plate",
       "shortName": "River Plate",
-      "id": 10076,
-      "score": 0
+      "id": 10076
      },
      "status": {
       "utcTime": "2026-12-12T22:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "12.12.2026 23:01:35"
+       "firstHalfStarted": "12.12.2026 23:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "6‎’‎",
-       "shortKey": "",
-       "long": "5:26",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 112
     }
