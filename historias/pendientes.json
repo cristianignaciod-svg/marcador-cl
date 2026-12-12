@@ -1,1 +1,386 @@
-[]
+[
+ {
+  "id": "eng1-fulham-brentford",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Fulham",
+  "visita": "Brentford",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Jaidon Anthony",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "12'",
+    "jugador": "Keane Lewis-Potter",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "9'",
+    "jugador": "Jorge Cuenca",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "14'",
+    "jugador": "Shea Charles",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "53'",
+    "jugador": "Kenny Tete",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Kevin Schade",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-ipswich-newcastle",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Ipswich",
+  "visita": "Newcastle",
+  "gl": 0,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "1'",
+    "jugador": "Matias Fernandez-Pardo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "7'",
+    "jugador": "Matias Fernandez-Pardo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "9'",
+    "jugador": "Dara O'Shea",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "44'",
+    "jugador": "Issa Diop",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "49'",
+    "jugador": "Abdoul Ouattara",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Christian Walton",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "59'",
+    "jugador": "Dan Burn",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Cedric Kipre",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Lewis Miley",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-liverpool-leeds",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Liverpool",
+  "visita": "Leeds",
+  "gl": 0,
+  "gv": 0,
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "78'",
+    "jugador": "Joe Gomez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Sean Longstaff",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Jeremie Frimpong",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-borussia-dortmund-f-c-augsburgo",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "Borussia Dortmund",
+  "visita": "F. C. Augsburgo",
+  "gl": 4,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "17'",
+    "jugador": "Juma Bah",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "27'",
+    "jugador": "Fábio Silva",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "36'",
+    "jugador": "Felix Nmecha",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "41'",
+    "jugador": "Serhou Guirassy",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "46'",
+    "jugador": "Anton Kade",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "69'",
+    "jugador": "Fabian Rieder",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "48'",
+    "jugador": "Jobe Bellingham",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Marius Wolf",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Fabian Rieder",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Felix Nmecha",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-sc-paderborn-07-sv-elversberg",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "SC Paderborn 07",
+  "visita": "SV Elversberg",
+  "gl": 1,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "43'",
+    "jugador": "Lukas Petkov",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Francis-Ikechukwu Onyeka",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Noel Futkeu",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Francis-Ikechukwu Onyeka",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Deniz Zeitler",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Francis-Ikechukwu Onyeka",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "53'",
+    "jugador": "Steffen Tigges",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "84'",
+    "jugador": "Jano Horst",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "86'",
+    "jugador": "Felix Keidel",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-vfb-stuttgart-1-fc-union-berlin",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-12",
+  "local": "VfB Stuttgart",
+  "visita": "1. FC Union Berlin",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "37'",
+    "jugador": "Chris Führich",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "65'",
+    "jugador": "Bilal El Khannouss",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "75'",
+    "jugador": "Tom Rothe",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "36'",
+    "jugador": "Derrick Köhn",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "44'",
+    "jugador": "Jeong Woo-Yeong",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Tim Skarke",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Tom Rothe",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Fabian Bredlow",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

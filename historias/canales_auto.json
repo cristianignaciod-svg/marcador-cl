@@ -17,13 +17,13 @@
     "local": "Liverpool",
     "visita": "Leeds",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Ipswich",
     "visita": "Newcastle",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Málaga",
@@ -32,21 +32,15 @@
     "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Fulham",
-    "visita": "Brentford",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Real Betis",
+    "visita": "Racing Santander",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Villarreal",
     "visita": "Rayo Vallecano",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Real Betis",
-    "visita": "Racing Santander",
-    "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
@@ -58,30 +52,6 @@
    {
     "local": "Como",
     "visita": "Bologna",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "1. FC Köln",
-    "visita": "RB Leipzig",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Borussia Dortmund",
-    "visita": "Augsburg",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Paderborn",
-    "visita": "Elversberg",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "VfB Stuttgart",
-    "visita": "Union Berlin",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
@@ -125,12 +95,6 @@
     "local": "Dynamo Dresden",
     "visita": "Energie Cottbus",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Roma (W)",
-    "visita": "Inter (W)",
-    "tv": "DGO · DSports 2",
     "fuentes": "fotmob"
    },
    {

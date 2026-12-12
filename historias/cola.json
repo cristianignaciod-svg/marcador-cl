@@ -1,151 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401933761",
-  "creado": "2026-11-22T21:00:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/arg1-river-plate-lanus.png"
-  ],
-  "titulo": "River Plate 3–1 Lanús",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18345668614277650",
-  "publicado": "2026-11-23T00:01:12+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850698",
-  "creado": "2026-11-22T22:57:57-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chi1-deportes-limache-la-serena.png"
-  ],
-  "titulo": "Deportes Limache 1–2 La Serena",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17955539805302831",
-  "publicado": "2026-11-23T01:58:25+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "chi.1:2026-11-20",
-  "creado": "2026-11-22T23:08:11-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/chi1-20261120-1.png",
-   "historias/img/2026-11-22/chi1-20261120-2.png"
-  ],
-  "titulo": "chi.1 20 al 22 de noviembre",
-  "liga": "chi.1",
-  "fase": "",
-  "rango": "20 al 22 de noviembre",
-  "partidos": [
-   {
-    "dia": "Vie 20",
-    "local": "Cobresal",
-    "visita": "Audax Italiano",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "dia": "Vie 20",
-    "local": "Palestino",
-    "visita": "Unión La Calera",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Coquimbo Unido",
-    "visita": "Everton",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "O'Higgins",
-    "visita": "U. de Chile",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 21",
-    "local": "Universidad de Concepción",
-    "visita": "Ñublense",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Huachipato",
-    "visita": "Deportes Concepción",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Colo-Colo",
-    "visita": "U. Católica",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 22",
-    "local": "Deportes Limache",
-    "visita": "La Serena",
-    "gl": 1,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Clásico con sello albo! 🔥 Colo-Colo le pasó por encima a la UC con un contundente 3-0.\nLa U también hizo la pega: ganó 1-0 de visita a O'Higgins.\nY partidazo en Concepción: Ñublense le ganó 3-2 a la U. de Concepción como visita.\n¿Qué resultado te sorprendió más este fin de semana? 👇\n\n#MarcadorCL #Futbol #CampeonatoNacional #FutbolChileno #LigaDePrimera",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17973612488961430",
-  "publicado": "2026-11-23T22:40:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401933762",
-  "creado": "2026-11-23T00:16:01-03:00",
-  "archivos": [
-   "historias/img/2026-11-22/arg1-instituto-cordoba-huracan.png"
-  ],
-  "titulo": "Instituto (Córdoba) 2–1 Huracán",
-  "liga": "arg.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ACeLipmCvr-RsG0lko8y_Ew\"}}",
-  "intentos": 1,
-  "ig_id": "17992481049111344",
-  "publicado": "2026-11-23T03:26:20+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-23",
-  "creado": "2026-11-23T09:28:13-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/agenda-2026-11-23-1.png"
-  ],
-  "titulo": "Hoy se juega (2 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "17914321518483348",
-  "publicado": "2026-11-23T12:28:47+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882802",
-  "creado": "2026-11-23T19:10:11-03:00",
-  "archivos": [
-   "historias/img/2026-11-23/esp1-levante-elche.png"
-  ],
-  "titulo": "Levante 1–1 Elche",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18035324216909347",
-  "publicado": "2026-11-23T22:10:34+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879237",
   "creado": "2026-11-23T19:10:11-03:00",
   "archivos": [
@@ -5320,5 +5175,71 @@
   "enviado": true,
   "ig_id": "18259001017309104",
   "publicado": "2026-12-12T16:23:27+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879206",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/eng1-fulham-brentford.png"
+  ],
+  "titulo": "Fulham 0–2 Brentford",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878744",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/eng1-ipswich-newcastle.png"
+  ],
+  "titulo": "Ipswich 0–3 Newcastle",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878743",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/eng1-liverpool-leeds.png"
+  ],
+  "titulo": "Liverpool 0–0 Leeds",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884709",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ger1-borussia-dortmund-f-c-augsburgo.png"
+  ],
+  "titulo": "Borussia Dortmund 4–2 F. C. Augsburgo",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884701",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ger1-sc-paderborn-07-sv-elversberg.png"
+  ],
+  "titulo": "SC Paderborn 07 1–4 SV Elversberg",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884708",
+  "creado": "2026-12-12T14:03:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-12/ger1-vfb-stuttgart-1-fc-union-berlin.png"
+  ],
+  "titulo": "VfB Stuttgart 2–1 1. FC Union Berlin",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

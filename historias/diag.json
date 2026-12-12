@@ -13,9 +13,9 @@
    "401882769 STATUS_SCHEDULED 2026-12-13T20:00Z"
   ],
   "eng.1": [
-   "401879206 STATUS_SECOND_HALF 2026-12-12T15:00Z",
-   "401878744 STATUS_SECOND_HALF 2026-12-12T15:00Z",
-   "401878743 STATUS_SECOND_HALF 2026-12-12T15:00Z",
+   "401879206 STATUS_FULL_TIME 2026-12-12T15:00Z",
+   "401878744 STATUS_FULL_TIME 2026-12-12T15:00Z",
+   "401878743 STATUS_FULL_TIME 2026-12-12T15:00Z",
    "401878742 STATUS_SCHEDULED 2026-12-12T17:30Z",
    "401878746 STATUS_SCHEDULED 2026-12-13T14:00Z",
    "401878745 STATUS_SCHEDULED 2026-12-13T14:00Z",
@@ -37,7 +37,7 @@
   "ita.1": [
    "401874775 STATUS_FULL_TIME 2026-12-11T19:45Z",
    "401874820 STATUS_FULL_TIME 2026-12-12T14:00Z",
-   "401874982 STATUS_SCHEDULED 2026-12-12T17:00Z",
+   "401874982 STATUS_FIRST_HALF 2026-12-12T17:00Z",
    "401874821 STATUS_SCHEDULED 2026-12-12T19:45Z"
   ],
   "fra.1": [
@@ -52,17 +52,6 @@
    "401938808 STATUS_SCHEDULED 2026-12-12T22:00Z"
   ]
  },
- "cruce": {
-  "ger.1:401884709": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ger.1:401884701": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ger.1:401884708": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
  "canales": {
   "redgol": 0,
   "fotmob": 31,
@@ -73,6 +62,8 @@
  "tablas_web": {
   "esp.1": "Villarreal: ESPN 21 pts/15 PJ, FotMob 24 pts/16 PJ",
   "eng.1": "Liverpool: ESPN 25 pts/14 PJ, FotMob 26 pts/15 PJ",
-  "ger.1": "Borussia Dortmund: ESPN 27 pts/12 PJ, FotMob 30 pts/13 PJ"
+  "ger.1": "Borussia Dortmund: ESPN 27 pts/12 PJ, FotMob 30 pts/13 PJ",
+  "ita.1": "Lecce: ESPN 13 pts/14 PJ, FotMob 14 pts/15 PJ",
+  "fra.1": "PSG: ESPN 32 pts/13 PJ, FotMob 35 pts/14 PJ"
  }
 }
