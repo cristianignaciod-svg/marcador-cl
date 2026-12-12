@@ -96,7 +96,7 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -109,11 +109,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:16",
+       "long": "84:25",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -275,13 +275,13 @@
       "name": "Manchester City",
       "shortName": "Man City",
       "id": 8456,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -294,11 +294,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "3 - 3",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:04",
+       "long": "84:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -472,13 +472,13 @@
       "name": "Borussia Mönchengladbach",
       "shortName": "M'gladbach",
       "id": 9788,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "id": 9810,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-12T17:30:00.000Z",
@@ -491,11 +491,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "57:22",
+       "long": "87:31",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -572,19 +572,16 @@
        "secondHalfStarted": "12.12.2026 19:04:52"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:25",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
