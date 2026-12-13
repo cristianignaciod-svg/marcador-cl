@@ -136,16 +136,19 @@
        "secondHalfStarted": "13.12.2026 17:21:14"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "90‎’‎",
+       "shortKey": "",
+       "long": "89:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -349,9 +352,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "45:31",
+       "long": "35:17",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -459,9 +462,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "46:08",
+       "long": "35:55",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -607,9 +610,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "17‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "16:03",
+       "long": "5:51",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
