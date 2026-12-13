@@ -178,10 +178,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "42‎’‎",
+       "shortKey": "",
+       "long": "41:23",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -348,7 +348,7 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 6
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
@@ -361,11 +361,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 6",
+      "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "94‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "93:07",
+       "long": "83:03",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -468,16 +468,19 @@
        "secondHalfStarted": "13.12.2026 18:33:38"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "87‎’‎",
+       "shortKey": "",
+       "long": "86:35",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -620,9 +623,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "59‎’‎",
        "shortKey": "",
-       "long": "68:44",
+       "long": "58:37",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
