@@ -628,10 +628,26 @@
        "color": "#81D6AC"
       },
       {
+       "equipo": "Athletic",
+       "largo": "Athletic Club",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+       "pos": 6,
+       "pj": 16,
+       "g": 6,
+       "e": 6,
+       "p": 4,
+       "gf": 26,
+       "gc": 17,
+       "dg": 9,
+       "pts": 24,
+       "zona": "Europa League",
+       "color": "#c6d1e0"
+      },
+      {
        "equipo": "Villarreal",
        "largo": "Villarreal",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-       "pos": 6,
+       "pos": 7,
        "pj": 16,
        "g": 7,
        "e": 3,
@@ -640,22 +656,6 @@
        "gc": 20,
        "dg": 6,
        "pts": 24,
-       "zona": "Europa League",
-       "color": "#c6d1e0"
-      },
-      {
-       "equipo": "Athletic",
-       "largo": "Athletic Club",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-       "pos": 7,
-       "pj": 15,
-       "g": 6,
-       "e": 5,
-       "p": 4,
-       "gf": 25,
-       "gc": 16,
-       "dg": 9,
-       "pts": 23,
        "zona": "Conference League qualifying",
        "color": "#B2BFD0"
       },
@@ -708,10 +708,26 @@
        "color": "##c6d1e0"
       },
       {
+       "equipo": "Deportivo",
+       "largo": "Deportivo La Coruña",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+       "pos": 11,
+       "pj": 16,
+       "g": 4,
+       "e": 7,
+       "p": 5,
+       "gf": 20,
+       "gc": 24,
+       "dg": -4,
+       "pts": 19,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Osasuna",
        "largo": "Osasuna",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-       "pos": 11,
+       "pos": 12,
        "pj": 15,
        "g": 5,
        "e": 4,
@@ -720,22 +736,6 @@
        "gc": 24,
        "dg": -8,
        "pts": 19,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Deportivo",
-       "largo": "Deportivo La Coruña",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-       "pos": 12,
-       "pj": 15,
-       "g": 4,
-       "e": 6,
-       "p": 5,
-       "gf": 19,
-       "gc": 23,
-       "dg": -4,
-       "pts": 18,
        "zona": null,
        "color": null
       },
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T12:45-03:00",
+   "actualizado": "2026-12-13T15:05-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Athletic: ESPN 23 pts/15 PJ, FotMob 24 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
