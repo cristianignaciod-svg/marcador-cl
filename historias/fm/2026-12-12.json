@@ -756,18 +756,26 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-12T22:00:00Z",
-      "timezone": "UTC",
-      "finished": true,
+      "utcTime": "2026-12-12T22:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "12.12.2026 23:01:35",
+       "secondHalfStarted": "13.12.2026 00:06:12",
+       "firstExtraHalfStarted": "13.12.2026 01:03:20"
+      },
+      "periodLength": 45,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "0 - 0",
-      "reason": {
-       "short": "Pen",
-       "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
+      "liveTime": {
+       "short": "105‎’‎",
+       "shortKey": "",
+       "long": "104:58",
+       "longKey": "",
+       "maxTime": 105,
+       "basePeriod": 105,
+       "addedTime": 0
       }
      },
      "leagueId": 112
