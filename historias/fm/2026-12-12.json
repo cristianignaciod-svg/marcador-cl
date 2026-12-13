@@ -746,29 +746,19 @@
      "home": {
       "name": "Rosario Central",
       "shortName": "Rosario Central",
-      "id": 10084,
-      "score": 0
+      "id": 10084
      },
      "away": {
       "name": "River Plate",
       "shortName": "River Plate",
-      "id": 10076,
-      "score": 0
+      "id": 10076
      },
      "status": {
       "utcTime": "2026-12-12T22:00:00Z",
       "timezone": "UTC",
-      "finished": true,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "0 - 0",
-      "reason": {
-       "short": "Pen",
-       "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
-      }
+      "finished": false
      },
      "leagueId": 112
     }
