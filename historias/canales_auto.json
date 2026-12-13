@@ -110,12 +110,6 @@
     "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Atlético Madrid",
-    "visita": "Valencia",
-    "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Real Sociedad",
     "visita": "Getafe",
     "tv": "DSports · DGO",
@@ -131,24 +125,6 @@
     "local": "Spain U17",
     "visita": "Italy U17",
     "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Bochum",
-    "visita": "FC Heidenheim",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Greuther Fürth",
-    "visita": "Wolfsburg",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "VfL Osnabrück",
-    "visita": "St. Pauli",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
