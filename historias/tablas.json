@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Atlético: ESPN 34 pts/16 PJ, FotMob 35 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1211,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Arsenal: ESPN 31 pts/14 PJ, FotMob 34 pts/15 PJ"
+   "pendiente": "Arsenal: ESPN 31 pts/14 PJ, FotMob 32 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -4171,7 +4172,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Inter: ESPN 33 pts/14 PJ, FotMob 34 pts/15 PJ"
+   "pendiente": "Inter: ESPN 33 pts/14 PJ, FotMob 33 pts/15 PJ"
   }
  },
  "orden": [

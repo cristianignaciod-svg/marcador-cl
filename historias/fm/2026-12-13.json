@@ -207,7 +207,7 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "AFC Bournemouth",
@@ -226,11 +226,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "57:55",
+       "long": "47:43",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -268,9 +268,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "56:15",
+       "long": "46:03",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -293,7 +293,7 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
@@ -306,11 +306,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "56‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "55:46",
+       "long": "45:34",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -407,9 +407,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "45:33",
+       "long": "35:23",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -523,7 +523,7 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Torino",
@@ -542,11 +542,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 2",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "57:47",
+       "long": "47:39",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -645,9 +645,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "56:36",
+       "long": "46:28",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
