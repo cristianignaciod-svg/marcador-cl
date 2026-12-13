@@ -4918,7 +4918,9 @@
   ],
   "titulo": "Coventry 0–6 Aston Villa",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18150840868572560",
+  "publicado": "2026-12-13T18:56:13+00:00"
  },
  {
   "tipo": "historia",
@@ -4929,7 +4931,9 @@
   ],
   "titulo": "TSG Hoffenheim 3–1 Bayern",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18137608225744021",
+  "publicado": "2026-12-13T18:56:13+00:00"
  },
  {
   "tipo": "historia",
@@ -4940,6 +4944,8 @@
   ],
   "titulo": "Parma 1–0 Fiorentina",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18090404582707497",
+  "publicado": "2026-12-13T18:56:13+00:00"
  }
 ]
