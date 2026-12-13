@@ -21,7 +21,7 @@
    "401878745 STATUS_FULL_TIME 2026-12-13T14:00Z",
    "401878741 STATUS_FULL_TIME 2026-12-13T14:00Z",
    "401879208 STATUS_FULL_TIME 2026-12-13T16:30Z",
-   "401879207 STATUS_FIRST_HALF 2026-12-13T19:00Z",
+   "401879207 STATUS_IN_PROGRESS 2026-12-13T19:00Z",
    "401879205 STATUS_SCHEDULED 2026-12-14T20:00Z"
   ],
   "uefa.champions": [],
@@ -70,7 +70,7 @@
  },
  "tablas_web": {
   "esp.1": "Real Sociedad: ESPN 22 pts/16 PJ, FotMob 25 pts/17 PJ",
-  "ger.1": "Leverkusen: ESPN 25 pts/12 PJ, FotMob 26 pts/13 PJ",
-  "ita.1": "Fiorentina: ESPN 12 pts/14 PJ, FotMob 12 pts/15 PJ"
+  "eng.1": "Man. United: ESPN 11 pts/14 PJ, FotMob 28 pts/15 PJ",
+  "ger.1": "Leverkusen: ESPN 25 pts/12 PJ, FotMob 28 pts/13 PJ"
  }
 }
