@@ -69,9 +69,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "38‎’‎",
+       "short": "28‎’‎",
        "shortKey": "",
-       "long": "37:48",
+       "long": "27:19",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -209,7 +209,7 @@
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Osasuna",
@@ -228,11 +228,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "77‎’‎",
+       "short": "67‎’‎",
        "shortKey": "",
-       "long": "76:42",
+       "long": "66:13",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -703,9 +703,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "94‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "93:58",
+       "long": "83:29",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -826,9 +826,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "93‎’‎",
+       "short": "82‎’‎",
        "shortKey": "",
-       "long": "92:12",
+       "long": "81:44",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -871,10 +871,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "49‎’‎",
+       "shortKey": "",
+       "long": "48:20",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
