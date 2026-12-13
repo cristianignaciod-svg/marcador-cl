@@ -1,1 +1,99 @@
-[]
+[
+ {
+  "id": "ita1-lazio-as-roma",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Lazio",
+  "visita": "AS Roma",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Tijjani Noslin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "31'",
+    "jugador": "Donyell Malen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "73'",
+    "jugador": "Mattia Zaccagni",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "39'",
+    "jugador": "Paulo Dybala",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "42'",
+    "jugador": "Diogo Leite",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+6'",
+    "jugador": "Leonardo Balerdi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "46'",
+    "jugador": "Evan Ndicka",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "71'",
+    "jugador": "Mile Svilar",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Mario Hermoso",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "84'",
+    "jugador": "Oliver Provstgaard",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Nicolò Rovella",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Santiago Castro",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Luca Pellegrini",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

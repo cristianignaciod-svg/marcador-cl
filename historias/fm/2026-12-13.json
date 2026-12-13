@@ -83,13 +83,13 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Valencia",
       "shortName": "Valencia",
       "id": 10267,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-13T13:00:00.000Z",
@@ -101,12 +101,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:26",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -447,19 +447,16 @@
        "secondHalfStarted": "13.12.2026 13:40:04"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "92‎’‎",
-       "shortKey": "",
-       "long": "91:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
