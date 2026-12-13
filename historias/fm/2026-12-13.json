@@ -82,35 +82,22 @@
      "home": {
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
-      "id": 9906,
-      "score": 1
+      "id": 9906
      },
      "away": {
       "name": "Valencia",
       "shortName": "Valencia",
-      "id": 10267,
-      "score": 0
+      "id": 10267
      },
      "status": {
       "utcTime": "2026-12-13T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 14:01:55"
+       "firstHalfStarted": "13.12.2026 14:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:26",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     },
@@ -432,7 +419,7 @@
       "name": "Lazio",
       "shortName": "Lazio",
       "id": 8543,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Roma",
@@ -451,11 +438,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "92‎’‎",
+       "short": "53‎’‎",
        "shortKey": "",
-       "long": "91:21",
+       "long": "52:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
