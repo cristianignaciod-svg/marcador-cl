@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Real Sociedad: ESPN 22 pts/16 PJ, FotMob 25 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1817,7 +1818,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Marseille: ESPN 24 pts/13 PJ, FotMob 25 pts/14 PJ"
   },
   "arg.1": {
    "nombre": "Liga Profesional",
@@ -4169,7 +4171,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Milan: ESPN 33 pts/14 PJ, FotMob 34 pts/15 PJ"
   }
  },
  "orden": [
