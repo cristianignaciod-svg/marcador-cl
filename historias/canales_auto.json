@@ -59,7 +59,7 @@
     "local": "Deportivo La Coruña",
     "visita": "Athletic Club",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lazio",
@@ -125,12 +125,6 @@
     "local": "Spain U17",
     "visita": "Italy U17",
     "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "AZ Alkmaar",
-    "visita": "NEC Nijmegen",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
