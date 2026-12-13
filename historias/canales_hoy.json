@@ -1,63 +1,37 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "fuentes": [
-  "https://redgol.cl/internacional/rosario-central-vs-river-plate-hora-y-donde-ver-en-vivo-a-vicente-pizarro-en-la-final-del-clausura-de-argentina",
-  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-rosario-central-de-vicente-pizarro-vs-river-plate-por-la-final-del-torneo-clausura-de-argentina/",
-  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-manchester-city-vs-chelsea-por-la-premier-league/",
-  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-liverpool-vs-leeds-united-por-la-premier-league/",
-  "https://www.alairelibre.cl/futbol/ipswich-vs-newcastle-horario-donde-ver-premier-league-2026/",
+  "https://redgol.cl/colocolo/colo-colo-vs-universidad-de-chile-cuando-y-a-que-hora-se-juega-la-final-de-copa-chile-2026",
+  "https://www.t13.cl/noticia/deportes13/tv-donde-ver-vivo-final-copa-chile-2026-colo-colo-universidad-chile-11-12-2026",
+  "https://www.chilevision.cl/chv-deportes/futbol-chileno/final-copa-chile-cuando-y-a-que-hora-juegan-colo-colo-y-u-de-chile/",
+  "https://redgol.cl/chile/san-luis-vs-deportes-antofagasta-confirman-fecha-y-horario-para-final-de-la-liguilla",
+  "https://www.t13.cl/noticia/deportes13/tv-ver-vivo-final-liguilla-ascenso-san-luis-deportes-antofagasta-11-12-2026",
   "https://www.alairelibre.cl/futbol/copa-chile/partidos-chilenos-tv-fin-de-semana-12-13-diciembre/",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-man-city-vs-chelsea-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-liverpool-vs-leeds-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-ipswich-town-vs-newcastle-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/laliga/donde-ver-en-vivo-malaga-vs-barcelona-por-la-jornada-17-de-la-laliga-tv-y-streaming-online",
-  "https://tecache.cl/futbol/barcelona-visita-al-malaga-cuando-juegan-y-donde-ver-en-vivo-por-laliga",
-  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-real-betis-vs-racing-de-santander-en-tv-y-streaming/",
-  "https://bolavip.com/laliga/donde-ver-en-vivo-betis-vs-racing-de-santander-por-la-jornada-16-de-la-laliga-tv-y-streaming-online"
+  "https://www.espn.cl/futbol/nota/_/id/15511528/partidos-de-hoy-fixture-calendario-fecha-horarios-donde-ver-futbol-disney-plus",
+  "https://bolavip.com/premier-league/donde-ver-en-vivo-arsenal-vs-bournemouth-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
+  "https://bolavip.com/premier-league/donde-ver-en-vivo-crystal-palace-vs-manchester-united-por-la-jornada-15-de-la-premier-league-tv-y-streaming-online",
+  "https://bolavip.com/bundesliga/donde-ver-en-vivo-hoffenheim-vs-bayern-por-la-jornada-13-de-la-bundesliga-tv-y-streaming-online",
+  "https://bolavip.com/bundesliga/donde-ver-en-vivo-werder-bremen-vs-leverkusen-por-la-jornada-13-de-la-bundesliga-tv-y-streaming-online"
  ],
  "partidos": [
-  {
-   "local": "Rosario Central",
-   "visita": "River Plate",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Man. City",
-   "visita": "Chelsea",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Liverpool",
-   "visita": "Leeds",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Ipswich",
-   "visita": "Newcastle",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Málaga",
-   "visita": "Barcelona",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Real Betis",
-   "visita": "Racing Santander",
-   "tv": "ESPN 2 · Disney+ Premium",
-   "verificado": "2_fuentes"
-  }
+  {"local": "Colo Colo", "visita": "Universidad de Chile", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
+  {"local": "San Luis", "visita": "Antofagasta", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
+  {"local": "Arsenal", "visita": "Bournemouth", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Crystal Palace", "visita": "Man. United", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Hoffenheim", "visita": "Bayern Munich", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Werder Bremen", "visita": "Bayer Leverkusen", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Brighton", "visita": "Everton", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Sunderland", "visita": "Nottm Forest", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Coventry", "visita": "Aston Villa", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Deportivo La Coruña", "visita": "Athletic Club", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Lazio", "visita": "Roma", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Inter", "visita": "Torino", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Parma", "visita": "Fiorentina", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Napoli", "visita": "AC Milan", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Mainz", "visita": "Freiburg", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Lorient", "visita": "Lille", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Rennes", "visita": "Monaco", "tv": "Disney+ Premium", "verificado": "una_fuente"},
+  {"local": "Lyon", "visita": "Marseille", "tv": "Disney+ Premium", "verificado": "una_fuente"}
  ],
- "conflictos": [
-  {
-   "local": "Málaga",
-   "visita": "Barcelona",
-   "detalle": "Señal ESPN no publicada: Bolavip dice ESPN 2, Te Caché dice ESPN; ambas coinciden en Disney+ Premium"
-  }
- ]
+ "conflictos": []
 }
