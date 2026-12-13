@@ -174,16 +174,19 @@
        "secondHalfStarted": "13.12.2026 19:39:23"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "93‎’‎",
+       "shortKey": "",
+       "long": "92:14",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -378,7 +381,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Manchester United",
@@ -396,11 +399,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "37‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "36:05",
+       "long": "26:20",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
