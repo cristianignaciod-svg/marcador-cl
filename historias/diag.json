@@ -69,6 +69,9 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Atlético: ESPN 34 pts/16 PJ, FotMob 35 pts/17 PJ"
+  "esp.1": "Atlético: ESPN 34 pts/16 PJ, FotMob 35 pts/17 PJ",
+  "eng.1": "Arsenal: ESPN 31 pts/14 PJ, FotMob 32 pts/15 PJ",
+  "ita.1": "Inter: ESPN 33 pts/14 PJ, FotMob 34 pts/15 PJ",
+  "fra.1": "Lille: ESPN 22 pts/13 PJ, FotMob 23 pts/14 PJ"
  }
 }
