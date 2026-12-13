@@ -568,14 +568,14 @@
        "largo": "Real Madrid",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
        "pos": 2,
-       "pj": 16,
-       "g": 12,
+       "pj": 17,
+       "g": 13,
        "e": 1,
        "p": 3,
-       "gf": 39,
+       "gf": 44,
        "gc": 14,
-       "dg": 25,
-       "pts": 37,
+       "dg": 30,
+       "pts": 40,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -728,13 +728,13 @@
        "largo": "Osasuna",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
        "pos": 12,
-       "pj": 15,
+       "pj": 16,
        "g": 5,
        "e": 4,
-       "p": 6,
+       "p": 7,
        "gf": 16,
-       "gc": 24,
-       "dg": -8,
+       "gc": 29,
+       "dg": -13,
        "pts": 19,
        "zona": null,
        "color": null
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T17:05-03:00",
+   "actualizado": "2026-12-13T19:37-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Real Madrid: ESPN 37 pts/16 PJ, FotMob 40 pts/17 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
