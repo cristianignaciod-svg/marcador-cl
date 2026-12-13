@@ -69,9 +69,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "17‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "16:39",
+       "long": "5:25",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -209,7 +209,7 @@
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Osasuna",
@@ -220,22 +220,21 @@
      "status": {
       "utcTime": "2026-12-13T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 21:02:27",
-       "secondHalfStarted": "13.12.2026 22:05:54"
+       "firstHalfStarted": "13.12.2026 21:02:27"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "56‎’‎",
-       "shortKey": "",
-       "long": "55:33",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -703,9 +702,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "73‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "72:49",
+       "long": "61:35",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -826,9 +825,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "72‎’‎",
+       "short": "60‎’‎",
        "shortKey": "",
-       "long": "71:03",
+       "long": "59:50",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -851,7 +850,7 @@
       "name": "USA",
       "shortName": "USA",
       "id": 6713,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Jamaica",
@@ -869,11 +868,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "38‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "37:36",
+       "long": "26:23",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,

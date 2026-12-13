@@ -83,7 +83,7 @@
     "local": "Napoli",
     "visita": "AC Milan",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Mainz",
@@ -107,7 +107,13 @@
     "local": "Lyon",
     "visita": "Marseille",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Real Madrid",
+    "visita": "Osasuna",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
    },
    {
     "local": "Alianza Lima",
