@@ -29,7 +29,7 @@
     "local": "Hoffenheim",
     "visita": "Bayern Munich",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Werder Bremen",
@@ -53,7 +53,7 @@
     "local": "Coventry",
     "visita": "Aston Villa",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Deportivo La Coruña",
@@ -101,7 +101,7 @@
     "local": "Rennes",
     "visita": "Monaco",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Lyon",
@@ -122,12 +122,6 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Spain U17",
-    "visita": "Italy U17",
-    "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Ajax",
     "visita": "Cambuur",
     "tv": "Disney+ Premium",
@@ -143,12 +137,6 @@
     "local": "FC Porto",
     "visita": "Estrela da Amadora",
     "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Fenerbahçe",
-    "visita": "Trabzonspor",
-    "tv": "ESPN 7 · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ],
