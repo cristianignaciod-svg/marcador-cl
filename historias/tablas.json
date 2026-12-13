@@ -1211,7 +1211,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Man. United: ESPN 11 pts/14 PJ, FotMob 28 pts/15 PJ"
+   "pendiente": "Aston Villa: ESPN 19 pts/14 PJ, FotMob 22 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1515,7 +1515,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Leverkusen: ESPN 25 pts/12 PJ, FotMob 28 pts/13 PJ"
+   "pendiente": "Bayern: ESPN 26 pts/12 PJ, FotMob 26 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,7 +4170,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Fiorentina: ESPN 12 pts/14 PJ, FotMob 12 pts/15 PJ"
   }
  },
  "orden": [
