@@ -158,7 +158,7 @@
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
       "id": 8560,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Getafe",
@@ -168,24 +168,22 @@
      },
      "status": {
       "utcTime": "2026-12-13T17:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "13.12.2026 18:33:49",
        "secondHalfStarted": "13.12.2026 19:39:23"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "62‎’‎",
-       "shortKey": "",
-       "long": "61:20",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -379,22 +377,35 @@
      "home": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
-      "id": 9826
+      "id": 9826,
+      "score": 1
      },
      "away": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T19:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 20:00:00"
+       "firstHalfStarted": "13.12.2026 20:00:18"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "37‎’‎",
+       "shortKey": "",
+       "long": "36:05",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -494,7 +505,7 @@
       "name": "Bayer Leverkusen",
       "shortName": "Leverkusen",
       "id": 8178,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-13T18:30:00.000Z",
@@ -506,12 +517,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:30",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0

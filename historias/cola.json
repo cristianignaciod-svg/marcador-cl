@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401933757",
-  "creado": "2026-11-25T23:01:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-25/arg1-boca-juniors-independiente-rivadavia.png"
-  ],
-  "titulo": "Boca Juniors 2–0 Independiente Rivadavia",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18134780641773030",
-  "publicado": "2026-11-26T02:02:06+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "agenda:2026-11-26",
   "creado": "2026-11-26T09:23:06-03:00",
   "archivos": [
@@ -4947,5 +4934,16 @@
   "enviado": true,
   "ig_id": "18090404582707497",
   "publicado": "2026-12-13T18:56:13+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882768",
+  "creado": "2026-12-13T17:05:38-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/esp1-real-sociedad-getafe.png"
+  ],
+  "titulo": "Real Sociedad 2–0 Getafe",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]

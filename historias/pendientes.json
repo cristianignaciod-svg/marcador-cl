@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "esp1-real-sociedad-getafe",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Real Sociedad",
+  "visita": "Getafe",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "36'",
+    "jugador": "Carlos Soler",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "63'",
+    "jugador": "Mikel Oyarzabal",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "17'",
+    "jugador": "Aihen Muñoz",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "32'",
+    "jugador": "Mamadou Sarr",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "32'",
+    "jugador": "Carlos Soler",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Martín Satriano",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "53'",
+    "jugador": "Jon Gorrotxategi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Zaid Romero",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Davinchi",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Luka Sucic",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Nemanja Gudelj",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

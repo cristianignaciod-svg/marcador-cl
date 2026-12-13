@@ -628,10 +628,26 @@
        "color": "#81D6AC"
       },
       {
+       "equipo": "Real Sociedad",
+       "largo": "Real Sociedad",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+       "pos": 6,
+       "pj": 17,
+       "g": 8,
+       "e": 1,
+       "p": 8,
+       "gf": 28,
+       "gc": 34,
+       "dg": -6,
+       "pts": 25,
+       "zona": "Europa League",
+       "color": "#c6d1e0"
+      },
+      {
        "equipo": "Athletic",
        "largo": "Athletic Club",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-       "pos": 6,
+       "pos": 7,
        "pj": 16,
        "g": 6,
        "e": 6,
@@ -640,14 +656,14 @@
        "gc": 17,
        "dg": 9,
        "pts": 24,
-       "zona": "Europa League",
-       "color": "#c6d1e0"
+       "zona": "Conference League qualifying",
+       "color": "#B2BFD0"
       },
       {
        "equipo": "Villarreal",
        "largo": "Villarreal",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 16,
        "g": 7,
        "e": 3,
@@ -656,22 +672,6 @@
        "gc": 20,
        "dg": 6,
        "pts": 24,
-       "zona": "Conference League qualifying",
-       "color": "#B2BFD0"
-      },
-      {
-       "equipo": "Real Sociedad",
-       "largo": "Real Sociedad",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-       "pos": 8,
-       "pj": 16,
-       "g": 7,
-       "e": 1,
-       "p": 8,
-       "gf": 26,
-       "gc": 34,
-       "dg": -8,
-       "pts": 22,
        "zona": null,
        "color": null
       },
@@ -824,13 +824,13 @@
        "largo": "Getafe",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
        "pos": 18,
-       "pj": 15,
+       "pj": 16,
        "g": 3,
        "e": 4,
-       "p": 8,
+       "p": 9,
        "gf": 8,
-       "gc": 24,
-       "dg": -16,
+       "gc": 26,
+       "dg": -18,
        "pts": 13,
        "zona": "Relegation",
        "color": "#FF7F84"
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T15:05-03:00",
+   "actualizado": "2026-12-13T17:05-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Real Sociedad: ESPN 22 pts/16 PJ, FotMob 25 pts/17 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1211,7 +1210,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Aston Villa: ESPN 19 pts/14 PJ, FotMob 22 pts/15 PJ"
+   "pendiente": "Man. United: ESPN 11 pts/14 PJ, FotMob 28 pts/15 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1515,7 +1514,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Bayern: ESPN 26 pts/12 PJ, FotMob 26 pts/13 PJ"
+   "pendiente": "Leverkusen: ESPN 25 pts/12 PJ, FotMob 28 pts/13 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,8 +4169,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Fiorentina: ESPN 12 pts/14 PJ, FotMob 12 pts/15 PJ"
+   ]
   }
  },
  "orden": [
