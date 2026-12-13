@@ -1,0 +1,688 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868178,
+     "home": {
+      "name": "Rayo Vallecano",
+      "shortName": "Rayo Vallecano",
+      "id": 8370
+     },
+     "away": {
+      "name": "Málaga",
+      "shortName": "Málaga",
+      "id": 9864
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868173,
+     "home": {
+      "name": "Celta Vigo",
+      "shortName": "Celta Vigo",
+      "id": 9910
+     },
+     "away": {
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "id": 9906
+     },
+     "status": {
+      "utcTime": "2026-12-20T15:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868171,
+     "home": {
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "id": 9866
+     },
+     "away": {
+      "name": "Elche",
+      "shortName": "Elche",
+      "id": 10268
+     },
+     "status": {
+      "utcTime": "2026-12-20T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868176,
+     "home": {
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "id": 8305
+     },
+     "away": {
+      "name": "Levante",
+      "shortName": "Levante",
+      "id": 8581
+     },
+     "status": {
+      "utcTime": "2026-12-20T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868174,
+     "home": {
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "id": 9783
+     },
+     "away": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "status": {
+      "utcTime": "2026-12-20T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5795568,
+     "home": {
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "id": 10204
+     },
+     "away": {
+      "name": "Ipswich Town",
+      "shortName": "Ipswich",
+      "id": 9902
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5795573,
+     "home": {
+      "name": "Nottingham Forest",
+      "shortName": "Nottm Forest",
+      "id": 10203
+     },
+     "away": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5795574,
+     "home": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "id": 8472
+     },
+     "away": {
+      "name": "Crystal Palace",
+      "shortName": "Crystal Palace",
+      "id": 9826
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5795566,
+     "home": {
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "id": 9825
+     },
+     "away": {
+      "name": "Manchester United",
+      "shortName": "Man United",
+      "id": 10260
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5881264,
+     "home": {
+      "name": "Freiburg",
+      "shortName": "Freiburg",
+      "id": 8358
+     },
+     "away": {
+      "name": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "id": 10269
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5881268,
+     "home": {
+      "name": "Union Berlin",
+      "shortName": "Union Berlin",
+      "id": 8149
+     },
+     "away": {
+      "name": "Hoffenheim",
+      "shortName": "Hoffenheim",
+      "id": 8226
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "14",
+     "roundName": 14,
+     "id": 5881267,
+     "home": {
+      "name": "Schalke 04",
+      "shortName": "Schalke 04",
+      "id": 10189
+     },
+     "away": {
+      "name": "Borussia Mönchengladbach",
+      "shortName": "M'gladbach",
+      "id": 9788
+     },
+     "status": {
+      "utcTime": "2026-12-20T18:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749793,
+     "home": {
+      "name": "Fiorentina",
+      "shortName": "Fiorentina",
+      "id": 8535
+     },
+     "away": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "status": {
+      "utcTime": "2026-12-20T11:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749798,
+     "home": {
+      "name": "Torino",
+      "shortName": "Torino",
+      "id": 9804
+     },
+     "away": {
+      "name": "Cagliari",
+      "shortName": "Cagliari",
+      "id": 8529
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749799,
+     "home": {
+      "name": "Venezia",
+      "shortName": "Venezia",
+      "id": 7881
+     },
+     "away": {
+      "name": "Monza",
+      "shortName": "Monza",
+      "id": 6504
+     },
+     "status": {
+      "utcTime": "2026-12-20T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749795,
+     "home": {
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "id": 10233
+     },
+     "away": {
+      "name": "Udinese",
+      "shortName": "Udinese",
+      "id": 8600
+     },
+     "status": {
+      "utcTime": "2026-12-20T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5749792,
+     "home": {
+      "name": "Atalanta",
+      "shortName": "Atalanta",
+      "id": 8524
+     },
+     "away": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "id": 9875
+     },
+     "status": {
+      "utcTime": "2026-12-20T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 134,
+   "id": 134,
+   "name": "Coupe de France",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839080,
+     "home": {
+      "name": "Castanet US",
+      "shortName": "Castanet US",
+      "id": 293333
+     },
+     "away": {
+      "name": "Marseille",
+      "shortName": "Marseille",
+      "id": 8592
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839100,
+     "home": {
+      "name": "Lyon",
+      "shortName": "Lyon",
+      "id": 9748
+     },
+     "away": {
+      "name": "Nancy",
+      "shortName": "Nancy",
+      "id": 8481
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839105,
+     "home": {
+      "name": "Paris FC",
+      "shortName": "Paris FC",
+      "id": 6379
+     },
+     "away": {
+      "name": "Sochaux",
+      "shortName": "Sochaux",
+      "id": 9874
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839090,
+     "home": {
+      "name": "Sablé FC",
+      "shortName": "Sablé FC",
+      "id": 238967
+     },
+     "away": {
+      "name": "Rennes",
+      "shortName": "Rennes",
+      "id": 9851
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839103,
+     "home": {
+      "name": "Valenciennes",
+      "shortName": "Valenciennes",
+      "id": 9873
+     },
+     "away": {
+      "name": "Lille",
+      "shortName": "Lille",
+      "id": 8639
+     },
+     "status": {
+      "utcTime": "2026-12-20T13:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839088,
+     "home": {
+      "name": "Bressuire",
+      "shortName": "Bressuire",
+      "id": 293303
+     },
+     "away": {
+      "name": "Genets Anglet",
+      "shortName": "Genets Anglet",
+      "id": 2513
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839093,
+     "home": {
+      "name": "FC Fleury 91",
+      "shortName": "FC Fleury 91",
+      "id": 238687
+     },
+     "away": {
+      "name": "Concarneau",
+      "shortName": "Concarneau",
+      "id": 47207
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839076,
+     "home": {
+      "name": "Riviera",
+      "shortName": "Riviera",
+      "id": 2390685
+     },
+     "away": {
+      "name": "Monaco",
+      "shortName": "Monaco",
+      "id": 9829
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839098,
+     "home": {
+      "name": "St Omer",
+      "shortName": "St Omer",
+      "id": 1656
+     },
+     "away": {
+      "name": "Racing Besançon",
+      "shortName": "Racing Besançon",
+      "id": 7785
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839075,
+     "home": {
+      "name": "US Marseille Endoume Catalans",
+      "shortName": "US Marseille Endoume Catalans",
+      "id": 591794
+     },
+     "away": {
+      "name": "Bourg en Bresse Péronnas",
+      "shortName": "Bourg en Bresse Péronnas",
+      "id": 6246
+     },
+     "status": {
+      "utcTime": "2026-12-20T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839096,
+     "home": {
+      "name": "US Reipertswiller",
+      "shortName": "US Reipertswiller",
+      "id": 292125
+     },
+     "away": {
+      "name": "Lens",
+      "shortName": "Lens",
+      "id": 8588
+     },
+     "status": {
+      "utcTime": "2026-12-20T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    }
+   ]
+  }
+ ]
+}

@@ -1,43 +1,5 @@
 {
  "dias": {
-  "2026-12-12": [
-   {
-    "local": "Rosario Central",
-    "visita": "River Plate",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. City",
-    "visita": "Chelsea",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Liverpool",
-    "visita": "Leeds",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Ipswich",
-    "visita": "Newcastle",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Málaga",
-    "visita": "Barcelona",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Real Betis",
-    "visita": "Racing Santander",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-13": [
    {
     "local": "Arsenal",
@@ -222,6 +184,44 @@
    {
     "local": "Fenerbahçe",
     "visita": "Trabzonspor",
+    "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-14": [
+   {
+    "local": "Hull City",
+    "visita": "Tottenham Hotspur",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Espanyol",
+    "visita": "Celta Vigo",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Atalanta",
+    "visita": "Genoa",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Juventus",
+    "visita": "Monza",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Benfica",
+    "visita": "Braga",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Gaziantep FK",
+    "visita": "Beşiktaş",
     "tv": "ESPN 7 · Disney+ Premium",
     "fuentes": "fotmob"
    }
