@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-11-26",
-  "creado": "2026-11-26T09:23:06-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/agenda-2026-11-26-1.png",
-   "historias/img/2026-11-26/agenda-2026-11-26-2.png",
-   "historias/img/2026-11-26/agenda-2026-11-26-3.png"
-  ],
-  "titulo": "Hoy se juega (19 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18136239445765442",
-  "publicado": "2026-11-26T12:23:38+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915519",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-celta-bournemouth.png"
-  ],
-  "titulo": "Celta 1–2 Bournemouth",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18225627724342996",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915517",
   "creado": "2026-11-26T16:43:09-03:00",
   "archivos": [
@@ -4947,5 +4919,27 @@
   "enviado": true,
   "ig_id": "17981061837175323",
   "publicado": "2026-12-13T20:06:11+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879207",
+  "creado": "2026-12-13T18:04:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/eng1-crystal-palace-man-united.png"
+  ],
+  "titulo": "Crystal Palace 2–1 Man. United",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884702",
+  "creado": "2026-12-13T18:04:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/ger1-werder-bremen-leverkusen.png"
+  ],
+  "titulo": "Werder Bremen 0–3 Leverkusen",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

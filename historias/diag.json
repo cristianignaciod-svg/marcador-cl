@@ -60,15 +60,7 @@
    "401938808 STATUS_FINAL_PEN 2026-12-12T22:00Z"
   ],
   "chi.copa_chi": [
-   "401940759 STATUS_SCHEDULED 2026-12-13T21:00Z"
-  ]
- },
- "cruce": {
-  "eng.1:401879207": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ger.1:401884702": [
-   "FotMob aún no lo da por terminado"
+   "401940759 STATUS_FIRST_HALF 2026-12-13T21:00Z"
   ]
  },
  "canales": {
@@ -77,9 +69,9 @@
   "conflictos": []
  },
  "tablas_web": {
+  "esp.1": "Real Madrid: ESPN 37 pts/16 PJ, FotMob 40 pts/17 PJ",
   "eng.1": "Man. United: ESPN 11 pts/14 PJ, FotMob 28 pts/15 PJ",
-  "ger.1": "Leverkusen: ESPN 25 pts/12 PJ, FotMob 28 pts/13 PJ",
   "ita.1": "Milan: ESPN 33 pts/14 PJ, FotMob 34 pts/15 PJ",
-  "fra.1": "Marseille: ESPN 24 pts/13 PJ, FotMob 25 pts/14 PJ"
+  "fra.1": "Marseille: ESPN 24 pts/13 PJ, FotMob 27 pts/14 PJ"
  }
 }

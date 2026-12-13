@@ -1,1 +1,118 @@
-[]
+[
+ {
+  "id": "eng1-crystal-palace-man-united",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Crystal Palace",
+  "visita": "Man. United",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "35'",
+    "jugador": "Jean-Philippe Mateta",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "59'",
+    "jugador": "Jean-Philippe Mateta",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Bryan Mbeumo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "14'",
+    "jugador": "Yéremy Pino",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Bryan Mbeumo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Daichi Kamada",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-werder-bremen-leverkusen",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Werder Bremen",
+  "visita": "Leverkusen",
+  "gl": 0,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "26'",
+    "jugador": "Christian Kofane",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Afonso Moreira",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "88'",
+    "jugador": "Malik Tillman",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "24'",
+    "jugador": "Aleix García",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Marco Friedl",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "78'",
+    "jugador": "Senne Lynen",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Jarell Quansah",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
