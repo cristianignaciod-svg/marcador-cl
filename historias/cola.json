@@ -4965,7 +4965,9 @@
   ],
   "titulo": "Arsenal 4–1 Bournemouth",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18120088226168593",
+  "publicado": "2026-12-13T16:24:39+00:00"
  },
  {
   "tipo": "historia",
@@ -4976,7 +4978,9 @@
   ],
   "titulo": "Brighton 2–1 Everton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18122326250329334",
+  "publicado": "2026-12-13T16:24:39+00:00"
  },
  {
   "tipo": "historia",
@@ -4987,7 +4991,9 @@
   ],
   "titulo": "Sunderland 2–2 Nottingham F.",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18147419788615663",
+  "publicado": "2026-12-13T16:24:39+00:00"
  },
  {
   "tipo": "historia",
@@ -4998,7 +5004,9 @@
   ],
   "titulo": "Inter 3–3 Torino",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18666844399053470",
+  "publicado": "2026-12-13T16:24:39+00:00"
  },
  {
   "tipo": "historia",
@@ -5009,6 +5017,8 @@
   ],
   "titulo": "Lorient 2–0 Lille",
   "liga": "fra.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18131921590859376",
+  "publicado": "2026-12-13T16:24:39+00:00"
  }
 ]
