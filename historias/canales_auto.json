@@ -17,7 +17,7 @@
     "local": "Arsenal",
     "visita": "Bournemouth",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Crystal Palace",
@@ -41,13 +41,13 @@
     "local": "Brighton",
     "visita": "Everton",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Sunderland",
     "visita": "Nottm Forest",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Coventry",
@@ -71,7 +71,7 @@
     "local": "Inter",
     "visita": "Torino",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Parma",
@@ -95,7 +95,7 @@
     "local": "Lorient",
     "visita": "Lille",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Rennes",
@@ -125,12 +125,6 @@
     "local": "Spain U17",
     "visita": "Italy U17",
     "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FC Groningen",
-    "visita": "Feyenoord",
-    "tv": "ESPN 3 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
