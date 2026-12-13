@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "id": "arg1-rosario-central-river-plate",
+  "liga": "arg.1",
+  "fase": "River Plate Gana 4-2 en tiros de penal",
+  "fecha": "2026-12-12",
+  "local": "Rosario Central",
+  "visita": "River Plate",
+  "gl": 0,
+  "gv": 0,
+  "penales": [
+   2,
+   4
+  ],
+  "clasifica": "River Plate",
+  "goles": [],
+  "tarjetas": [
+   {
+    "min": "18'",
+    "jugador": "Agustín Sández",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "Marcos Acuña",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Ignacio Ovando",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
