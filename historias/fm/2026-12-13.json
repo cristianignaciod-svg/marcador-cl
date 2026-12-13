@@ -425,7 +425,7 @@
       "name": "Roma",
       "shortName": "Roma",
       "id": 8686,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-13T11:30:00.000Z",
@@ -437,12 +437,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "15‎’‎",
-       "shortKey": "",
-       "long": "14:20",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
