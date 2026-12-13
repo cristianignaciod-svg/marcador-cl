@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "id": "fra1-stade-rennais-as-monaco",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Stade Rennais",
+  "visita": "AS Mónaco",
+  "gl": 4,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "25'",
+    "jugador": "Eliezer Mayenda",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "29'",
+    "jugador": "Folarin Balogun",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+3'",
+    "jugador": "Esteban Lepaul",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "67'",
+    "jugador": "Folarin Balogun",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "73'",
+    "jugador": "Arnaud Nordin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "78'",
+    "jugador": "Boulaye Dia",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "58'",
+    "jugador": "Eliezer Mayenda",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Adrien Thomasson",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Sadibou Sané",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Edan Diop",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ }
+]
