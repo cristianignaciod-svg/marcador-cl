@@ -1,118 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.champions:401915375",
-  "creado": "2026-11-25T19:15:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-25/uefachampions-shakhtar-donetsk-fenerbahce.png"
-  ],
-  "titulo": "Shakhtar Donetsk 0–1 Fenerbahçe",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "18163157758506688",
-  "publicado": "2026-11-25T22:15:53+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.champions:401915373",
-  "creado": "2026-11-25T19:15:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-25/uefachampions-sporting-cp-man-united.png"
-  ],
-  "titulo": "Sporting CP 2–2 Man. United",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "17959108113274701",
-  "publicado": "2026-11-25T22:15:53+00:00"
- },
- {
-  "tipo": "resumen",
-  "clave": "uefa.champions:2026-11-25",
-  "creado": "2026-11-25T19:37:23-03:00",
-  "archivos": [
-   "historias/img/2026-11-25/uefachampions-20261125-1.png",
-   "historias/img/2026-11-25/uefachampions-20261125-2.png",
-   "historias/img/2026-11-25/uefachampions-20261125-3.png"
-  ],
-  "titulo": "uefa.champions 25 de noviembre",
-  "liga": "uefa.champions",
-  "fase": "",
-  "rango": "25 de noviembre",
-  "partidos": [
-   {
-    "dia": "Mié 25",
-    "local": "Sabah FK",
-    "visita": "Barcelona",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Slavia Prague",
-    "visita": "Villarreal",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Atlético",
-    "visita": "Viking FK",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Club Brujas",
-    "visita": "Liverpool",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Inter",
-    "visita": "VfB Stuttgart",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Lille",
-    "visita": "Bayern",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 25",
-    "local": "PSG",
-    "visita": "AS Roma",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Shakhtar Donetsk",
-    "visita": "Fenerbahçe",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "dia": "Mié 25",
-    "local": "Sporting CP",
-    "visita": "Man. United",
-    "gl": 2,
-    "gv": 2
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡Miércoles de Champions con sorpresa en Francia! 😱 El Lille le ganó 2-1 al Bayern.\nBarcelona se lució con un 4-1 de visita ante Sabah FK y Liverpool goleó 3-0 en Brujas.\nAdemás, PSG y Roma empataron 2-2, igual que Sporting y Man. United.\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #ChampionsLeague #UCL #FutbolEuropeo",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17970849987214215",
-  "publicado": "2026-11-25T23:07:18+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401933757",
   "creado": "2026-11-25T23:01:44-03:00",
   "archivos": [
@@ -5020,5 +4908,38 @@
   "enviado": true,
   "ig_id": "18029168789945955",
   "publicado": "2026-12-13T18:45:59+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879208",
+  "creado": "2026-12-13T15:55:41-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/eng1-coventry-aston-villa.png"
+  ],
+  "titulo": "Coventry 0–6 Aston Villa",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884707",
+  "creado": "2026-12-13T15:55:41-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/ger1-tsg-hoffenheim-bayern.png"
+  ],
+  "titulo": "TSG Hoffenheim 3–1 Bayern",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874761",
+  "creado": "2026-12-13T15:55:41-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/ita1-parma-fiorentina.png"
+  ],
+  "titulo": "Parma 1–0 Fiorentina",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
