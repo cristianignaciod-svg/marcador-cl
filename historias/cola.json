@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.champions:401915376",
-  "creado": "2026-11-25T19:15:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-25/uefachampions-inter-vfb-stuttgart.png"
-  ],
-  "titulo": "Inter 2–0 VfB Stuttgart",
-  "liga": "uefa.champions",
-  "enviado": true,
-  "ig_id": "18648499486017290",
-  "publicado": "2026-11-25T22:15:53+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.champions:401915377",
   "creado": "2026-11-25T19:15:00-03:00",
   "archivos": [
@@ -5020,5 +5007,16 @@
   "enviado": true,
   "ig_id": "18131921590859376",
   "publicado": "2026-12-13T16:24:39+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884706",
+  "creado": "2026-12-13T13:35:49-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/ger1-mainz-sc-freiburg.png"
+  ],
+  "titulo": "Mainz 1–4 SC Freiburg",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

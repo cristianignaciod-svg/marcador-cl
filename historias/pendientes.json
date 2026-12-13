@@ -1,313 +1,78 @@
 [
  {
-  "id": "eng1-arsenal-bournemouth",
-  "liga": "eng.1",
+  "id": "ger1-mainz-sc-freiburg",
+  "liga": "ger.1",
   "fase": "",
   "fecha": "2026-12-13",
-  "local": "Arsenal",
-  "visita": "Bournemouth",
-  "gl": 4,
-  "gv": 1,
+  "local": "Mainz",
+  "visita": "SC Freiburg",
+  "gl": 1,
+  "gv": 4,
   "goles": [
    {
-    "min": "9'",
-    "jugador": "Kai Havertz",
+    "min": "1'",
+    "jugador": "Ransford-Yeboah Königsdörffer",
     "lado": "local",
-    "penal": true,
+    "penal": false,
     "autogol": false
    },
    {
-    "min": "32'",
-    "jugador": "James Hill",
+    "min": "8'",
+    "jugador": "Igor Matanovic",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "52'",
-    "jugador": "Martin Ødegaard",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
-   },
-   {
-    "min": "56'",
-    "jugador": "Bruno Guimarães",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "75'",
-    "jugador": "Martin Ødegaard",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "90+3'",
-    "jugador": "Ryan Christie",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-brighton-everton",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-13",
-  "local": "Brighton",
-  "visita": "Everton",
-  "gl": 2,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "21'",
-    "jugador": "Pascal Gross",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "61'",
-    "jugador": "Charalambos Kostoulas",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "72'",
-    "jugador": "Tyler Dibling",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "39'",
-    "jugador": "Pascal Struijk",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "40'",
-    "jugador": "Jack Grealish",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "59'",
-    "jugador": "Mats Wieffer",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+2'",
-    "jugador": "Charly Alcaraz",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-sunderland-nottingham-f",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-13",
-  "local": "Sunderland",
-  "visita": "Nottingham F.",
-  "gl": 2,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "4'",
-    "jugador": "Wilson Isidor",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "45+2'",
-    "jugador": "Dan Ndoye",
+    "min": "35'",
+    "jugador": "Igor Matanovic",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "52'",
-    "jugador": "Liam Delap",
+    "min": "79'",
+    "jugador": "Niklas Beste",
     "lado": "visita",
     "penal": false,
     "autogol": false
-   },
-   {
-    "min": "61'",
-    "jugador": "Luke O'Nien",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "56'",
-    "jugador": "Luke O'Nien",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "71'",
-    "jugador": "Ousmane Diomande",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "81'",
-    "jugador": "Murillo",
-    "lado": "visita",
-    "tipo": "amarilla"
    },
    {
     "min": "86'",
-    "jugador": "Nordi Mukiele",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+5'",
-    "jugador": "Ibrahim Sangaré",
+    "jugador": "Yuito Suzuki",
     "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "ita1-inter-torino",
-  "liga": "ita.1",
-  "fase": "",
-  "fecha": "2026-12-13",
-  "local": "Inter",
-  "visita": "Torino",
-  "gl": 3,
-  "gv": 3,
-  "goles": [
-   {
-    "min": "8'",
-    "jugador": "Ché Adams",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "14'",
-    "jugador": "Nicolò Barella",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "29'",
-    "jugador": "Rolando Mandragora",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "50'",
-    "jugador": "Lautaro Martínez",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "60'",
-    "jugador": "Giovanni Simeone",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "89'",
-    "jugador": "Lautaro Martínez",
-    "lado": "local",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "84'",
-    "jugador": "Pietro Comuzzo",
-    "lado": "visita",
-    "tipo": "doble"
-   },
-   {
-    "min": "90+2'",
-    "jugador": "Djed Spence",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fra1-lorient-lille",
-  "liga": "fra.1",
-  "fase": "",
-  "fecha": "2026-12-13",
-  "local": "Lorient",
-  "visita": "Lille",
-  "gl": 2,
-  "gv": 0,
-  "goles": [
-   {
-    "min": "84'",
-    "jugador": "Noah Mbamba",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90'",
-    "jugador": "Gabin Bernardeau",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "18'",
-    "jugador": "Ngal'ayel Mukau",
-    "lado": "visita",
-    "tipo": "roja"
-   },
-   {
-    "min": "73'",
-    "jugador": "Alexsandro",
+    "min": "37'",
+    "jugador": "Philipp Lienhart",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "87'",
-    "jugador": "Isaac Cossier",
-    "lado": "visita",
+    "min": "39'",
+    "jugador": "Nadiem Amiri",
+    "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "90+2'",
-    "jugador": "Gabin Bernardeau",
+    "min": "42'",
+    "jugador": "Silvan Widmer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Fabio Gruber",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Anthony Caci",
     "lado": "local",
     "tipo": "amarilla"
    }
