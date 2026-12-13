@@ -1,1 +1,162 @@
-[]
+[
+ {
+  "id": "esp1-real-madrid-osasuna",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Real Madrid",
+  "visita": "Osasuna",
+  "gl": 5,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "23'",
+    "jugador": "Kylian Mbappé",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Bernardo Silva",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "69'",
+    "jugador": "Arda Güler",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "77'",
+    "jugador": "Vinícius Júnior",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Carlos Espí",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "20'",
+    "jugador": "Raúl Moro",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "27'",
+    "jugador": "Valentin Rosier",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Álvaro Carreras",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ita1-napoli-milan",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Napoli",
+  "visita": "Milan",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "46'",
+    "jugador": "Christian Pulisic",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "52'",
+    "jugador": "Scott McTominay",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "73'",
+    "jugador": "Mathías Olivera",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Luka Modric",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Gonçalo Ramos",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fra1-lyon-marseille",
+  "liga": "fra.1",
+  "fase": "",
+  "fecha": "2026-12-13",
+  "local": "Lyon",
+  "visita": "Marseille",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "18'",
+    "jugador": "Amine Gouiri",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "27'",
+    "jugador": "Zachary Athekame",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Amine Gouiri",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "33'",
+    "jugador": "Nicolás Tagliafico",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

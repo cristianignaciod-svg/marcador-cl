@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915517",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-dinamo-zagreb-leverkusen.png"
-  ],
-  "titulo": "Dinamo Zagreb 0–2 Leverkusen",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17911434495669375",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915507",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-marseille-levski-sofia.png"
-  ],
-  "titulo": "Marseille 1–0 Levski Sofia",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18119452661589749",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915521",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-olympiacos-milan.png"
-  ],
-  "titulo": "Olympiacos 2–4 Milan",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18117278615177204",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915520",
   "creado": "2026-11-26T16:43:09-03:00",
   "archivos": [
@@ -4947,5 +4908,38 @@
   "enviado": true,
   "ig_id": "18405324241202925",
   "publicado": "2026-12-13T21:06:18+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882769",
+  "creado": "2026-12-13T19:47:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/esp1-real-madrid-osasuna.png"
+  ],
+  "titulo": "Real Madrid 5–0 Osasuna",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875028",
+  "creado": "2026-12-13T19:47:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/ita1-napoli-milan.png"
+  ],
+  "titulo": "Napoli 1–1 Milan",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.1:401876368",
+  "creado": "2026-12-13T19:47:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/fra1-lyon-marseille.png"
+  ],
+  "titulo": "Lyon 1–2 Marseille",
+  "liga": "fra.1",
+  "enviado": false
  }
 ]
