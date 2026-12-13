@@ -55,7 +55,7 @@
       "name": "Universidad de Chile",
       "shortName": "Universidad de Chile",
       "id": 6310,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-13T21:00:00.000Z",
@@ -67,11 +67,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "6‎’‎",
+       "short": "38‎’‎",
        "shortKey": "",
-       "long": "5:25",
+       "long": "37:48",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -209,7 +209,7 @@
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Osasuna",
@@ -220,21 +220,22 @@
      "status": {
       "utcTime": "2026-12-13T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 21:02:27"
+       "firstHalfStarted": "13.12.2026 21:02:27",
+       "secondHalfStarted": "13.12.2026 22:05:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "77‎’‎",
+       "shortKey": "",
+       "long": "76:42",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -702,9 +703,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "94‎’‎",
        "shortKey": "",
-       "long": "61:35",
+       "long": "93:58",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -825,9 +826,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "60‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "59:50",
+       "long": "92:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -850,7 +851,7 @@
       "name": "USA",
       "shortName": "USA",
       "id": 6713,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Jamaica",
@@ -868,12 +869,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "27‎’‎",
-       "shortKey": "",
-       "long": "26:23",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0

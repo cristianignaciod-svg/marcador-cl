@@ -44,7 +44,7 @@
    "401875007 STATUS_FULL_TIME 2026-12-13T11:30Z",
    "401874766 STATUS_FULL_TIME 2026-12-13T14:00Z",
    "401874761 STATUS_FULL_TIME 2026-12-13T17:00Z",
-   "401875028 STATUS_SECOND_HALF 2026-12-13T19:45Z"
+   "401875028 STATUS_FULL_TIME 2026-12-13T19:45Z"
   ],
   "fra.1": [
    "401876370 STATUS_FULL_TIME 2026-12-12T16:15Z",
@@ -54,13 +54,21 @@
    "401876371 STATUS_FULL_TIME 2026-12-12T19:45Z",
    "401876372 STATUS_FULL_TIME 2026-12-13T14:00Z",
    "401876369 STATUS_FULL_TIME 2026-12-13T16:15Z",
-   "401876368 STATUS_SECOND_HALF 2026-12-13T19:45Z"
+   "401876368 STATUS_FULL_TIME 2026-12-13T19:45Z"
   ],
   "arg.1": [
    "401938808 STATUS_FINAL_PEN 2026-12-12T22:00Z"
   ],
   "chi.copa_chi": [
-   "401940759 STATUS_FIRST_HALF 2026-12-13T21:00Z"
+   "401940759 STATUS_HALFTIME 2026-12-13T21:00Z"
+  ]
+ },
+ "cruce": {
+  "ita.1:401875028": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "fra.1:401876368": [
+   "FotMob aún no lo da por terminado"
   ]
  },
  "canales": {
@@ -69,8 +77,6 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Real Madrid: ESPN 37 pts/16 PJ, FotMob 40 pts/17 PJ",
-  "ita.1": "Milan: ESPN 33 pts/14 PJ, FotMob 34 pts/15 PJ",
-  "fra.1": "Marseille: ESPN 24 pts/13 PJ, FotMob 27 pts/14 PJ"
+  "esp.1": "Real Madrid: ESPN 37 pts/16 PJ, FotMob 40 pts/17 PJ"
  }
 }
