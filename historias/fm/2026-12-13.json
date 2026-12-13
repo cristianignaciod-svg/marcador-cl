@@ -93,22 +93,23 @@
      },
      "status": {
       "utcTime": "2026-12-13T13:00:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "13.12.2026 14:01:55",
-       "secondHalfStarted": "13.12.2026 15:07:55"
+       "firstHalfStarted": "13.12.2026 14:01:55"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -207,33 +208,32 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
       "id": 8678,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:00:12",
-       "secondHalfStarted": "13.12.2026 16:02:46"
+       "firstHalfStarted": "13.12.2026 15:00:12"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "47:43",
+       "long": "5:31",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -247,7 +247,7 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "id": 10204,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Everton",
@@ -258,22 +258,21 @@
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:00:11",
-       "secondHalfStarted": "13.12.2026 16:04:26"
+       "firstHalfStarted": "13.12.2026 15:00:11"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "46:03",
+       "long": "5:32",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -293,27 +292,26 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:00:37",
-       "secondHalfStarted": "13.12.2026 16:04:55"
+       "firstHalfStarted": "13.12.2026 15:00:37"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "45:34",
+       "long": "5:06",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -386,35 +384,22 @@
      "home": {
       "name": "Mainz 05",
       "shortName": "Mainz",
-      "id": 9905,
-      "score": 1
+      "id": 9905
      },
      "away": {
       "name": "Freiburg",
       "shortName": "Freiburg",
-      "id": 8358,
-      "score": 2
+      "id": 8358
      },
      "status": {
       "utcTime": "2026-12-13T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:30:08"
+       "firstHalfStarted": "13.12.2026 15:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:23",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     },
@@ -523,33 +508,32 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Torino",
       "shortName": "Torino",
       "id": 9804,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:00:09",
-       "secondHalfStarted": "13.12.2026 16:02:54"
+       "firstHalfStarted": "13.12.2026 15:00:09"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "47:39",
+       "long": "5:34",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -633,10 +617,8 @@
      },
      "status": {
       "utcTime": "2026-12-13T14:00:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "13.12.2026 15:00:19",
-       "secondHalfStarted": "13.12.2026 16:04:06"
+       "firstHalfStarted": "13.12.2026 15:00:19"
       },
       "periodLength": 45,
       "finished": false,
@@ -645,12 +627,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "46:28",
+       "long": "5:25",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
