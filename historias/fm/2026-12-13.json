@@ -127,27 +127,26 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 16:17:10",
-       "secondHalfStarted": "13.12.2026 17:21:14"
+       "firstHalfStarted": "13.12.2026 16:17:10"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "90‎’‎",
-       "shortKey": "",
-       "long": "89:47",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -331,35 +330,22 @@
      "home": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669,
-      "score": 0
+      "id": 8669
      },
      "away": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252,
-      "score": 2
+      "id": 10252
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:45"
+       "firstHalfStarted": "13.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:17",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -420,16 +406,19 @@
        "secondHalfStarted": "13.12.2026 16:34:05"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 4",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "86‎’‎",
+       "shortKey": "",
+       "long": "85:27",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -441,35 +430,22 @@
      "home": {
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
-      "id": 8226,
-      "score": 1
+      "id": 8226
      },
      "away": {
       "name": "Bayern München",
       "shortName": "Bayern München",
-      "id": 9823,
-      "score": 1
+      "id": 9823
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:08"
+       "firstHalfStarted": "13.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:55",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     },
@@ -589,35 +565,22 @@
      "home": {
       "name": "Parma",
       "shortName": "Parma",
-      "id": 10167,
-      "score": 0
+      "id": 10167
      },
      "away": {
       "name": "Fiorentina",
       "shortName": "Fiorentina",
-      "id": 8535,
-      "score": 0
+      "id": 8535
      },
      "status": {
       "utcTime": "2026-12-13T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 18:00:13"
+       "firstHalfStarted": "13.12.2026 18:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "6‎’‎",
-       "shortKey": "",
-       "long": "5:51",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
@@ -700,35 +663,22 @@
      "home": {
       "name": "Rennes",
       "shortName": "Rennes",
-      "id": 9851,
-      "score": 2
+      "id": 9851
      },
      "away": {
       "name": "Monaco",
       "shortName": "Monaco",
-      "id": 9829,
-      "score": 1
+      "id": 9829
      },
      "status": {
       "utcTime": "2026-12-13T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:15:16"
+       "firstHalfStarted": "13.12.2026 17:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 53
     },
