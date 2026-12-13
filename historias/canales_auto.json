@@ -23,7 +23,7 @@
     "local": "Crystal Palace",
     "visita": "Man. United",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Hoffenheim",
@@ -113,12 +113,6 @@
     "local": "Real Madrid",
     "visita": "Osasuna",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Ajax",
-    "visita": "Cambuur",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
