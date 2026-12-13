@@ -132,8 +132,7 @@
      "status": {
       "utcTime": "2026-12-13T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 16:17:10",
-       "secondHalfStarted": "13.12.2026 17:21:14"
+       "firstHalfStarted": "13.12.2026 16:17:10"
       },
       "periodLength": 45,
       "finished": false,
@@ -142,12 +141,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "53‎’‎",
-       "shortKey": "",
-       "long": "52:29",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -407,16 +406,19 @@
        "secondHalfStarted": "13.12.2026 16:34:05"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 4",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "86‎’‎",
+       "shortKey": "",
+       "long": "85:27",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -428,35 +430,22 @@
      "home": {
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
-      "id": 8226,
-      "score": 0
+      "id": 8226
      },
      "away": {
       "name": "Bayern München",
       "shortName": "Bayern München",
-      "id": 9823,
-      "score": 0
+      "id": 9823
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:08"
+       "firstHalfStarted": "13.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:35",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 54
     },
@@ -674,35 +663,22 @@
      "home": {
       "name": "Rennes",
       "shortName": "Rennes",
-      "id": 9851,
-      "score": 0
+      "id": 9851
      },
      "away": {
       "name": "Monaco",
       "shortName": "Monaco",
-      "id": 9829,
-      "score": 0
+      "id": 9829
      },
      "status": {
       "utcTime": "2026-12-13T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:15:16"
+       "firstHalfStarted": "13.12.2026 17:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "18‎’‎",
-       "shortKey": "",
-       "long": "17:26",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 53
     },
