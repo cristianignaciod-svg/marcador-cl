@@ -5,7 +5,7 @@
     "local": "Rosario Central",
     "visita": "River Plate",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Man. City",
@@ -36,12 +36,6 @@
     "visita": "Racing Santander",
     "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "redgol"
-   },
-   {
-    "local": "Carabobo FC",
-    "visita": "Deportivo Táchira",
-    "tv": "Fanatiz1",
-    "fuentes": "fotmob"
    }
   ],
   "2026-12-13": [
@@ -163,6 +157,12 @@
     "local": "Spain U17",
     "visita": "Italy U17",
     "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rosario Central",
+    "visita": "River Plate",
+    "tv": "ESPN · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
