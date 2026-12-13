@@ -127,7 +127,7 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T15:15:00.000Z",
@@ -136,16 +136,19 @@
        "secondHalfStarted": "13.12.2026 17:21:14"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "1 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "53‎’‎",
+       "shortKey": "",
+       "long": "52:29",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -328,35 +331,22 @@
      "home": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669,
-      "score": 0
+      "id": 8669
      },
      "away": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252,
-      "score": 2
+      "id": 10252
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:45"
+       "firstHalfStarted": "13.12.2026 17:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 2",
-      "liveTime": {
-       "short": "46‎’‎",
-       "shortKey": "",
-       "long": "45:31",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -439,13 +429,13 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Bayern München",
       "shortName": "Bayern München",
       "id": 9823,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
@@ -457,11 +447,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "3‎’‎",
        "shortKey": "",
-       "long": "46:08",
+       "long": "2:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -586,35 +576,22 @@
      "home": {
       "name": "Parma",
       "shortName": "Parma",
-      "id": 10167,
-      "score": 0
+      "id": 10167
      },
      "away": {
       "name": "Fiorentina",
       "shortName": "Fiorentina",
-      "id": 8535,
-      "score": 0
+      "id": 8535
      },
      "status": {
       "utcTime": "2026-12-13T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 18:00:13"
+       "firstHalfStarted": "13.12.2026 18:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "17‎’‎",
-       "shortKey": "",
-       "long": "16:03",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
@@ -698,13 +675,13 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 2
+      "score": 0
      },
      "away": {
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T16:15:00.000Z",
@@ -716,12 +693,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "18‎’‎",
+       "shortKey": "",
+       "long": "17:26",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
