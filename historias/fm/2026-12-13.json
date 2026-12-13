@@ -418,22 +418,35 @@
      "home": {
       "name": "Lazio",
       "shortName": "Lazio",
-      "id": 8543
+      "id": 8543,
+      "score": 1
      },
      "away": {
       "name": "Roma",
       "shortName": "Roma",
-      "id": 8686
+      "id": 8686,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-13T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 12:30:00"
+       "firstHalfStarted": "13.12.2026 12:32:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "15‎’‎",
+       "shortKey": "",
+       "long": "14:20",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
