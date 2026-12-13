@@ -157,35 +157,22 @@
      "home": {
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
-      "id": 8560,
-      "score": 1
+      "id": 8560
      },
      "away": {
       "name": "Getafe",
       "shortName": "Getafe",
-      "id": 8305,
-      "score": 0
+      "id": 8305
      },
      "status": {
       "utcTime": "2026-12-13T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 18:33:49"
+       "firstHalfStarted": "13.12.2026 18:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     },
@@ -348,27 +335,26 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 6
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:45",
-       "secondHalfStarted": "13.12.2026 18:37:10"
+       "firstHalfStarted": "13.12.2026 17:30:45"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 6",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "94‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "93:07",
+       "long": "45:31",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -453,7 +439,7 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Bayern München",
@@ -464,20 +450,22 @@
      "status": {
       "utcTime": "2026-12-13T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:30:08",
-       "secondHalfStarted": "13.12.2026 18:33:38"
+       "firstHalfStarted": "13.12.2026 17:30:08"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:08",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -599,7 +587,7 @@
       "name": "Parma",
       "shortName": "Parma",
       "id": 10167,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Fiorentina",
@@ -610,22 +598,21 @@
      "status": {
       "utcTime": "2026-12-13T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 18:00:13",
-       "secondHalfStarted": "13.12.2026 19:01:36"
+       "firstHalfStarted": "13.12.2026 18:00:13"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "17‎’‎",
        "shortKey": "",
-       "long": "68:44",
+       "long": "16:03",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -711,31 +698,33 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 4
+      "score": 2
      },
      "away": {
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-13T16:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "13.12.2026 17:15:16",
-       "secondHalfStarted": "13.12.2026 18:21:06"
+       "firstHalfStarted": "13.12.2026 17:15:16"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "4 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
       }
      },
      "leagueId": 53
