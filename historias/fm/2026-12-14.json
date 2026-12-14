@@ -13,22 +13,35 @@
      "home": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558
+      "id": 8558,
+      "score": 1
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910
+      "id": 9910,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:00:00"
+       "firstHalfStarted": "14.12.2026 21:02:52"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "19‎’‎",
+       "shortKey": "",
+       "long": "18:43",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -68,9 +81,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "41‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "40:52",
+       "long": "20:47",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -152,10 +165,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "36‎’‎",
+       "shortKey": "",
+       "long": "35:39",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
