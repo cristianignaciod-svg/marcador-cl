@@ -82,7 +82,7 @@
       "name": "Atalanta",
       "shortName": "Atalanta",
       "id": 8524,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Genoa",
@@ -101,11 +101,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "74‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "73:14",
+       "long": "47:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
