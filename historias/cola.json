@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915516",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-ferencvaros-nk-celje.png"
-  ],
-  "titulo": "Ferencvaros 0–0 NK Celje",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18111952025274467",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915502",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-juventus-omonia-nicosia.png"
-  ],
-  "titulo": "Juventus 4–1 Omonia Nicosia",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18406194610202592",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915501",
   "creado": "2026-11-26T19:02:07-03:00",
   "archivos": [
@@ -4948,5 +4922,179 @@
   "enviado": true,
   "ig_id": "18136485229682739",
   "publicado": "2026-12-14T22:01:14+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "esp.1:2026-12-11",
+  "creado": "2026-12-14T20:00:13-03:00",
+  "archivos": [
+   "historias/img/2026-12-14/esp1-20261211-1.png",
+   "historias/img/2026-12-14/esp1-20261211-2.png"
+  ],
+  "titulo": "esp.1 11 al 14 de diciembre",
+  "liga": "esp.1",
+  "fase": "",
+  "rango": "11 al 14 de diciembre",
+  "partidos": [
+   {
+    "dia": "Vie 11",
+    "local": "Elche",
+    "visita": "Sevilla",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Levante",
+    "visita": "Alavés",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Villarreal",
+    "visita": "Rayo",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Málaga",
+    "visita": "Barcelona",
+    "gl": 0,
+    "gv": 6
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Betis",
+    "visita": "Racing",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Atlético",
+    "visita": "Valencia",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Deportivo",
+    "visita": "Athletic",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Real Sociedad",
+    "visita": "Getafe",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Real Madrid",
+    "visita": "Osasuna",
+    "gl": 5,
+    "gv": 0
+   },
+   {
+    "dia": "Lun 14",
+    "local": "Espanyol",
+    "visita": "Celta",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-12-12",
+  "creado": "2026-12-14T20:00:13-03:00",
+  "archivos": [
+   "historias/img/2026-12-14/eng1-20261212-1.png",
+   "historias/img/2026-12-14/eng1-20261212-2.png"
+  ],
+  "titulo": "eng.1 12 al 14 de diciembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "12 al 14 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 12",
+    "local": "Fulham",
+    "visita": "Brentford",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Ipswich",
+    "visita": "Newcastle",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Liverpool",
+    "visita": "Leeds",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 12",
+    "local": "Man. City",
+    "visita": "Chelsea",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Arsenal",
+    "visita": "Bournemouth",
+    "gl": 4,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Brighton",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Sunderland",
+    "visita": "Nottingham F.",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Coventry",
+    "visita": "Aston Villa",
+    "gl": 0,
+    "gv": 6
+   },
+   {
+    "dia": "Dom 13",
+    "local": "Crystal Palace",
+    "visita": "Man. United",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Lun 14",
+    "local": "Hull City",
+    "visita": "Tottenham",
+    "gl": 2,
+    "gv": 0
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
