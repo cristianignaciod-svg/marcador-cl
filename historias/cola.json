@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915504",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-crystal-palace-real-sociedad.png"
-  ],
-  "titulo": "Crystal Palace 2–1 Real Sociedad",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18152001109601902",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915516",
   "creado": "2026-11-26T19:02:07-03:00",
   "archivos": [
@@ -4948,5 +4935,16 @@
   "enviado": true,
   "ig_id": "17979558924188996",
   "publicado": "2026-12-14T20:11:27+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874783",
+  "creado": "2026-12-14T19:00:41-03:00",
+  "archivos": [
+   "historias/img/2026-12-14/ita1-juventus-monza.png"
+  ],
+  "titulo": "Juventus 1–2 Monza",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]

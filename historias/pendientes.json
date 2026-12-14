@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "id": "ita1-juventus-monza",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-14",
+  "local": "Juventus",
+  "visita": "Monza",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "35'",
+    "jugador": "Nick Woltemade",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "77'",
+    "jugador": "Idrissa Touré",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Federico Gatti",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "5'",
+    "jugador": "Kerim Alajbegovic",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "15'",
+    "jugador": "Jan Ziólkowski",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Jay Robinson",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
