@@ -1,0 +1,66 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5868172,
+     "home": {
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "id": 8315
+     },
+     "away": {
+      "name": "Real Betis",
+      "shortName": "Real Betis",
+      "id": 8603
+     },
+     "status": {
+      "utcTime": "2026-12-21T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "16",
+     "roundName": 16,
+     "id": 5795569,
+     "home": {
+      "name": "Chelsea",
+      "shortName": "Chelsea",
+      "id": 8455
+     },
+     "away": {
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "id": 10252
+     },
+     "status": {
+      "utcTime": "2026-12-21T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  }
+ ]
+}
