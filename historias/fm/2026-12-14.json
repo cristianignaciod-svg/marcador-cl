@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:02:52",
-       "secondHalfStarted": "14.12.2026 22:05:15"
+       "firstHalfStarted": "14.12.2026 21:02:52"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "72‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "71:03",
+       "long": "38:52",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -73,8 +72,7 @@
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:00:49",
-       "secondHalfStarted": "14.12.2026 22:05:34"
+       "firstHalfStarted": "14.12.2026 21:00:49"
       },
       "periodLength": 45,
       "finished": false,
@@ -83,12 +81,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "71‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "70:46",
+       "long": "40:52",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -153,27 +151,26 @@
       "name": "Monza",
       "shortName": "Monza",
       "id": 6504,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-14T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 20:46:00",
-       "secondHalfStarted": "14.12.2026 21:47:56"
+       "firstHalfStarted": "14.12.2026 20:46:00"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:26",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
