@@ -34,9 +34,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "18:43",
+       "long": "38:52",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -81,9 +81,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "20:47",
+       "long": "40:52",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -165,10 +165,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:39",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
