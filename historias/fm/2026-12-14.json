@@ -81,22 +81,35 @@
      "home": {
       "name": "Atalanta",
       "shortName": "Atalanta",
-      "id": 8524
+      "id": 8524,
+      "score": 0
      },
      "away": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233
+      "id": 10233,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-14T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 18:30:00"
+       "firstHalfStarted": "14.12.2026 18:30:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "3‎’‎",
+       "shortKey": "",
+       "long": "2:44",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
