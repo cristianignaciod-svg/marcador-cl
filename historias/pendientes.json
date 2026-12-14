@@ -1,1 +1,103 @@
-[]
+[
+ {
+  "id": "chicopa_chi-colo-colo-u-de-chile",
+  "liga": "chi.copa_chi",
+  "fase": "Universidad de Chile Gana 3-2 en tiros d",
+  "fecha": "2026-12-13",
+  "local": "Colo-Colo",
+  "visita": "U. de Chile",
+  "gl": 1,
+  "gv": 1,
+  "penales": [
+   2,
+   3
+  ],
+  "clasifica": "U. de Chile",
+  "goles": [
+   {
+    "min": "23'",
+    "jugador": "Agustin Arce",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+10'",
+    "jugador": "Arturo Vidal",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "33'",
+    "jugador": "Fabian Hormazabal",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Víctor Méndez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+8'",
+    "jugador": "Eduardo Vargas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Marcelo Morales",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Arturo Vidal",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Jeyson Rojas",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "78'",
+    "jugador": "Nicolás Fernández",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Tomás Alarcón",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Iván Román",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Lucas Barrera",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Matías Zaldivia",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

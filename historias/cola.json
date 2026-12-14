@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915520",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-rb-salzburg-ararat-armenia.png"
-  ],
-  "titulo": "RB Salzburg 2–0 Ararat-Armenia",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17889273171504933",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915508",
   "creado": "2026-11-26T16:43:09-03:00",
   "archivos": [
@@ -4947,5 +4934,16 @@
   "enviado": true,
   "ig_id": "17890712217502803",
   "publicado": "2026-12-13T22:48:06+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.copa_chi:401940759",
+  "creado": "2026-12-13T21:16:46-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/chicopa_chi-colo-colo-u-de-chile.png"
+  ],
+  "titulo": "Colo-Colo 1–1 U. de Chile",
+  "liga": "chi.copa_chi",
+  "enviado": false
  }
 ]
