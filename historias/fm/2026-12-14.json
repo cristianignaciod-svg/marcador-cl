@@ -14,7 +14,7 @@
       "name": "Espanyol",
       "shortName": "Espanyol",
       "id": 8558,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Celta Vigo",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "19‎’‎",
+       "short": "8‎’‎",
        "shortKey": "",
-       "long": "18:43",
+       "long": "7:41",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -61,7 +61,7 @@
       "name": "Hull City",
       "shortName": "Hull",
       "id": 8667,
-      "score": 2
+      "score": 0
      },
      "away": {
       "name": "Tottenham Hotspur",
@@ -79,11 +79,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "21‎’‎",
+       "short": "10‎’‎",
        "shortKey": "",
-       "long": "20:47",
+       "long": "9:45",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -145,7 +145,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Monza",
@@ -163,11 +163,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "36‎’‎",
+       "short": "25‎’‎",
        "shortKey": "",
-       "long": "35:39",
+       "long": "24:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
