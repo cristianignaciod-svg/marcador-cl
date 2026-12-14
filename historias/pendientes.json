@@ -1,446 +1,128 @@
 [
  {
-  "tipo": "resumen",
-  "id": "esp1-20261211",
+  "id": "esp1-espanyol-celta",
   "liga": "esp.1",
   "fase": "",
   "fecha": "2026-12-14",
-  "rango": "11 al 14 de diciembre",
-  "partidos": [
+  "local": "Espanyol",
+  "visita": "Celta",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
    {
-    "dia": "Vie 11",
-    "local": "Elche",
-    "visita": "Sevilla",
-    "gl": 0,
-    "gv": 0
+    "min": "16'",
+    "jugador": "Javi Hernandez",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
    },
    {
-    "dia": "Sáb 12",
-    "local": "Levante",
-    "visita": "Alavés",
-    "gl": 3,
-    "gv": 3
-   },
-   {
-    "dia": "Sáb 12",
-    "local": "Villarreal",
-    "visita": "Rayo",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 12",
-    "local": "Málaga",
-    "visita": "Barcelona",
-    "gl": 0,
-    "gv": 6
-   },
-   {
-    "dia": "Sáb 12",
-    "local": "Betis",
-    "visita": "Racing",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Atlético",
-    "visita": "Valencia",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Deportivo",
-    "visita": "Athletic",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Real Sociedad",
-    "visita": "Getafe",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Real Madrid",
-    "visita": "Osasuna",
-    "gl": 5,
-    "gv": 0
-   },
-   {
-    "dia": "Lun 14",
-    "local": "Espanyol",
-    "visita": "Celta",
-    "gl": 1,
-    "gv": 1
+    "min": "84'",
+    "jugador": "Ilaix Moriba",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
    }
   ],
-  "tabla": [
+  "tarjetas": [
    {
-    "equipo": "Barcelona",
-    "pj": 17,
-    "dg": 50,
-    "pts": 48,
-    "pos": 1
+    "min": "25'",
+    "jugador": "Javi Rodríguez",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Real Madrid",
-    "pj": 17,
-    "dg": 30,
-    "pts": 40,
-    "pos": 2
+    "min": "48'",
+    "jugador": "Javi Hernandez",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Atlético",
-    "pj": 17,
-    "dg": 15,
-    "pts": 35,
-    "pos": 3
+    "min": "90+2'",
+    "jugador": "Ferran Jutglà",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Betis",
-    "pj": 16,
-    "dg": 5,
-    "pts": 31,
-    "pos": 4
-   },
-   {
-    "equipo": "Sevilla",
-    "pj": 16,
-    "dg": 5,
-    "pts": 26,
-    "pos": 5
-   },
-   {
-    "equipo": "Real Sociedad",
-    "pj": 17,
-    "dg": -6,
-    "pts": 25,
-    "pos": 6
-   },
-   {
-    "equipo": "Athletic",
-    "pj": 16,
-    "dg": 9,
-    "pts": 24,
-    "pos": 7
-   },
-   {
-    "equipo": "Villarreal",
-    "pj": 16,
-    "dg": 6,
-    "pts": 24,
-    "pos": 8
-   },
-   {
-    "equipo": "Alavés",
-    "pj": 16,
-    "dg": 1,
-    "pts": 21,
-    "pos": 9
-   },
-   {
-    "equipo": "Racing",
-    "pj": 16,
-    "dg": -11,
-    "pts": 21,
-    "pos": 10
-   },
-   {
-    "equipo": "Deportivo",
-    "pj": 16,
-    "dg": -4,
-    "pts": 19,
-    "pos": 11
-   },
-   {
-    "equipo": "Osasuna",
-    "pj": 16,
-    "dg": -13,
-    "pts": 19,
-    "pos": 12
-   },
-   {
-    "equipo": "Espanyol",
-    "pj": 16,
-    "dg": 0,
-    "pts": 18,
-    "pos": 13
-   },
-   {
-    "equipo": "Rayo",
-    "pj": 16,
-    "dg": -12,
-    "pts": 18,
-    "pos": 14
-   },
-   {
-    "equipo": "Valencia",
-    "pj": 16,
-    "dg": -8,
-    "pts": 17,
-    "pos": 15
-   },
-   {
-    "equipo": "Celta",
-    "pj": 16,
-    "dg": -5,
-    "pts": 14,
-    "pos": 16
-   },
-   {
-    "equipo": "Levante",
-    "pj": 16,
-    "dg": -8,
-    "pts": 13,
-    "pos": 17
-   },
-   {
-    "equipo": "Getafe",
-    "pj": 16,
-    "dg": -18,
-    "pts": 13,
-    "pos": 18
-   },
-   {
-    "equipo": "Elche",
-    "pj": 16,
-    "dg": -9,
-    "pts": 12,
-    "pos": 19
-   },
-   {
-    "equipo": "Málaga",
-    "pj": 16,
-    "dg": -27,
-    "pts": 5,
-    "pos": 20
+    "min": "90+4'",
+    "jugador": "Aleix Febas",
+    "lado": "visita",
+    "tipo": "doble"
    }
-  ]
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  },
  {
-  "tipo": "resumen",
-  "id": "eng1-20261212",
+  "id": "eng1-hull-city-tottenham",
   "liga": "eng.1",
   "fase": "",
   "fecha": "2026-12-14",
-  "rango": "12 al 14 de diciembre",
-  "partidos": [
+  "local": "Hull City",
+  "visita": "Tottenham",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
    {
-    "dia": "Sáb 12",
-    "local": "Fulham",
-    "visita": "Brentford",
-    "gl": 0,
-    "gv": 2
+    "min": "10'",
+    "jugador": "Antonín Kinsky",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
    },
    {
-    "dia": "Sáb 12",
-    "local": "Ipswich",
-    "visita": "Newcastle",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "dia": "Sáb 12",
-    "local": "Liverpool",
-    "visita": "Leeds",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Sáb 12",
-    "local": "Man. City",
-    "visita": "Chelsea",
-    "gl": 3,
-    "gv": 3
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Arsenal",
-    "visita": "Bournemouth",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Brighton",
-    "visita": "Everton",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Sunderland",
-    "visita": "Nottingham F.",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Coventry",
-    "visita": "Aston Villa",
-    "gl": 0,
-    "gv": 6
-   },
-   {
-    "dia": "Dom 13",
-    "local": "Crystal Palace",
-    "visita": "Man. United",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Lun 14",
-    "local": "Hull City",
-    "visita": "Tottenham",
-    "gl": 2,
-    "gv": 0
+    "min": "21'",
+    "jugador": "Oliver McBurnie",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
    }
   ],
-  "tabla": [
+  "tarjetas": [
    {
-    "equipo": "Arsenal",
-    "pj": 15,
-    "dg": 13,
-    "pts": 34,
-    "pos": 1
+    "min": "12'",
+    "jugador": "Matt Crooks",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Man. City",
-    "pj": 15,
-    "dg": 10,
-    "pts": 28,
-    "pos": 2
+    "min": "21'",
+    "jugador": "Oliver McBurnie",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Brighton",
-    "pj": 15,
-    "dg": 17,
-    "pts": 27,
-    "pos": 3
+    "min": "31'",
+    "jugador": "John Egan",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Liverpool",
-    "pj": 15,
-    "dg": 6,
-    "pts": 26,
-    "pos": 4
+    "min": "51'",
+    "jugador": "Ryan Giles",
+    "lado": "local",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Brentford",
-    "pj": 15,
-    "dg": 15,
-    "pts": 25,
-    "pos": 5
+    "min": "54'",
+    "jugador": "Marcos Senesi",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Hull City",
-    "pj": 15,
-    "dg": 7,
-    "pts": 24,
-    "pos": 6
+    "min": "90+1'",
+    "jugador": "Rodrigo Bentancur",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "equipo": "Leeds",
-    "pj": 15,
-    "dg": 7,
-    "pts": 24,
-    "pos": 7
-   },
-   {
-    "equipo": "Chelsea",
-    "pj": 15,
-    "dg": 3,
-    "pts": 23,
-    "pos": 8
-   },
-   {
-    "equipo": "Aston Villa",
-    "pj": 15,
-    "dg": 4,
-    "pts": 22,
-    "pos": 9
-   },
-   {
-    "equipo": "Newcastle",
-    "pj": 15,
-    "dg": 1,
-    "pts": 22,
-    "pos": 10
-   },
-   {
-    "equipo": "Bournemouth",
-    "pj": 15,
-    "dg": 0,
-    "pts": 22,
-    "pos": 11
-   },
-   {
-    "equipo": "Tottenham",
-    "pj": 15,
-    "dg": 1,
-    "pts": 20,
-    "pos": 12
-   },
-   {
-    "equipo": "Everton",
-    "pj": 15,
-    "dg": -4,
-    "pts": 18,
-    "pos": 13
-   },
-   {
-    "equipo": "Nottingham F.",
-    "pj": 15,
-    "dg": -5,
-    "pts": 15,
-    "pos": 14
-   },
-   {
-    "equipo": "Coventry",
-    "pj": 15,
-    "dg": -17,
-    "pts": 15,
-    "pos": 15
-   },
-   {
-    "equipo": "Fulham",
-    "pj": 15,
-    "dg": -5,
-    "pts": 13,
-    "pos": 16
-   },
-   {
-    "equipo": "Sunderland",
-    "pj": 15,
-    "dg": -11,
-    "pts": 13,
-    "pos": 17
-   },
-   {
-    "equipo": "Ipswich",
-    "pj": 15,
-    "dg": -13,
-    "pts": 12,
-    "pos": 18
-   },
-   {
-    "equipo": "Man. United",
-    "pj": 15,
-    "dg": -13,
-    "pts": 11,
-    "pos": 19
-   },
-   {
-    "equipo": "Crystal Palace",
-    "pj": 15,
-    "dg": -16,
-    "pts": 11,
-    "pos": 20
+    "min": "90+7'",
+    "jugador": "Pedro Porro",
+    "lado": "visita",
+    "tipo": "amarilla"
    }
-  ]
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
  }
 ]
