@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915508",
-  "creado": "2026-11-26T16:43:09-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-union-st-gilloise-lech-poznan.png"
-  ],
-  "titulo": "Union St.-Gilloise 2–2 Lech Poznan",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18122751649987389",
-  "publicado": "2026-11-26T19:44:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915518",
   "creado": "2026-11-26T16:43:09-03:00",
   "archivos": [
@@ -4947,5 +4934,17 @@
   "enviado": true,
   "ig_id": "18099067814689213",
   "publicado": "2026-12-14T00:17:26+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "chi.pb:fm1000025125",
+  "creado": "2026-12-13T23:24:53-03:00",
+  "archivos": [
+   "historias/img/2026-12-13/chipb-san-luis-antofagasta.png"
+  ],
+  "titulo": "San Luis 0–0 Antofagasta",
+  "liga": "chi.pb",
+  "sin_goleadores": false,
+  "enviado": false
  }
 ]
