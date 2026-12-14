@@ -5008,7 +5008,9 @@
    }
   ],
   "sin_tabla": false,
-  "enviado": false
+  "enviado": false,
+  "texto": "¡Fecha de goleadas en LaLiga! 🔥\nBarcelona pasó por encima de Málaga con un 0-6 de visita, y Real Madrid no se quedó atrás: 5-0 a Osasuna en casa.\nAtlético y Valencia empataron 2-2, y Levante con Alavés se regalaron un 3-3 de infarto.\n¿Quién te impresionó más este fin de semana: Barça o Madrid? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
+  "avisado": true
  },
  {
   "tipo": "resumen",
@@ -5095,6 +5097,8 @@
    }
   ],
   "sin_tabla": false,
-  "enviado": false
+  "enviado": false,
+  "texto": "¡Partidazo en la Premier League! ⚽\nMan. City y Chelsea se sacaron chispas en un 3-3 vibrante, mientras Aston Villa aplastó 0-6 a Coventry de visita.\nArsenal también goleó 4-1 a Bournemouth y Liverpool no pasó del 0-0 con Leeds.\n¿Cuál fue el mejor partido de la fecha? 👇\n\n#MarcadorCL #Futbol #PremierLeague #EPL #FutbolInglés",
+  "avisado": true
  }
 ]
