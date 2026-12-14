@@ -13,22 +13,35 @@
      "home": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558
+      "id": 8558,
+      "score": 0
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910
+      "id": 9910,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:00:00"
+       "firstHalfStarted": "14.12.2026 21:02:52"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "8‎’‎",
+       "shortKey": "",
+       "long": "7:41",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -47,22 +60,35 @@
      "home": {
       "name": "Hull City",
       "shortName": "Hull",
-      "id": 8667
+      "id": 8667,
+      "score": 0
      },
      "away": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586
+      "id": 8586,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:00:00"
+       "firstHalfStarted": "14.12.2026 21:00:49"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "10‎’‎",
+       "shortKey": "",
+       "long": "9:45",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -139,9 +165,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "25‎’‎",
        "shortKey": "",
-       "long": "14:11",
+       "long": "24:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
