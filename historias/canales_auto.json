@@ -11,7 +11,19 @@
     "local": "Juventus",
     "visita": "Monza",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Hull City",
+    "visita": "Tottenham Hotspur",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Espanyol",
+    "visita": "Celta Vigo",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
    },
    {
     "local": "Benfica",
@@ -54,7 +66,7 @@
    {
     "local": "Real Zaragoza",
     "visita": "Barcelona",
-    "tv": "ESPN 2 · Disney+ Premium",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {

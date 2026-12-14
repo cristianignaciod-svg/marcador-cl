@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Espanyol: ESPN 17 pts/15 PJ, FotMob 18 pts/16 PJ"
+   "pendiente": "Espanyol: ESPN 17 pts/15 PJ, FotMob 20 pts/16 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -3943,13 +3943,13 @@
        "largo": "Juventus",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
        "pos": 7,
-       "pj": 14,
+       "pj": 15,
        "g": 7,
        "e": 3,
-       "p": 4,
-       "gf": 23,
-       "gc": 15,
-       "dg": 8,
+       "p": 5,
+       "gf": 24,
+       "gc": 17,
+       "dg": 7,
        "pts": 24,
        "zona": "Conference League qualifying",
        "color": "#B2BFD0"
@@ -3971,10 +3971,26 @@
        "color": null
       },
       {
+       "equipo": "Atalanta",
+       "largo": "Atalanta",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+       "pos": 9,
+       "pj": 15,
+       "g": 6,
+       "e": 4,
+       "p": 5,
+       "gf": 28,
+       "gc": 27,
+       "dg": 1,
+       "pts": 22,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Napoli",
        "largo": "Napoli",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 15,
        "g": 5,
        "e": 5,
@@ -3987,33 +4003,17 @@
        "color": null
       },
       {
-       "equipo": "Atalanta",
-       "largo": "Atalanta",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-       "pos": 10,
-       "pj": 14,
-       "g": 5,
-       "e": 4,
-       "p": 5,
-       "gf": 25,
-       "gc": 27,
-       "dg": -2,
-       "pts": 19,
-       "zona": null,
-       "color": null
-      },
-      {
        "equipo": "Génova",
        "largo": "Génova",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
        "pos": 11,
-       "pj": 14,
+       "pj": 15,
        "g": 5,
        "e": 2,
-       "p": 7,
+       "p": 8,
        "gf": 15,
-       "gc": 22,
-       "dg": -7,
+       "gc": 25,
+       "dg": -10,
        "pts": 17,
        "zona": null,
        "color": null
@@ -4055,14 +4055,14 @@
        "largo": "Monza",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
        "pos": 14,
-       "pj": 14,
-       "g": 4,
+       "pj": 15,
+       "g": 5,
        "e": 1,
        "p": 9,
-       "gf": 22,
-       "gc": 29,
-       "dg": -7,
-       "pts": 13,
+       "gf": 24,
+       "gc": 30,
+       "dg": -6,
+       "pts": 16,
        "zona": null,
        "color": null
       },
@@ -4165,12 +4165,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T19:27-03:00",
+   "actualizado": "2026-12-14T19:40-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Juventus: ESPN 24 pts/14 PJ, FotMob 24 pts/15 PJ"
+   ]
   }
  },
  "orden": [
