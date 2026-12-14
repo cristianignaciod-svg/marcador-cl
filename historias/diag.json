@@ -45,5 +45,13 @@
   "redgol": 0,
   "fotmob": 7,
   "conflictos": []
+ },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "U. Católica-Everton",
+   "Benfica-Braga",
+   "Gaziantep FK-Beşiktaş"
+  ]
  }
 }
