@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-13T23:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 00:32:53",
-       "secondHalfStarted": "14.12.2026 01:38:23"
+       "firstHalfStarted": "14.12.2026 00:32:53"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "64‎’‎",
+       "short": "44‎’‎",
        "shortKey": "",
-       "long": "63:22",
+       "long": "43:55",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       },
       "aggregatedStr": "2 - 1"
