@@ -2,6 +2,18 @@
  "dias": {
   "2026-12-14": [
    {
+    "local": "U. Católica",
+    "visita": "Everton",
+    "tv": "TNT Sports Premium · HBO Max",
+    "fuentes": "redgol"
+   },
+   {
+    "local": "Juventus",
+    "visita": "Monza",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
     "local": "Hull City",
     "visita": "Tottenham Hotspur",
     "tv": "ESPN 2 · Disney+ Premium",
@@ -16,12 +28,6 @@
    {
     "local": "Atalanta",
     "visita": "Genoa",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Juventus",
-    "visita": "Monza",
     "tv": "ESPN · Disney+ Premium",
     "fuentes": "fotmob"
    },
