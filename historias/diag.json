@@ -50,16 +50,12 @@
   ]
  },
  "tablas": {
-  "esp.1:2026-12-11": "Espanyol: ESPN 17 pts/15 PJ, FotMob 20 pts/16 PJ",
+  "esp.1:2026-12-11": "Espanyol: ESPN 17 pts/15 PJ, FotMob 18 pts/16 PJ",
   "eng.1:2026-12-12": "Hull City: ESPN 21 pts/14 PJ, FotMob 24 pts/15 PJ"
  },
  "canales": {
   "redgol": 0,
   "fotmob": 7,
   "conflictos": []
- },
- "tablas_web": {
-  "esp.1": "Espanyol: ESPN 17 pts/15 PJ, FotMob 20 pts/16 PJ",
-  "eng.1": "Hull City: ESPN 21 pts/14 PJ, FotMob 24 pts/15 PJ"
  }
 }

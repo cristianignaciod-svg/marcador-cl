@@ -20,7 +20,7 @@
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
       "id": 9910,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "72‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "71:03",
+       "long": "90:49",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -83,9 +83,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "71‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "70:46",
+       "long": "90:31",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -162,19 +162,16 @@
        "secondHalfStarted": "14.12.2026 21:47:56"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:26",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55

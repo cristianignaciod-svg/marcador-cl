@@ -740,10 +740,26 @@
        "color": null
       },
       {
+       "equipo": "Espanyol",
+       "largo": "Espanyol",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+       "pos": 13,
+       "pj": 16,
+       "g": 4,
+       "e": 6,
+       "p": 6,
+       "gf": 17,
+       "gc": 17,
+       "dg": 0,
+       "pts": 18,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Rayo",
        "largo": "Rayo Vallecano",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-       "pos": 13,
+       "pos": 14,
        "pj": 16,
        "g": 5,
        "e": 3,
@@ -752,22 +768,6 @@
        "gc": 30,
        "dg": -12,
        "pts": 18,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Espanyol",
-       "largo": "Espanyol",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-       "pos": 14,
-       "pj": 15,
-       "g": 4,
-       "e": 5,
-       "p": 6,
-       "gf": 16,
-       "gc": 16,
-       "dg": 0,
-       "pts": 17,
        "zona": null,
        "color": null
       },
@@ -792,14 +792,14 @@
        "largo": "Celta Vigo",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
        "pos": 16,
-       "pj": 15,
+       "pj": 16,
        "g": 2,
-       "e": 7,
+       "e": 8,
        "p": 6,
-       "gf": 13,
-       "gc": 18,
+       "gf": 14,
+       "gc": 19,
        "dg": -5,
-       "pts": 13,
+       "pts": 14,
        "zona": null,
        "color": null
       },
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T19:37-03:00",
+   "actualizado": "2026-12-14T19:50-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Espanyol: ESPN 17 pts/15 PJ, FotMob 20 pts/16 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -964,10 +963,26 @@
        "color": "##B5E7CE"
       },
       {
+       "equipo": "Hull City",
+       "largo": "Hull City",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+       "pos": 6,
+       "pj": 15,
+       "g": 6,
+       "e": 6,
+       "p": 3,
+       "gf": 21,
+       "gc": 14,
+       "dg": 7,
+       "pts": 24,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Leeds",
        "largo": "Leeds United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-       "pos": 6,
+       "pos": 7,
        "pj": 15,
        "g": 6,
        "e": 6,
@@ -983,7 +998,7 @@
        "equipo": "Chelsea",
        "largo": "Chelsea",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 15,
        "g": 7,
        "e": 2,
@@ -999,7 +1014,7 @@
        "equipo": "Aston Villa",
        "largo": "Aston Villa",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 15,
        "g": 5,
        "e": 7,
@@ -1015,7 +1030,7 @@
        "equipo": "Newcastle",
        "largo": "Newcastle United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 15,
        "g": 6,
        "e": 4,
@@ -1031,7 +1046,7 @@
        "equipo": "Bournemouth",
        "largo": "AFC Bournemouth",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-       "pos": 10,
+       "pos": 11,
        "pj": 15,
        "g": 6,
        "e": 4,
@@ -1044,33 +1059,17 @@
        "color": null
       },
       {
-       "equipo": "Hull City",
-       "largo": "Hull City",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-       "pos": 11,
-       "pj": 14,
-       "g": 5,
-       "e": 6,
-       "p": 3,
-       "gf": 19,
-       "gc": 14,
-       "dg": 5,
-       "pts": 21,
-       "zona": null,
-       "color": null
-      },
-      {
        "equipo": "Tottenham",
        "largo": "Tottenham Hotspur",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
        "pos": 12,
-       "pj": 14,
+       "pj": 15,
        "g": 5,
        "e": 5,
-       "p": 4,
+       "p": 5,
        "gf": 16,
-       "gc": 13,
-       "dg": 3,
+       "gc": 15,
+       "dg": 1,
        "pts": 20,
        "zona": null,
        "color": null
@@ -1206,12 +1205,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-13T18:47-03:00",
+   "actualizado": "2026-12-14T19:50-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Hull City: ESPN 21 pts/14 PJ, FotMob 24 pts/15 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
