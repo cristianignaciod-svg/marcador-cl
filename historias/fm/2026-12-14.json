@@ -13,35 +13,22 @@
      "home": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558,
-      "score": 0
+      "id": 8558
      },
      "away": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910,
-      "score": 0
+      "id": 9910
      },
      "status": {
       "utcTime": "2026-12-14T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "14.12.2026 21:02:52"
+       "firstHalfStarted": "14.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "8‎’‎",
-       "shortKey": "",
-       "long": "7:41",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     }
@@ -61,7 +48,7 @@
       "name": "Hull City",
       "shortName": "Hull",
       "id": 8667,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Tottenham Hotspur",
@@ -79,11 +66,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "41‎’‎",
        "shortKey": "",
-       "long": "9:45",
+       "long": "40:52",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -145,7 +132,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Monza",
@@ -163,12 +150,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:37",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
