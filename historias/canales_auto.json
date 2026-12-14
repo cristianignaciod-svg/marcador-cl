@@ -11,7 +11,7 @@
     "local": "San Luis",
     "visita": "Antofagasta",
     "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Arsenal",
@@ -108,12 +108,6 @@
     "visita": "Marseille",
     "tv": "Disney+ Premium",
     "fuentes": "redgol"
-   },
-   {
-    "local": "Alianza Lima",
-    "visita": "Universitario de Deportes",
-    "tv": "Fanatiz · Fanatiz1",
-    "fuentes": "fotmob"
    }
   ],
   "2026-12-14": [
@@ -139,6 +133,12 @@
     "local": "Juventus",
     "visita": "Monza",
     "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "San Luis",
+    "visita": "Antofagasta",
+    "tv": "TNT Sports Premium · HBO Max",
     "fuentes": "fotmob"
    },
    {
