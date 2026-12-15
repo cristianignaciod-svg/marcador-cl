@@ -1,19 +1,5 @@
 {
  "dias": {
-  "2026-12-14": [
-   {
-    "local": "U. Católica",
-    "visita": "Everton",
-    "tv": "TNT Sports Premium · HBO Max",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Juventus",
-    "visita": "Monza",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-15": [
    {
     "local": "Manchester City",
@@ -55,6 +41,134 @@
     "local": "Bologna",
     "visita": "Palermo",
     "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "local": "Crystal Palace",
+    "visita": "Sunderland",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Liverpool",
+    "visita": "AFC Bournemouth",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Castellón",
+    "visita": "Albacete",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Girona",
+    "visita": "Deportivo Alavés",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Reus",
+    "visita": "Real Sociedad",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arosa SC",
+    "visita": "Atlético Madrid",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "CD Mirandés",
+    "visita": "Deportivo A Coruña",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rayo Majadahonda",
+    "visita": "Osasuna",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sant Andreu",
+    "visita": "Valencia",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Napoli",
+    "visita": "Fiorentina",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "GVVV Veenendaal",
+    "visita": "Feyenoord",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "PSV Eindhoven",
+    "visita": "Vitesse",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayern München (W)",
+    "visita": "Barcelona (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "HB Køge (W)",
+    "visita": "Benfica (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Inter (W)",
+    "visita": "Arsenal (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Manchester City (W)",
+    "visita": "Austria Wien (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "OL Lyonnes (W)",
+    "visita": "BK Häcken (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Oud-Heverlee Leuven (W)",
+    "visita": "Chelsea (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Paris Saint Germain (W)",
+    "visita": "Juventus (W)",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Roma (W)",
+    "visita": "Real Madrid (W)",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Servette (W)",
+    "visita": "Paris FC (W)",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
