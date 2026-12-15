@@ -105,16 +105,19 @@
        "secondExtraHalfStarted": "15.12.2026 23:12:27"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
+      "liveTime": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
+       "long": "Penalties",
+       "longKey": "penalties",
+       "maxTime": 120,
+       "basePeriod": 120,
+       "addedTime": 0
       }
      },
      "leagueId": 138
@@ -152,8 +155,8 @@
       "liveTime": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "Penalties",
-       "longKey": "penalties",
+       "long": "Waiting for penalties",
+       "longKey": "waiting_for_penalties",
        "maxTime": 120,
        "basePeriod": 120,
        "addedTime": 0
