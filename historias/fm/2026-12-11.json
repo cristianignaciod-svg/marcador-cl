@@ -83,47 +83,6 @@
    ]
   },
   {
-   "primaryId": 55,
-   "id": 55,
-   "name": "Serie A",
-   "ccode": "ITA",
-   "matches": [
-    {
-     "round": "15",
-     "roundName": 15,
-     "id": 5749789,
-     "home": {
-      "name": "Udinese",
-      "shortName": "Udinese",
-      "id": 8600,
-      "score": 2
-     },
-     "away": {
-      "name": "Frosinone",
-      "shortName": "Frosinone",
-      "id": 9891,
-      "score": 3
-     },
-     "status": {
-      "utcTime": "2026-12-11T19:45:00Z",
-      "timezone": "UTC",
-      "finished": true,
-      "started": true,
-      "cancelled": false,
-      "awarded": false,
-      "scoreStr": "2 - 3",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
-      }
-     },
-     "leagueId": 55
-    }
-   ]
-  },
-  {
    "primaryId": 53,
    "id": 53,
    "name": "Ligue 1",
