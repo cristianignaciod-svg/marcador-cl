@@ -13,35 +13,22 @@
      "home": {
       "name": "CE Europa",
       "shortName": "CE Europa",
-      "id": 189639,
-      "score": 0
+      "id": 189639
      },
      "away": {
       "name": "Málaga",
       "shortName": "Málaga",
-      "id": 9864,
-      "score": 0
+      "id": 9864
      },
      "status": {
       "utcTime": "2026-12-15T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "15.12.2026 19:01:55"
+       "firstHalfStarted": "15.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -52,35 +39,22 @@
      "home": {
       "name": "Zamora",
       "shortName": "Zamora",
-      "id": 4031,
-      "score": 0
+      "id": 4031
      },
      "away": {
       "name": "Real Betis",
       "shortName": "Real Betis",
-      "id": 8603,
-      "score": 1
+      "id": 8603
      },
      "status": {
       "utcTime": "2026-12-15T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "15.12.2026 19:01:50"
+       "firstHalfStarted": "15.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
