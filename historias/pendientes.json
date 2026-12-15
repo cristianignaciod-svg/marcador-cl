@@ -1,57 +1,69 @@
 [
  {
-  "id": "itacoppa_italia-bolonia-palermo",
-  "liga": "ita.coppa_italia",
-  "fase": "Bolonia Gana 2-1 en tiros de penal",
+  "id": "espcopa_del_rey-antequera-cf-villarreal",
+  "liga": "esp.copa_del_rey",
+  "fase": "Antequera CF Gana 4-2 en tiros de penal",
   "fecha": "2026-12-15",
-  "local": "Bolonia",
-  "visita": "Palermo",
+  "local": "Antequera CF",
+  "visita": "Villarreal",
   "gl": 1,
   "gv": 1,
   "penales": [
-   2,
-   1
+   4,
+   2
   ],
-  "clasifica": "Bolonia",
+  "clasifica": "Antequera CF",
   "goles": [
    {
-    "min": "35'",
-    "jugador": "Samuel Mbangula",
-    "lado": "local",
+    "min": "20'",
+    "jugador": "Gerard Moreno",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "62'",
-    "jugador": "Alessandro Gabrielloni",
-    "lado": "visita",
+    "min": "61'",
+    "jugador": "Adrià Gené",
+    "lado": "local",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "40'",
-    "jugador": "Roberto Piccoli",
+    "min": "10'",
+    "jugador": "Rafael Diz",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "45+1'",
-    "jugador": "Pietro Ceccaroni",
+    "min": "49'",
+    "jugador": "Sergi Cardona",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "81'",
-    "jugador": "Nicolò Cambiaghi",
+    "min": "56'",
+    "jugador": "Luismi Gutiérrez",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "90+1'",
-    "jugador": "Matteo Darmian",
+    "min": "81'",
+    "jugador": "Israel Domínguez",
     "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Pau Navarro",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "115'",
+    "jugador": "Santi Comesaña",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],

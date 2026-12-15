@@ -1,150 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "uefa.europa:2026-11-26",
-  "creado": "2026-11-27T19:04:21-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-20261126-1.png",
-   "historias/img/2026-11-26/uefaeuropa-20261126-2.png"
-  ],
-  "titulo": "uefa.europa 26 de noviembre",
-  "liga": "uefa.europa",
-  "fase": "",
-  "rango": "26 de noviembre",
-  "partidos": [
-   {
-    "dia": "Jue 26",
-    "local": "Besiktas",
-    "visita": "Hapoel Be'er",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Celta",
-    "visita": "Bournemouth",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Dinamo Zagreb",
-    "visita": "Leverkusen",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Marseille",
-    "visita": "Levski Sofia",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Olympiacos",
-    "visita": "Milan",
-    "gl": 2,
-    "gv": 4
-   },
-   {
-    "dia": "Jue 26",
-    "local": "RB Salzburg",
-    "visita": "Ararat-Armenia",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Union St.-Gilloise",
-    "visita": "Lech Poznan",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Viktoria Plzen",
-    "visita": "Benfica",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Crystal Palace",
-    "visita": "Real Sociedad",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Ferencvaros",
-    "visita": "NK Celje",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Juventus",
-    "visita": "Omonia Nicosia",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Lyon",
-    "visita": "Lillestrom",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "dia": "Jue 26",
-    "local": "NEC Nijmegen",
-    "visita": "Stade Rennais",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 26",
-    "local": "OFI Crete",
-    "visita": "Anderlecht",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Sparta Prague",
-    "visita": "AZ Alkmaar",
-    "gl": 2,
-    "gv": 4
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Sunderland",
-    "visita": "Jagiellonia Bialystok",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "dia": "Jue 26",
-    "local": "Torreense",
-    "visita": "Celtic",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "dia": "Jue 26",
-    "local": "TSG Hoffenheim",
-    "visita": "SK Sturm Graz",
-    "gl": 3,
-    "gv": 1
-   }
-  ],
-  "sin_tabla": true,
-  "enviado": "vencido",
-  "texto": "¡Batacazo en Pilsen! 😱 El Viktoria Plzen le pasó por encima al Benfica: 4-0 en una noche para el recuerdo.\nEl Milan ganó un partidazo en Grecia ante Olympiacos (2-4) y la Juve no tuvo piedad con el Omonia (4-1).\nAdemás, Crystal Palace venció 2-1 a la Real Sociedad y el Bournemouth se trajo el triunfo desde Vigo (1-2).\n¿Qué resultado los sorprendió más de esta jornada de Europa League? 👇\n\n#MarcadorCL #Futbol #EuropaLeague #UEL #FutbolEuropeo",
-  "avisado": true
- },
- {
   "tipo": "historia",
   "clave": "ger.1:401884720",
   "creado": "2026-11-27T19:14:14-03:00",
@@ -5100,5 +4955,16 @@
   "enviado": true,
   "ig_id": "18110351306573557",
   "publicado": "2026-12-15T23:09:10+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401938087",
+  "creado": "2026-12-15T20:19:04-03:00",
+  "archivos": [
+   "historias/img/2026-12-15/espcopa_del_rey-antequera-cf-villarreal.png"
+  ],
+  "titulo": "Antequera CF 1–1 Villarreal",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
  }
 ]
