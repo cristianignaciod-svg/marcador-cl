@@ -108,10 +108,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "28‎’‎",
-       "shortKey": "",
-       "long": "27:42",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -133,7 +133,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-15T20:00:00.000Z",
@@ -145,12 +145,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "28‎’‎",
-       "shortKey": "",
-       "long": "27:28",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -172,7 +172,7 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-15T20:00:00.000Z",
@@ -184,12 +184,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "28‎’‎",
-       "shortKey": "",
-       "long": "27:36",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -213,7 +213,7 @@
       "name": "Manchester City",
       "shortName": "Man City",
       "id": 8456,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Bradford City",
@@ -232,12 +232,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "28‎’‎",
-       "shortKey": "",
-       "long": "27:08",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -261,7 +261,7 @@
       "name": "Bologna",
       "shortName": "Bologna",
       "id": 9857,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Palermo",
@@ -279,12 +279,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "28‎’‎",
-       "shortKey": "",
-       "long": "27:53",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
