@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-15T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "15.12.2026 19:01:55",
-       "secondHalfStarted": "15.12.2026 20:02:09"
+       "firstHalfStarted": "15.12.2026 19:01:55"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "53‎’‎",
-       "shortKey": "",
-       "long": "52:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -65,8 +64,7 @@
      "status": {
       "utcTime": "2026-12-15T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "15.12.2026 19:01:50",
-       "secondHalfStarted": "15.12.2026 20:03:23"
+       "firstHalfStarted": "15.12.2026 19:01:50"
       },
       "periodLength": 45,
       "finished": false,
@@ -75,12 +73,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "52‎’‎",
-       "shortKey": "",
-       "long": "51:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
