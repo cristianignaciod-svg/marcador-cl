@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915512",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-torreense-celtic.png"
-  ],
-  "titulo": "Torreense 1–2 Celtic",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "18350542024250611",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915515",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-tsg-hoffenheim-sk-sturm-graz.png"
-  ],
-  "titulo": "TSG Hoffenheim 3–1 SK Sturm Graz",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17986070727134380",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "agenda:2026-11-27",
   "creado": "2026-11-27T09:27:58-03:00",
   "archivos": [
@@ -5100,5 +5074,27 @@
   "enviado": true,
   "ig_id": "17870900646676793",
   "publicado": "2026-12-15T21:08:09+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401938080",
+  "creado": "2026-12-15T19:37:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-15/espcopa_del_rey-real-zaragoza-barcelona.png"
+  ],
+  "titulo": "Real Zaragoza 0–3 Barcelona",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.league_cup:401932185",
+  "creado": "2026-12-15T19:37:23-03:00",
+  "archivos": [
+   "historias/img/2026-12-15/engleague_cup-man-city-bradford-city.png"
+  ],
+  "titulo": "Man. City 5–0 Bradford City",
+  "liga": "eng.league_cup",
+  "enviado": false
  }
 ]
