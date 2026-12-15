@@ -100,9 +100,7 @@
       "utcTime": "2026-12-15T20:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "15.12.2026 21:00:32",
-       "secondHalfStarted": "15.12.2026 22:01:00",
-       "firstExtraHalfStarted": "15.12.2026 22:54:09",
-       "secondExtraHalfStarted": "15.12.2026 23:12:27"
+       "secondHalfStarted": "15.12.2026 22:01:00"
       },
       "periodLength": 45,
       "finished": false,
@@ -111,12 +109,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "Pen",
-       "shortKey": "penalties_short",
-       "long": "Penalties",
-       "longKey": "penalties",
-       "maxTime": 120,
-       "basePeriod": 120,
+       "short": "83‎’‎",
+       "shortKey": "",
+       "long": "82:24",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -130,7 +128,7 @@
       "name": "Cartagena",
       "shortName": "Cartagena",
       "id": 8554,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Sevilla",
@@ -142,23 +140,21 @@
       "utcTime": "2026-12-15T20:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "15.12.2026 21:00:46",
-       "secondHalfStarted": "15.12.2026 22:05:08",
-       "firstExtraHalfStarted": "15.12.2026 22:59:52",
-       "secondExtraHalfStarted": "15.12.2026 23:18:40"
+       "secondHalfStarted": "15.12.2026 22:05:08"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "Pen",
-       "shortKey": "penalties_short",
-       "long": "Waiting for penalties",
-       "longKey": "waiting_for_penalties",
-       "maxTime": 120,
-       "basePeriod": 120,
+       "short": "79‎’‎",
+       "shortKey": "",
+       "long": "78:16",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -188,16 +184,19 @@
        "secondHalfStarted": "15.12.2026 22:03:22"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "0 - 3",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "81‎’‎",
+       "shortKey": "",
+       "long": "80:02",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 138
@@ -234,16 +233,19 @@
        "secondHalfStarted": "15.12.2026 22:06:09"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "5 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "78‎’‎",
+       "shortKey": "",
+       "long": "77:15",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 133
@@ -279,16 +281,19 @@
        "secondHalfStarted": "15.12.2026 22:03:06"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
-       "short": "Pen",
-       "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
+      "liveTime": {
+       "short": "81‎’‎",
+       "shortKey": "",
+       "long": "80:18",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 141

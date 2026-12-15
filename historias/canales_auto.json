@@ -11,13 +11,13 @@
     "local": "Man. City",
     "visita": "Bradford",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Zaragoza",
     "visita": "Barcelona",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Antequera",
@@ -30,6 +30,12 @@
     "visita": "Sevilla",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bologna",
+    "visita": "Palermo",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-16": [
