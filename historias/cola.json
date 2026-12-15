@@ -5084,7 +5084,9 @@
   ],
   "titulo": "Real Zaragoza 0–3 Barcelona",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17919722847516793",
+  "publicado": "2026-12-15T22:38:33+00:00"
  },
  {
   "tipo": "historia",
@@ -5095,6 +5097,8 @@
   ],
   "titulo": "Man. City 5–0 Bradford City",
   "liga": "eng.league_cup",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18138459751842873",
+  "publicado": "2026-12-15T22:38:33+00:00"
  }
 ]
