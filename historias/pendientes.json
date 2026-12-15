@@ -1,1 +1,66 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-15",
+  "fecha": "2026-12-15",
+  "grupos": [
+   {
+    "liga": "esp.copa_del_rey",
+    "partidos": [
+     {
+      "hora": "15:00",
+      "local": "CE Europa",
+      "visita": "Málaga",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "15:00",
+      "local": "Zamora CF",
+      "visita": "Betis",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Antequera CF",
+      "visita": "Villarreal",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "FC Cartagena",
+      "visita": "Sevilla",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Real Zaragoza",
+      "visita": "Barcelona",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.league_cup",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Man. City",
+      "visita": "Bradford City",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.coppa_italia",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Bolonia",
+      "visita": "Palermo",
+      "tv": "DSports · DGO"
+     }
+    ]
+   }
+  ]
+ }
+]
