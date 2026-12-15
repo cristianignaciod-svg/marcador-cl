@@ -23,13 +23,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-14T20:00:00.000Z",
-      "numberOfAwayRedCards": 1,
-      "halfs": {
-       "firstHalfStarted": "14.12.2026 21:02:52",
-       "secondHalfStarted": "14.12.2026 22:05:15"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-14T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -69,12 +64,8 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-14T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "14.12.2026 21:00:49",
-       "secondHalfStarted": "14.12.2026 22:05:34"
-      },
-      "periodLength": 45,
+      "utcTime": "2026-12-14T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -88,88 +79,6 @@
       }
      },
      "leagueId": 47
-    }
-   ]
-  },
-  {
-   "primaryId": 55,
-   "id": 55,
-   "name": "Serie A",
-   "ccode": "ITA",
-   "matches": [
-    {
-     "round": "15",
-     "roundName": 15,
-     "id": 5749780,
-     "home": {
-      "name": "Atalanta",
-      "shortName": "Atalanta",
-      "id": 8524,
-      "score": 3
-     },
-     "away": {
-      "name": "Genoa",
-      "shortName": "Genoa",
-      "id": 10233,
-      "score": 0
-     },
-     "status": {
-      "utcTime": "2026-12-14T17:30:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "14.12.2026 18:30:14",
-       "secondHalfStarted": "14.12.2026 19:32:59"
-      },
-      "periodLength": 45,
-      "finished": true,
-      "started": true,
-      "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
-      }
-     },
-     "leagueId": 55
-    },
-    {
-     "round": "15",
-     "roundName": 15,
-     "id": 5749784,
-     "home": {
-      "name": "Juventus",
-      "shortName": "Juventus",
-      "id": 9885,
-      "score": 1
-     },
-     "away": {
-      "name": "Monza",
-      "shortName": "Monza",
-      "id": 6504,
-      "score": 2
-     },
-     "status": {
-      "utcTime": "2026-12-14T19:45:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "14.12.2026 20:46:00",
-       "secondHalfStarted": "14.12.2026 21:47:56"
-      },
-      "periodLength": 45,
-      "finished": true,
-      "started": true,
-      "cancelled": false,
-      "awarded": false,
-      "scoreStr": "1 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
-      }
-     },
-     "leagueId": 55
     }
    ]
   }
