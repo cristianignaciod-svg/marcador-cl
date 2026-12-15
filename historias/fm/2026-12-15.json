@@ -276,19 +276,16 @@
        "secondHalfStarted": "15.12.2026 22:03:06"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
+      "reason": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "Penalties",
-       "longKey": "penalties",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 141

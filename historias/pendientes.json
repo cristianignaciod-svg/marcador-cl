@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "id": "itacoppa_italia-bolonia-palermo",
+  "liga": "ita.coppa_italia",
+  "fase": "Bolonia Gana 2-1 en tiros de penal",
+  "fecha": "2026-12-15",
+  "local": "Bolonia",
+  "visita": "Palermo",
+  "gl": 1,
+  "gv": 1,
+  "penales": [
+   2,
+   1
+  ],
+  "clasifica": "Bolonia",
+  "goles": [
+   {
+    "min": "35'",
+    "jugador": "Samuel Mbangula",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "62'",
+    "jugador": "Alessandro Gabrielloni",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "40'",
+    "jugador": "Roberto Piccoli",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Pietro Ceccaroni",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Nicolò Cambiaghi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Matteo Darmian",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
