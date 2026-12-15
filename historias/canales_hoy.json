@@ -1,15 +1,20 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "fuentes": [
-  "https://redgol.cl/ucatolica/universidad-catolica-vs-everton-horario-canal-y-donde-ver-en-vivo-la-final-por-el-chile-4",
-  "https://www.alairelibre.cl/futbol/copa-libertadores/u-catolica-vs-everton-horario-donde-ver-chile-4-2026/",
-  "https://duplos.cl/deportes/universidad-catolica-everton-horario-donde-ver-chile-4-libertadores-2027/294145/2026/12/14/",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-lunes-14-de-diciembre-2026/",
-  "https://espndeportes.espn.com/futbol/italia/nota/_/id/17633534/juventus-vs-monza-serie-a-equipo-fecha-hora-tv"
+  "https://www.alairelibre.cl/futbol/zamora-vs-real-betis-horario-donde-ver-copa-del-rey-2026/",
+  "https://tecache.cl/futbol/manchester-city-vs-bradford-city-fecha-horario-y-donde-ver-en-vivo-la-carabao-cup",
+  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17640344/manchester-city-vs-bradford-carabao-cup-copa-de-la-liga-inglaterra-equipo-fecha-hora-y-tv-en-vivo",
+  "https://tecache.cl/futbol/real-zaragoza-vs-barcelona-por-la-copa-del-rey-fecha-horario-y-donde-ver-en-vivo",
+  "https://www.espn.com.ar/futbol/espana/nota/_/id/17640187/zaragoza-vs-barcelona-copa-del-rey-2026-27-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.livesoccertv.com/channels/starpluscl/",
+  "https://www.tecnogus.com.co/copa-del-rey-dieciseisavos-donde-ver-disney/"
  ],
  "partidos": [
-  {"local": "U. Católica", "visita": "Everton", "tv": "TNT Sports Premium · HBO Max", "verificado": "2_fuentes"},
-  {"local": "Juventus", "visita": "Monza", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Zamora", "visita": "Betis", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Man. City", "visita": "Bradford", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Zaragoza", "visita": "Barcelona", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Antequera", "visita": "Villarreal", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Cartagena", "visita": "Sevilla", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
  "conflictos": []
 }
