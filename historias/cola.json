@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "uefa.europa:401915514",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-sparta-prague-az-alkmaar.png"
-  ],
-  "titulo": "Sparta Prague 2–4 AZ Alkmaar",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,137,181,403,759,825 cannot be found.\",\"fbtrace_id\":\"ARcD6Gjwr7Da1iE5SIg_xOH\"}}",
-  "intentos": 1,
-  "ig_id": "18026874554945494",
-  "publicado": "2026-11-26T22:15:39+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "uefa.europa:401915513",
-  "creado": "2026-11-26T19:02:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-26/uefaeuropa-sunderland-jagiellonia-bialystok.png"
-  ],
-  "titulo": "Sunderland 1–1 Jagiellonia Bialystok",
-  "liga": "uefa.europa",
-  "enviado": true,
-  "ig_id": "17970137424226324",
-  "publicado": "2026-11-26T22:02:47+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "uefa.europa:401915512",
   "creado": "2026-11-26T19:02:07-03:00",
   "archivos": [
@@ -5102,5 +5074,27 @@
   "enviado": true,
   "ig_id": "18424784752094958",
   "publicado": "2026-12-15T12:26:04+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401938086",
+  "creado": "2026-12-15T18:07:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-15/espcopa_del_rey-ce-europa-malaga.png"
+  ],
+  "titulo": "CE Europa 1–0 Málaga",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.copa_del_rey:401938071",
+  "creado": "2026-12-15T18:07:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-15/espcopa_del_rey-zamora-cf-betis.png"
+  ],
+  "titulo": "Zamora CF 0–3 Betis",
+  "liga": "esp.copa_del_rey",
+  "enviado": false
  }
 ]
