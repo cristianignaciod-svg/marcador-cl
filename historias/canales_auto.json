@@ -5,7 +5,7 @@
     "local": "Zamora",
     "visita": "Betis",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Man. City",
@@ -30,6 +30,12 @@
     "visita": "Sevilla",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "CE Europa",
+    "visita": "Málaga",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
    },
    {
     "local": "Bologna",
