@@ -1,20 +1,11 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "fuentes": [
-  "https://www.alairelibre.cl/futbol/zamora-vs-real-betis-horario-donde-ver-copa-del-rey-2026/",
-  "https://tecache.cl/futbol/manchester-city-vs-bradford-city-fecha-horario-y-donde-ver-en-vivo-la-carabao-cup",
-  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17640344/manchester-city-vs-bradford-carabao-cup-copa-de-la-liga-inglaterra-equipo-fecha-hora-y-tv-en-vivo",
-  "https://tecache.cl/futbol/real-zaragoza-vs-barcelona-por-la-copa-del-rey-fecha-horario-y-donde-ver-en-vivo",
-  "https://www.espn.com.ar/futbol/espana/nota/_/id/17640187/zaragoza-vs-barcelona-copa-del-rey-2026-27-equipo-fecha-hora-y-tv-en-vivo",
-  "https://www.livesoccertv.com/channels/starpluscl/",
-  "https://www.tecnogus.com.co/copa-del-rey-dieciseisavos-donde-ver-disney/"
+  "https://tecache.cl/futbol/crystal-palace-vs-sunderland-horario-canal-y-donde-ver-en-vivo-el-partido-de-dario-osorio-por-la-carabao-cup-2026",
+  "https://www.alairelibre.cl/futbol/crystal-palace-vs-sunderland-horario-donde-ver-efl-cup-2026/"
  ],
  "partidos": [
-  {"local": "Zamora", "visita": "Betis", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Man. City", "visita": "Bradford", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Zaragoza", "visita": "Barcelona", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Antequera", "visita": "Villarreal", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Cartagena", "visita": "Sevilla", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Crystal Palace", "visita": "Sunderland", "tv": "ESPN 5 · Disney+ Premium", "verificado": "2_fuentes"}
  ],
  "conflictos": []
 }
