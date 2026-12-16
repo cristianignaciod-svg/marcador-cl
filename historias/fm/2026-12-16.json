@@ -14,7 +14,7 @@
       "name": "Castellón",
       "shortName": "Castellón",
       "id": 10279,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Albacete",
@@ -24,6 +24,7 @@
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "16.12.2026 19:02:25"
       },
@@ -32,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "24‎’‎",
        "shortKey": "",
-       "long": "3:21",
+       "long": "23:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -59,7 +60,7 @@
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
       "id": 9866,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
@@ -71,11 +72,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "23‎’‎",
        "shortKey": "",
-       "long": "2:53",
+       "long": "22:34",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -112,9 +113,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "23‎’‎",
        "shortKey": "",
-       "long": "2:22",
+       "long": "22:03",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
