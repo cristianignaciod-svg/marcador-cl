@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879225",
-  "creado": "2026-11-27T19:44:25-03:00",
-  "archivos": [
-   "historias/img/2026-11-27/eng1-nottingham-f-chelsea.png"
-  ],
-  "titulo": "Nottingham F. 3–2 Chelsea",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18157000183554063",
-  "publicado": "2026-11-27T22:44:50+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.pb:fm1000024448",
   "creado": "2026-11-27T22:08:55-03:00",
   "archivos": [
@@ -4969,5 +4956,16 @@
   "enviado": true,
   "ig_id": "17916903681583587",
   "publicado": "2026-12-16T21:14:54+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.league_cup:401932163",
+  "creado": "2026-12-16T19:14:41-03:00",
+  "archivos": [
+   "historias/img/2026-12-16/engleague_cup-crystal-palace-sunderland.png"
+  ],
+  "titulo": "Crystal Palace 1–0 Sunderland",
+  "liga": "eng.league_cup",
+  "enviado": false
  }
 ]
