@@ -9,49 +9,49 @@
    },
    {
     "local": "Liverpool",
-    "visita": "AFC Bournemouth",
+    "visita": "Bournemouth",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Castellón",
-    "visita": "Albacete",
+    "local": "Arosa",
+    "visita": "Atlético Madrid",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Girona",
-    "visita": "Deportivo Alavés",
+    "visita": "Alavés",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Reus",
+    "local": "Reus FC Reddis",
     "visita": "Real Sociedad",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Arosa SC",
-    "visita": "Atlético Madrid",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "CD Mirandés",
-    "visita": "Deportivo A Coruña",
+    "local": "Mirandés",
+    "visita": "Deportivo La Coruña",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Sant Andreu",
+    "visita": "Valencia",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Rayo Majadahonda",
     "visita": "Osasuna",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Sant Andreu",
-    "visita": "Valencia",
+    "local": "Castellón",
+    "visita": "Albacete",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
