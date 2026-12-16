@@ -11,13 +11,13 @@
     "local": "Liverpool",
     "visita": "Bournemouth",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Arosa",
     "visita": "Atlético Madrid",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Girona",
@@ -35,84 +35,24 @@
     "local": "Mirandés",
     "visita": "Deportivo La Coruña",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Sant Andreu",
     "visita": "Valencia",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Rayo Majadahonda",
     "visita": "Osasuna",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Napoli",
     "visita": "Fiorentina",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "PSV Eindhoven",
-    "visita": "Vitesse",
-    "tv": "DGO · DSports 2",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Bayern München (W)",
-    "visita": "Barcelona (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "HB Køge (W)",
-    "visita": "Benfica (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Inter (W)",
-    "visita": "Arsenal (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Manchester City (W)",
-    "visita": "Austria Wien (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "OL Lyonnes (W)",
-    "visita": "BK Häcken (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Oud-Heverlee Leuven (W)",
-    "visita": "Chelsea (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Paris Saint Germain (W)",
-    "visita": "Juventus (W)",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Roma (W)",
-    "visita": "Real Madrid (W)",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Servette (W)",
-    "visita": "Paris FC (W)",
-    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ],
