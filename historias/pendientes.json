@@ -1,313 +1,52 @@
 [
  {
-  "id": "espcopa_del_rey-arosa-atletico",
-  "liga": "esp.copa_del_rey",
-  "fase": "",
+  "id": "itacoppa_italia-napoli-fiorentina",
+  "liga": "ita.coppa_italia",
+  "fase": "Fiorentina Gana 5-4 en tiros de penal",
   "fecha": "2026-12-16",
-  "local": "Arosa",
-  "visita": "Atlético",
-  "gl": 0,
-  "gv": 5,
-  "goles": [
-   {
-    "min": "11'",
-    "jugador": "Cristian Romero",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "56'",
-    "jugador": "Arnau Ortiz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "60'",
-    "jugador": "Arnau Ortiz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "74'",
-    "jugador": "Arnau Ortiz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "80'",
-    "jugador": "Arnau Ortiz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "espcopa_del_rey-mirandes-deportivo",
-  "liga": "esp.copa_del_rey",
-  "fase": "",
-  "fecha": "2026-12-16",
-  "local": "Mirandés",
-  "visita": "Deportivo",
+  "local": "Napoli",
+  "visita": "Fiorentina",
   "gl": 1,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "67'",
-    "jugador": "Raúl Martínez Moreno",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "73'",
-    "jugador": "Adama Traoré",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+1'",
-    "jugador": "Bil Nsongo",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "33'",
-    "jugador": "Arnau Comas",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "35'",
-    "jugador": "Ximo Navarro",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "51'",
-    "jugador": "Jorge González",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "52'",
-    "jugador": "Luismi Cruz",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "87'",
-    "jugador": "Iker Unzueta",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "espcopa_del_rey-rayo-majadahonda-osasuna",
-  "liga": "esp.copa_del_rey",
-  "fase": "",
-  "fecha": "2026-12-16",
-  "local": "Rayo Majadahonda",
-  "visita": "Osasuna",
-  "gl": 2,
   "gv": 1,
+  "penales": [
+   4,
+   5
+  ],
+  "clasifica": "Fiorentina",
   "goles": [
    {
-    "min": "52'",
-    "jugador": "Jorge Herrando",
-    "lado": "local",
-    "penal": false,
-    "autogol": true
-   },
-   {
-    "min": "58'",
-    "jugador": "Rubén Quintanilla",
-    "lado": "local",
+    "min": "24'",
+    "jugador": "Alieu Njie",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "67'",
-    "jugador": "Raúl García",
-    "lado": "visita",
+    "min": "72'",
+    "jugador": "Costantino Favasuli",
+    "lado": "local",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "35'",
-    "jugador": "Antonio Amaro Mendo",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "44'",
-    "jugador": "Daniel Gallardo",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "57'",
-    "jugador": "Asier Osambela",
+    "min": "38'",
+    "jugador": "Beto",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "88'",
-    "jugador": "Enrique Barja",
+    "min": "90+6'",
+    "jugador": "Scott McTominay",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Viery",
     "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90'",
-    "jugador": "Gonzalo Calçada",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+1'",
-    "jugador": "David Del Pozo",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "espcopa_del_rey-sant-andreu-valencia",
-  "liga": "esp.copa_del_rey",
-  "fase": "",
-  "fecha": "2026-12-16",
-  "local": "Sant Andreu",
-  "visita": "Valencia",
-  "gl": 1,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "31'",
-    "jugador": "Alexis García",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "58'",
-    "jugador": "Hugo Duro",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+1'",
-    "jugador": "Hugo Duro",
-    "lado": "visita",
-    "penal": true,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "engleague_cup-liverpool-bournemouth",
-  "liga": "eng.league_cup",
-  "fase": "",
-  "fecha": "2026-12-16",
-  "local": "Liverpool",
-  "visita": "Bournemouth",
-  "gl": 4,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "36'",
-    "jugador": "James McConnell",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "40'",
-    "jugador": "Víctor Muñoz",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "50'",
-    "jugador": "Víctor Muñoz",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "58'",
-    "jugador": "Trey Nyoni",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "62'",
-    "jugador": "Bafodé Diakité",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "73'",
-    "jugador": "Amine Adli",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "4'",
-    "jugador": "Ronald Araujo",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "16'",
-    "jugador": "Ryan Christie",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "42'",
-    "jugador": "Julio Soler",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "52'",
-    "jugador": "James McConnell",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "81'",
-    "jugador": "Alexis Mac Allister",
-    "lado": "local",
-    "tipo": "amarilla"
+    "tipo": "roja"
    }
   ],
   "anulados": [],

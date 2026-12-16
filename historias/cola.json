@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.1:401884722",
-  "creado": "2026-11-28T14:04:00-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/ger1-hamburg-sv-bayern.png"
-  ],
-  "titulo": "Hamburg SV 0–0 Bayern",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18121539625971031",
-  "publicado": "2026-11-28T17:04:39+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884723",
   "creado": "2026-11-28T14:04:00-03:00",
   "archivos": [
@@ -4967,5 +4954,16 @@
   "enviado": true,
   "ig_id": "18659538616057629",
   "publicado": "2026-12-16T22:56:20+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.coppa_italia:401912251",
+  "creado": "2026-12-16T20:07:26-03:00",
+  "archivos": [
+   "historias/img/2026-12-16/itacoppa_italia-napoli-fiorentina.png"
+  ],
+  "titulo": "Napoli 1–1 Fiorentina",
+  "liga": "ita.coppa_italia",
+  "enviado": false
  }
 ]
