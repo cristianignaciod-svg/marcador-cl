@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "espcopa_del_rey-girona-alaves",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-16",
+  "local": "Girona",
+  "visita": "Alavés",
+  "gl": 0,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "6'",
+    "jugador": "Miguel Rodríguez",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+2'",
+    "jugador": "Carles Aleñá",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "54'",
+    "jugador": "Carles Aleñá",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "45'",
+    "jugador": "Ivan Ruiz Morante",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "49'",
+    "jugador": "Abde Rebbach",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "75'",
+    "jugador": "Unai Hernandez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Carlos Protesoni",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

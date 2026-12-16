@@ -23,7 +23,7 @@
     "local": "Girona",
     "visita": "Alavés",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Reus FC Reddis",
@@ -48,12 +48,6 @@
     "visita": "Osasuna",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Castellón",
-    "visita": "Albacete",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Napoli",
