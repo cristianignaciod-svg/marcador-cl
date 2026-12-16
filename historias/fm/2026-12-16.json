@@ -13,36 +13,22 @@
      "home": {
       "name": "Castellón",
       "shortName": "Castellón",
-      "id": 10279,
-      "score": 1
+      "id": 10279
      },
      "away": {
       "name": "Albacete",
       "shortName": "Albacete",
-      "id": 8393,
-      "score": 0
+      "id": 8393
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:02:25"
+       "firstHalfStarted": "16.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "24‎’‎",
-       "shortKey": "",
-       "long": "23:02",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -53,35 +39,22 @@
      "home": {
       "name": "Girona",
       "shortName": "Girona",
-      "id": 7732,
-      "score": 0
+      "id": 7732
      },
      "away": {
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
-      "id": 9866,
-      "score": 1
+      "id": 9866
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:02:53"
+       "firstHalfStarted": "16.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "23‎’‎",
-       "shortKey": "",
-       "long": "22:34",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -92,35 +65,22 @@
      "home": {
       "name": "Reus",
       "shortName": "Reus",
-      "id": 96927,
-      "score": 0
+      "id": 96927
      },
      "away": {
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
-      "id": 8560,
-      "score": 0
+      "id": 8560
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:03:24"
+       "firstHalfStarted": "16.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "23‎’‎",
-       "shortKey": "",
-       "long": "22:03",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
