@@ -1,11 +1,24 @@
 {
  "fecha": "2026-12-16",
  "fuentes": [
+  "https://alairelibre.cl/futbol/crystal-palace-vs-sunderland-horario-donde-ver-efl-cup-2026",
   "https://tecache.cl/futbol/crystal-palace-vs-sunderland-horario-canal-y-donde-ver-en-vivo-el-partido-de-dario-osorio-por-la-carabao-cup-2026",
-  "https://www.alairelibre.cl/futbol/crystal-palace-vs-sunderland-horario-donde-ver-efl-cup-2026/"
+  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-liverpool-vs-bournemouth-en-tv-y-streaming/",
+  "https://espndeportes.espn.com/futbol/nota/_/id/17645664/arosa-vs-atletico-madrid-16avos-copa-del-rey-2026-27-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.futbolenvivochile.com/",
+  "https://dsn.pe/partidos-de-hoy-miercoles-16-de-diciembre-de-2026-psg-busca-el-titulo-mundial-y-cristiano-ronaldo-vuelve-a-la-accion/"
  ],
  "partidos": [
-  {"local": "Crystal Palace", "visita": "Sunderland", "tv": "ESPN 5 · Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Crystal Palace", "visita": "Sunderland", "tv": "ESPN 5 · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Liverpool", "visita": "Bournemouth", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Arosa", "visita": "Atlético Madrid", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Girona", "visita": "Alavés", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Reus FC Reddis", "visita": "Real Sociedad", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Mirandés", "visita": "Deportivo La Coruña", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Sant Andreu", "visita": "Valencia", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Rayo Majadahonda", "visita": "Osasuna", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
- "conflictos": []
+ "conflictos": [
+  {"local": "Napoli", "visita": "Fiorentina", "detalle": "Sin fuente chilena confiable: futbolenvivochile lista DGO, Prime Video, Paramount+, DAZN y DSports; medios peruanos dicen DSports · DGO; RedGol no lo informa"}
+ ]
 }
