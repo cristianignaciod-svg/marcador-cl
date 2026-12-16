@@ -141,19 +141,16 @@
        "secondHalfStarted": "16.12.2026 22:01:59"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 5",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:37",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -172,7 +169,7 @@
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
       "id": 9783,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -181,19 +178,16 @@
        "secondHalfStarted": "16.12.2026 22:05:01"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "85‎’‎",
-       "shortKey": "",
-       "long": "84:35",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -221,19 +215,16 @@
        "secondHalfStarted": "16.12.2026 22:02:12"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:24",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -252,7 +243,7 @@
       "name": "Valencia",
       "shortName": "Valencia",
       "id": 10267,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -261,19 +252,16 @@
        "secondHalfStarted": "16.12.2026 22:05:18"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "85‎’‎",
-       "shortKey": "",
-       "long": "84:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -346,19 +334,16 @@
        "secondHalfStarted": "16.12.2026 22:03:30"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "4 - 2",
-      "liveTime": {
-       "short": "87‎’‎",
-       "shortKey": "",
-       "long": "86:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 133
@@ -389,6 +374,8 @@
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
+      "numberOfHomeRedCards": 1,
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "16.12.2026 21:00:12",
        "secondHalfStarted": "16.12.2026 22:06:08"
@@ -400,10 +387,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "84‎’‎",
-       "shortKey": "",
-       "long": "83:28",
-       "longKey": "",
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "Penalties",
+       "longKey": "penalties",
        "maxTime": 90,
        "basePeriod": 90,
        "addedTime": 0
