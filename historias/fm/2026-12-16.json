@@ -132,7 +132,7 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 2
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -145,11 +145,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "57:31",
+       "long": "87:37",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -166,13 +166,13 @@
       "name": "CD Mirandés",
       "shortName": "CD Mirandés",
       "id": 4032,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
       "id": 9783,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -185,11 +185,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:29",
+       "long": "84:35",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -206,13 +206,13 @@
       "name": "Rayo Majadahonda",
       "shortName": "Rayo Majadahonda",
       "id": 189674,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Osasuna",
       "shortName": "Osasuna",
       "id": 8371,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -225,11 +225,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "57:18",
+       "long": "87:24",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -252,7 +252,7 @@
       "name": "Valencia",
       "shortName": "Valencia",
       "id": 10267,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -265,11 +265,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:12",
+       "long": "84:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -309,19 +309,16 @@
        "secondHalfStarted": "16.12.2026 21:35:17"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "85‎’‎",
-       "shortKey": "",
-       "long": "84:14",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 133
@@ -334,13 +331,13 @@
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 3
+      "score": 4
      },
      "away": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
       "id": 8678,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
@@ -353,11 +350,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "4 - 2",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "87‎’‎",
        "shortKey": "",
-       "long": "56:01",
+       "long": "86:02",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -382,7 +379,7 @@
       "name": "Napoli",
       "shortName": "Napoli",
       "id": 9875,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Fiorentina",
@@ -401,11 +398,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "53:23",
+       "long": "83:28",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
