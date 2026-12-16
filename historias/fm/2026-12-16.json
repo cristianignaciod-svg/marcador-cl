@@ -14,17 +14,16 @@
       "name": "Castellón",
       "shortName": "Castellón",
       "id": 10279,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Albacete",
       "shortName": "Albacete",
       "id": 8393,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "16.12.2026 19:02:25"
       },
@@ -33,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "44‎’‎",
+       "short": "4‎’‎",
        "shortKey": "",
-       "long": "43:19",
+       "long": "3:21",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -60,7 +59,7 @@
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
       "id": 9866,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
@@ -72,11 +71,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "43‎’‎",
+       "short": "3‎’‎",
        "shortKey": "",
-       "long": "42:51",
+       "long": "2:53",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -93,7 +92,7 @@
       "name": "Reus",
       "shortName": "Reus",
       "id": 96927,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Real Sociedad",
@@ -111,11 +110,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "43‎’‎",
+       "short": "3‎’‎",
        "shortKey": "",
-       "long": "42:20",
+       "long": "2:22",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
