@@ -26,23 +26,10 @@
    "401912251 STATUS_SHOOTOUT 2026-12-16T20:00Z"
   ]
  },
- "cruce": {
-  "esp.copa_del_rey:401938081": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401938084": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401938067": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.copa_del_rey:401938069": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "eng.league_cup:401932187": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
+ "sin_escudo": [
+  "esp.copa_del_rey: Arosa",
+  "esp.copa_del_rey: Sant Andreu"
+ ],
  "canales": {
   "redgol": 0,
   "fotmob": 23,
