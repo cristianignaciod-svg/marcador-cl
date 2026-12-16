@@ -4912,7 +4912,9 @@
   ],
   "titulo": "Arosa 0–5 Atlético",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18132346888866768",
+  "publicado": "2026-12-16T22:56:20+00:00"
  },
  {
   "tipo": "historia",
@@ -4923,7 +4925,9 @@
   ],
   "titulo": "Mirandés 1–2 Deportivo",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17927615373220437",
+  "publicado": "2026-12-16T22:56:20+00:00"
  },
  {
   "tipo": "historia",
@@ -4934,7 +4938,9 @@
   ],
   "titulo": "Rayo Majadahonda 2–1 Osasuna",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18206207800403991",
+  "publicado": "2026-12-16T22:56:20+00:00"
  },
  {
   "tipo": "historia",
@@ -4945,7 +4951,9 @@
   ],
   "titulo": "Sant Andreu 1–2 Valencia",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17972973909209750",
+  "publicado": "2026-12-16T22:56:20+00:00"
  },
  {
   "tipo": "historia",
@@ -4956,6 +4964,8 @@
   ],
   "titulo": "Liverpool 4–2 Bournemouth",
   "liga": "eng.league_cup",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18659538616057629",
+  "publicado": "2026-12-16T22:56:20+00:00"
  }
 ]
