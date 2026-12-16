@@ -14,7 +14,7 @@
       "name": "Castellón",
       "shortName": "Castellón",
       "id": 10279,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Albacete",
@@ -26,21 +26,22 @@
       "utcTime": "2026-12-16T18:00:00.000Z",
       "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:02:25"
+       "firstHalfStarted": "16.12.2026 19:02:25",
+       "secondHalfStarted": "16.12.2026 20:05:07"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "44‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "43:19",
+       "long": "54:28",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -60,26 +61,27 @@
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
       "id": 9866,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:02:53"
+       "firstHalfStarted": "16.12.2026 19:02:53",
+       "secondHalfStarted": "16.12.2026 20:05:53"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "43‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "42:51",
+       "long": "53:42",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -99,26 +101,27 @@
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
       "id": 8560,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 19:03:24"
+       "firstHalfStarted": "16.12.2026 19:03:24",
+       "secondHalfStarted": "16.12.2026 20:05:04"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "43‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "42:20",
+       "long": "54:31",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
