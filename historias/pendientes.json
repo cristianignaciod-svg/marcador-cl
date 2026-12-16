@@ -1,1 +1,78 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-16",
+  "fecha": "2026-12-16",
+  "grupos": [
+   {
+    "liga": "esp.copa_del_rey",
+    "partidos": [
+     {
+      "hora": "15:00",
+      "local": "Girona",
+      "visita": "Alavés",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "15:00",
+      "local": "Reus FC Reddis",
+      "visita": "Real Sociedad",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Arosa",
+      "visita": "Atlético",
+      "tv": "ESPN 2 · Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Mirandés",
+      "visita": "Deportivo",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Rayo Majadahonda",
+      "visita": "Osasuna",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Sant Andreu",
+      "visita": "Valencia",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.league_cup",
+    "partidos": [
+     {
+      "hora": "16:30",
+      "local": "Crystal Palace",
+      "visita": "Sunderland",
+      "tv": "ESPN 5 · Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Liverpool",
+      "visita": "Bournemouth",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.coppa_italia",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Napoli",
+      "visita": "Fiorentina",
+      "tv": "DSports · DGO"
+     }
+    ]
+   }
+  ]
+ }
+]
