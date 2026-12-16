@@ -23,13 +23,13 @@
     "local": "Girona",
     "visita": "Alavés",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Reus FC Reddis",
     "visita": "Real Sociedad",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Mirandés",
@@ -50,9 +50,21 @@
     "fuentes": "redgol+fotmob"
    },
    {
+    "local": "Castellón",
+    "visita": "Albacete",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
     "local": "Napoli",
     "visita": "Fiorentina",
     "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "GVVV Veenendaal",
+    "visita": "Feyenoord",
+    "tv": "DGO · DSports 2",
     "fuentes": "fotmob"
    },
    {
