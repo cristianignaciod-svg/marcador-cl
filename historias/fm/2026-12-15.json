@@ -112,19 +112,29 @@
      "home": {
       "name": "Cartagena",
       "shortName": "Cartagena",
-      "id": 8554
+      "id": 8554,
+      "score": 1
      },
      "away": {
       "name": "Sevilla",
       "shortName": "Sevilla",
-      "id": 8302
+      "id": 8302,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-15T20:00:00Z",
       "timezone": "UTC",
-      "started": false,
+      "finished": true,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "After penalties",
+       "longKey": "afterpenalties"
+      }
      },
      "leagueId": 138
     },
