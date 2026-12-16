@@ -30,22 +30,5 @@
   "redgol": 0,
   "fotmob": 23,
   "conflictos": []
- },
- "agenda": {
-  "corregidos": [],
-  "canales_sin_partido": [
-   "Castellón-Albacete",
-   "GVVV Veenendaal-Feyenoord",
-   "PSV Eindhoven-Vitesse",
-   "Bayern München (W)-Barcelona (W)",
-   "HB Køge (W)-Benfica (W)",
-   "Inter (W)-Arsenal (W)",
-   "Manchester City (W)-Austria Wien (W)",
-   "OL Lyonnes (W)-BK Häcken (W)",
-   "Oud-Heverlee Leuven (W)-Chelsea (W)",
-   "Paris Saint Germain (W)-Juventus (W)",
-   "Roma (W)-Real Madrid (W)",
-   "Servette (W)-Paris FC (W)"
-  ]
  }
 }
