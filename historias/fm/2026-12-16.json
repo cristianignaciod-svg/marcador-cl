@@ -14,7 +14,7 @@
       "name": "Castellón",
       "shortName": "Castellón",
       "id": 10279,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Albacete",
@@ -34,11 +34,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "3 - 1",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:28",
+       "long": "84:30",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -61,7 +61,7 @@
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
       "id": 9866,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
@@ -74,11 +74,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "53:42",
+       "long": "83:44",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -101,7 +101,7 @@
       "name": "Real Sociedad",
       "shortName": "Real Sociedad",
       "id": 8560,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
@@ -114,11 +114,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "55‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "54:31",
+       "long": "84:33",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -246,22 +246,35 @@
      "home": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
-      "id": 9826
+      "id": 9826,
+      "score": 0
      },
      "away": {
       "name": "Sunderland",
       "shortName": "Sunderland",
-      "id": 8472
+      "id": 8472,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-16T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 20:30:00"
+       "firstHalfStarted": "16.12.2026 20:30:17"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "15‎’‎",
+       "shortKey": "",
+       "long": "14:20",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 133
     },
