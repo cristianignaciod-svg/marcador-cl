@@ -132,26 +132,27 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:00:13"
+       "firstHalfStarted": "16.12.2026 21:00:13",
+       "secondHalfStarted": "16.12.2026 22:01:59"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "5‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "4:19",
+       "long": "57:31",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -176,7 +177,8 @@
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:02:33"
+       "firstHalfStarted": "16.12.2026 21:02:33",
+       "secondHalfStarted": "16.12.2026 22:05:01"
       },
       "periodLength": 45,
       "finished": false,
@@ -185,12 +187,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "2‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "1:59",
+       "long": "54:29",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -204,7 +206,7 @@
       "name": "Rayo Majadahonda",
       "shortName": "Rayo Majadahonda",
       "id": 189674,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Osasuna",
@@ -215,21 +217,22 @@
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:00:56"
+       "firstHalfStarted": "16.12.2026 21:00:56",
+       "secondHalfStarted": "16.12.2026 22:02:12"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "3:36",
+       "long": "57:18",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -243,7 +246,7 @@
       "name": "Sant Andreu",
       "shortName": "Sant Andreu",
       "id": 8229,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Valencia",
@@ -254,21 +257,22 @@
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:01:52"
+       "firstHalfStarted": "16.12.2026 21:01:52",
+       "secondHalfStarted": "16.12.2026 22:05:18"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "55‎’‎",
        "shortKey": "",
-       "long": "2:40",
+       "long": "54:12",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -290,7 +294,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Sunderland",
@@ -301,21 +305,22 @@
      "status": {
       "utcTime": "2026-12-16T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 20:30:17"
+       "firstHalfStarted": "16.12.2026 20:30:17",
+       "secondHalfStarted": "16.12.2026 21:35:17"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "35‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "34:17",
+       "long": "84:14",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -329,7 +334,7 @@
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 0
+      "score": 3
      },
      "away": {
       "name": "AFC Bournemouth",
@@ -340,21 +345,22 @@
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:00:13"
+       "firstHalfStarted": "16.12.2026 21:00:13",
+       "secondHalfStarted": "16.12.2026 22:03:30"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "5‎’‎",
+       "short": "57‎’‎",
        "shortKey": "",
-       "long": "4:21",
+       "long": "56:01",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -382,26 +388,27 @@
       "name": "Fiorentina",
       "shortName": "Fiorentina",
       "id": 8535,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "16.12.2026 21:00:12"
+       "firstHalfStarted": "16.12.2026 21:00:12",
+       "secondHalfStarted": "16.12.2026 22:06:08"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "5‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "4:23",
+       "long": "53:23",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
