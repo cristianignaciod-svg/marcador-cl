@@ -20,7 +20,7 @@
       "name": "Albacete",
       "shortName": "Albacete",
       "id": 8393,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-16T18:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "24‎’‎",
+       "short": "44‎’‎",
        "shortKey": "",
-       "long": "23:02",
+       "long": "43:19",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -74,9 +74,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "23‎’‎",
+       "short": "43‎’‎",
        "shortKey": "",
-       "long": "22:34",
+       "long": "42:51",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -93,7 +93,7 @@
       "name": "Reus",
       "shortName": "Reus",
       "id": 96927,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Real Sociedad",
@@ -111,11 +111,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "23‎’‎",
+       "short": "43‎’‎",
        "shortKey": "",
-       "long": "22:03",
+       "long": "42:20",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
