@@ -71,16 +71,19 @@
        "secondExtraHalfStarted": "17.12.2026 21:21:04"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
+      "liveTime": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
+       "long": "Waiting for penalties",
+       "longKey": "waiting_for_penalties",
+       "maxTime": 120,
+       "basePeriod": 120,
+       "addedTime": 0
       }
      },
      "leagueId": 138
@@ -113,10 +116,10 @@
       "ongoing": true,
       "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "38‎’‎",
+       "shortKey": "",
+       "long": "37:32",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -152,10 +155,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:27",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -199,10 +202,10 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "40‎’‎",
+       "shortKey": "",
+       "long": "39:33",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
