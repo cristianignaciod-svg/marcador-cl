@@ -455,29 +455,6 @@
     {
      "round": "1/32",
      "roundName": 1,
-     "id": 6839095,
-     "home": {
-      "name": "Thaon",
-      "shortName": "Thaon",
-      "id": 238957
-     },
-     "away": {
-      "name": "Quevilly",
-      "shortName": "Quevilly",
-      "id": 2517
-     },
-     "status": {
-      "utcTime": "2026-12-19T12:00:00Z",
-      "timezone": "UTC",
-      "started": false,
-      "cancelled": false,
-      "finished": false
-     },
-     "leagueId": 134
-    },
-    {
-     "round": "1/32",
-     "roundName": 1,
      "id": 6839097,
      "home": {
       "name": "Chambly",
@@ -580,6 +557,29 @@
       "name": "Orléans",
       "shortName": "Orléans",
       "id": 47211
+     },
+     "status": {
+      "utcTime": "2026-12-19T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839095,
+     "home": {
+      "name": "Thaon",
+      "shortName": "Thaon",
+      "id": 238957
+     },
+     "away": {
+      "name": "Quevilly",
+      "shortName": "Quevilly",
+      "id": 2517
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00Z",
