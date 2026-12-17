@@ -14,34 +14,34 @@
       "name": "Cádiz",
       "shortName": "Cádiz",
       "id": 8385,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Sporting Gijón",
       "shortName": "Sporting Gijón",
       "id": 9869,
-      "score": 0
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "17.12.2026 19:00:17",
-       "secondHalfStarted": "17.12.2026 20:03:58"
+       "secondHalfStarted": "17.12.2026 20:03:58",
+       "firstExtraHalfStarted": "17.12.2026 20:58:21",
+       "secondExtraHalfStarted": "17.12.2026 21:20:19"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "72‎’‎",
-       "shortKey": "",
-       "long": "71:13",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 4",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 138
@@ -66,7 +66,9 @@
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "17.12.2026 19:04:05",
-       "secondHalfStarted": "17.12.2026 20:09:32"
+       "secondHalfStarted": "17.12.2026 20:09:32",
+       "firstExtraHalfStarted": "17.12.2026 21:02:24",
+       "secondExtraHalfStarted": "17.12.2026 21:21:04"
       },
       "periodLength": 45,
       "finished": false,
@@ -75,12 +77,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "66‎’‎",
-       "shortKey": "",
-       "long": "65:39",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "Waiting for penalties",
+       "longKey": "waiting_for_penalties",
+       "maxTime": 120,
+       "basePeriod": 120,
        "addedTime": 0
       }
      },
@@ -93,22 +95,35 @@
      "home": {
       "name": "Granada",
       "shortName": "Granada",
-      "id": 7878
+      "id": 7878,
+      "score": 0
      },
      "away": {
       "name": "Athletic Club",
       "shortName": "Athletic Club",
-      "id": 8315
+      "id": 8315,
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:00:00"
+       "firstHalfStarted": "17.12.2026 21:02:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "38‎’‎",
+       "shortKey": "",
+       "long": "37:32",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     },
@@ -119,22 +134,35 @@
      "home": {
       "name": "Real Ávila",
       "shortName": "Real Ávila",
-      "id": 189689
+      "id": 189689,
+      "score": 0
      },
      "away": {
       "name": "Real Madrid",
       "shortName": "Real Madrid",
-      "id": 8633
+      "id": 8633,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:00:00"
+       "firstHalfStarted": "17.12.2026 21:01:19"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:27",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 138
     }
