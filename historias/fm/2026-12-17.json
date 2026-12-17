@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 19:00:17",
-       "secondHalfStarted": "17.12.2026 20:03:58"
+       "firstHalfStarted": "17.12.2026 19:00:17"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "62‎’‎",
+       "short": "22‎’‎",
        "shortKey": "",
-       "long": "61:59",
+       "long": "21:50",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -60,27 +59,26 @@
       "name": "Tenerife",
       "shortName": "Tenerife",
       "id": 9867,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 19:04:05",
-       "secondHalfStarted": "17.12.2026 20:09:32"
+       "firstHalfStarted": "17.12.2026 19:04:05"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "19‎’‎",
        "shortKey": "",
-       "long": "56:25",
+       "long": "18:02",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
