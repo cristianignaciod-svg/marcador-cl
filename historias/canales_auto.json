@@ -2,6 +2,18 @@
  "dias": {
   "2026-12-17": [
    {
+    "local": "Real Ávila",
+    "visita": "Real Madrid",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Fleetwood Town",
+    "visita": "Everton",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
     "local": "Ajax",
     "visita": "Getafe",
     "tv": "Disney+ Premium",
@@ -110,12 +122,6 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Fleetwood Town",
-    "visita": "Everton",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Cádiz",
     "visita": "Sporting Gijón",
     "tv": "Disney+ Premium",
@@ -131,12 +137,6 @@
     "local": "Granada",
     "visita": "Athletic Club",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Real Ávila",
-    "visita": "Real Madrid",
-    "tv": "ESPN · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ],
