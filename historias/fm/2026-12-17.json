@@ -99,7 +99,7 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
@@ -112,11 +112,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "58‎’‎",
        "shortKey": "",
-       "long": "46:49",
+       "long": "57:27",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -154,9 +154,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "51:53",
+       "long": "62:31",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -187,7 +187,7 @@
       "name": "Everton",
       "shortName": "Everton",
       "id": 8668,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
@@ -200,11 +200,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "53:07",
+       "long": "63:49",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
