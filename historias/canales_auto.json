@@ -1,55 +1,5 @@
 {
  "dias": {
-  "2026-12-16": [
-   {
-    "local": "Crystal Palace",
-    "visita": "Sunderland",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Liverpool",
-    "visita": "Bournemouth",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Arosa",
-    "visita": "Atlético Madrid",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Girona",
-    "visita": "Alavés",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Reus FC Reddis",
-    "visita": "Real Sociedad",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Mirandés",
-    "visita": "Deportivo La Coruña",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Sant Andreu",
-    "visita": "Valencia",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Rayo Majadahonda",
-    "visita": "Osasuna",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-17": [
    {
     "local": "Ajax",
@@ -187,6 +137,44 @@
     "local": "Real Ávila",
     "visita": "Real Madrid",
     "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-18": [
+   {
+    "local": "Lecce",
+    "visita": "Inter",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bayern München",
+    "visita": "Werder Bremen",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "West Bromwich Albion",
+    "visita": "Sheffield United",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Energie Cottbus",
+    "visita": "Holstein Kiel",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "1. FC Nürnberg",
+    "visita": "VfL Osnabrück",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Kasımpaşa",
+    "visita": "Fenerbahçe",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
