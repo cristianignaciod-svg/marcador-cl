@@ -4936,7 +4936,9 @@
   ],
   "titulo": "Granada 0–6 Athletic",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17979597180179042",
+  "publicado": "2026-12-17T22:29:45+00:00"
  },
  {
   "tipo": "historia",
@@ -4947,7 +4949,9 @@
   ],
   "titulo": "Real Ávila 1–3 Real Madrid",
   "liga": "esp.copa_del_rey",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18085352039781000",
+  "publicado": "2026-12-17T22:29:45+00:00"
  },
  {
   "tipo": "historia",
@@ -4958,6 +4962,8 @@
   ],
   "titulo": "Fleetwood Town 0–4 Everton",
   "liga": "eng.league_cup",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18015820478775882",
+  "publicado": "2026-12-17T22:29:45+00:00"
  }
 ]
