@@ -14,35 +14,33 @@
       "name": "Cádiz",
       "shortName": "Cádiz",
       "id": 8385,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Sporting Gijón",
       "shortName": "Sporting Gijón",
       "id": 9869,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "17.12.2026 19:00:17",
-       "secondHalfStarted": "17.12.2026 20:03:58",
-       "firstExtraHalfStarted": "17.12.2026 20:58:21"
+       "secondHalfStarted": "17.12.2026 20:03:58"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "97‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "96:23",
+       "long": "71:52",
        "longKey": "",
-       "maxTime": 105,
-       "basePeriod": 105,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -68,8 +66,7 @@
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
        "firstHalfStarted": "17.12.2026 19:04:05",
-       "secondHalfStarted": "17.12.2026 20:09:32",
-       "firstExtraHalfStarted": "17.12.2026 21:02:24"
+       "secondHalfStarted": "17.12.2026 20:09:32"
       },
       "periodLength": 45,
       "finished": false,
@@ -78,12 +75,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "93‎’‎",
+       "short": "67‎’‎",
        "shortKey": "",
-       "long": "92:20",
+       "long": "66:18",
        "longKey": "",
-       "maxTime": 105,
-       "basePeriod": 105,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -96,35 +93,22 @@
      "home": {
       "name": "Granada",
       "shortName": "Granada",
-      "id": 7878,
-      "score": 0
+      "id": 7878
      },
      "away": {
       "name": "Athletic Club",
       "shortName": "Athletic Club",
-      "id": 8315,
-      "score": 0
+      "id": 8315
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:02:14"
+       "firstHalfStarted": "17.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:30",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -135,35 +119,22 @@
      "home": {
       "name": "Real Ávila",
       "shortName": "Real Ávila",
-      "id": 189689,
-      "score": 0
+      "id": 189689
      },
      "away": {
       "name": "Real Madrid",
       "shortName": "Real Madrid",
-      "id": 8633,
-      "score": 0
+      "id": 8633
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:01:19"
+       "firstHalfStarted": "17.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:25",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     }
@@ -182,35 +153,22 @@
      "home": {
       "name": "Fleetwood Town",
       "shortName": "Fleetwood",
-      "id": 45723,
-      "score": 0
+      "id": 45723
      },
      "away": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668,
-      "score": 0
+      "id": 8668
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:00:15"
+       "firstHalfStarted": "17.12.2026 21:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "5‎’‎",
-       "shortKey": "",
-       "long": "4:27",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 133
     }
