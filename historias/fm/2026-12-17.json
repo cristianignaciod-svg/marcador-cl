@@ -13,35 +13,22 @@
      "home": {
       "name": "Cádiz",
       "shortName": "Cádiz",
-      "id": 8385,
-      "score": 1
+      "id": 8385
      },
      "away": {
       "name": "Sporting Gijón",
       "shortName": "Sporting Gijón",
-      "id": 9869,
-      "score": 0
+      "id": 9869
      },
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 19:00:17"
+       "firstHalfStarted": "17.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "22‎’‎",
-       "shortKey": "",
-       "long": "21:50",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
@@ -52,35 +39,22 @@
      "home": {
       "name": "FC Andorra",
       "shortName": "FC Andorra",
-      "id": 494050,
-      "score": 1
+      "id": 494050
      },
      "away": {
       "name": "Tenerife",
       "shortName": "Tenerife",
-      "id": 9867,
-      "score": 0
+      "id": 9867
      },
      "status": {
       "utcTime": "2026-12-17T18:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 19:04:05"
+       "firstHalfStarted": "17.12.2026 19:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "19‎’‎",
-       "shortKey": "",
-       "long": "18:02",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 138
     },
