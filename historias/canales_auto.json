@@ -5,127 +5,13 @@
     "local": "Real Ávila",
     "visita": "Real Madrid",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Fleetwood Town",
     "visita": "Everton",
     "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Ajax",
-    "visita": "Getafe",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Atalanta",
-    "visita": "Mjällby",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Borac Banja Luka",
-    "visita": "Riga FC",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Braga",
-    "visita": "Egnatia",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "CSKA Sofia",
-    "visita": "Thun",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FC Midtjylland",
-    "visita": "Hajduk Split",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Nordsjælland",
-    "visita": "KuPS",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FC Twente",
-    "visita": "Kairat Almaty",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FK Crvena Zvezda",
-    "visita": "Trabzonspor",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "FK Kauno Žalgiris",
-    "visita": "Freiburg",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Gent",
-    "visita": "Brann",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Inter Club d'Escaldes",
-    "visita": "AGF",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Jablonec",
-    "visita": "Iberia 1999",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Lugano",
-    "visita": "St.Truiden",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Monaco",
-    "visita": "Lincoln Red Imps FC",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Pafos FC",
-    "visita": "Heart of Midlothian",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Panathinaikos",
-    "visita": "Brighton & Hove Albion",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Universitatea Craiova",
-    "visita": "FC København",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Granada",
-    "visita": "Athletic Club",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol"
    }
   ],
   "2026-12-18": [
