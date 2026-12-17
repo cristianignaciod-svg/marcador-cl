@@ -524,6 +524,29 @@
     {
      "round": "1/32",
      "roundName": 1,
+     "id": 6839099,
+     "home": {
+      "name": "Reims",
+      "shortName": "Reims",
+      "id": 9837
+     },
+     "away": {
+      "name": "Rouen",
+      "shortName": "Rouen",
+      "id": 8582
+     },
+     "status": {
+      "utcTime": "2026-12-19T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839079,
      "home": {
       "name": "St-Pryve St-Hilaire",

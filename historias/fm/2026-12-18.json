@@ -140,29 +140,6 @@
     {
      "round": "1/32",
      "roundName": 1,
-     "id": 6839099,
-     "home": {
-      "name": "Reims",
-      "shortName": "Reims",
-      "id": 9837
-     },
-     "away": {
-      "name": "Rouen",
-      "shortName": "Rouen",
-      "id": 8582
-     },
-     "status": {
-      "utcTime": "2026-12-18T17:00:00Z",
-      "timezone": "UTC",
-      "started": false,
-      "cancelled": false,
-      "finished": false
-     },
-     "leagueId": 134
-    },
-    {
-     "round": "1/32",
-     "roundName": 1,
      "id": 6839089,
      "home": {
       "name": "Aviron Bayonnais FC",
@@ -173,6 +150,29 @@
       "name": "Angers",
       "shortName": "Angers",
       "id": 8121
+     },
+     "status": {
+      "utcTime": "2026-12-18T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "1/32",
+     "roundName": 1,
+     "id": 6839083,
+     "home": {
+      "name": "CA Pontarlier",
+      "shortName": "CA Pontarlier",
+      "id": 291993
+     },
+     "away": {
+      "name": "Saint-Étienne",
+      "shortName": "Saint-Étienne",
+      "id": 9853
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00Z",
@@ -232,29 +232,6 @@
     {
      "round": "1/32",
      "roundName": 1,
-     "id": 6839104,
-     "home": {
-      "name": "US Oberlauterbach/Eberbach",
-      "shortName": "US Oberlauterbach/Eberbach",
-      "id": 801217
-     },
-     "away": {
-      "name": "Strasbourg",
-      "shortName": "Strasbourg",
-      "id": 9848
-     },
-     "status": {
-      "utcTime": "2026-12-18T19:45:00Z",
-      "timezone": "UTC",
-      "started": false,
-      "cancelled": false,
-      "finished": false
-     },
-     "leagueId": 134
-    },
-    {
-     "round": "1/32",
-     "roundName": 1,
      "id": 6839091,
      "home": {
       "name": "Versailles",
@@ -278,16 +255,16 @@
     {
      "round": "1/32",
      "roundName": 1,
-     "id": 6839083,
+     "id": 6839104,
      "home": {
-      "name": "CA Pontarlier",
-      "shortName": "CA Pontarlier",
-      "id": 291993
+      "name": "US Oberlauterbach/Eberbach",
+      "shortName": "US Oberlauterbach/Eberbach",
+      "id": 801217
      },
      "away": {
-      "name": "Saint-Étienne",
-      "shortName": "Saint-Étienne",
-      "id": 9853
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "id": 9848
      },
      "status": {
       "utcTime": "2026-12-18T20:00:00Z",
