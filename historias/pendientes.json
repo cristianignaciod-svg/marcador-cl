@@ -1,1 +1,158 @@
-[]
+[
+ {
+  "id": "espcopa_del_rey-granada-athletic",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-17",
+  "local": "Granada",
+  "visita": "Athletic",
+  "gl": 0,
+  "gv": 6,
+  "goles": [
+   {
+    "min": "8'",
+    "jugador": "Beñat Gerenabarrena",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "28'",
+    "jugador": "Robert Navarro",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "33'",
+    "jugador": "Nico Williams",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "50'",
+    "jugador": "Jesús Areso",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "57'",
+    "jugador": "Robert Navarro",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Maroan Sannadi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "espcopa_del_rey-real-avila-real-madrid",
+  "liga": "esp.copa_del_rey",
+  "fase": "",
+  "fecha": "2026-12-17",
+  "local": "Real Ávila",
+  "visita": "Real Madrid",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Denzel Dumfries",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "63'",
+    "jugador": "Carlos Espí",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "74'",
+    "jugador": "Vinícius Júnior",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Andriy Lunin",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "30'",
+    "jugador": "Óscar De Frutos",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "57'",
+    "jugador": "Boubacar Bonfing Diallo",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "engleague_cup-fleetwood-town-everton",
+  "liga": "eng.league_cup",
+  "fase": "",
+  "fecha": "2026-12-17",
+  "local": "Fleetwood Town",
+  "visita": "Everton",
+  "gl": 0,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "26'",
+    "jugador": "James Tarkowski",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Thierno Barry",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "Thierno Barry",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Tyrique George",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
