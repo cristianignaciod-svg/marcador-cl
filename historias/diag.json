@@ -1,5 +1,7 @@
 {
- "errores": [],
+ "errores": [
+  "tabla web ESPN eng.1: HTTP Error 502: Bad Gateway"
+ ],
  "eventos": {
   "esp.1": [],
   "eng.1": [],
@@ -26,5 +28,8 @@
   "redgol": 0,
   "fotmob": 6,
   "conflictos": []
+ },
+ "tablas_web": {
+  "eng.1": "falta una de las dos fuentes"
  }
 }
