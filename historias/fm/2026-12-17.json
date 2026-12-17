@@ -37,7 +37,7 @@
       "liveTime": {
        "short": "72‎’‎",
        "shortKey": "",
-       "long": "71:52",
+       "long": "71:13",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -75,9 +75,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "67‎’‎",
+       "short": "66‎’‎",
        "shortKey": "",
-       "long": "66:18",
+       "long": "65:39",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -153,22 +153,35 @@
      "home": {
       "name": "Fleetwood Town",
       "shortName": "Fleetwood",
-      "id": 45723
+      "id": 45723,
+      "score": 0
      },
      "away": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-17T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "17.12.2026 21:00:00"
+       "firstHalfStarted": "17.12.2026 21:00:15"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "40‎’‎",
+       "shortKey": "",
+       "long": "39:33",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 133
     }
