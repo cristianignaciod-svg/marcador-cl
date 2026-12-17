@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-17",
+  "fecha": "2026-12-17",
+  "grupos": [
+   {
+    "liga": "esp.copa_del_rey",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Granada",
+      "visita": "Athletic",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "17:00",
+      "local": "Real Ávila",
+      "visita": "Real Madrid",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.league_cup",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Fleetwood Town",
+      "visita": "Everton",
+      "tv": "ESPN 4 · Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
