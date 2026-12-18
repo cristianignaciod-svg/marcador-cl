@@ -48,33 +48,31 @@
       "name": "Frosinone",
       "shortName": "Frosinone",
       "id": 9891,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Lazio",
       "shortName": "Lazio",
       "id": 8543,
-      "score": 1
+      "score": 6
      },
      "status": {
       "utcTime": "2026-12-18T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 18:32:08"
+       "firstHalfStarted": "18.12.2026 18:32:08",
+       "secondHalfStarted": "18.12.2026 19:34:45"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "33‎’‎",
-       "shortKey": "",
-       "long": "32:04",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 6",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -121,13 +119,13 @@
       "name": "Nice",
       "shortName": "Nice",
       "id": 9831,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Toulouse",
       "shortName": "Toulouse",
       "id": 9941,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-18T17:00:00.000Z",
@@ -136,19 +134,16 @@
        "secondHalfStarted": "18.12.2026 19:02:51"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:22",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -167,27 +162,25 @@
       "name": "Cannes",
       "shortName": "Cannes",
       "id": 7826,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-18T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 18:04:43"
+       "firstHalfStarted": "18.12.2026 18:04:43",
+       "secondHalfStarted": "18.12.2026 19:06:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 134
@@ -200,13 +193,13 @@
       "name": "Reims",
       "shortName": "Reims",
       "id": 9837,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Rouen",
       "shortName": "Rouen",
       "id": 8582,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-18T17:00:00.000Z",
@@ -215,19 +208,16 @@
        "secondHalfStarted": "18.12.2026 19:02:51"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:22",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 2",
+      "reason": {
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 134
