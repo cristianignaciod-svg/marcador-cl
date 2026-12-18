@@ -2,16 +2,22 @@
  "dias": {
   "2026-12-18": [
    {
+    "local": "Bayern Múnich",
+    "visita": "Werder Bremen",
+    "tv": "ESPN Premium · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Frosinone",
+    "visita": "Lazio",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol"
+   },
+   {
     "local": "Lecce",
     "visita": "Inter",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Bayern München",
-    "visita": "Werder Bremen",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "West Bromwich Albion",
