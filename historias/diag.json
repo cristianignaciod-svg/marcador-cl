@@ -18,7 +18,7 @@
    "401884700 STATUS_SCHEDULED 2026-12-18T19:30Z"
   ],
   "ita.1": [
-   "401875016 STATUS_SCHEDULED 2026-12-18T17:30Z",
+   "401875016 STATUS_FIRST_HALF 2026-12-18T17:30Z",
    "401874996 STATUS_SCHEDULED 2026-12-18T19:45Z"
   ],
   "esp.copa_del_rey": [
@@ -39,5 +39,8 @@
   "redgol": 0,
   "fotmob": 25,
   "conflictos": []
+ },
+ "tablas_web": {
+  "ita.1": "Lazio: ESPN 39 pts/15 PJ, FotMob 40 pts/16 PJ"
  }
 }
