@@ -3861,14 +3861,14 @@
        "largo": "Internazionale",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
        "pos": 2,
-       "pj": 15,
-       "g": 10,
+       "pj": 16,
+       "g": 11,
        "e": 4,
        "p": 1,
-       "gf": 43,
-       "gc": 24,
-       "dg": 19,
-       "pts": 34,
+       "gf": 48,
+       "gc": 25,
+       "dg": 23,
+       "pts": 37,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -4069,13 +4069,13 @@
        "largo": "Lecce",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
        "pos": 15,
-       "pj": 15,
+       "pj": 16,
        "g": 4,
        "e": 1,
-       "p": 10,
-       "gf": 14,
-       "gc": 28,
-       "dg": -14,
+       "p": 11,
+       "gf": 15,
+       "gc": 33,
+       "dg": -18,
        "pts": 13,
        "zona": null,
        "color": null
@@ -4163,12 +4163,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-18T17:23-03:00",
+   "actualizado": "2026-12-18T19:45-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Inter: ESPN 34 pts/15 PJ, FotMob 37 pts/16 PJ"
+   ]
   }
  },
  "orden": [
