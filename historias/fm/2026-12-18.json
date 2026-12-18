@@ -13,22 +13,35 @@
      "home": {
       "name": "Bayern München",
       "shortName": "Bayern München",
-      "id": 9823
+      "id": 9823,
+      "score": 0
      },
      "away": {
       "name": "Werder Bremen",
       "shortName": "Werder Bremen",
-      "id": 8697
+      "id": 8697,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:30:00"
+       "firstHalfStarted": "18.12.2026 20:30:46"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "7‎’‎",
+       "shortKey": "",
+       "long": "6:58",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 54
     }
