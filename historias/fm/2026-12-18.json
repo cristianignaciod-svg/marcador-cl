@@ -54,7 +54,7 @@
       "name": "Lazio",
       "shortName": "Lazio",
       "id": 8543,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-18T17:30:00.000Z",
@@ -66,11 +66,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "33‎’‎",
        "shortKey": "",
-       "long": "2:00",
+       "long": "32:04",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -121,7 +121,7 @@
       "name": "Nice",
       "shortName": "Nice",
       "id": 9831,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Toulouse",
@@ -132,21 +132,22 @@
      "status": {
       "utcTime": "2026-12-18T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 18:00:42"
+       "firstHalfStarted": "18.12.2026 18:00:42",
+       "secondHalfStarted": "18.12.2026 19:02:51"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "33:27",
+       "long": "46:22",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -180,10 +181,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "30‎’‎",
-       "shortKey": "",
-       "long": "29:26",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -210,7 +211,8 @@
      "status": {
       "utcTime": "2026-12-18T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 18:00:19"
+       "firstHalfStarted": "18.12.2026 18:00:19",
+       "secondHalfStarted": "18.12.2026 19:02:51"
       },
       "periodLength": 45,
       "finished": false,
@@ -219,12 +221,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "33:50",
+       "long": "46:22",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
