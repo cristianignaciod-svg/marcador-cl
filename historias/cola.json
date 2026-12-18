@@ -4947,7 +4947,9 @@
   ],
   "titulo": "Frosinone 2–6 Lazio",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ArVQEAptm7FYIQSQrVo2hOV\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4958,6 +4960,8 @@
   ],
   "titulo": "Nice 3–1 Toulouse",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17918548014485550",
+  "publicado": "2026-12-18T19:43:25+00:00"
  }
 ]
