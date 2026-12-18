@@ -29,19 +29,16 @@
        "secondHalfStarted": "18.12.2026 21:35:17"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -105,7 +102,7 @@
       "name": "Inter",
       "shortName": "Inter",
       "id": 8636,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
@@ -114,19 +111,16 @@
        "secondHalfStarted": "18.12.2026 21:50:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 3",
-      "liveTime": {
-       "short": "60‎’‎",
-       "shortKey": "",
-       "long": "59:28",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 5",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -258,7 +252,7 @@
       "name": "Aviron Bayonnais FC",
       "shortName": "Aviron Bayonnais FC",
       "id": 4089,
-      "score": 1
+      "score": 3
      },
      "away": {
       "name": "Angers",
@@ -273,19 +267,16 @@
        "secondHalfStarted": "18.12.2026 21:52:07"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "58‎’‎",
-       "shortKey": "",
-       "long": "57:47",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -298,13 +289,13 @@
       "name": "Clermont Foot",
       "shortName": "Clermont Foot",
       "id": 8311,
-      "score": 4
+      "score": 6
      },
      "away": {
       "name": "Red Star",
       "shortName": "Red Star",
       "id": 6390,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
@@ -313,19 +304,16 @@
        "secondHalfStarted": "18.12.2026 21:49:20"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "4 - 0",
-      "liveTime": {
-       "short": "61‎’‎",
-       "shortKey": "",
-       "long": "60:34",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "6 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -338,13 +326,13 @@
       "name": "Stade Bordelais",
       "shortName": "Stade Bordelais",
       "id": 238901,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Lorient",
       "shortName": "Lorient",
       "id": 8689,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
@@ -353,19 +341,16 @@
        "secondHalfStarted": "18.12.2026 21:49:59"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "60‎’‎",
-       "shortKey": "",
-       "long": "59:55",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 5",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -384,7 +369,7 @@
       "name": "Strasbourg",
       "shortName": "Strasbourg",
       "id": 9848,
-      "score": 6
+      "score": 8
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
@@ -393,19 +378,16 @@
        "secondHalfStarted": "18.12.2026 21:47:12"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 6",
-      "liveTime": {
-       "short": "63‎’‎",
-       "shortKey": "",
-       "long": "62:42",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 8",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -418,7 +400,7 @@
       "name": "Versailles",
       "shortName": "Versailles",
       "id": 191111,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Nantes",
@@ -433,19 +415,16 @@
        "secondHalfStarted": "18.12.2026 21:48:37"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "62‎’‎",
-       "shortKey": "",
-       "long": "61:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -458,13 +437,13 @@
       "name": "CA Pontarlier",
       "shortName": "CA Pontarlier",
       "id": 291993,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Saint-Étienne",
       "shortName": "Saint-Étienne",
       "id": 9853,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-18T20:00:00.000Z",
@@ -473,19 +452,16 @@
        "secondHalfStarted": "18.12.2026 22:03:42"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:12",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134

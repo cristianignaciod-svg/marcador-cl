@@ -30,19 +30,21 @@
   ],
   "fra.coupe_de_france": [
    "401937565 STATUS_FULL_TIME 2026-12-18T17:00Z",
-   "401937569 STATUS_SECOND_HALF 2026-12-18T19:45Z",
-   "401937581 STATUS_SECOND_HALF 2026-12-18T19:45Z",
-   "401937579 STATUS_SECOND_HALF 2026-12-18T19:45Z"
+   "401937569 STATUS_FULL_TIME 2026-12-18T19:45Z",
+   "401937581 STATUS_FULL_TIME 2026-12-18T19:45Z",
+   "401937579 STATUS_FULL_TIME 2026-12-18T19:45Z"
   ]
  },
  "cruce": {
-  "ger.1:401884700": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "ita.1:401874996": [
-   "FotMob aún no lo da por terminado"
+  "fra.coupe_de_france:401937569": [
+   "partido no encontrado en FotMob: sin segunda fuente"
   ]
  },
+ "sin_escudo": [
+  "fra.coupe_de_france: Bayonne",
+  "fra.coupe_de_france: Oberlauterbach",
+  "fra.coupe_de_france: Stade Bordelais"
+ ],
  "canales": {
   "redgol": 0,
   "fotmob": 25,

@@ -1,71 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401878752",
-  "creado": "2026-11-28T16:42:26-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/eng1-ipswich-aston-villa.png"
-  ],
-  "titulo": "Ipswich 2–2 Aston Villa",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18178886821455230",
-  "publicado": "2026-11-28T19:43:13+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874826",
-  "creado": "2026-11-28T16:42:26-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/ita1-torino-lazio.png"
-  ],
-  "titulo": "Torino 1–2 Lazio",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "17984442240068781",
-  "publicado": "2026-11-28T19:43:13+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.1:401884726",
-  "creado": "2026-11-28T17:13:02-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/ger1-vfb-stuttgart-eintracht.png"
-  ],
-  "titulo": "VfB Stuttgart 2–2 Eintracht",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18142403375506576",
-  "publicado": "2026-11-28T20:13:52+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882789",
-  "creado": "2026-11-28T19:18:59-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/esp1-real-madrid-alaves.png"
-  ],
-  "titulo": "Real Madrid 1–2 Alavés",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "17950317435362375",
-  "publicado": "2026-11-28T22:19:28+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "conmebol.libertadores:401912519",
-  "creado": "2026-11-28T19:18:59-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/conmebollibertadores-palmeiras-estudiantes-de-la-plata.png"
-  ],
-  "titulo": "Palmeiras 1–0 Estudiantes de La Plata",
-  "liga": "conmebol.libertadores",
-  "enviado": true,
-  "ig_id": "17996384964073144",
-  "publicado": "2026-11-28T22:19:28+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876391",
   "creado": "2026-11-28T19:18:59-03:00",
   "archivos": [
@@ -4965,5 +4900,60 @@
   "enviado": true,
   "ig_id": "17918548014485550",
   "publicado": "2026-12-18T19:43:25+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884700",
+  "creado": "2026-12-18T19:12:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/ger1-bayern-werder-bremen.png"
+  ],
+  "titulo": "Bayern 2–0 Werder Bremen",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874996",
+  "creado": "2026-12-18T19:12:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/ita1-lecce-inter.png"
+  ],
+  "titulo": "Lecce 1–5 Inter",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937569",
+  "creado": "2026-12-18T19:12:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/fracoupe_de_france-bayonne-angers.png"
+  ],
+  "titulo": "Bayonne 3–0 Angers",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937581",
+  "creado": "2026-12-18T19:12:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/fracoupe_de_france-oberlauterbach-strasbourg.png"
+  ],
+  "titulo": "Oberlauterbach 0–8 Strasbourg",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937579",
+  "creado": "2026-12-18T19:12:32-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/fracoupe_de_france-stade-bordelais-lorient.png"
+  ],
+  "titulo": "Stade Bordelais 1–5 Lorient",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]
