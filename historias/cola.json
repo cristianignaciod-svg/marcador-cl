@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876394",
-  "creado": "2026-11-28T15:34:20-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/fra1-angers-lens.png"
-  ],
-  "titulo": "Angers 2–5 Lens",
-  "liga": "fra.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,137,516,326,759,825 cannot be found.\",\"fbtrace_id\":\"AGSBCtNlnoDLob6jpVybCg2\"}}",
-  "intentos": 1,
-  "ig_id": "17953978017349197",
-  "publicado": "2026-11-28T18:44:40+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882793",
-  "creado": "2026-11-28T16:42:26-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/esp1-elche-atletico.png"
-  ],
-  "titulo": "Elche 2–3 Atlético",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18123639850955107",
-  "publicado": "2026-11-28T19:43:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401878752",
   "creado": "2026-11-28T16:42:26-03:00",
   "archivos": [
@@ -4965,5 +4937,27 @@
   "enviado": true,
   "ig_id": "17891742135491556",
   "publicado": "2026-12-18T12:28:54+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875016",
+  "creado": "2026-12-18T16:42:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/ita1-frosinone-lazio.png"
+  ],
+  "titulo": "Frosinone 2–6 Lazio",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937565",
+  "creado": "2026-12-18T16:42:42-03:00",
+  "archivos": [
+   "historias/img/2026-12-18/fracoupe_de_france-nice-toulouse.png"
+  ],
+  "titulo": "Nice 3–1 Toulouse",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]

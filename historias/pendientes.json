@@ -1,1 +1,147 @@
-[]
+[
+ {
+  "id": "ita1-frosinone-lazio",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-18",
+  "local": "Frosinone",
+  "visita": "Lazio",
+  "gl": 2,
+  "gv": 6,
+  "goles": [
+   {
+    "min": "29'",
+    "jugador": "Fisayo Dele-Bashiru",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "44'",
+    "jugador": "Gustav Isaksen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "46'",
+    "jugador": "Nicolò Rovella",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "Nicolò Rovella",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "63'",
+    "jugador": "Mattia Zaccagni",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Davide Frattesi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "82'",
+    "jugador": "Antonio Raimondo",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Romano Schmid",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "8'",
+    "jugador": "Tomas Bobcek",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "10'",
+    "jugador": "Mattia Zaccagni",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "37'",
+    "jugador": "Romano Floriani",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "58'",
+    "jugador": "Manuel Lazzari",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "58'",
+    "jugador": "Giorgio Cittadini",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fracoupe_de_france-nice-toulouse",
+  "liga": "fra.coupe_de_france",
+  "fase": "",
+  "fecha": "2026-12-18",
+  "local": "Nice",
+  "visita": "Toulouse",
+  "gl": 3,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "41'",
+    "jugador": "Sofiane Diop",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "69'",
+    "jugador": "Sion Oppong",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "71'",
+    "jugador": "Ali Abdi",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Nathan N'Goumou",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
