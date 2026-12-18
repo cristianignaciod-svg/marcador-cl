@@ -4936,9 +4936,11 @@
   ],
   "titulo": "Bayonne 3–0 Angers",
   "liga": "fra.coupe_de_france",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ApR6pgwuOVm578HZah6Dll4\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18133758497479486",
+  "publicado": "2026-12-18T22:25:11+00:00"
  },
  {
   "tipo": "historia",
