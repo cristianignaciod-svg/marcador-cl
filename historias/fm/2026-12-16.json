@@ -25,6 +25,7 @@
      "status": {
       "utcTime": "2026-12-16T18:00:00Z",
       "timezone": "UTC",
+      "numberOfHomeRedCards": 1,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -338,6 +339,8 @@
      "status": {
       "utcTime": "2026-12-16T20:00:00Z",
       "timezone": "UTC",
+      "numberOfHomeRedCards": 1,
+      "numberOfAwayRedCards": 1,
       "finished": true,
       "started": true,
       "cancelled": false,
