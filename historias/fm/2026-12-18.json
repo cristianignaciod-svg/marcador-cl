@@ -25,8 +25,7 @@
      "status": {
       "utcTime": "2026-12-18T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:30:46",
-       "secondHalfStarted": "18.12.2026 21:35:17"
+       "firstHalfStarted": "18.12.2026 20:30:46"
       },
       "periodLength": 45,
       "finished": false,
@@ -35,12 +34,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "64‎’‎",
-       "shortKey": "",
-       "long": "63:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -110,8 +109,7 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:47:09",
-       "secondHalfStarted": "18.12.2026 21:50:08"
+       "firstHalfStarted": "18.12.2026 20:47:09"
       },
       "periodLength": 45,
       "finished": false,
@@ -120,12 +118,12 @@
       "ongoing": true,
       "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "48:12",
+       "long": "46:19",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -269,8 +267,7 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:48:35",
-       "secondHalfStarted": "18.12.2026 21:52:07"
+       "firstHalfStarted": "18.12.2026 20:48:35"
       },
       "periodLength": 45,
       "finished": false,
@@ -279,12 +276,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "45‎’‎",
        "shortKey": "",
-       "long": "46:30",
+       "long": "44:55",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -298,7 +295,7 @@
       "name": "Clermont Foot",
       "shortName": "Clermont Foot",
       "id": 8311,
-      "score": 3
+      "score": 2
      },
      "away": {
       "name": "Red Star",
@@ -309,22 +306,21 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:44",
-       "secondHalfStarted": "18.12.2026 21:49:20"
+       "firstHalfStarted": "18.12.2026 20:45:44"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "50‎’‎",
-       "shortKey": "",
-       "long": "49:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -349,8 +345,7 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:16",
-       "secondHalfStarted": "18.12.2026 21:49:59"
+       "firstHalfStarted": "18.12.2026 20:45:16"
       },
       "periodLength": 45,
       "finished": false,
@@ -359,12 +354,12 @@
       "ongoing": true,
       "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "49‎’‎",
-       "shortKey": "",
-       "long": "48:38",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -389,8 +384,7 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:31",
-       "secondHalfStarted": "18.12.2026 21:47:12"
+       "firstHalfStarted": "18.12.2026 20:45:31"
       },
       "periodLength": 45,
       "finished": false,
@@ -399,12 +393,12 @@
       "ongoing": true,
       "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "52‎’‎",
-       "shortKey": "",
-       "long": "51:25",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -429,8 +423,7 @@
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:10",
-       "secondHalfStarted": "18.12.2026 21:48:37"
+       "firstHalfStarted": "18.12.2026 20:45:10"
       },
       "periodLength": 45,
       "finished": false,
@@ -439,12 +432,12 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "51‎’‎",
-       "shortKey": "",
-       "long": "50:00",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -464,7 +457,7 @@
       "name": "Saint-Étienne",
       "shortName": "Saint-Étienne",
       "id": 9853,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T20:00:00.000Z",
@@ -476,12 +469,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "33‎’‎",
+       "shortKey": "",
+       "long": "32:49",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
