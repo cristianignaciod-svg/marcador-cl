@@ -23,8 +23,15 @@
       "score": 4
      },
      "status": {
-      "utcTime": "2026-12-17T18:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-17T18:00:00.000Z",
+      "numberOfHomeRedCards": 1,
+      "halfs": {
+       "firstHalfStarted": "17.12.2026 19:00:17",
+       "secondHalfStarted": "17.12.2026 20:03:58",
+       "firstExtraHalfStarted": "17.12.2026 20:58:21",
+       "secondExtraHalfStarted": "17.12.2026 21:20:19"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -56,8 +63,14 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-17T18:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-17T18:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "17.12.2026 19:04:05",
+       "secondHalfStarted": "17.12.2026 20:09:32",
+       "firstExtraHalfStarted": "17.12.2026 21:02:24",
+       "secondExtraHalfStarted": "17.12.2026 21:21:04"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -89,8 +102,12 @@
       "score": 6
      },
      "status": {
-      "utcTime": "2026-12-17T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-17T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "17.12.2026 21:02:14",
+       "secondHalfStarted": "17.12.2026 22:07:50"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -122,8 +139,12 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-17T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-17T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "17.12.2026 21:01:19",
+       "secondHalfStarted": "17.12.2026 22:02:46"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -163,8 +184,12 @@
       "score": 4
      },
      "status": {
-      "utcTime": "2026-12-17T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-17T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "17.12.2026 21:00:15",
+       "secondHalfStarted": "17.12.2026 22:01:30"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
