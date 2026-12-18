@@ -5,7 +5,7 @@
     "local": "Bayern Múnich",
     "visita": "Werder Bremen",
     "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Frosinone",
@@ -17,13 +17,7 @@
     "local": "Lecce",
     "visita": "Inter",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "West Bromwich Albion",
-    "visita": "Sheffield United",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol"
    }
   ],
   "2026-12-19": [
