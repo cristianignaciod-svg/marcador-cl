@@ -13,22 +13,35 @@
      "home": {
       "name": "Bayern München",
       "shortName": "Bayern München",
-      "id": 9823
+      "id": 9823,
+      "score": 1
      },
      "away": {
       "name": "Werder Bremen",
       "shortName": "Werder Bremen",
-      "id": 8697
+      "id": 8697,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:30:00"
+       "firstHalfStarted": "18.12.2026 20:30:46"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 54
     }
@@ -84,22 +97,35 @@
      "home": {
       "name": "Lecce",
       "shortName": "Lecce",
-      "id": 9888
+      "id": 9888,
+      "score": 0
      },
      "away": {
       "name": "Inter",
       "shortName": "Inter",
-      "id": 8636
+      "id": 8636,
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:47:09"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:19",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     }
@@ -229,22 +255,35 @@
      "home": {
       "name": "Aviron Bayonnais FC",
       "shortName": "Aviron Bayonnais FC",
-      "id": 4089
+      "id": 4089,
+      "score": 0
      },
      "away": {
       "name": "Angers",
       "shortName": "Angers",
-      "id": 8121
+      "id": 8121,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:48:35"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "45‎’‎",
+       "shortKey": "",
+       "long": "44:55",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -255,22 +294,35 @@
      "home": {
       "name": "Clermont Foot",
       "shortName": "Clermont Foot",
-      "id": 8311
+      "id": 8311,
+      "score": 2
      },
      "away": {
       "name": "Red Star",
       "shortName": "Red Star",
-      "id": 6390
+      "id": 6390,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:45:44"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -281,22 +333,35 @@
      "home": {
       "name": "Stade Bordelais",
       "shortName": "Stade Bordelais",
-      "id": 238901
+      "id": 238901,
+      "score": 0
      },
      "away": {
       "name": "Lorient",
       "shortName": "Lorient",
-      "id": 8689
+      "id": 8689,
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:45:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -307,22 +372,35 @@
      "home": {
       "name": "US Oberlauterbach/Eberbach",
       "shortName": "US Oberlauterbach/Eberbach",
-      "id": 801217
+      "id": 801217,
+      "score": 0
      },
      "away": {
       "name": "Strasbourg",
       "shortName": "Strasbourg",
-      "id": 9848
+      "id": 9848,
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:45:31"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 4",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -333,22 +411,35 @@
      "home": {
       "name": "Versailles",
       "shortName": "Versailles",
-      "id": 191111
+      "id": 191111,
+      "score": 2
      },
      "away": {
       "name": "Nantes",
       "shortName": "Nantes",
-      "id": 9830
+      "id": 9830,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 20:45:00"
+       "firstHalfStarted": "18.12.2026 20:45:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -359,22 +450,35 @@
      "home": {
       "name": "CA Pontarlier",
       "shortName": "CA Pontarlier",
-      "id": 291993
+      "id": 291993,
+      "score": 0
      },
      "away": {
       "name": "Saint-Étienne",
       "shortName": "Saint-Étienne",
-      "id": 9853
+      "id": 9853,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-18T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "18.12.2026 21:00:00"
+       "firstHalfStarted": "18.12.2026 21:00:41"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "33‎’‎",
+       "shortKey": "",
+       "long": "32:49",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     }
