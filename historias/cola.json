@@ -4947,9 +4947,11 @@
   ],
   "titulo": "Frosinone 2–6 Lazio",
   "liga": "ita.1",
-  "enviado": false,
+  "enviado": true,
   "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ArVQEAptm7FYIQSQrVo2hOV\"}}",
-  "intentos": 1
+  "intentos": 1,
+  "ig_id": "18145118188542337",
+  "publicado": "2026-12-18T19:53:54+00:00"
  },
  {
   "tipo": "historia",
