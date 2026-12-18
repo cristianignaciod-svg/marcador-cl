@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "fuentes": [
-  "https://tecache.cl/futbol/real-avila-vs-real-madrid-por-la-copa-del-rey-2026-27-cuando-juegan-horario-y-donde-ver-en-vivo",
-  "https://espndeportes.espn.com/futbol/espana/nota/_/id/17641036/real-avila-vs-real-madrid-copa-del-rey-2026-27-equipo-fecha-hora-y-tv-en-vivo",
-  "https://www.livesoccertv.com/match/everton-vs-fleetwood-town/2zrs5",
-  "https://libero.pe/futbol-internacional/2026/12/16/partidos-de-hoy-jueves-17-de-diciembre-en-vivo-programacion-horarios-donde-ver-futbol-gratis-625648"
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-18-de-diciembre-2026/",
+  "https://www.futbolenvivochile.com/",
+  "https://www.espn.cl/futbol/italia/nota/_/id/17641078/lecce-vs-inter-partido-fecha-equipo-serie-a-italia"
  ],
  "partidos": [
-  {"local": "Real Ávila", "visita": "Real Madrid", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Fleetwood Town", "visita": "Everton", "tv": "ESPN 4 · Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Bayern Múnich", "visita": "Werder Bremen", "tv": "ESPN Premium · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Frosinone", "visita": "Lazio", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Lecce", "visita": "Inter", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
  "conflictos": []
 }
