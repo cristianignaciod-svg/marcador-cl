@@ -4910,7 +4910,9 @@
   ],
   "titulo": "Bayern 2–0 Werder Bremen",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18104011586532044",
+  "publicado": "2026-12-18T22:13:05+00:00"
  },
  {
   "tipo": "historia",
@@ -4921,7 +4923,9 @@
   ],
   "titulo": "Lecce 1–5 Inter",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18039583397886645",
+  "publicado": "2026-12-18T22:13:05+00:00"
  },
  {
   "tipo": "historia",
@@ -4932,7 +4936,9 @@
   ],
   "titulo": "Bayonne 3–0 Angers",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ApR6pgwuOVm578HZah6Dll4\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4943,7 +4949,9 @@
   ],
   "titulo": "Oberlauterbach 0–8 Strasbourg",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18512496091108809",
+  "publicado": "2026-12-18T22:13:05+00:00"
  },
  {
   "tipo": "historia",
@@ -4954,6 +4962,8 @@
   ],
   "titulo": "Stade Bordelais 1–5 Lorient",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18206092903388704",
+  "publicado": "2026-12-18T22:13:05+00:00"
  }
 ]
