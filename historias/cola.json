@@ -4938,9 +4938,9 @@
   ],
   "titulo": "Bournemouth 1–1 Coventry",
   "liga": "eng.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:43:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AVOB-D5WB6udQOnhO8IdINW\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:54:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-CA0CPj-ZL1NKeCirAWTj0\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4951,9 +4951,9 @@
   ],
   "titulo": "Leeds 3–0 Fulham",
   "liga": "eng.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:44:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWQkXVV6ux-Ti8OvBGCppo-\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:54:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AK8gqpjgw_e9TLVayiCF8ys\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4964,8 +4964,8 @@
   ],
   "titulo": "Man. City 2–1 Hull City",
   "liga": "eng.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:44:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AL-kkH8IDDwaxawh8gFEcDL\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:54:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ArjKv9JzpGsCWAMwUVxunuH\"}}",
+  "intentos": 3
  }
 ]
