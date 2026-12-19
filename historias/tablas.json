@@ -552,14 +552,14 @@
        "largo": "Barcelona",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
        "pos": 1,
-       "pj": 17,
-       "g": 16,
+       "pj": 18,
+       "g": 17,
        "e": 0,
        "p": 1,
-       "gf": 68,
+       "gf": 71,
        "gc": 18,
-       "dg": 50,
-       "pts": 48,
+       "dg": 53,
+       "pts": 51,
        "zona": "Champions League",
        "color": "#81D6AC"
       },
@@ -628,26 +628,42 @@
        "color": "#81D6AC"
       },
       {
-       "equipo": "Real Sociedad",
-       "largo": "Real Sociedad",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+       "equipo": "Villarreal",
+       "largo": "Villarreal",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
        "pos": 6,
        "pj": 17,
        "g": 8,
-       "e": 1,
-       "p": 8,
-       "gf": 28,
-       "gc": 34,
-       "dg": -6,
-       "pts": 25,
+       "e": 3,
+       "p": 6,
+       "gf": 29,
+       "gc": 21,
+       "dg": 8,
+       "pts": 27,
        "zona": "Europa League",
        "color": "#c6d1e0"
+      },
+      {
+       "equipo": "Real Sociedad",
+       "largo": "Real Sociedad",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+       "pos": 7,
+       "pj": 18,
+       "g": 8,
+       "e": 1,
+       "p": 9,
+       "gf": 28,
+       "gc": 37,
+       "dg": -9,
+       "pts": 25,
+       "zona": "Conference League qualifying",
+       "color": "#B2BFD0"
       },
       {
        "equipo": "Athletic",
        "largo": "Athletic Club",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 16,
        "g": 6,
        "e": 6,
@@ -655,22 +671,6 @@
        "gf": 26,
        "gc": 17,
        "dg": 9,
-       "pts": 24,
-       "zona": "Conference League qualifying",
-       "color": "#B2BFD0"
-      },
-      {
-       "equipo": "Villarreal",
-       "largo": "Villarreal",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-       "pos": 8,
-       "pj": 16,
-       "g": 7,
-       "e": 3,
-       "p": 6,
-       "gf": 26,
-       "gc": 20,
-       "dg": 6,
        "pts": 24,
        "zona": null,
        "color": null
@@ -744,13 +744,13 @@
        "largo": "Osasuna",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
        "pos": 13,
-       "pj": 16,
+       "pj": 17,
        "g": 5,
        "e": 4,
-       "p": 7,
-       "gf": 16,
-       "gc": 29,
-       "dg": -13,
+       "p": 8,
+       "gf": 17,
+       "gc": 32,
+       "dg": -15,
        "pts": 19,
        "zona": null,
        "color": null
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-19T15:03-03:00",
+   "actualizado": "2026-12-19T19:57-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Barcelona: ESPN 48 pts/17 PJ, FotMob 51 pts/18 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -4169,8 +4168,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "AS Roma: ESPN 33 pts/15 PJ, FotMob 33 pts/16 PJ"
+   ]
   }
  },
  "orden": [

@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.1:401884725",
-  "creado": "2026-11-29T15:36:31-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/ger1-tsg-hoffenheim-f-c-augsburgo.png"
-  ],
-  "titulo": "TSG Hoffenheim 0–4 F. C. Augsburgo",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "17942327673402414",
-  "publicado": "2026-11-29T18:37:15+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876386",
   "creado": "2026-11-29T15:36:31-03:00",
   "archivos": [
@@ -4965,5 +4952,16 @@
   "enviado": false,
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 14:48:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXgQanxd0wOAWJRx9kWVrQM\"}}",
   "intentos": 2
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937577",
+  "creado": "2026-12-19T19:57:45-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-saint-pierre-milizac-psg.png"
+  ],
+  "titulo": "Saint-Pierre Milizac 0–6 PSG",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]

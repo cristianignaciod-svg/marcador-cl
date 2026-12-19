@@ -36,7 +36,7 @@
    "401874996 STATUS_FULL_TIME 2026-12-18T19:45Z",
    "401874973 STATUS_FULL_TIME 2026-12-19T14:00Z",
    "401875044 STATUS_FULL_TIME 2026-12-19T17:00Z",
-   "401874813 STATUS_SECOND_HALF 2026-12-19T19:45Z"
+   "401874813 STATUS_FULL_TIME 2026-12-19T19:45Z"
   ],
   "fra.coupe_de_france": [
    "401937565 STATUS_FULL_TIME 2026-12-18T17:00Z",
@@ -48,9 +48,17 @@
    "401937582 STATUS_FULL_TIME 2026-12-19T17:00Z",
    "401937560 STATUS_FULL_TIME 2026-12-19T17:00Z",
    "401937564 STATUS_FINAL_PEN 2026-12-19T17:00Z",
-   "401937577 STATUS_IN_PROGRESS 2026-12-19T20:00Z"
+   "401937577 STATUS_FULL_TIME 2026-12-19T20:00Z"
   ]
  },
+ "cruce": {
+  "fra.coupe_de_france:401937577": [
+   "partido no encontrado en FotMob: sin segunda fuente"
+  ]
+ },
+ "sin_escudo": [
+  "fra.coupe_de_france: Saint-Pierre Milizac"
+ ],
  "canales": {
   "redgol": 0,
   "fotmob": 25,
@@ -59,8 +67,6 @@
   ]
  },
  "tablas_web": {
-  "esp.1": "Barcelona: ESPN 48 pts/17 PJ, FotMob 51 pts/18 PJ",
-  "ita.1": "AS Roma: ESPN 33 pts/15 PJ, FotMob 33 pts/16 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
  }
 }
