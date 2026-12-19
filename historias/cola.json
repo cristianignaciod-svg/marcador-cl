@@ -4950,8 +4950,8 @@
   "titulo": "Barcelona 3–0 Real Sociedad",
   "liga": "esp.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 14:37:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Axk4ter5yLsIjsj1rysAo7l\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 14:47:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-8ab8f2HkxkOQBy3qTcbXz\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4963,7 +4963,7 @@
   "titulo": "AS Roma 0–3 Juventus",
   "liga": "ita.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 14:37:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZ_S7fpsLaJ3ioV12KtMgzD\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 14:48:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXgQanxd0wOAWJRx9kWVrQM\"}}",
+  "intentos": 2
  }
 ]
