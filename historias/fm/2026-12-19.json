@@ -142,16 +142,19 @@
        "secondHalfStarted": "19.12.2026 22:12:17"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "61‎’‎",
+       "shortKey": "",
+       "long": "60:45",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -652,16 +655,19 @@
        "secondHalfStarted": "19.12.2026 21:50:16"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "0 - 3",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "83‎’‎",
+       "shortKey": "",
+       "long": "82:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 55
@@ -1098,7 +1104,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 6
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-19T20:00:00.000Z",
@@ -1107,16 +1113,19 @@
        "secondHalfStarted": "19.12.2026 22:02:51"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "0 - 6",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "71‎’‎",
+       "shortKey": "",
+       "long": "70:14",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 134
