@@ -4966,8 +4966,8 @@
   ],
   "titulo": "Brentford 1–4 Newcastle",
   "liga": "eng.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 07:21:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAYQRtag6KRTqj2O_5-ntF5\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 07:31:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmHEzL2RTj5nNA-ULTukaWf\"}}",
+  "intentos": 3
  }
 ]
