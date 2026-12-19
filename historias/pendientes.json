@@ -1,1 +1,233 @@
-[]
+[
+ {
+  "id": "esp1-osasuna-villarreal",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Osasuna",
+  "visita": "Villarreal",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Aimar Oroz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "8'",
+    "jugador": "Carlos Romero",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "31'",
+    "jugador": "Georges Mikautadze",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "35'",
+    "jugador": "Georges Mikautadze",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "18'",
+    "jugador": "Ante Budimir",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "20'",
+    "jugador": "Santi Comesaña",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "30'",
+    "jugador": "Logan Costa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Aimar Oroz",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+5'",
+    "jugador": "Enzo Boyomo",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "45+8'",
+    "jugador": "Nicolas Pépé",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+8'",
+    "jugador": "Jon Moncayola",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Alex Freeman",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Diego Rico",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-liverpool-tottenham",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Liverpool",
+  "visita": "Tottenham",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "37'",
+    "jugador": "Cody Gakpo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "55'",
+    "jugador": "James Maddison",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "83'",
+    "jugador": "Cody Gakpo",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Milos Kerkez",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Jérémy Jacquet",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "59'",
+    "jugador": "Mohammed Kudus",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Mateus Fernandes",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Mathys Tel",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Alisson Becker",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "77'",
+    "jugador": "Ronald Araujo",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-rb-leipzig-borussia-dortmund",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "RB Leipzig",
+  "visita": "Borussia Dortmund",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "10'",
+    "jugador": "Christopher Nkunku",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "81'",
+    "jugador": "Christopher Nkunku",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "36'",
+    "jugador": "Waldemar Anton",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "43'",
+    "jugador": "Ezechiel Banzuzi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "67'",
+    "jugador": "David Raum",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Julian Ryerson",
+    "lado": "visita",
+    "tipo": "doble"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
