@@ -1,1 +1,172 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-19",
+  "fecha": "2026-12-19",
+  "grupos": [
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "10:00",
+      "local": "Sevilla",
+      "visita": "Racing",
+      "tv": "DSports · DGO"
+     },
+     {
+      "hora": "12:15",
+      "local": "Valencia",
+      "visita": "Espanyol",
+      "tv": "ESPN 3 · Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Osasuna",
+      "visita": "Villarreal",
+      "tv": "DSports · DGO"
+     },
+     {
+      "hora": "17:00",
+      "local": "Barcelona",
+      "visita": "Real Sociedad",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "09:30",
+      "local": "Brentford",
+      "visita": "Newcastle",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Bournemouth",
+      "visita": "Coventry",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Leeds",
+      "visita": "Fulham",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "12:00",
+      "local": "Man. City",
+      "visita": "Hull City",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Liverpool",
+      "visita": "Tottenham",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.1",
+    "partidos": [
+     {
+      "hora": "11:00",
+      "local": "Sassuolo",
+      "visita": "Parma",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:00",
+      "local": "Milan",
+      "visita": "Como",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "AS Roma",
+      "visita": "Juventus",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ger.1",
+    "partidos": [
+     {
+      "hora": "11:30",
+      "local": "Leverkusen",
+      "visita": "Eintracht",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:30",
+      "local": "F. C. Augsburgo",
+      "visita": "SC Paderborn 07",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:30",
+      "local": "Mainz",
+      "visita": "FC Cologne",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "11:30",
+      "local": "SV Elversberg",
+      "visita": "Hamburg SV",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "RB Leipzig",
+      "visita": "Borussia Dortmund",
+      "tv": "ESPN Premium · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "fra.coupe_de_france",
+    "partidos": [
+     {
+      "hora": "14:00",
+      "local": "Chateaubriant",
+      "visita": "Brest",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "14:00",
+      "local": "Lannion",
+      "visita": "Le Mans",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "14:00",
+      "local": "Racing Club de France",
+      "visita": "Le Havre AC",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "14:00",
+      "local": "St Paul en Jarez",
+      "visita": "Troyes",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "14:00",
+      "local": "Union Cosnoise",
+      "visita": "AJ Auxerre",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "17:00",
+      "local": "Saint-Pierre Milizac",
+      "visita": "PSG",
+      "tv": "Por confirmar"
+     }
+    ]
+   }
+  ]
+ }
+]
