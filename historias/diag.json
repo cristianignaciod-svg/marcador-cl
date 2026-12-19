@@ -13,7 +13,7 @@
    "401882763 STATUS_SCHEDULED 2026-12-20T20:00Z"
   ],
   "eng.1": [
-   "401879203 STATUS_SCHEDULED 2026-12-19T12:30Z",
+   "401879203 STATUS_IN_PROGRESS 2026-12-19T12:30Z",
    "401878740 STATUS_SCHEDULED 2026-12-19T15:00Z",
    "401879201 STATUS_SCHEDULED 2026-12-19T15:00Z",
    "401879199 STATUS_SCHEDULED 2026-12-19T15:00Z",
@@ -58,23 +58,8 @@
    "River Plate-Belgrano: Señal de cable: Prensafútbol y Fútbol en Vivo Chile dicen ESPN, ESPN.cl dice ESPN Premium. Se publica solo Disney+ Premium, donde coinciden dos fuentes"
   ]
  },
- "agenda": {
-  "corregidos": [],
-  "canales_sin_partido": [
-   "Mainz-Colonia",
-   "River Plate-Belgrano",
-   "Mainz 05-1. FC Köln",
-   "Birmingham City-West Ham United",
-   "Southampton-Blackburn Rovers",
-   "Karlsruher SC-Dynamo Dresden",
-   "St. Pauli-Hertha BSC",
-   "Wolfsburg-Arminia Bielefeld",
-   "Bochum-Magdeburg",
-   "Excelsior-AZ Alkmaar",
-   "Galatasaray-Alanyaspor"
-  ]
- },
  "tablas_web": {
+  "eng.1": "Brentford: ESPN 25 pts/15 PJ, FotMob 26 pts/16 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
  }
 }
