@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "id": "eng1-brentford-newcastle",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Brentford",
+  "visita": "Newcastle",
+  "gl": 1,
+  "gv": 4,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Dango Ouattara",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Harvey Barnes",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "47'",
+    "jugador": "Joelinton",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Harvey Barnes",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "57'",
+    "jugador": "Matias Fernandez-Pardo",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "31'",
+    "jugador": "Caoimhín Kelleher",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "42'",
+    "jugador": "Joelinton",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "47'",
+    "jugador": "Jacob Ramsey",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "62'",
+    "jugador": "Nico González",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "85'",
+    "jugador": "Yoane Wissa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

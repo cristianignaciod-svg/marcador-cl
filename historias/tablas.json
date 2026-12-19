@@ -952,22 +952,38 @@
        "largo": "Brentford",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
        "pos": 5,
-       "pj": 15,
+       "pj": 16,
        "g": 6,
        "e": 7,
-       "p": 2,
-       "gf": 28,
-       "gc": 13,
-       "dg": 15,
+       "p": 3,
+       "gf": 29,
+       "gc": 17,
+       "dg": 12,
        "pts": 25,
        "zona": "Europa League",
        "color": "##B5E7CE"
       },
       {
+       "equipo": "Newcastle",
+       "largo": "Newcastle United",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+       "pos": 6,
+       "pj": 16,
+       "g": 7,
+       "e": 4,
+       "p": 5,
+       "gf": 25,
+       "gc": 21,
+       "dg": 4,
+       "pts": 25,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Hull City",
        "largo": "Hull City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-       "pos": 6,
+       "pos": 7,
        "pj": 15,
        "g": 6,
        "e": 6,
@@ -983,7 +999,7 @@
        "equipo": "Leeds",
        "largo": "Leeds United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-       "pos": 7,
+       "pos": 8,
        "pj": 15,
        "g": 6,
        "e": 6,
@@ -999,7 +1015,7 @@
        "equipo": "Chelsea",
        "largo": "Chelsea",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 15,
        "g": 7,
        "e": 2,
@@ -1015,7 +1031,7 @@
        "equipo": "Aston Villa",
        "largo": "Aston Villa",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 15,
        "g": 5,
        "e": 7,
@@ -1023,22 +1039,6 @@
        "gf": 27,
        "gc": 23,
        "dg": 4,
-       "pts": 22,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Newcastle",
-       "largo": "Newcastle United",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-       "pos": 10,
-       "pj": 15,
-       "g": 6,
-       "e": 4,
-       "p": 5,
-       "gf": 21,
-       "gc": 20,
-       "dg": 1,
        "pts": 22,
        "zona": null,
        "color": null
@@ -1206,12 +1206,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-14T19:50-03:00",
+   "actualizado": "2026-12-19T12:11-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Brentford: ESPN 25 pts/15 PJ, FotMob 25 pts/16 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1514,7 +1513,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Leverkusen: ESPN 28 pts/13 PJ, FotMob 31 pts/14 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",

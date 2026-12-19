@@ -29,7 +29,7 @@
     "local": "Brentford",
     "visita": "Newcastle",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Man. City",
@@ -113,6 +113,12 @@
     "local": "Mainz 05",
     "visita": "1. FC Köln",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Birmingham City",
+    "visita": "West Ham United",
+    "tv": "ESPN 5 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
