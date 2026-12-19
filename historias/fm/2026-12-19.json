@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Racing Santander",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "4 - 0",
       "liveTime": {
-       "short": "81‎’‎",
+       "short": "91‎’‎",
        "shortKey": "",
-       "long": "80:31",
+       "long": "90:15",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -296,7 +296,7 @@
       "name": "Paderborn",
       "shortName": "Paderborn",
       "id": 8460,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
@@ -308,11 +308,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "22‎’‎",
        "shortKey": "",
-       "long": "11:56",
+       "long": "21:39",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -349,9 +349,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "22‎’‎",
        "shortKey": "",
-       "long": "11:52",
+       "long": "21:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -388,9 +388,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "10:52",
+       "long": "20:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -413,7 +413,7 @@
       "name": "1. FC Köln",
       "shortName": "Köln",
       "id": 8722,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
@@ -425,11 +425,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "22‎’‎",
        "shortKey": "",
-       "long": "11:56",
+       "long": "21:39",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -491,7 +491,8 @@
      "status": {
       "utcTime": "2026-12-19T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:00:38"
+       "firstHalfStarted": "19.12.2026 15:00:38",
+       "secondHalfStarted": "19.12.2026 16:02:55"
       },
       "periodLength": 45,
       "finished": false,
@@ -500,12 +501,12 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "42‎’‎",
+       "short": "57‎’‎",
        "shortKey": "",
-       "long": "41:26",
+       "long": "56:13",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -636,9 +637,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "44‎’‎",
        "shortKey": "",
-       "long": "11:33",
+       "long": "43:49",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -661,7 +662,7 @@
       "name": "Annecy FC",
       "shortName": "Annecy FC",
       "id": 293352,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
@@ -673,11 +674,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "13‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "12:46",
+       "long": "45:02",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -694,7 +695,7 @@
       "name": "Montpellier",
       "shortName": "Montpellier",
       "id": 10249,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Stade Tamponnaise",
@@ -712,11 +713,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "42‎’‎",
        "shortKey": "",
-       "long": "9:10",
+       "long": "41:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -743,6 +744,7 @@
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "19.12.2026 15:32:55"
       },
@@ -753,9 +755,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "42‎’‎",
        "shortKey": "",
-       "long": "9:10",
+       "long": "41:26",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -782,6 +784,7 @@
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "19.12.2026 15:31:15"
       },
@@ -792,9 +795,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "44‎’‎",
        "shortKey": "",
-       "long": "10:50",
+       "long": "43:06",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
