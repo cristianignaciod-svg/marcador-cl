@@ -104,19 +104,16 @@
        "secondHalfStarted": "19.12.2026 19:39:16"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 3",
-      "liveTime": {
-       "short": "80‎’‎",
-       "shortKey": "",
-       "long": "79:49",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -328,19 +325,16 @@
        "secondHalfStarted": "19.12.2026 19:31:53"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "88‎’‎",
-       "shortKey": "",
-       "long": "87:13",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -527,19 +521,16 @@
        "secondHalfStarted": "19.12.2026 19:35:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "84‎’‎",
-       "shortKey": "",
-       "long": "83:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
