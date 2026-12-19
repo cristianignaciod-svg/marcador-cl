@@ -1,1 +1,68 @@
-[]
+[
+ {
+  "id": "esp1-valencia-espanyol",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Valencia",
+  "visita": "Espanyol",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "9'",
+    "jugador": "Roberto Fernández",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Copete",
+    "lado": "visita",
+    "penal": false,
+    "autogol": true
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "32'",
+    "jugador": "César Tárrega",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "37'",
+    "jugador": "Umar Sadiq",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Luis Rioja",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "47'",
+    "jugador": "Vanja Drkusic",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "51'",
+    "jugador": "Javi Guerra",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "66'",
+    "jugador": "Arnau Martínez",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

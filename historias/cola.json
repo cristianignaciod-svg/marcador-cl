@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ita.1:401875031",
-  "creado": "2026-11-29T11:19:23-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/ita1-udinese-fiorentina.png"
-  ],
-  "titulo": "Udinese 1–0 Fiorentina",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18118186832118774",
-  "publicado": "2026-11-29T14:19:52+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879229",
   "creado": "2026-11-29T11:29:34-03:00",
   "archivos": [
@@ -4967,5 +4954,16 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:54:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ArjKv9JzpGsCWAMwUVxunuH\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882757",
+  "creado": "2026-12-19T15:03:49-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/esp1-valencia-espanyol.png"
+  ],
+  "titulo": "Valencia 0–2 Espanyol",
+  "liga": "esp.1",
+  "enviado": false
  }
 ]

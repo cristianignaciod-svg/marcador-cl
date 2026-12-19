@@ -676,10 +676,26 @@
        "color": null
       },
       {
+       "equipo": "Espanyol",
+       "largo": "Espanyol",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+       "pos": 9,
+       "pj": 17,
+       "g": 5,
+       "e": 6,
+       "p": 6,
+       "gf": 19,
+       "gc": 17,
+       "dg": 2,
+       "pts": 21,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Alavés",
        "largo": "Alavés",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 16,
        "g": 5,
        "e": 6,
@@ -688,14 +704,14 @@
        "gc": 24,
        "dg": 1,
        "pts": 21,
-       "zona": null,
-       "color": null
+       "zona": "Europa League",
+       "color": "##c6d1e0"
       },
       {
        "equipo": "Racing",
        "largo": "Racing Santander",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-       "pos": 10,
+       "pos": 11,
        "pj": 17,
        "g": 6,
        "e": 3,
@@ -704,14 +720,14 @@
        "gc": 40,
        "dg": -15,
        "pts": 21,
-       "zona": "Europa League",
-       "color": "##c6d1e0"
+       "zona": null,
+       "color": null
       },
       {
        "equipo": "Deportivo",
        "largo": "Deportivo La Coruña",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-       "pos": 11,
+       "pos": 12,
        "pj": 16,
        "g": 4,
        "e": 7,
@@ -727,7 +743,7 @@
        "equipo": "Osasuna",
        "largo": "Osasuna",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-       "pos": 12,
+       "pos": 13,
        "pj": 16,
        "g": 5,
        "e": 4,
@@ -736,22 +752,6 @@
        "gc": 29,
        "dg": -13,
        "pts": 19,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Espanyol",
-       "largo": "Espanyol",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-       "pos": 13,
-       "pj": 16,
-       "g": 4,
-       "e": 6,
-       "p": 6,
-       "gf": 17,
-       "gc": 17,
-       "dg": 0,
-       "pts": 18,
        "zona": null,
        "color": null
       },
@@ -776,13 +776,13 @@
        "largo": "Valencia",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
        "pos": 15,
-       "pj": 16,
+       "pj": 17,
        "g": 4,
        "e": 5,
-       "p": 7,
+       "p": 8,
        "gf": 15,
-       "gc": 23,
-       "dg": -8,
+       "gc": 25,
+       "dg": -10,
        "pts": 17,
        "zona": null,
        "color": null
@@ -870,12 +870,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-19T12:41-03:00",
+   "actualizado": "2026-12-19T15:03-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Espanyol: ESPN 18 pts/16 PJ, FotMob 21 pts/17 PJ"
+   ]
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,8 +1209,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Man. City: ESPN 28 pts/15 PJ, FotMob 31 pts/16 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1514,7 +1512,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Borussia Dortmund: ESPN 30 pts/13 PJ, FotMob 31 pts/14 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,7 +4169,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Milan: ESPN 34 pts/15 PJ, FotMob 35 pts/16 PJ"
   }
  },
  "orden": [
