@@ -87,22 +87,35 @@
      "home": {
       "name": "Osasuna",
       "shortName": "Osasuna",
-      "id": 8371
+      "id": 8371,
+      "score": 1
      },
      "away": {
       "name": "Villarreal",
       "shortName": "Villarreal",
-      "id": 10205
+      "id": 10205,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:30:00"
+       "firstHalfStarted": "19.12.2026 18:30:59"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "6‎’‎",
+       "shortKey": "",
+       "long": "5:25",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -297,22 +310,35 @@
      "home": {
       "name": "Liverpool",
       "shortName": "Liverpool",
-      "id": 8650
+      "id": 8650,
+      "score": 0
      },
      "away": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586
+      "id": 8586,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:30:00"
+       "firstHalfStarted": "19.12.2026 18:30:12"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "7‎’‎",
+       "shortKey": "",
+       "long": "6:00",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -502,9 +528,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "3‎’‎",
+       "short": "6‎’‎",
        "shortKey": "",
-       "long": "2:25",
+       "long": "5:35",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -586,9 +612,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "32‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "31:52",
+       "long": "35:03",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -874,8 +900,7 @@
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:44",
-       "secondHalfStarted": "19.12.2026 19:00:51"
+       "firstHalfStarted": "19.12.2026 18:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -884,12 +909,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "48:04",
+       "long": "35:46",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -909,27 +934,26 @@
       "name": "Troyes",
       "shortName": "Troyes",
       "id": 10242,
-      "score": 4
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:44",
-       "secondHalfStarted": "19.12.2026 19:01:47"
+       "firstHalfStarted": "19.12.2026 18:00:44"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 4",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "47:08",
+       "long": "35:46",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -954,8 +978,7 @@
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:01:05",
-       "secondHalfStarted": "19.12.2026 19:02:48"
+       "firstHalfStarted": "19.12.2026 18:01:05"
       },
       "periodLength": 45,
       "finished": false,
@@ -964,12 +987,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "46:07",
+       "long": "35:25",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -994,8 +1017,7 @@
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:44",
-       "secondHalfStarted": "19.12.2026 19:03:19"
+       "firstHalfStarted": "19.12.2026 18:00:44"
       },
       "periodLength": 45,
       "finished": false,
@@ -1004,12 +1026,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "45:36",
+       "long": "35:46",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -1043,10 +1065,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "35‎’‎",
+       "shortKey": "",
+       "long": "34:41",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
