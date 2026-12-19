@@ -1,38 +1,106 @@
 [
  {
-  "id": "esp1-sevilla-racing",
-  "liga": "esp.1",
+  "id": "ger1-mainz-fc-cologne",
+  "liga": "ger.1",
   "fase": "",
   "fecha": "2026-12-19",
-  "local": "Sevilla",
-  "visita": "Racing",
-  "gl": 4,
-  "gv": 0,
+  "local": "Mainz",
+  "visita": "FC Cologne",
+  "gl": 2,
+  "gv": 2,
   "goles": [
    {
-    "min": "14'",
-    "jugador": "Robbie Ure",
+    "min": "4'",
+    "jugador": "Phillip Tietz",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "34'",
-    "jugador": "Rubén Vargas",
+    "min": "11'",
+    "jugador": "Stefan Posch",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "83'",
-    "jugador": "Giorgi Kochorashvili",
+    "min": "21'",
+    "jugador": "Said El Mala",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "65'",
+    "jugador": "Sebastian Sebulonsen",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "37'",
+    "jugador": "Fabio Gruber",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "68'",
+    "jugador": "Sebastian Sebulonsen",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Jan Thielmann",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": []
+ },
+ {
+  "id": "ita1-sassuolo-parma",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Sassuolo",
+  "visita": "Parma",
+  "gl": 4,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "40'",
+    "jugador": "Emanuele Valeri",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "68'",
+    "jugador": "Sebastiano Esposito",
+    "lado": "local",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Kristian Thorstvedt",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "90'",
-    "jugador": "Marc Scuri",
+    "min": "90+1'",
+    "jugador": "Emanuele Valeri",
+    "lado": "local",
+    "penal": false,
+    "autogol": true
+   },
+   {
+    "min": "90+6'",
+    "jugador": "Benjamín Domínguez",
     "lado": "local",
     "penal": false,
     "autogol": false
@@ -40,33 +108,51 @@
   ],
   "tarjetas": [
    {
-    "min": "40'",
-    "jugador": "Facundo González",
+    "min": "29'",
+    "jugador": "Pontus Almqvist",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "47'",
-    "jugador": "Pedro Felipe",
+    "min": "51'",
+    "jugador": "Domenico Berardi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Mandela Keita",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
-    "min": "61'",
-    "jugador": "Iñigo Vicente",
+    "min": "59'",
+    "jugador": "Nesta Elphege",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
     "min": "72'",
-    "jugador": "Lucien Agoumé",
+    "jugador": "Adrián Bernabé",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "76'",
+    "jugador": "Christian Ordoñez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Benjamín Domínguez",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "80'",
-    "jugador": "Isaac Romero",
-    "lado": "local",
+    "min": "81'",
+    "jugador": "Vincent Sierro",
+    "lado": "visita",
     "tipo": "amarilla"
    }
   ],
