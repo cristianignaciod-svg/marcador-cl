@@ -916,10 +916,26 @@
        "color": "#81D6AC"
       },
       {
+       "equipo": "Liverpool",
+       "largo": "Liverpool",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+       "pos": 3,
+       "pj": 16,
+       "g": 8,
+       "e": 5,
+       "p": 3,
+       "gf": 23,
+       "gc": 16,
+       "dg": 7,
+       "pts": 29,
+       "zona": "Champions League",
+       "color": "#81D6AC"
+      },
+      {
        "equipo": "Brighton",
        "largo": "Brighton & Hove Albion",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-       "pos": 3,
+       "pos": 4,
        "pj": 15,
        "g": 8,
        "e": 3,
@@ -935,7 +951,7 @@
        "equipo": "Leeds",
        "largo": "Leeds United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-       "pos": 4,
+       "pos": 5,
        "pj": 16,
        "g": 7,
        "e": 6,
@@ -944,22 +960,6 @@
        "gc": 12,
        "dg": 10,
        "pts": 27,
-       "zona": "Champions League",
-       "color": "#81D6AC"
-      },
-      {
-       "equipo": "Liverpool",
-       "largo": "Liverpool",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-       "pos": 5,
-       "pj": 15,
-       "g": 7,
-       "e": 5,
-       "p": 3,
-       "gf": 21,
-       "gc": 15,
-       "dg": 6,
-       "pts": 26,
        "zona": "Europa League",
        "color": "##B5E7CE"
       },
@@ -1064,13 +1064,13 @@
        "largo": "Tottenham Hotspur",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
        "pos": 12,
-       "pj": 15,
+       "pj": 16,
        "g": 5,
        "e": 5,
-       "p": 5,
-       "gf": 16,
-       "gc": 15,
-       "dg": 1,
+       "p": 6,
+       "gf": 17,
+       "gc": 17,
+       "dg": 0,
        "pts": 20,
        "zona": null,
        "color": null
@@ -1206,12 +1206,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-19T14:43-03:00",
+   "actualizado": "2026-12-19T17:16-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Liverpool: ESPN 26 pts/15 PJ, FotMob 29 pts/16 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1240,13 +1239,13 @@
        "largo": "Borussia Dortmund",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
        "pos": 2,
-       "pj": 13,
+       "pj": 14,
        "g": 9,
        "e": 3,
-       "p": 1,
+       "p": 2,
        "gf": 23,
-       "gc": 11,
-       "dg": 12,
+       "gc": 13,
+       "dg": 10,
        "pts": 30,
        "zona": "Champions League",
        "color": "#81D6AC"
@@ -1288,14 +1287,14 @@
        "largo": "RB Leipzig",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
        "pos": 5,
-       "pj": 13,
-       "g": 7,
+       "pj": 14,
+       "g": 8,
        "e": 1,
        "p": 5,
-       "gf": 36,
+       "gf": 38,
        "gc": 23,
-       "dg": 13,
-       "pts": 22,
+       "dg": 15,
+       "pts": 25,
        "zona": "Europa League",
        "color": "#B2BFD0"
       },
@@ -1510,12 +1509,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-19T14:23-03:00",
+   "actualizado": "2026-12-19T17:16-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Borussia Dortmund: ESPN 30 pts/13 PJ, FotMob 30 pts/14 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4171,8 +4169,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Milan: ESPN 34 pts/15 PJ, FotMob 35 pts/16 PJ"
+   ]
   }
  },
  "orden": [
