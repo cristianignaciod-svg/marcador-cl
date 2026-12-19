@@ -1,24 +1,17 @@
 [
  {
-  "id": "fracoupe_de_france-lannion-le-mans",
+  "id": "fracoupe_de_france-chateaubriant-brest",
   "liga": "fra.coupe_de_france",
   "fase": "",
   "fecha": "2026-12-19",
-  "local": "Lannion",
-  "visita": "Le Mans",
+  "local": "Chateaubriant",
+  "visita": "Brest",
   "gl": 0,
-  "gv": 2,
+  "gv": 1,
   "goles": [
    {
-    "min": "52'",
-    "jugador": "William Harhouz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "78'",
-    "jugador": "Dame Guèye",
+    "min": "90+1'",
+    "jugador": "Mama Baldé",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -26,14 +19,111 @@
   ],
   "tarjetas": [
    {
-    "min": "37'",
-    "jugador": "Enzo Herpe",
+    "min": "17'",
+    "jugador": "Lemouya Goudiaby",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "88'",
-    "jugador": "Daouda Traoré",
+    "min": "60'",
+    "jugador": "Lucas Tousart",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Cheick Abdou Khadry Konate",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "75'",
+    "jugador": "Pathé Mboup",
+    "lado": "visita",
+    "tipo": "roja"
+   },
+   {
+    "min": "76'",
+    "jugador": "Brendan Chardonnet",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Clément Milon",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Noah Grégoire",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fracoupe_de_france-racing-club-de-france-le-havre-ac",
+  "liga": "fra.coupe_de_france",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Racing Club de France",
+  "visita": "Le Havre AC",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "60'",
+    "jugador": "Kaito Mizuta",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "61'",
+    "jugador": "Cheickne Samassa",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Josh Maja",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "4'",
+    "jugador": "Yohan Somme",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "39'",
+    "jugador": "Félix Leslie Conda Talla",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45'",
+    "jugador": "Ismail Bouneb",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "46'",
+    "jugador": "Kaito Mizuta",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+3'",
+    "jugador": "Josh Maja",
     "lado": "visita",
     "tipo": "amarilla"
    }
@@ -42,80 +132,34 @@
   "verificado": "ESPN+FotMob"
  },
  {
-  "id": "fracoupe_de_france-st-paul-en-jarez-troyes",
+  "id": "fracoupe_de_france-union-cosnoise-aj-auxerre",
   "liga": "fra.coupe_de_france",
-  "fase": "",
+  "fase": "Auxerre Gana 5-4 en tiros de penal",
   "fecha": "2026-12-19",
-  "local": "St Paul en Jarez",
-  "visita": "Troyes",
+  "local": "Union Cosnoise",
+  "visita": "AJ Auxerre",
   "gl": 0,
-  "gv": 7,
-  "goles": [
-   {
-    "min": "12'",
-    "jugador": "Lucas Maronnier",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "13'",
-    "jugador": "Hugo Picard",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "41'",
-    "jugador": "Christ Batola",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "47'",
-    "jugador": "Idrissa Soukouna",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "51'",
-    "jugador": "Idrissa Soukouna",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "61'",
-    "jugador": "Christ Batola",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "75'",
-    "jugador": "Christ Batola",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
+  "gv": 0,
+  "penales": [
+   4,
+   5
   ],
+  "clasifica": "AJ Auxerre",
+  "goles": [],
   "tarjetas": [
    {
-    "min": "55'",
-    "jugador": "Lassana Simakha",
-    "lado": "visita",
+    "min": "41'",
+    "jugador": "Noa Hurtault",
+    "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "69'",
-    "jugador": "Naël-Badice Betka",
+    "min": "57'",
+    "jugador": "Rayan Mandengue",
     "lado": "visita",
     "tipo": "amarilla"
    }
   ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
+  "anulados": []
  }
 ]

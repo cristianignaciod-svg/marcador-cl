@@ -1,45 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "fra.1:401876393",
-  "creado": "2026-11-29T13:26:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/fra1-aj-auxerre-marseille.png"
-  ],
-  "titulo": "AJ Auxerre 0–2 Marseille",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "17951082948363582",
-  "publicado": "2026-11-29T16:27:15+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401879231",
-  "creado": "2026-11-29T13:37:19-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/eng1-brighton-newcastle.png"
-  ],
-  "titulo": "Brighton 0–1 Newcastle",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18119474315114814",
-  "publicado": "2026-11-29T16:37:55+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "eng.1:401879230",
-  "creado": "2026-11-29T13:37:19-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/eng1-crystal-palace-hull-city.png"
-  ],
-  "titulo": "Crystal Palace 2–3 Hull City",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18145042381623578",
-  "publicado": "2026-11-29T16:37:55+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879228",
   "creado": "2026-11-29T13:37:19-03:00",
   "archivos": [
@@ -4965,5 +4926,38 @@
   "enviado": false,
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:35:22 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A448LhnicQZzqj77AWqsgqZ\"}}",
   "intentos": 1
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937572",
+  "creado": "2026-12-19T16:44:57-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-chateaubriant-brest.png"
+  ],
+  "titulo": "Chateaubriant 0–1 Brest",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937582",
+  "creado": "2026-12-19T16:44:57-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-racing-club-de-france-le-havre-ac.png"
+  ],
+  "titulo": "Racing Club de France 1–2 Le Havre AC",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937564",
+  "creado": "2026-12-19T16:44:57-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-union-cosnoise-aj-auxerre.png"
+  ],
+  "titulo": "Union Cosnoise 0–0 AJ Auxerre",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]
