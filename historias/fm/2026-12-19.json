@@ -125,35 +125,22 @@
      "home": {
       "name": "Brentford",
       "shortName": "Brentford",
-      "id": 9937,
-      "score": 0
+      "id": 9937
      },
      "away": {
       "name": "Newcastle United",
       "shortName": "Newcastle",
-      "id": 10261,
-      "score": 0
+      "id": 10261
      },
      "status": {
       "utcTime": "2026-12-19T12:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 13:30:15"
+       "firstHalfStarted": "19.12.2026 13:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:41",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -500,35 +487,22 @@
      "home": {
       "name": "Les Ulis",
       "shortName": "Les Ulis",
-      "id": 292031,
-      "score": 1
+      "id": 292031
      },
      "away": {
       "name": "Saint Ouen I Aumone",
       "shortName": "Saint Ouen I Aumone",
-      "id": 191091,
-      "score": 0
+      "id": 191091
      },
      "status": {
       "utcTime": "2026-12-19T12:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 13:02:17"
+       "firstHalfStarted": "19.12.2026 13:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:34",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 134
     },
