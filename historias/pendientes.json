@@ -1,1 +1,178 @@
-[]
+[
+ {
+  "id": "eng1-bournemouth-coventry",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Bournemouth",
+  "visita": "Coventry",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "45+1'",
+    "jugador": "António Silva",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "89'",
+    "jugador": "Tatsuhiro Sakamoto",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "27'",
+    "jugador": "Caleb Yirenkyi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Lewis Cook",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-leeds-fulham",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Leeds",
+  "visita": "Fulham",
+  "gl": 3,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "78'",
+    "jugador": "Dominic Calvert-Lewin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Daniel James",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Dominic Calvert-Lewin",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "9'",
+    "jugador": "Nico Elvedi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+3'",
+    "jugador": "Antonee Robinson",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "61'",
+    "jugador": "Shea Charles",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "70'",
+    "jugador": "Ethan Ampadu",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90'",
+    "jugador": "Sean Longstaff",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-man-city-hull-city",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Man. City",
+  "visita": "Hull City",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "42'",
+    "jugador": "Erling Haaland",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "76'",
+    "jugador": "Erling Haaland",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "86'",
+    "jugador": "Ilyas Ansah",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Sorba Thomas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Brooke Norton-Cuffy",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "Konstantinos Tzolakis",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "65'",
+    "jugador": "Rúben Dias",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "John Egan",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

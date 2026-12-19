@@ -1,46 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "arg.1:401936353",
-  "creado": "2026-11-28T22:46:44-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/arg1-velez-sarsfield-independiente.png"
-  ],
-  "titulo": "Vélez Sarsfield 1–1 Independiente",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "17960848938021795",
-  "publicado": "2026-11-29T01:47:10+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401936413",
-  "creado": "2026-11-28T23:54:57-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/arg1-instituto-cordoba-river-plate.png"
-  ],
-  "titulo": "Instituto (Córdoba) 0–1 River Plate",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "17982340332148249",
-  "publicado": "2026-11-29T02:55:24+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "agenda:2026-11-29",
-  "creado": "2026-11-29T09:22:40-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/agenda-2026-11-29-1.png",
-   "historias/img/2026-11-29/agenda-2026-11-29-2.png"
-  ],
-  "titulo": "Hoy se juega (16 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "17880869154573832",
-  "publicado": "2026-11-29T12:23:23+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.1:401875031",
   "creado": "2026-11-29T11:19:23-03:00",
   "archivos": [
@@ -4968,5 +4928,38 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:03:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmNvy0N8ss1NpTCt95AIUu_\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878740",
+  "creado": "2026-12-19T14:33:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/eng1-bournemouth-coventry.png"
+  ],
+  "titulo": "Bournemouth 1–1 Coventry",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879201",
+  "creado": "2026-12-19T14:33:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/eng1-leeds-fulham.png"
+  ],
+  "titulo": "Leeds 3–0 Fulham",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879199",
+  "creado": "2026-12-19T14:33:01-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/eng1-man-city-hull-city.png"
+  ],
+  "titulo": "Man. City 2–1 Hull City",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
