@@ -4900,9 +4900,9 @@
   ],
   "titulo": "Sevilla 4–0 Racing",
   "liga": "esp.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:31:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbO1Wk9RZxmYo5RhqW5Qbfd\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AxY2vo3OHEpFYbGgOVP-imG\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4914,8 +4914,8 @@
   "titulo": "Mainz 2–2 FC Cologne",
   "liga": "ger.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:31:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A4Spy-diIi8u27i1Z9iGoX4\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6ptYRYTJBF6Hh0PUkjzy92\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4927,8 +4927,8 @@
   "titulo": "Sassuolo 4–1 Parma",
   "liga": "ita.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:31:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ate-YcGds_MUGME3YR1I973\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmZEjw_fTNCuBIzvLMqh66s\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4939,7 +4939,9 @@
   ],
   "titulo": "Leverkusen 4–1 Eintracht",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3VTQslljci0YqqaH9gV3HI\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4950,7 +4952,9 @@
   ],
   "titulo": "F. C. Augsburgo 3–2 SC Paderborn 07",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABFHA38VQ1VWPt1ydNLD5Kj\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4961,6 +4965,8 @@
   ],
   "titulo": "SV Elversberg 1–1 Hamburg SV",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:42:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ArwXKmZHO3UvHx9_z1acvnR\"}}",
+  "intentos": 1
  }
 ]
