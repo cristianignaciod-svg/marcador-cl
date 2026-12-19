@@ -12,7 +12,10 @@
   "https://www.prensafutbol.cl/barcelona-real-sociedad-hora-ver-tv-la-liga/",
   "https://www.prensafutbol.cl/river-plate-belgrano-hora-ver-trofeo-campeones/",
   "https://www.goal.com/es-cl/noticias/roma-juventus-en-directo-hoy-donde-ver-el-partido-por-television-y-en-streaming/bltd8e8e62e252cd24d",
-  "https://www.espn.cl/futbol/argentina/nota/_/id/17082667/trofeo-de-campeones-2026-belgrano-vs-river-cuando-donde-hora-se-juega"
+  "https://www.espn.cl/futbol/argentina/nota/_/id/17082667/trofeo-de-campeones-2026-belgrano-vs-river-cuando-donde-hora-se-juega",
+  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-river-plate-vs-belgrano-en-tv-y-streaming/",
+  "https://www.espn.cl/futbol/nota/_/id/15511528/partidos-de-hoy-fixture-calendario-fecha-horarios-donde-ver-futbol-disney-plus",
+  "https://www.fotmob.com/tv-guide/cl"
  ],
  "partidos": [
   {
@@ -128,7 +131,7 @@
   {
    "local": "River Plate",
    "visita": "Belgrano",
-   "detalle": "Señal de cable: Prensafútbol y Fútbol en Vivo Chile dicen ESPN, ESPN.cl dice ESPN Premium. Se publica solo Disney+ Premium, donde coinciden dos fuentes"
+   "detalle": "Señal de cable: La Tercera, Prensafútbol, FotMob y Fútbol en Vivo Chile dicen ESPN, ESPN.cl dice ESPN Premium. Se publica solo Disney+ Premium, donde coinciden las fuentes"
   }
  ]
 }
