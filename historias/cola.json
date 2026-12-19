@@ -4939,9 +4939,9 @@
   ],
   "titulo": "Leverkusen 4–1 Eintracht",
   "liga": "ger.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:53:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AafNYuxM6BVMJqWSHW-O6dy\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:03:17 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9IMDykfDRgOOPtLuqyMTmZ\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4952,9 +4952,9 @@
   ],
   "titulo": "F. C. Augsburgo 3–2 SC Paderborn 07",
   "liga": "ger.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:53:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AwzIcOCDjgvoTRQNKZV0HM3\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:03:22 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AIBmcbckLzZLcx7sZ5K1U_S\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4965,8 +4965,8 @@
   ],
   "titulo": "SV Elversberg 1–1 Hamburg SV",
   "liga": "ger.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:53:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3OzIRBjaIpf7iMbMfZQHdJ\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 09:03:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmNvy0N8ss1NpTCt95AIUu_\"}}",
+  "intentos": 3
  }
 ]
