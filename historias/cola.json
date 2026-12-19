@@ -4936,9 +4936,9 @@
   ],
   "titulo": "Milan 1–1 Como",
   "liga": "ita.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:24:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaXZPGDwoGncItcrNpQ5ubL\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:35:11 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AivX6jdbDxYh-31n5mfIPi0\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4949,7 +4949,9 @@
   ],
   "titulo": "Lannion 0–2 Le Mans",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:35:17 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3N_GHptTifkoYN9uMzx2Ji\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4960,6 +4962,8 @@
   ],
   "titulo": "St Paul en Jarez 0–7 Troyes",
   "liga": "fra.coupe_de_france",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:35:22 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A448LhnicQZzqj77AWqsgqZ\"}}",
+  "intentos": 1
  }
 ]
