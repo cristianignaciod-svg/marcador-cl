@@ -1,1 +1,76 @@
-[]
+[
+ {
+  "id": "esp1-sevilla-racing",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Sevilla",
+  "visita": "Racing",
+  "gl": 4,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "14'",
+    "jugador": "Robbie Ure",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "34'",
+    "jugador": "Rubén Vargas",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "83'",
+    "jugador": "Giorgi Kochorashvili",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Marc Scuri",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "40'",
+    "jugador": "Facundo González",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "47'",
+    "jugador": "Pedro Felipe",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "61'",
+    "jugador": "Iñigo Vicente",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "72'",
+    "jugador": "Lucien Agoumé",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "Isaac Romero",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
