@@ -72,9 +72,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "54‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "53:16",
+       "long": "64:22",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -195,7 +195,7 @@
       "name": "Coventry City",
       "shortName": "Coventry",
       "id": 8669,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
@@ -204,16 +204,19 @@
        "secondHalfStarted": "19.12.2026 17:02:21"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "1 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "84‎’‎",
+       "shortKey": "",
+       "long": "83:52",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -226,7 +229,7 @@
       "name": "Leeds United",
       "shortName": "Leeds",
       "id": 8463,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Fulham",
@@ -242,16 +245,19 @@
        "secondHalfStarted": "19.12.2026 17:08:38"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "78‎’‎",
+       "shortKey": "",
+       "long": "77:35",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -270,7 +276,7 @@
       "name": "Hull City",
       "shortName": "Hull",
       "id": 8667,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
@@ -279,16 +285,19 @@
        "secondHalfStarted": "19.12.2026 17:08:02"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "2 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "79‎’‎",
+       "shortKey": "",
+       "long": "78:11",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -780,16 +789,19 @@
        "secondHalfStarted": "19.12.2026 16:42:16"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "1 - 1",
-      "reason": {
+      "liveTime": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "After penalties",
-       "longKey": "afterpenalties"
+       "long": "Penalties",
+       "longKey": "penalties",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 134
