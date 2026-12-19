@@ -1,1 +1,121 @@
-[]
+[
+ {
+  "id": "fracoupe_de_france-lannion-le-mans",
+  "liga": "fra.coupe_de_france",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "Lannion",
+  "visita": "Le Mans",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "52'",
+    "jugador": "William Harhouz",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "78'",
+    "jugador": "Dame Guèye",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "37'",
+    "jugador": "Enzo Herpe",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "88'",
+    "jugador": "Daouda Traoré",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fracoupe_de_france-st-paul-en-jarez-troyes",
+  "liga": "fra.coupe_de_france",
+  "fase": "",
+  "fecha": "2026-12-19",
+  "local": "St Paul en Jarez",
+  "visita": "Troyes",
+  "gl": 0,
+  "gv": 7,
+  "goles": [
+   {
+    "min": "12'",
+    "jugador": "Lucas Maronnier",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "13'",
+    "jugador": "Hugo Picard",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "41'",
+    "jugador": "Christ Batola",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "47'",
+    "jugador": "Idrissa Soukouna",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Idrissa Soukouna",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "61'",
+    "jugador": "Christ Batola",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "75'",
+    "jugador": "Christ Batola",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "55'",
+    "jugador": "Lassana Simakha",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Naël-Badice Betka",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

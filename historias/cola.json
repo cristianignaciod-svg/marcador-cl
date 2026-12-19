@@ -1,34 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882787",
-  "creado": "2026-11-29T11:59:14-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/esp1-valencia-osasuna.png"
-  ],
-  "titulo": "Valencia 1–1 Osasuna",
-  "liga": "esp.1",
-  "enviado": true,
-  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 18,137,672,584,759,825 cannot be found.\",\"fbtrace_id\":\"AfjGW8t0O_mPZHvV4up96AL\"}}",
-  "intentos": 1,
-  "ig_id": "18134667937837369",
-  "publicado": "2026-11-29T15:09:26+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874992",
-  "creado": "2026-11-29T13:26:46-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/ita1-sassuolo-napoli.png"
-  ],
-  "titulo": "Sassuolo 0–0 Napoli",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "17991638420882956",
-  "publicado": "2026-11-29T16:27:15+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "fra.1:401876393",
   "creado": "2026-11-29T13:26:46-03:00",
   "archivos": [
@@ -4967,5 +4939,27 @@
   "enviado": false,
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 11:24:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaXZPGDwoGncItcrNpQ5ubL\"}}",
   "intentos": 2
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937576",
+  "creado": "2026-12-19T16:34:30-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-lannion-le-mans.png"
+  ],
+  "titulo": "Lannion 0–2 Le Mans",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937560",
+  "creado": "2026-12-19T16:34:30-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/fracoupe_de_france-st-paul-en-jarez-troyes.png"
+  ],
+  "titulo": "St Paul en Jarez 0–7 Troyes",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]
