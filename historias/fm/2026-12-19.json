@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Racing Santander",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "41‎’‎",
+       "short": "21‎’‎",
        "shortKey": "",
-       "long": "40:55",
+       "long": "20:12",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -145,28 +145,27 @@
       "name": "Newcastle United",
       "shortName": "Newcastle",
       "id": 10261,
-      "score": 3
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T12:30:00.000Z",
       "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 13:30:15",
-       "secondHalfStarted": "19.12.2026 14:35:25"
+       "firstHalfStarted": "19.12.2026 13:30:15"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 3",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "53‎’‎",
-       "shortKey": "",
-       "long": "52:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -527,7 +526,8 @@
      "status": {
       "utcTime": "2026-12-19T12:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 13:02:17"
+       "firstHalfStarted": "19.12.2026 13:02:17",
+       "secondHalfStarted": "19.12.2026 14:06:09"
       },
       "periodLength": 45,
       "finished": false,
@@ -536,12 +536,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "62‎’‎",
+       "shortKey": "",
+       "long": "61:19",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
