@@ -1,46 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000024447",
-  "creado": "2026-11-28T20:00:47-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/chipb-magallanes-san-marcos.png"
-  ],
-  "titulo": "Magallanes 1–1 San Marcos",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18143507017618715",
-  "publicado": "2026-11-28T23:01:23+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850705",
-  "creado": "2026-11-28T20:11:05-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/chi1-coquimbo-unido-deportes-limache.png"
-  ],
-  "titulo": "Coquimbo Unido 3–1 Deportes Limache",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "17981730411158578",
-  "publicado": "2026-11-28T23:11:40+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.1:401850706",
-  "creado": "2026-11-28T22:36:39-03:00",
-  "archivos": [
-   "historias/img/2026-11-28/chi1-colo-colo-la-serena.png"
-  ],
-  "titulo": "Colo-Colo 2–2 La Serena",
-  "liga": "chi.1",
-  "enviado": true,
-  "ig_id": "18015681881766570",
-  "publicado": "2026-11-29T01:37:08+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.1:401936353",
   "creado": "2026-11-28T22:46:44-03:00",
   "archivos": [
@@ -4969,5 +4929,38 @@
   "enviado": false,
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Saturday, 19-Dec-26 08:31:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ate-YcGds_MUGME3YR1I973\"}}",
   "intentos": 1
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884698",
+  "creado": "2026-12-19T13:40:54-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/ger1-leverkusen-eintracht.png"
+  ],
+  "titulo": "Leverkusen 4–1 Eintracht",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884696",
+  "creado": "2026-12-19T13:40:54-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/ger1-f-c-augsburgo-sc-paderborn-07.png"
+  ],
+  "titulo": "F. C. Augsburgo 3–2 SC Paderborn 07",
+  "liga": "ger.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884692",
+  "creado": "2026-12-19T13:40:54-03:00",
+  "archivos": [
+   "historias/img/2026-12-19/ger1-sv-elversberg-hamburg-sv.png"
+  ],
+  "titulo": "SV Elversberg 1–1 Hamburg SV",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

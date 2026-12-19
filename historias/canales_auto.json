@@ -59,7 +59,7 @@
     "local": "Bayer Leverkusen",
     "visita": "Eintracht Frankfurt",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Mainz",
@@ -71,13 +71,13 @@
     "local": "Augsburg",
     "visita": "Paderborn",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Elversberg",
     "visita": "Hamburgo",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "RB Leipzig",
@@ -89,7 +89,7 @@
     "local": "Sassuolo",
     "visita": "Parma",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Milan",
@@ -108,12 +108,6 @@
     "visita": "Belgrano",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Mainz 05",
-    "visita": "1. FC Köln",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Southampton",
