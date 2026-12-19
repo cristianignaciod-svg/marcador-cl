@@ -13,22 +13,35 @@
      "home": {
       "name": "Sevilla",
       "shortName": "Sevilla",
-      "id": 8302
+      "id": 8302,
+      "score": 1
      },
      "away": {
       "name": "Racing Santander",
       "shortName": "Racing Santander",
-      "id": 8696
+      "id": 8696,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 14:00:00"
+       "firstHalfStarted": "19.12.2026 14:01:50"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "21‎’‎",
+       "shortKey": "",
+       "long": "20:12",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -126,16 +139,17 @@
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Newcastle United",
       "shortName": "Newcastle",
       "id": 10261,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T12:30:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "19.12.2026 13:30:15"
       },
@@ -144,12 +158,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "3‎’‎",
-       "shortKey": "",
-       "long": "2:41",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -512,7 +526,8 @@
      "status": {
       "utcTime": "2026-12-19T12:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 13:02:17"
+       "firstHalfStarted": "19.12.2026 13:02:17",
+       "secondHalfStarted": "19.12.2026 14:06:09"
       },
       "periodLength": 45,
       "finished": false,
@@ -521,12 +536,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "62‎’‎",
        "shortKey": "",
-       "long": "3:34",
+       "long": "61:19",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
