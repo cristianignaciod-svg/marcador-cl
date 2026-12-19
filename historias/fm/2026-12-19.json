@@ -486,26 +486,27 @@
       "name": "Parma",
       "shortName": "Parma",
       "id": 10167,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:00:38"
+       "firstHalfStarted": "19.12.2026 15:00:38",
+       "secondHalfStarted": "19.12.2026 16:02:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "57‎’‎",
        "shortKey": "",
-       "long": "11:38",
+       "long": "56:13",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -615,22 +616,35 @@
      "home": {
       "name": "Chambly",
       "shortName": "Chambly",
-      "id": 294236
+      "id": 294236,
+      "score": 0
      },
      "away": {
       "name": "Épinal",
       "shortName": "Épinal",
-      "id": 6378
+      "id": 6378,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:00"
+       "firstHalfStarted": "19.12.2026 15:30:32"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "44‎’‎",
+       "shortKey": "",
+       "long": "43:49",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -641,22 +655,35 @@
      "home": {
       "name": "FC Limonest Dardilly Saint-Didier",
       "shortName": "FC Limonest Dardilly Saint-Didier",
-      "id": 402309
+      "id": 402309,
+      "score": 0
      },
      "away": {
       "name": "Annecy FC",
       "shortName": "Annecy FC",
-      "id": 293352
+      "id": 293352,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:00"
+       "firstHalfStarted": "19.12.2026 15:29:19"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "46‎’‎",
+       "shortKey": "",
+       "long": "45:02",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -667,22 +694,35 @@
      "home": {
       "name": "Montpellier",
       "shortName": "Montpellier",
-      "id": 10249
+      "id": 10249,
+      "score": 1
      },
      "away": {
       "name": "Stade Tamponnaise",
       "shortName": "Stade Tamponnaise",
-      "id": 297586
+      "id": 297586,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:00"
+       "firstHalfStarted": "19.12.2026 15:32:55"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "42‎’‎",
+       "shortKey": "",
+       "long": "41:26",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -693,22 +733,36 @@
      "home": {
       "name": "St-Pryve St-Hilaire",
       "shortName": "St-Pryve St-Hilaire",
-      "id": 6253
+      "id": 6253,
+      "score": 0
      },
      "away": {
       "name": "Orléans",
       "shortName": "Orléans",
-      "id": 47211
+      "id": 47211,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:00"
+       "firstHalfStarted": "19.12.2026 15:32:55"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "42‎’‎",
+       "shortKey": "",
+       "long": "41:26",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -719,22 +773,36 @@
      "home": {
       "name": "Thaon",
       "shortName": "Thaon",
-      "id": 238957
+      "id": 238957,
+      "score": 0
      },
      "away": {
       "name": "Quevilly",
       "shortName": "Quevilly",
-      "id": 2517
+      "id": 2517,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:00"
+       "firstHalfStarted": "19.12.2026 15:31:15"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "44‎’‎",
+       "shortKey": "",
+       "long": "43:06",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
