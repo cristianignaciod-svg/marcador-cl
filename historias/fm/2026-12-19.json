@@ -110,9 +110,9 @@
       "ongoing": true,
       "scoreStr": "1 - 3",
       "liveTime": {
-       "short": "70‎’‎",
+       "short": "80‎’‎",
        "shortKey": "",
-       "long": "69:17",
+       "long": "79:49",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -313,7 +313,7 @@
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Tottenham Hotspur",
@@ -332,11 +332,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "77‎’‎",
+       "short": "88‎’‎",
        "shortKey": "",
-       "long": "76:41",
+       "long": "87:13",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -511,7 +511,7 @@
       "name": "RB Leipzig",
       "shortName": "RB Leipzig",
       "id": 178475,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Borussia Dortmund",
@@ -521,7 +521,7 @@
      },
      "status": {
       "utcTime": "2026-12-19T17:30:00.000Z",
-      "numberOfAwayRedCards": 1,
+      "numberOfAwayRedCards": 2,
       "halfs": {
        "firstHalfStarted": "19.12.2026 18:30:41",
        "secondHalfStarted": "19.12.2026 19:35:50"
@@ -531,11 +531,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "73‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "72:46",
+       "long": "83:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -907,19 +907,16 @@
        "secondHalfStarted": "19.12.2026 19:00:51"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
+      "reason": {
        "short": "Pen",
        "shortKey": "penalties_short",
-       "long": "Penalties",
-       "longKey": "penalties",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 134
