@@ -862,22 +862,36 @@
      "home": {
       "name": "Cosne UCS Football",
       "shortName": "Cosne UCS Football",
-      "id": 1198323
+      "id": 1198323,
+      "score": 0
      },
      "away": {
       "name": "Auxerre",
       "shortName": "Auxerre",
-      "id": 8583
+      "id": 8583,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:00"
+       "firstHalfStarted": "19.12.2026 18:00:44",
+       "secondHalfStarted": "19.12.2026 19:00:51"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "49‎’‎",
+       "shortKey": "",
+       "long": "48:04",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -888,22 +902,36 @@
      "home": {
       "name": "FC Saint-Paul-en-Jarez",
       "shortName": "FC Saint-Paul-en-Jarez",
-      "id": 1827872
+      "id": 1827872,
+      "score": 0
      },
      "away": {
       "name": "Troyes",
       "shortName": "Troyes",
-      "id": 10242
+      "id": 10242,
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:00"
+       "firstHalfStarted": "19.12.2026 18:00:44",
+       "secondHalfStarted": "19.12.2026 19:01:47"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 4",
+      "liveTime": {
+       "short": "48‎’‎",
+       "shortKey": "",
+       "long": "47:08",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -914,22 +942,36 @@
      "home": {
       "name": "Lannion",
       "shortName": "Lannion",
-      "id": 238930
+      "id": 238930,
+      "score": 0
      },
      "away": {
       "name": "Le Mans",
       "shortName": "Le Mans",
-      "id": 8682
+      "id": 8682,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:00"
+       "firstHalfStarted": "19.12.2026 18:01:05",
+       "secondHalfStarted": "19.12.2026 19:02:48"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:07",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -940,22 +982,36 @@
      "home": {
       "name": "Racing Club de France",
       "shortName": "Racing Club de France",
-      "id": 402290
+      "id": 402290,
+      "score": 0
      },
      "away": {
       "name": "Le Havre",
       "shortName": "Le Havre",
-      "id": 9746
+      "id": 9746,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:00"
+       "firstHalfStarted": "19.12.2026 18:00:44",
+       "secondHalfStarted": "19.12.2026 19:03:19"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "46‎’‎",
+       "shortKey": "",
+       "long": "45:36",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -966,22 +1022,35 @@
      "home": {
       "name": "Voltigeurs de Châteaubriant",
       "shortName": "Voltigeurs de Châteaubriant",
-      "id": 47205
+      "id": 47205,
+      "score": 0
      },
      "away": {
       "name": "Brest",
       "shortName": "Brest",
-      "id": 8521
+      "id": 8521,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 18:00:00"
+       "firstHalfStarted": "19.12.2026 18:01:49"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },

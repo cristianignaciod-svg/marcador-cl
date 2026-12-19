@@ -11,7 +11,7 @@
     "local": "Valencia",
     "visita": "Espanyol",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Osasuna",
@@ -35,13 +35,13 @@
     "local": "Man. City",
     "visita": "Hull City",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Leeds United",
     "visita": "Fulham",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Bournemouth",
@@ -110,26 +110,8 @@
     "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Southampton",
-    "visita": "Blackburn Rovers",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Bochum",
     "visita": "Magdeburg",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Excelsior",
-    "visita": "AZ Alkmaar",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Galatasaray",
-    "visita": "Alanyaspor",
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
