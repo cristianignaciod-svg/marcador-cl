@@ -62,7 +62,8 @@
      "status": {
       "utcTime": "2026-12-19T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:18:24"
+       "firstHalfStarted": "19.12.2026 16:18:24",
+       "secondHalfStarted": "19.12.2026 17:21:50"
       },
       "periodLength": 45,
       "finished": false,
@@ -71,12 +72,12 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "54‎’‎",
+       "shortKey": "",
+       "long": "53:16",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -199,8 +200,7 @@
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:00:13",
-       "secondHalfStarted": "19.12.2026 17:02:21"
+       "firstHalfStarted": "19.12.2026 16:00:13"
       },
       "periodLength": 45,
       "finished": false,
@@ -209,12 +209,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "55‎’‎",
-       "shortKey": "",
-       "long": "54:36",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -240,8 +240,7 @@
       "utcTime": "2026-12-19T15:00:00.000Z",
       "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:00:24",
-       "secondHalfStarted": "19.12.2026 17:08:38"
+       "firstHalfStarted": "19.12.2026 16:00:24"
       },
       "periodLength": 45,
       "finished": false,
@@ -250,12 +249,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "49‎’‎",
-       "shortKey": "",
-       "long": "48:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -280,8 +279,7 @@
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:01:47",
-       "secondHalfStarted": "19.12.2026 17:08:02"
+       "firstHalfStarted": "19.12.2026 16:01:47"
       },
       "periodLength": 45,
       "finished": false,
@@ -290,12 +288,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "49‎’‎",
-       "shortKey": "",
-       "long": "48:55",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -353,24 +351,22 @@
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "19.12.2026 15:30:08",
        "secondHalfStarted": "19.12.2026 16:33:07"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "3 - 2",
-      "liveTime": {
-       "short": "84‎’‎",
-       "shortKey": "",
-       "long": "83:53",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -383,13 +379,13 @@
       "name": "Bayer Leverkusen",
       "shortName": "Leverkusen",
       "id": 8178,
-      "score": 1
+      "score": 4
      },
      "away": {
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "id": 9810,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
@@ -399,19 +395,16 @@
        "secondHalfStarted": "19.12.2026 16:34:33"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "83‎’‎",
-       "shortKey": "",
-       "long": "82:27",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -439,19 +432,16 @@
        "secondHalfStarted": "19.12.2026 16:34:20"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "83‎’‎",
-       "shortKey": "",
-       "long": "82:40",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -479,19 +469,16 @@
        "secondHalfStarted": "19.12.2026 16:34:28"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 2",
-      "liveTime": {
-       "short": "83‎’‎",
-       "shortKey": "",
-       "long": "82:32",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -724,19 +711,16 @@
        "secondHalfStarted": "19.12.2026 16:31:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "94‎’‎",
-       "shortKey": "",
-       "long": "93:31",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 134
@@ -764,19 +748,16 @@
        "secondHalfStarted": "19.12.2026 16:37:18"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "4 - 2",
-      "liveTime": {
-       "short": "89‎’‎",
-       "shortKey": "",
-       "long": "88:03",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -789,7 +770,7 @@
       "name": "St-Pryve St-Hilaire",
       "shortName": "St-Pryve St-Hilaire",
       "id": 6253,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Orléans",
@@ -805,19 +786,16 @@
        "secondHalfStarted": "19.12.2026 16:42:16"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "84‎’‎",
-       "shortKey": "",
-       "long": "83:05",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "Pen",
+       "shortKey": "penalties_short",
+       "long": "After penalties",
+       "longKey": "afterpenalties"
       }
      },
      "leagueId": 134
@@ -846,19 +824,16 @@
        "secondHalfStarted": "19.12.2026 16:35:00"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "91‎’‎",
-       "shortKey": "",
-       "long": "90:21",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134

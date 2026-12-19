@@ -4069,10 +4069,26 @@
        "color": null
       },
       {
+       "equipo": "Sassuolo",
+       "largo": "Sassuolo",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+       "pos": 15,
+       "pj": 16,
+       "g": 4,
+       "e": 3,
+       "p": 9,
+       "gf": 22,
+       "gc": 34,
+       "dg": -12,
+       "pts": 15,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Lecce",
        "largo": "Lecce",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-       "pos": 15,
+       "pos": 16,
        "pj": 16,
        "g": 4,
        "e": 1,
@@ -4088,7 +4104,7 @@
        "equipo": "Fiorentina",
        "largo": "Fiorentina",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-       "pos": 16,
+       "pos": 17,
        "pj": 15,
        "g": 3,
        "e": 3,
@@ -4101,42 +4117,10 @@
        "color": null
       },
       {
-       "equipo": "Sassuolo",
-       "largo": "Sassuolo",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-       "pos": 17,
-       "pj": 15,
-       "g": 3,
-       "e": 3,
-       "p": 9,
-       "gf": 18,
-       "gc": 33,
-       "dg": -15,
-       "pts": 12,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Parma",
-       "largo": "Parma",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-       "pos": 18,
-       "pj": 15,
-       "g": 3,
-       "e": 2,
-       "p": 10,
-       "gf": 11,
-       "gc": 26,
-       "dg": -15,
-       "pts": 11,
-       "zona": "Relegated",
-       "color": "#FF7F84"
-      },
-      {
        "equipo": "Venezia",
        "largo": "Venezia",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-       "pos": 19,
+       "pos": 18,
        "pj": 15,
        "g": 3,
        "e": 2,
@@ -4144,6 +4128,22 @@
        "gf": 10,
        "gc": 26,
        "dg": -16,
+       "pts": 11,
+       "zona": "Relegated",
+       "color": "#FF7F84"
+      },
+      {
+       "equipo": "Parma",
+       "largo": "Parma",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+       "pos": 19,
+       "pj": 16,
+       "g": 3,
+       "e": 2,
+       "p": 11,
+       "gf": 12,
+       "gc": 30,
+       "dg": -18,
        "pts": 11,
        "zona": "Relegated",
        "color": "#FF7F84"
@@ -4167,12 +4167,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-18T19:45-03:00",
+   "actualizado": "2026-12-19T14:13-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Sassuolo: ESPN 12 pts/15 PJ, FotMob 15 pts/16 PJ"
+   ]
   }
  },
  "orden": [
