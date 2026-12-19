@@ -59,9 +59,10 @@
   ]
  },
  "tablas_web": {
-  "esp.1": "Sevilla: ESPN 26 pts/16 PJ, FotMob 29 pts/17 PJ",
+  "esp.1": "Espanyol: ESPN 18 pts/16 PJ, FotMob 21 pts/17 PJ",
+  "eng.1": "Man. City: ESPN 28 pts/15 PJ, FotMob 31 pts/16 PJ",
   "ger.1": "Leverkusen: ESPN 28 pts/13 PJ, FotMob 31 pts/14 PJ",
-  "ita.1": "Sassuolo: ESPN 12 pts/15 PJ, FotMob 12 pts/16 PJ",
+  "ita.1": "Sassuolo: ESPN 12 pts/15 PJ, FotMob 15 pts/16 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
  }
 }

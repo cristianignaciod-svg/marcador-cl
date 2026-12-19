@@ -14,7 +14,7 @@
       "name": "Sevilla",
       "shortName": "Sevilla",
       "id": 8302,
-      "score": 2
+      "score": 4
      },
      "away": {
       "name": "Racing Santander",
@@ -29,19 +29,16 @@
        "secondHalfStarted": "19.12.2026 15:06:32"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "81‎’‎",
-       "shortKey": "",
-       "long": "80:31",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -53,22 +50,35 @@
      "home": {
       "name": "Valencia",
       "shortName": "Valencia",
-      "id": 10267
+      "id": 10267,
+      "score": 0
      },
      "away": {
       "name": "Espanyol",
       "shortName": "Espanyol",
-      "id": 8558
+      "id": 8558,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:15:00"
+       "firstHalfStarted": "19.12.2026 16:18:24"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "43‎’‎",
+       "shortKey": "",
+       "long": "42:09",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -177,22 +187,35 @@
      "home": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
-      "id": 8678
+      "id": 8678,
+      "score": 1
      },
      "away": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669
+      "id": 8669,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:00:00"
+       "firstHalfStarted": "19.12.2026 16:00:13"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -203,22 +226,36 @@
      "home": {
       "name": "Leeds United",
       "shortName": "Leeds",
-      "id": 8463
+      "id": 8463,
+      "score": 0
      },
      "away": {
       "name": "Fulham",
       "shortName": "Fulham",
-      "id": 9879
+      "id": 9879,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:00:00"
+       "firstHalfStarted": "19.12.2026 16:00:24"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -229,22 +266,35 @@
      "home": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 1
      },
      "away": {
       "name": "Hull City",
       "shortName": "Hull",
-      "id": 8667
+      "id": 8667,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-19T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 16:00:00"
+       "firstHalfStarted": "19.12.2026 16:01:47"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -290,32 +340,33 @@
       "name": "Augsburg",
       "shortName": "Augsburg",
       "id": 8406,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Paderborn",
       "shortName": "Paderborn",
       "id": 8460,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:08"
+       "firstHalfStarted": "19.12.2026 15:30:08",
+       "secondHalfStarted": "19.12.2026 16:33:07"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "73‎’‎",
        "shortKey": "",
-       "long": "11:56",
+       "long": "72:29",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -339,8 +390,10 @@
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:12"
+       "firstHalfStarted": "19.12.2026 15:30:12",
+       "secondHalfStarted": "19.12.2026 16:34:33"
       },
       "periodLength": 45,
       "finished": false,
@@ -349,12 +402,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "11:52",
+       "long": "71:03",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -368,32 +421,33 @@
       "name": "Elversberg",
       "shortName": "Elversberg",
       "id": 8232,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Hamburger SV",
       "shortName": "Hamburger SV",
       "id": 9790,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:31:12"
+       "firstHalfStarted": "19.12.2026 15:31:12",
+       "secondHalfStarted": "19.12.2026 16:34:20"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "10:52",
+       "long": "71:16",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -413,26 +467,27 @@
       "name": "1. FC Köln",
       "shortName": "Köln",
       "id": 8722,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:08"
+       "firstHalfStarted": "19.12.2026 15:30:08",
+       "secondHalfStarted": "19.12.2026 16:34:28"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "11:56",
+       "long": "71:08",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -480,7 +535,7 @@
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "id": 7943,
-      "score": 0
+      "score": 4
      },
      "away": {
       "name": "Parma",
@@ -491,22 +546,20 @@
      "status": {
       "utcTime": "2026-12-19T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:00:38"
+       "firstHalfStarted": "19.12.2026 15:00:38",
+       "secondHalfStarted": "19.12.2026 16:02:55"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "42‎’‎",
-       "shortKey": "",
-       "long": "41:26",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "4 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
@@ -616,7 +669,7 @@
       "name": "Chambly",
       "shortName": "Chambly",
       "id": 294236,
-      "score": 0
+      "score": 3
      },
      "away": {
       "name": "Épinal",
@@ -627,21 +680,22 @@
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:30:32"
+       "firstHalfStarted": "19.12.2026 15:30:32",
+       "secondHalfStarted": "19.12.2026 16:35:00"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "12‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "11:33",
+       "long": "70:47",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -655,32 +709,33 @@
       "name": "FC Limonest Dardilly Saint-Didier",
       "shortName": "FC Limonest Dardilly Saint-Didier",
       "id": 402309,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Annecy FC",
       "shortName": "Annecy FC",
       "id": 293352,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:29:19"
+       "firstHalfStarted": "19.12.2026 15:29:19",
+       "secondHalfStarted": "19.12.2026 16:31:50"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "13‎’‎",
+       "short": "74‎’‎",
        "shortKey": "",
-       "long": "12:46",
+       "long": "73:57",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -694,7 +749,7 @@
       "name": "Montpellier",
       "shortName": "Montpellier",
       "id": 10249,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Stade Tamponnaise",
@@ -705,21 +760,22 @@
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:32:55"
+       "firstHalfStarted": "19.12.2026 15:32:55",
+       "secondHalfStarted": "19.12.2026 16:37:18"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "69‎’‎",
        "shortKey": "",
-       "long": "9:10",
+       "long": "68:29",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -739,26 +795,28 @@
       "name": "Orléans",
       "shortName": "Orléans",
       "id": 47211,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:32:55"
+       "firstHalfStarted": "19.12.2026 15:32:55",
+       "secondHalfStarted": "19.12.2026 16:42:16"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "10‎’‎",
+       "short": "64‎’‎",
        "shortKey": "",
-       "long": "9:10",
+       "long": "63:31",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -772,7 +830,7 @@
       "name": "Thaon",
       "shortName": "Thaon",
       "id": 238957,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Quevilly",
@@ -782,22 +840,24 @@
      },
      "status": {
       "utcTime": "2026-12-19T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 15:31:15"
+       "firstHalfStarted": "19.12.2026 15:31:15",
+       "secondHalfStarted": "19.12.2026 16:35:00"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "11‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "10:50",
+       "long": "70:47",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
