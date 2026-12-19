@@ -1,0 +1,173 @@
+{
+ "leagues": [
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795575,
+     "home": {
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "id": 10252
+     },
+     "away": {
+      "name": "Leeds United",
+      "shortName": "Leeds",
+      "id": 8463
+     },
+     "status": {
+      "utcTime": "2026-12-26T12:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795578,
+     "home": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "away": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "id": 8472
+     },
+     "status": {
+      "utcTime": "2026-12-26T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795579,
+     "home": {
+      "name": "Fulham",
+      "shortName": "Fulham",
+      "id": 9879
+     },
+     "away": {
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "id": 10204
+     },
+     "status": {
+      "utcTime": "2026-12-26T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795581,
+     "home": {
+      "name": "Ipswich Town",
+      "shortName": "Ipswich",
+      "id": 9902
+     },
+     "away": {
+      "name": "Brentford",
+      "shortName": "Brentford",
+      "id": 9937
+     },
+     "status": {
+      "utcTime": "2026-12-26T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795584,
+     "home": {
+      "name": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "id": 8586
+     },
+     "away": {
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "id": 8678
+     },
+     "status": {
+      "utcTime": "2026-12-26T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795580,
+     "home": {
+      "name": "Hull City",
+      "shortName": "Hull",
+      "id": 8667
+     },
+     "away": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "id": 8650
+     },
+     "status": {
+      "utcTime": "2026-12-26T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5795583,
+     "home": {
+      "name": "Newcastle United",
+      "shortName": "Newcastle",
+      "id": 10261
+     },
+     "away": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "status": {
+      "utcTime": "2026-12-26T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  }
+ ]
+}
