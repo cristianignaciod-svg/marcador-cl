@@ -5,7 +5,7 @@
    "401882758 STATUS_FULL_TIME 2026-12-19T13:00Z",
    "401882757 STATUS_FULL_TIME 2026-12-19T15:15Z",
    "401882760 STATUS_FULL_TIME 2026-12-19T17:30Z",
-   "401882762 STATUS_SECOND_HALF 2026-12-19T20:00Z",
+   "401882762 STATUS_FULL_TIME 2026-12-19T20:00Z",
    "401882759 STATUS_SCHEDULED 2026-12-20T13:00Z",
    "401882764 STATUS_SCHEDULED 2026-12-20T15:15Z",
    "401882766 STATUS_SCHEDULED 2026-12-20T17:30Z",
@@ -51,14 +51,6 @@
    "401937577 STATUS_FULL_TIME 2026-12-19T20:00Z"
   ]
  },
- "cruce": {
-  "fra.coupe_de_france:401937577": [
-   "partido no encontrado en FotMob: sin segunda fuente"
-  ]
- },
- "sin_escudo": [
-  "fra.coupe_de_france: Saint-Pierre Milizac"
- ],
  "canales": {
   "redgol": 0,
   "fotmob": 25,
