@@ -2,111 +2,117 @@
  "dias": {
   "2026-12-19": [
    {
-    "local": "Brentford",
-    "visita": "Newcastle United",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "AFC Bournemouth",
-    "visita": "Coventry City",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Leeds United",
-    "visita": "Fulham",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Manchester City",
-    "visita": "Hull City",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Liverpool",
-    "visita": "Tottenham Hotspur",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Sevilla",
-    "visita": "Racing Santander",
+    "visita": "Racing",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Valencia",
     "visita": "Espanyol",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Osasuna",
     "visita": "Villarreal",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Barcelona",
     "visita": "Real Sociedad",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Sassuolo",
-    "visita": "Parma",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Brentford",
+    "visita": "Newcastle",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Milan",
-    "visita": "Como",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Man. City",
+    "visita": "Hull City",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Roma",
-    "visita": "Juventus",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Augsburg",
-    "visita": "Paderborn",
+    "local": "Leeds United",
+    "visita": "Fulham",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Bournemouth",
+    "visita": "Coventry City",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Liverpool",
+    "visita": "Tottenham",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Bayer Leverkusen",
     "visita": "Eintracht Frankfurt",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Mainz",
+    "visita": "Colonia",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol"
+   },
+   {
+    "local": "Augsburg",
+    "visita": "Paderborn",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Elversberg",
-    "visita": "Hamburger SV",
+    "visita": "Hamburgo",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Mainz 05",
-    "visita": "1. FC Köln",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "RB Leipzig",
     "visita": "Borussia Dortmund",
     "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Sassuolo",
+    "visita": "Parma",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Milan",
+    "visita": "Como",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Roma",
+    "visita": "Juventus",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "River Plate",
     "visita": "Belgrano",
-    "tv": "ESPN · Disney+ Premium",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Mainz 05",
+    "visita": "1. FC Köln",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
