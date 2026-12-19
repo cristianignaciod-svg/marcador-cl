@@ -146,9 +146,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "16‎’‎",
+       "short": "13‎’‎",
        "shortKey": "",
-       "long": "15:51",
+       "long": "12:16",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -644,7 +644,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T19:45:00.000Z",
@@ -656,12 +656,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "32‎’‎",
+       "shortKey": "",
+       "long": "31:16",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -1101,7 +1101,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-19T20:00:00.000Z",
@@ -1113,11 +1113,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "38‎’‎",
+       "short": "17‎’‎",
        "shortKey": "",
-       "long": "37:14",
+       "long": "16:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
