@@ -126,7 +126,7 @@
       "name": "Barcelona",
       "shortName": "Barcelona",
       "id": 8634,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Real Sociedad",
@@ -138,21 +138,22 @@
       "utcTime": "2026-12-19T20:00:00.000Z",
       "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "19.12.2026 21:04:43"
+       "firstHalfStarted": "19.12.2026 21:04:43",
+       "secondHalfStarted": "19.12.2026 22:12:17"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "3 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "71‎’‎",
+       "shortKey": "",
+       "long": "70:34",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -645,7 +646,7 @@
       "name": "Juventus",
       "shortName": "Juventus",
       "id": 9885,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-19T19:45:00.000Z",
@@ -658,11 +659,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "63‎’‎",
+       "short": "93‎’‎",
        "shortKey": "",
-       "long": "62:48",
+       "long": "92:36",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -1103,7 +1104,7 @@
       "name": "Paris Saint-Germain",
       "shortName": "PSG",
       "id": 9847,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-19T20:00:00.000Z",
@@ -1116,11 +1117,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "81‎’‎",
        "shortKey": "",
-       "long": "50:31",
+       "long": "80:02",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
