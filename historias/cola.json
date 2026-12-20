@@ -4729,7 +4729,9 @@
   ],
   "titulo": "Alavés 2–0 Elche",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 12:26:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdHoIYZcEa9s_OQbgn6H0lR\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4740,6 +4742,8 @@
   ],
   "titulo": "Getafe 1–0 Levante",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 12:26:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A5kJX200yW8NR37p2aDTIts\"}}",
+  "intentos": 1
  }
 ]
