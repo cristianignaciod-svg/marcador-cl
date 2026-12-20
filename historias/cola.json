@@ -4727,9 +4727,9 @@
   ],
   "titulo": "Deportivo 0–3 Real Madrid",
   "liga": "esp.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:18:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AqGeuOPSnydCwGcD9GOeolk\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:29:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AHQGpDKdGVUjs66AMY3-JsW\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4740,8 +4740,8 @@
   ],
   "titulo": "Atalanta 2–2 Napoli",
   "liga": "ita.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:19:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbR1LgHutysG_gi9gR0x2Lt\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:29:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ad9ifILpQznTQchFKgQsLYm\"}}",
+  "intentos": 3
  }
 ]
