@@ -1,126 +1,145 @@
 [
  {
-  "id": "eng1-brighton-ipswich",
-  "liga": "eng.1",
+  "id": "fracoupe_de_france-castanet-marseille",
+  "liga": "fra.coupe_de_france",
   "fase": "",
   "fecha": "2026-12-20",
-  "local": "Brighton",
-  "visita": "Ipswich",
-  "gl": 4,
-  "gv": 0,
+  "local": "Castanet",
+  "visita": "Marseille",
+  "gl": 0,
+  "gv": 5,
   "goles": [
    {
-    "min": "36'",
-    "jugador": "Diego Gómez",
-    "lado": "local",
+    "min": "21'",
+    "jugador": "Igor Paixão",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "59'",
-    "jugador": "Diego Gómez",
-    "lado": "local",
+    "min": "31'",
+    "jugador": "Amine Harit",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "68'",
-    "jugador": "Pascal Gross",
-    "lado": "local",
+    "min": "47'",
+    "jugador": "Alexi Koum",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "82'",
-    "jugador": "Yankuba Minteh",
-    "lado": "local",
+    "min": "51'",
+    "jugador": "Amine Gouiri",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "57'",
+    "jugador": "Amine Gouiri",
+    "lado": "visita",
     "penal": false,
     "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "7'",
-    "jugador": "Jacob Greaves",
+    "min": "86'",
+    "jugador": "Alexi Koum",
     "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "fracoupe_de_france-lyon-as-nancy-lorraine",
+  "liga": "fra.coupe_de_france",
+  "fase": "Lyon Gana 4-1 en tiros de penal",
+  "fecha": "2026-12-20",
+  "local": "Lyon",
+  "visita": "AS Nancy Lorraine",
+  "gl": 2,
+  "gv": 2,
+  "penales": [
+   4,
+   1
+  ],
+  "clasifica": "Lyon",
+  "goles": [
+   {
+    "min": "13'",
+    "jugador": "Enzo Tacafred",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "25'",
+    "jugador": "Ruben Kluivert",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Keito Nakamura",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Lucas Schnepp",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "42'",
+    "jugador": "Nordine Kandil",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "43'",
+    "jugador": "Khalis Merah",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "43'",
+    "jugador": "Kail Boudache",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "44'",
+    "jugador": "Noah Nartey",
+    "lado": "local",
     "tipo": "amarilla"
    },
    {
     "min": "49'",
-    "jugador": "Jack Hinshelwood",
+    "jugador": "El Hadary Raheriniaina",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Zachary Athekame",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "86'",
-    "jugador": "Christian Walton",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-nottingham-f-everton",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-20",
-  "local": "Nottingham F.",
-  "visita": "Everton",
-  "gl": 2,
-  "gv": 1,
-  "goles": [
-   {
-    "min": "42'",
-    "jugador": "Dan Ndoye",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "60'",
-    "jugador": "Liam Delap",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "75'",
-    "jugador": "Harrison Armstrong",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "35'",
-    "jugador": "James Garner",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "36'",
-    "jugador": "Jordan Pickford",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "63'",
-    "jugador": "Harrison Armstrong",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "68'",
-    "jugador": "Ousmane Diomande",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+2'",
-    "jugador": "Callum Hudson-Odoi",
+    "min": "84'",
+    "jugador": "Rémi Himbert",
     "lado": "local",
     "tipo": "amarilla"
    }
@@ -129,67 +148,56 @@
   "verificado": "ESPN+FotMob"
  },
  {
-  "id": "eng1-sunderland-crystal-palace",
-  "liga": "eng.1",
+  "id": "fracoupe_de_france-paris-fc-sochaux",
+  "liga": "fra.coupe_de_france",
   "fase": "",
   "fecha": "2026-12-20",
-  "local": "Sunderland",
-  "visita": "Crystal Palace",
+  "local": "Paris FC",
+  "visita": "Sochaux",
   "gl": 2,
-  "gv": 2,
+  "gv": 3,
   "goles": [
    {
-    "min": "18'",
-    "jugador": "Darío Osorio",
+    "min": "11'",
+    "jugador": "Lassine Sinayoko",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "52'",
+    "jugador": "Benjamin Gomel",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "45+3'",
-    "jugador": "Darío Osorio",
+    "min": "64'",
+    "jugador": "Kapitbafan Djoco",
     "lado": "visita",
     "penal": false,
     "autogol": false
-   },
-   {
-    "min": "54'",
-    "jugador": "Nordi Mukiele",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "90+5'",
-    "jugador": "Kevin Danso",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "39'",
-    "jugador": "Darío Osorio",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "45+1'",
-    "jugador": "Jules Ahoka",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "61'",
-    "jugador": "Nilson Angulo",
-    "lado": "local",
-    "tipo": "amarilla"
    },
    {
     "min": "69'",
-    "jugador": "Daichi Kamada",
+    "jugador": "Kapitbafan Djoco",
     "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "78'",
+    "jugador": "Jean-Phillipe Krasso",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "82'",
+    "jugador": "Lassine Sinayoko",
+    "lado": "local",
     "tipo": "amarilla"
    }
   ],
@@ -197,85 +205,39 @@
   "verificado": "ESPN+FotMob"
  },
  {
-  "id": "ita1-torino-cagliari",
-  "liga": "ita.1",
+  "id": "fracoupe_de_france-valenciennes-lille",
+  "liga": "fra.coupe_de_france",
   "fase": "",
   "fecha": "2026-12-20",
-  "local": "Torino",
-  "visita": "Cagliari",
+  "local": "Valenciennes",
+  "visita": "Lille",
   "gl": 1,
-  "gv": 0,
+  "gv": 3,
   "goles": [
    {
-    "min": "31'",
-    "jugador": "Rolando Mandragora",
-    "lado": "local",
+    "min": "6'",
+    "jugador": "Olivier Giroud",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "52'",
+    "jugador": "Olivier Giroud",
+    "lado": "visita",
     "penal": true,
     "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "11'",
-    "jugador": "Nathan Patterson",
-    "lado": "local",
-    "tipo": "amarilla"
    },
    {
-    "min": "30'",
-    "jugador": "Yerry Mina",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "83'",
-    "jugador": "Cesare Casadei",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "88'",
-    "jugador": "Zakaria Aboukhlal",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90+1'",
-    "jugador": "Lucas Perri",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "ita1-venezia-monza",
-  "liga": "ita.1",
-  "fase": "",
-  "fecha": "2026-12-20",
-  "local": "Venezia",
-  "visita": "Monza",
-  "gl": 1,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "21'",
-    "jugador": "Akor Adams",
+    "min": "62'",
+    "jugador": "Thibault Maréchal",
     "lado": "local",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "28'",
-    "jugador": "Ebenezer Akinsanmiro",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "63'",
-    "jugador": "Gustavo Varela",
+    "min": "90+6'",
+    "jugador": "Ayase Ueda",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -283,39 +245,9 @@
   ],
   "tarjetas": [
    {
-    "min": "27'",
-    "jugador": "Antoine Hainaut",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "35'",
-    "jugador": "Leonardo Colombo",
+    "min": "60'",
+    "jugador": "Isaac Cossier",
     "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "45'",
-    "jugador": "Akor Adams",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "63'",
-    "jugador": "Gustavo Varela",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "63'",
-    "jugador": "Filip Stankovic",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "81'",
-    "jugador": "Juan Jesus",
-    "lado": "local",
     "tipo": "amarilla"
    }
   ],
