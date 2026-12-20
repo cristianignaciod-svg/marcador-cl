@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Rayo: ESPN 18 pts/16 PJ, FotMob 19 pts/17 PJ"
+   "pendiente": "Rayo: ESPN 18 pts/16 PJ, FotMob 21 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1210,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Brighton: ESPN 27 pts/15 PJ, FotMob 30 pts/16 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -1513,7 +1514,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "SC Freiburg: ESPN 27 pts/13 PJ, FotMob 28 pts/14 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,7 +4172,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Bolonia: ESPN 22 pts/15 PJ, FotMob 25 pts/16 PJ"
   }
  },
  "orden": [
