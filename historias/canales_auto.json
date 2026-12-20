@@ -1,115 +1,5 @@
 {
  "dias": {
-  "2026-12-19": [
-   {
-    "local": "Sevilla",
-    "visita": "Racing",
-    "tv": "DSports · DGO",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Valencia",
-    "visita": "Espanyol",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Osasuna",
-    "visita": "Villarreal",
-    "tv": "DSports · DGO",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Barcelona",
-    "visita": "Real Sociedad",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Brentford",
-    "visita": "Newcastle",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. City",
-    "visita": "Hull City",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Leeds United",
-    "visita": "Fulham",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bournemouth",
-    "visita": "Coventry City",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Liverpool",
-    "visita": "Tottenham",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Bayer Leverkusen",
-    "visita": "Eintracht Frankfurt",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Mainz",
-    "visita": "Colonia",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Augsburg",
-    "visita": "Paderborn",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Elversberg",
-    "visita": "Hamburgo",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "RB Leipzig",
-    "visita": "Borussia Dortmund",
-    "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Sassuolo",
-    "visita": "Parma",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Milan",
-    "visita": "Como",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Roma",
-    "visita": "Juventus",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "River Plate",
-    "visita": "Belgrano",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-20": [
    {
     "local": "Brighton & Hove Albion",
@@ -259,6 +149,38 @@
     "local": "Beşiktaş",
     "visita": "Rizespor",
     "tv": "ESPN 7 · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-21": [
+   {
+    "local": "Chelsea",
+    "visita": "Aston Villa",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Athletic Club",
+    "visita": "Real Betis",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rio Ave",
+    "visita": "Benfica",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Famalicão",
+    "visita": "FC Porto",
+    "tv": "DGO · DSports 2",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Trabzonspor",
+    "visita": "Kocaelispor",
+    "tv": "ESPN 5 · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
