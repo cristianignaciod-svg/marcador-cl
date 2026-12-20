@@ -57,7 +57,7 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T15:15:00.000Z",
@@ -66,19 +66,16 @@
        "secondHalfStarted": "20.12.2026 17:19:04"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "57‎’‎",
-       "shortKey": "",
-       "long": "56:03",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -287,22 +284,35 @@
      "home": {
       "name": "Arsenal",
       "shortName": "Arsenal",
-      "id": 9825
+      "id": 9825,
+      "score": 2
      },
      "away": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:30:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:30",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -380,9 +390,9 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "31‎’‎",
+       "short": "39‎’‎",
        "shortKey": "",
-       "long": "30:00",
+       "long": "38:29",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -544,22 +554,35 @@
      "home": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233
+      "id": 10233,
+      "score": 0
      },
      "away": {
       "name": "Udinese",
       "shortName": "Udinese",
-      "id": 8600
+      "id": 8600,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:00:00"
+       "firstHalfStarted": "20.12.2026 18:00:50"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "8‎’‎",
+       "shortKey": "",
+       "long": "7:50",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
@@ -811,9 +834,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "61‎’‎",
+       "short": "51‎’‎",
        "shortKey": "",
-       "long": "60:21",
+       "long": "50:00",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -852,9 +875,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "57‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "56:23",
+       "long": "46:02",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -892,9 +915,9 @@
       "ongoing": true,
       "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "57:39",
+       "long": "47:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -932,9 +955,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "59‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "58:34",
+       "long": "48:13",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -972,9 +995,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "58‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "57:33",
+       "long": "47:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
