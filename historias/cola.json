@@ -4821,8 +4821,8 @@
   ],
   "titulo": "Génova 0–2 Udinese",
   "liga": "ita.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:18:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AF3Wij9BmTJxfA9-X3qrsJF\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:27:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A12NaiQJ4ZCFhEfkZpMa3nn\"}}",
+  "intentos": 3
  }
 ]
