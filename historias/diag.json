@@ -68,10 +68,8 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Alavés: ESPN 21 pts/16 PJ, FotMob 24 pts/17 PJ",
-  "eng.1": "Arsenal: ESPN 34 pts/15 PJ, FotMob 37 pts/16 PJ",
-  "ger.1": "FC Cologne no aparece en FotMob",
-  "ita.1": "Génova: ESPN 17 pts/15 PJ, FotMob 17 pts/16 PJ",
+  "esp.1": "Alavés: ESPN 21 pts/16 PJ, FotMob 22 pts/17 PJ",
+  "ita.1": "Génova: ESPN 17 pts/15 PJ, FotMob 18 pts/16 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
  }
