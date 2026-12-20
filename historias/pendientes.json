@@ -1,52 +1,24 @@
 [
  {
-  "id": "fracoupe_de_france-riviera-as-monaco",
-  "liga": "fra.coupe_de_france",
+  "id": "ita1-genova-udinese",
+  "liga": "ita.1",
   "fase": "",
   "fecha": "2026-12-20",
-  "local": "Riviera",
-  "visita": "AS Mónaco",
+  "local": "Génova",
+  "visita": "Udinese",
   "gl": 0,
-  "gv": 6,
+  "gv": 2,
   "goles": [
    {
-    "min": "17'",
-    "jugador": "Ilies Belmokhtar",
+    "min": "68'",
+    "jugador": "Oier Zarraga",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "26'",
-    "jugador": "Matthis Abline",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "30'",
-    "jugador": "Folarin Balogun",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "37'",
-    "jugador": "Sadibou Sané",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "45+3'",
-    "jugador": "Folarin Balogun",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "78'",
-    "jugador": "Ansu Fati",
+    "min": "77'",
+    "jugador": "Idrissa Gueye",
     "lado": "visita",
     "penal": false,
     "autogol": false
@@ -54,49 +26,20 @@
   ],
   "tarjetas": [
    {
-    "min": "31'",
-    "jugador": "Davidson Guéguen",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "40'",
-    "jugador": "Hatmen Reibec",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "60'",
-    "jugador": "Mathys Detourbet",
+    "min": "83'",
+    "jugador": "Oier Zarraga",
     "lado": "visita",
     "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "fracoupe_de_france-us-marseille-endoume-bourg-peronnas",
-  "liga": "fra.coupe_de_france",
-  "fase": "",
-  "fecha": "2026-12-20",
-  "local": "US Marseille Endoume",
-  "visita": "Bourg-Péronnas",
-  "gl": 1,
-  "gv": 0,
-  "goles": [
+   },
    {
-    "min": "90'",
-    "jugador": "Alexandre Mangoni",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
+    "min": "90+4'",
+    "jugador": "Enzo Ebosse",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
    {
-    "min": "61'",
-    "jugador": "Taoufik El Faqyh",
+    "min": "90+4'",
+    "jugador": "Vitinha",
     "lado": "local",
     "tipo": "amarilla"
    }
