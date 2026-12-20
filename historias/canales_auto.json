@@ -107,7 +107,7 @@
     "local": "River Plate",
     "visita": "Belgrano",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    }
   ],
   "2026-12-20": [
@@ -205,6 +205,12 @@
     "local": "Schalke 04",
     "visita": "Borussia Mönchengladbach",
     "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "River Plate",
+    "visita": "Belgrano",
+    "tv": "ESPN · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
