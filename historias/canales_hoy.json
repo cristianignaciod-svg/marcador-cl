@@ -1,137 +1,117 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "fuentes": [
   "https://www.futbolenvivochile.com/",
-  "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoysabado-19-de-diciembre-del-2026-agenda-tv-canales-y-como-ver-futbol-en-vivo-online-noticia/",
-  "https://bolavip.com/laliga/donde-ver-en-vivo-valencia-vs-espanyol-por-la-jornada-17-de-la-laliga-tv-y-streaming-online",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-brentford-vs-newcastle-por-la-jornada-16-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-leeds-vs-fulham-por-la-jornada-16-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/mx/futbol-internacional/donde-ver-en-vivo-man-city-vs-hull-por-la-jornada-16-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-liverpool-vs-tottenham-por-la-jornada-16-de-la-premier-league-tv-y-streaming-online",
-  "https://bolavip.com/bundesliga/donde-ver-en-vivo-rb-leipzig-vs-dortmund-por-la-jornada-14-de-la-bundesliga-tv-y-streaming-online",
-  "https://www.prensafutbol.cl/barcelona-real-sociedad-hora-ver-tv-la-liga/",
-  "https://www.prensafutbol.cl/river-plate-belgrano-hora-ver-trofeo-campeones/",
-  "https://www.goal.com/es-cl/noticias/roma-juventus-en-directo-hoy-donde-ver-el-partido-por-television-y-en-streaming/bltd8e8e62e252cd24d",
-  "https://www.espn.cl/futbol/argentina/nota/_/id/17082667/trofeo-de-campeones-2026-belgrano-vs-river-cuando-donde-hora-se-juega",
-  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-river-plate-vs-belgrano-en-tv-y-streaming/",
-  "https://www.espn.cl/futbol/nota/_/id/15511528/partidos-de-hoy-fixture-calendario-fecha-horarios-donde-ver-futbol-disney-plus",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-domingo-20-de-diciembre-2026/",
+  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-el-arsenal-versus-manchester-united-por-la-premier/2026-12-19/213518.html",
+  "https://www.prensafutbol.cl/arsenal-vs-man-united-hora-los-xi-donde-ver/",
+  "https://www.prensafutbol.cl/la-coruna-real-madrid-hora-ver-tv-la-liga/",
+  "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-domingo-20-de-diciembre-del-2026-agenda-tv-canales-y-como-ver-futbol-en-vivo-online-noticia/",
   "https://www.fotmob.com/tv-guide/cl"
  ],
  "partidos": [
   {
-   "local": "Sevilla",
-   "visita": "Racing",
-   "tv": "DSports · DGO",
+   "local": "Rayo Vallecano",
+   "visita": "Málaga",
+   "tv": "ESPN 2 · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Valencia",
-   "visita": "Espanyol",
+   "local": "Celta Vigo",
+   "visita": "Atlético Madrid",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Alavés",
+   "visita": "Elche",
    "tv": "ESPN 3 · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Osasuna",
-   "visita": "Villarreal",
+   "local": "Getafe",
+   "visita": "Levante",
    "tv": "DSports · DGO",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Barcelona",
-   "visita": "Real Sociedad",
+   "local": "Deportivo La Coruña",
+   "visita": "Real Madrid",
+   "tv": "DSports · DGO",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Brighton",
+   "visita": "Ipswich Town",
    "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Brentford",
-   "visita": "Newcastle",
+   "local": "Nottingham Forest",
+   "visita": "Everton",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Sunderland",
+   "visita": "Crystal Palace",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Arsenal",
+   "visita": "Manchester United",
    "tv": "ESPN · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Man. City",
-   "visita": "Hull City",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Leeds United",
-   "visita": "Fulham",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Bournemouth",
-   "visita": "Coventry City",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Liverpool",
-   "visita": "Tottenham",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Bayer Leverkusen",
-   "visita": "Eintracht Frankfurt",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Mainz",
-   "visita": "Colonia",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Augsburg",
-   "visita": "Paderborn",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Elversberg",
-   "visita": "Hamburgo",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "RB Leipzig",
-   "visita": "Borussia Dortmund",
+   "local": "Freiburg",
+   "visita": "Stuttgart",
    "tv": "ESPN Premium · Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Sassuolo",
-   "visita": "Parma",
+   "local": "Union Berlin",
+   "visita": "Hoffenheim",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Milan",
-   "visita": "Como",
+   "local": "Schalke 04",
+   "visita": "Borussia Mönchengladbach",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Roma",
-   "visita": "Juventus",
+   "local": "Fiorentina",
+   "visita": "Bologna",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Torino",
+   "visita": "Cagliari",
    "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "River Plate",
-   "visita": "Belgrano",
+   "local": "Venezia",
+   "visita": "Monza",
+   "tv": "ESPN 3 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Genoa",
+   "visita": "Udinese",
    "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Atalanta",
+   "visita": "Napoli",
+   "tv": "ESPN 3 · Disney+ Premium",
    "verificado": "2_fuentes"
   }
  ],
- "conflictos": [
-  {
-   "local": "River Plate",
-   "visita": "Belgrano",
-   "detalle": "Señal de cable: La Tercera, Prensafútbol, FotMob y Fútbol en Vivo Chile dicen ESPN, ESPN.cl dice ESPN Premium. Se publica solo Disney+ Premium, donde coinciden las fuentes"
-  }
- ]
+ "conflictos": []
 }
