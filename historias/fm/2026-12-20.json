@@ -57,27 +57,25 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 16:15:20"
+       "firstHalfStarted": "20.12.2026 16:15:20",
+       "secondHalfStarted": "20.12.2026 17:19:04"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -286,22 +284,35 @@
      "home": {
       "name": "Arsenal",
       "shortName": "Arsenal",
-      "id": 9825
+      "id": 9825,
+      "score": 2
      },
      "away": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:30:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 0",
+      "liveTime": {
+       "short": "49‎’‎",
+       "shortKey": "",
+       "long": "48:00",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
@@ -321,7 +332,7 @@
       "name": "Freiburg",
       "shortName": "Freiburg",
       "id": 8358,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "VfB Stuttgart",
@@ -331,24 +342,22 @@
      },
      "status": {
       "utcTime": "2026-12-20T14:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "20.12.2026 15:30:09",
        "secondHalfStarted": "20.12.2026 16:35:16"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "78‎’‎",
-       "shortKey": "",
-       "long": "77:54",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -360,22 +369,35 @@
      "home": {
       "name": "Union Berlin",
       "shortName": "Union Berlin",
-      "id": 8149
+      "id": 8149,
+      "score": 0
      },
      "away": {
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
-      "id": 8226
+      "id": 8226,
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:30:11"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 54
     },
@@ -532,22 +554,35 @@
      "home": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233
+      "id": 10233,
+      "score": 0
      },
      "away": {
       "name": "Udinese",
       "shortName": "Udinese",
-      "id": 8600
+      "id": 8600,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:00:00"
+       "firstHalfStarted": "20.12.2026 18:00:50"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "18‎’‎",
+       "shortKey": "",
+       "long": "17:23",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
@@ -777,22 +812,35 @@
      "home": {
       "name": "Bressuire",
       "shortName": "Bressuire",
-      "id": 293303
+      "id": 293303,
+      "score": 1
      },
      "away": {
       "name": "Genets Anglet",
       "shortName": "Genets Anglet",
-      "id": 2513
+      "id": 2513,
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:31:29"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 2",
+      "liveTime": {
+       "short": "48‎’‎",
+       "shortKey": "",
+       "long": "47:03",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -803,22 +851,36 @@
      "home": {
       "name": "FC Fleury 91",
       "shortName": "FC Fleury 91",
-      "id": 238687
+      "id": 238687,
+      "score": 0
      },
      "away": {
       "name": "Concarneau",
       "shortName": "Concarneau",
-      "id": 47207
+      "id": 47207,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:31:55"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:37",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -829,22 +891,35 @@
      "home": {
       "name": "Riviera",
       "shortName": "Riviera",
-      "id": 2390685
+      "id": 2390685,
+      "score": 0
      },
      "away": {
       "name": "Monaco",
       "shortName": "Monaco",
-      "id": 9829
+      "id": 9829,
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:31:55"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 4",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:37",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -855,22 +930,35 @@
      "home": {
       "name": "St Omer",
       "shortName": "St Omer",
-      "id": 1656
+      "id": 1656,
+      "score": 1
      },
      "away": {
       "name": "Racing Besançon",
       "shortName": "Racing Besançon",
-      "id": 7785
+      "id": 7785,
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:31:29"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 2",
+      "liveTime": {
+       "short": "48‎’‎",
+       "shortKey": "",
+       "long": "47:03",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
@@ -881,22 +969,35 @@
      "home": {
       "name": "US Marseille Endoume Catalans",
       "shortName": "US Marseille Endoume Catalans",
-      "id": 591794
+      "id": 591794,
+      "score": 0
      },
      "away": {
       "name": "Bourg en Bresse Péronnas",
       "shortName": "Bourg en Bresse Péronnas",
-      "id": 6246
+      "id": 6246,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:00"
+       "firstHalfStarted": "20.12.2026 17:32:22"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "47‎’‎",
+       "shortKey": "",
+       "long": "46:10",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     },
