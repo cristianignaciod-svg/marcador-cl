@@ -5,7 +5,7 @@
     "local": "Rayo Vallecano",
     "visita": "Málaga",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Celta Vigo",
@@ -35,19 +35,19 @@
     "local": "Brighton",
     "visita": "Ipswich Town",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Nottingham Forest",
     "visita": "Everton",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Sunderland",
     "visita": "Crystal Palace",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Arsenal",
@@ -83,13 +83,13 @@
     "local": "Torino",
     "visita": "Cagliari",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Venezia",
     "visita": "Monza",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Genoa",
@@ -107,12 +107,6 @@
     "local": "Lecco",
     "visita": "Renate",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Feyenoord",
-    "visita": "FC Twente",
-    "tv": "ESPN 4 · Disney+ Premium",
     "fuentes": "fotmob"
    },
    {
