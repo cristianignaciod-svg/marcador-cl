@@ -349,22 +349,35 @@
      "home": {
       "name": "Fiorentina",
       "shortName": "Fiorentina",
-      "id": 8535
+      "id": 8535,
+      "score": 1
      },
      "away": {
       "name": "Bologna",
       "shortName": "Bologna",
-      "id": 9857
+      "id": 9857,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 12:30:00"
+       "firstHalfStarted": "20.12.2026 12:31:54"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "43‎’‎",
+       "shortKey": "",
+       "long": "42:17",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },

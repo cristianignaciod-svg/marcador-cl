@@ -1,1 +1,184 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-20",
+  "fecha": "2026-12-20",
+  "grupos": [
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "10:00",
+      "local": "Rayo",
+      "visita": "Málaga",
+      "tv": "ESPN 2 · Disney+ Premium"
+     },
+     {
+      "hora": "12:15",
+      "local": "Celta",
+      "visita": "Atlético",
+      "tv": "ESPN 2 · Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Alavés",
+      "visita": "Elche",
+      "tv": "ESPN 3 · Disney+ Premium"
+     },
+     {
+      "hora": "14:30",
+      "local": "Getafe",
+      "visita": "Levante",
+      "tv": "DSports · DGO"
+     },
+     {
+      "hora": "17:00",
+      "local": "Deportivo",
+      "visita": "Real Madrid",
+      "tv": "DSports · DGO"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "11:00",
+      "local": "Brighton",
+      "visita": "Ipswich",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "11:00",
+      "local": "Nottingham F.",
+      "visita": "Everton",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:00",
+      "local": "Sunderland",
+      "visita": "Crystal Palace",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "13:30",
+      "local": "Arsenal",
+      "visita": "Man. United",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ita.1",
+    "partidos": [
+     {
+      "hora": "08:30",
+      "local": "Fiorentina",
+      "visita": "Bolonia",
+      "tv": "ESPN · Disney+ Premium"
+     },
+     {
+      "hora": "11:00",
+      "local": "Torino",
+      "visita": "Cagliari",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "11:00",
+      "local": "Venezia",
+      "visita": "Monza",
+      "tv": "ESPN 3 · Disney+ Premium"
+     },
+     {
+      "hora": "14:00",
+      "local": "Génova",
+      "visita": "Udinese",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:45",
+      "local": "Atalanta",
+      "visita": "Napoli",
+      "tv": "ESPN 3 · Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "ger.1",
+    "partidos": [
+     {
+      "hora": "11:30",
+      "local": "SC Freiburg",
+      "visita": "VfB Stuttgart",
+      "tv": "ESPN Premium · Disney+ Premium"
+     },
+     {
+      "hora": "13:30",
+      "local": "1. FC Union Berlin",
+      "visita": "TSG Hoffenheim",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "15:30",
+      "local": "Schalke 04",
+      "visita": "Borussia Monchengladbach",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   },
+   {
+    "liga": "fra.coupe_de_france",
+    "partidos": [
+     {
+      "hora": "10:45",
+      "local": "Castanet",
+      "visita": "Marseille",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "10:45",
+      "local": "Lyon",
+      "visita": "AS Nancy Lorraine",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "10:45",
+      "local": "Paris FC",
+      "visita": "Sochaux",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "10:45",
+      "local": "Sablé FC",
+      "visita": "Stade Rennais",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "10:45",
+      "local": "Valenciennes",
+      "visita": "Lille",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "13:30",
+      "local": "Riviera",
+      "visita": "AS Mónaco",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "13:30",
+      "local": "US Marseille Endoume",
+      "visita": "Bourg-Péronnas",
+      "tv": "Por confirmar"
+     },
+     {
+      "hora": "17:00",
+      "local": "Lens",
+      "visita": "Reipertswiller",
+      "tv": "Por confirmar"
+     }
+    ]
+   }
+  ]
+ }
+]
