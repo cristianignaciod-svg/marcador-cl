@@ -50,35 +50,22 @@
      "home": {
       "name": "Celta Vigo",
       "shortName": "Celta Vigo",
-      "id": 9910,
-      "score": 0
+      "id": 9910
      },
      "away": {
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
-      "id": 9906,
-      "score": 0
+      "id": 9906
      },
      "status": {
       "utcTime": "2026-12-20T15:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 16:15:20"
+       "firstHalfStarted": "20.12.2026 16:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "14‎’‎",
-       "shortKey": "",
-       "long": "13:03",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 87
     },
@@ -176,7 +163,7 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "id": 10204,
-      "score": 3
+      "score": 1
      },
      "away": {
       "name": "Ipswich Town",
@@ -187,22 +174,21 @@
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 15:00:46",
-       "secondHalfStarted": "20.12.2026 16:04:23"
+       "firstHalfStarted": "20.12.2026 15:00:46"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "70‎’‎",
-       "shortKey": "",
-       "long": "69:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -216,7 +202,7 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Everton",
@@ -227,22 +213,21 @@
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 15:00:07",
-       "secondHalfStarted": "20.12.2026 16:09:08"
+       "firstHalfStarted": "20.12.2026 15:00:07"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "65‎’‎",
-       "shortKey": "",
-       "long": "64:17",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -256,7 +241,7 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "id": 8472,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Crystal Palace",
@@ -267,22 +252,21 @@
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 15:00:15",
-       "secondHalfStarted": "20.12.2026 16:05:23"
+       "firstHalfStarted": "20.12.2026 15:00:15"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "69‎’‎",
-       "shortKey": "",
-       "long": "68:02",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -350,10 +334,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:06",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -488,9 +472,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "68:06",
+       "long": "47:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -513,7 +497,7 @@
       "name": "Monza",
       "shortName": "Monza",
       "id": 6504,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
@@ -526,11 +510,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "70‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "69:33",
+       "long": "49:21",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -628,9 +612,9 @@
       "ongoing": true,
       "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "87‎’‎",
+       "short": "67‎’‎",
        "shortKey": "",
-       "long": "86:30",
+       "long": "66:18",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -668,9 +652,9 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "83‎’‎",
+       "short": "63‎’‎",
        "shortKey": "",
-       "long": "82:52",
+       "long": "62:40",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -687,13 +671,13 @@
       "name": "Paris FC",
       "shortName": "Paris FC",
       "id": 6379,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Sochaux",
       "shortName": "Sochaux",
       "id": 9874,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
@@ -706,11 +690,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 3",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "85‎’‎",
+       "short": "65‎’‎",
        "shortKey": "",
-       "long": "84:16",
+       "long": "64:04",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -733,7 +717,7 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 6
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
@@ -746,11 +730,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 6",
+      "scoreStr": "0 - 5",
       "liveTime": {
-       "short": "86‎’‎",
+       "short": "66‎’‎",
        "shortKey": "",
-       "long": "85:31",
+       "long": "65:19",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -788,9 +772,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "86‎’‎",
+       "short": "66‎’‎",
        "shortKey": "",
-       "long": "85:31",
+       "long": "65:19",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
