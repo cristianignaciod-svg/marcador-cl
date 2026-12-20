@@ -1,96 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "chi.1:2026-11-28",
-  "creado": "2026-11-29T23:10:31-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/chi1-20261128-1.png",
-   "historias/img/2026-11-29/chi1-20261128-2.png"
-  ],
-  "titulo": "chi.1 28 al 29 de noviembre",
-  "liga": "chi.1",
-  "fase": "",
-  "rango": "28 al 29 de noviembre",
-  "partidos": [
-   {
-    "dia": "Sáb 28",
-    "local": "Coquimbo Unido",
-    "visita": "Deportes Limache",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "dia": "Sáb 28",
-    "local": "Colo-Colo",
-    "visita": "La Serena",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Deportes Concepción",
-    "visita": "U. de Chile",
-    "gl": 1,
-    "gv": 5
-   },
-   {
-    "dia": "Dom 29",
-    "local": "U. Católica",
-    "visita": "Huachipato",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Audax Italiano",
-    "visita": "Palestino",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Everton",
-    "visita": "O'Higgins",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Ñublense",
-    "visita": "Cobresal",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "dia": "Dom 29",
-    "local": "Unión La Calera",
-    "visita": "Universidad de Concepción",
-    "gl": 2,
-    "gv": 1
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": true,
-  "texto": "¡La U se quedó con el Chile 2! 🔥 Los azules golearon 5-1 a Deportes Concepción y amarraron su cupo a la Libertadores.\nEn el Monumental, Colo-Colo no pudo con La Serena y terminaron 2-2, mientras Coquimbo Unido le ganó 3-1 a Deportes Limache.\nEn el fondo, Universidad de Concepción ya descendió y cayó 2-1 ante Unión La Calera.\n¿Cómo vieron la fecha? 👇\n\n#MarcadorCL #Futbol #CampeonatoNacional #FutbolChileno #LigaDePrimera",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17919509928514546",
-  "publicado": "2026-11-30T16:21:45+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401936657",
-  "creado": "2026-11-29T23:30:12-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/arg1-boca-juniors-gimnasia-la-plata.png"
-  ],
-  "titulo": "Boca Juniors 1–0 Gimnasia La Plata",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18111992165248327",
-  "publicado": "2026-11-30T02:30:58+00:00"
- },
- {
   "tipo": "historia",
   "clave": "agenda:2026-11-30",
   "creado": "2026-11-30T09:20:14-03:00",
@@ -4889,5 +4798,27 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 09:39:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFuNtQi2gnXMMm22gUra468\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879204",
+  "creado": "2026-12-20T15:47:15-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/eng1-arsenal-man-united.png"
+  ],
+  "titulo": "Arsenal 3–2 Man. United",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884694",
+  "creado": "2026-12-20T15:47:15-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/ger1-1-fc-union-berlin-tsg-hoffenheim.png"
+  ],
+  "titulo": "1. FC Union Berlin 1–5 TSG Hoffenheim",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]

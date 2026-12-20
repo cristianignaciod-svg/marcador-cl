@@ -1,1 +1,177 @@
-[]
+[
+ {
+  "id": "eng1-arsenal-man-united",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-20",
+  "local": "Arsenal",
+  "visita": "Man. United",
+  "gl": 3,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "7'",
+    "jugador": "Christos Tzolis",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "32'",
+    "jugador": "Piero Hincapié",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Bruno Fernandes",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Kai Havertz",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "52'",
+    "jugador": "Bruno Fernandes",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "35'",
+    "jugador": "Mason Mount",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+1'",
+    "jugador": "Christos Tzolis",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "45+2'",
+    "jugador": "Gabriel Magalhães",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "64'",
+    "jugador": "Andrey Santos",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Marcus Rashford",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "83'",
+    "jugador": "Noussair Mazraoui",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "ger1-1-fc-union-berlin-tsg-hoffenheim",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-20",
+  "local": "1. FC Union Berlin",
+  "visita": "TSG Hoffenheim",
+  "gl": 1,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "6'",
+    "jugador": "Adam Daghim",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "14'",
+    "jugador": "Adam Hlozek",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "43'",
+    "jugador": "Adam Daghim",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "64'",
+    "jugador": "Vladimír Coufal",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "79'",
+    "jugador": "Leopold Querfeld",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90'",
+    "jugador": "Valentin Lässig",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "47'",
+    "jugador": "Bambasé Conté",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "52'",
+    "jugador": "Zeno Van Den Bosch",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "63'",
+    "jugador": "András Schäfer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "69'",
+    "jugador": "Christopher Trimmel",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "74'",
+    "jugador": "Koki Machida",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
