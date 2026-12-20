@@ -33,7 +33,7 @@
    "401884699 STATUS_FULL_TIME 2026-12-19T17:30Z",
    "401884697 STATUS_FULL_TIME 2026-12-20T14:30Z",
    "401884694 STATUS_FULL_TIME 2026-12-20T16:30Z",
-   "401884693 STATUS_SECOND_HALF 2026-12-20T18:30Z"
+   "401884693 STATUS_FULL_TIME 2026-12-20T18:30Z"
   ],
   "ita.1": [
    "401874973 STATUS_FULL_TIME 2026-12-19T14:00Z",
@@ -63,10 +63,7 @@
   ]
  },
  "cruce": {
-  "esp.1:401882766": [
-   "FotMob aún no lo da por terminado"
-  ],
-  "esp.1:401882761": [
+  "ger.1:401884693": [
    "FotMob aún no lo da por terminado"
   ]
  },
@@ -76,8 +73,9 @@
   "conflictos": []
  },
  "tablas_web": {
-  "esp.1": "Levante: ESPN 13 pts/16 PJ, FotMob 14 pts/17 PJ",
-  "ger.1": "Schalke 04: ESPN 10 pts/13 PJ, FotMob 13 pts/14 PJ",
+  "esp.1": "Real Madrid: ESPN 40 pts/17 PJ, FotMob 41 pts/18 PJ",
+  "ger.1": "Schalke 04: ESPN 10 pts/13 PJ, FotMob 11 pts/14 PJ",
+  "ita.1": "Atalanta: ESPN 22 pts/15 PJ, FotMob 22 pts/16 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
  }

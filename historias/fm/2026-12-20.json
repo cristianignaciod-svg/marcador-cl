@@ -103,19 +103,16 @@
        "secondHalfStarted": "20.12.2026 19:33:11"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "80‎’‎",
-       "shortKey": "",
-       "long": "79:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -128,7 +125,7 @@
       "name": "Getafe",
       "shortName": "Getafe",
       "id": 8305,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Levante",
@@ -138,24 +135,22 @@
      },
      "status": {
       "utcTime": "2026-12-20T17:30:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "20.12.2026 18:32:04",
        "secondHalfStarted": "20.12.2026 19:36:03"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "77‎’‎",
-       "shortKey": "",
-       "long": "76:26",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 0",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -167,22 +162,35 @@
      "home": {
       "name": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
-      "id": 9783
+      "id": 9783,
+      "score": 0
      },
      "away": {
       "name": "Real Madrid",
       "shortName": "Real Madrid",
-      "id": 8633
+      "id": 8633,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 21:00:00"
+       "firstHalfStarted": "20.12.2026 21:00:36"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "16‎’‎",
+       "shortKey": "",
+       "long": "15:36",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     }
@@ -439,26 +447,27 @@
       "name": "Borussia Mönchengladbach",
       "shortName": "M'gladbach",
       "id": 9788,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T18:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 19:30:09"
+       "firstHalfStarted": "20.12.2026 19:30:09",
+       "secondHalfStarted": "20.12.2026 20:33:06"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "38‎’‎",
+       "short": "89‎’‎",
        "shortKey": "",
-       "long": "37:23",
+       "long": "88:06",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -628,22 +637,35 @@
      "home": {
       "name": "Atalanta",
       "shortName": "Atalanta",
-      "id": 8524
+      "id": 8524,
+      "score": 0
      },
      "away": {
       "name": "Napoli",
       "shortName": "Napoli",
-      "id": 9875
+      "id": 9875,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 20:45:00"
+       "firstHalfStarted": "20.12.2026 20:45:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "32‎’‎",
+       "shortKey": "",
+       "long": "31:02",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     }
@@ -1033,22 +1055,35 @@
      "home": {
       "name": "Lens",
       "shortName": "Lens",
-      "id": 8588
+      "id": 8588,
+      "score": 1
      },
      "away": {
       "name": "US Reipertswiller",
       "shortName": "US Reipertswiller",
-      "id": 292125
+      "id": 292125,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 21:00:00"
+       "firstHalfStarted": "20.12.2026 21:00:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "16‎’‎",
+       "shortKey": "",
+       "long": "15:55",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 134
     }
