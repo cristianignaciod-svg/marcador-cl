@@ -3960,14 +3960,14 @@
        "largo": "Bolonia",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
        "pos": 8,
-       "pj": 15,
-       "g": 6,
+       "pj": 16,
+       "g": 7,
        "e": 4,
        "p": 5,
-       "gf": 19,
-       "gc": 17,
-       "dg": 2,
-       "pts": 22,
+       "gf": 22,
+       "gc": 18,
+       "dg": 4,
+       "pts": 25,
        "zona": null,
        "color": null
       },
@@ -4104,13 +4104,13 @@
        "largo": "Fiorentina",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
        "pos": 17,
-       "pj": 15,
+       "pj": 16,
        "g": 3,
        "e": 3,
-       "p": 9,
-       "gf": 20,
-       "gc": 31,
-       "dg": -11,
+       "p": 10,
+       "gf": 21,
+       "gc": 34,
+       "dg": -13,
        "pts": 12,
        "zona": null,
        "color": null
@@ -4166,12 +4166,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-19T19:37-03:00",
+   "actualizado": "2026-12-20T11:10-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Bolonia: ESPN 22 pts/15 PJ, FotMob 25 pts/16 PJ"
+   ]
   }
  },
  "orden": [
