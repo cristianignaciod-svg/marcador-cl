@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "ger1-schalke-04-borussia-monchengladbach",
+  "liga": "ger.1",
+  "fase": "",
+  "fecha": "2026-12-20",
+  "local": "Schalke 04",
+  "visita": "Borussia Monchengladbach",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "30'",
+    "jugador": "Hwang Hee-Chan",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "50'",
+    "jugador": "Tim Kleindienst",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "90+4'",
+    "jugador": "Mert Can Ayhan",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "17'",
+    "jugador": "Florian Neuhaus",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "33'",
+    "jugador": "Adrian Gantenbein",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "56'",
+    "jugador": "Zento Uno",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Mert Can Ayhan",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

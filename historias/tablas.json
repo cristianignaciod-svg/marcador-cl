@@ -1463,14 +1463,14 @@
        "largo": "Schalke 04",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
        "pos": 16,
-       "pj": 13,
-       "g": 2,
+       "pj": 14,
+       "g": 3,
        "e": 4,
        "p": 7,
-       "gf": 9,
-       "gc": 21,
-       "dg": -12,
-       "pts": 10,
+       "gf": 11,
+       "gc": 22,
+       "dg": -11,
+       "pts": 13,
        "zona": "Relegation playoff",
        "color": "#FEB4B5"
       },
@@ -1495,13 +1495,13 @@
        "largo": "Borussia Monchengladbach",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
        "pos": 18,
-       "pj": 13,
+       "pj": 14,
        "g": 1,
        "e": 3,
-       "p": 9,
-       "gf": 18,
-       "gc": 34,
-       "dg": -16,
+       "p": 10,
+       "gf": 19,
+       "gc": 36,
+       "dg": -17,
        "pts": 6,
        "zona": "Relegation",
        "color": "#FF7F84"
@@ -1509,12 +1509,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-20T16:18-03:00",
+   "actualizado": "2026-12-20T18:59-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Schalke 04: ESPN 13 pts/14 PJ, FotMob 11 pts/14 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",

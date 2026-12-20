@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-12-01",
-  "creado": "2026-12-01T09:27:28-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/agenda-2026-12-01-1.png"
-  ],
-  "titulo": "Hoy se juega (1 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18034808162911714",
-  "publicado": "2026-12-01T12:28:10+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879221",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4745,5 +4732,16 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 12:46:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMWWKYq8daaDsOX6Dq4h1Fw\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "ger.1:401884693",
+  "creado": "2026-12-20T18:59:19-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/ger1-schalke-04-borussia-monchengladbach.png"
+  ],
+  "titulo": "Schalke 04 2–1 Borussia Monchengladbach",
+  "liga": "ger.1",
+  "enviado": false
  }
 ]
