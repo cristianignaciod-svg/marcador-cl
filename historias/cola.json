@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.1:401882795",
-  "creado": "2026-11-29T16:46:35-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/esp1-celta-villarreal.png"
-  ],
-  "titulo": "Celta 1–2 Villarreal",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18098004434169320",
-  "publicado": "2026-11-29T19:47:01+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.1:401884727",
   "creado": "2026-11-29T17:35:54-03:00",
   "archivos": [
@@ -4889,5 +4876,16 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 07:38:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvSQIsIqF-ykFLot3SCpZIe\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937568",
+  "creado": "2026-12-20T12:48:22-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/fracoupe_de_france-sable-fc-stade-rennais.png"
+  ],
+  "titulo": "Sablé FC 0–6 Stade Rennais",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]

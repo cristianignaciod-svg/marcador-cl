@@ -52,16 +52,33 @@
    "401937560 STATUS_FULL_TIME 2026-12-19T17:00Z",
    "401937564 STATUS_FINAL_PEN 2026-12-19T17:00Z",
    "401937577 STATUS_FULL_TIME 2026-12-19T20:00Z",
-   "401937566 STATUS_SECOND_HALF 2026-12-20T13:45Z",
-   "401937584 STATUS_SECOND_HALF 2026-12-20T13:45Z",
-   "401937599 STATUS_SECOND_HALF 2026-12-20T13:45Z",
-   "401937568 STATUS_SECOND_HALF 2026-12-20T13:45Z",
-   "401937596 STATUS_SECOND_HALF 2026-12-20T13:45Z",
+   "401937566 STATUS_FULL_TIME 2026-12-20T13:45Z",
+   "401937584 STATUS_SHOOTOUT 2026-12-20T13:45Z",
+   "401937599 STATUS_FULL_TIME 2026-12-20T13:45Z",
+   "401937568 STATUS_FULL_TIME 2026-12-20T13:45Z",
+   "401937596 STATUS_FULL_TIME 2026-12-20T13:45Z",
    "401937573 STATUS_SCHEDULED 2026-12-20T16:30Z",
    "401937574 STATUS_SCHEDULED 2026-12-20T16:30Z",
    "401937580 STATUS_SCHEDULED 2026-12-20T20:00Z"
   ]
  },
+ "cruce": {
+  "fra.coupe_de_france:401937566": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "fra.coupe_de_france:401937599": [
+   "FotMob aún no lo da por terminado"
+  ],
+  "fra.coupe_de_france:401937568": [
+   "partido no encontrado en FotMob: sin segunda fuente"
+  ],
+  "fra.coupe_de_france:401937596": [
+   "FotMob aún no lo da por terminado"
+  ]
+ },
+ "sin_escudo": [
+  "fra.coupe_de_france: Sablé FC"
+ ],
  "canales": {
   "redgol": 0,
   "fotmob": 5,
