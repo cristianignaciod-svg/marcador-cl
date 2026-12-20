@@ -4714,9 +4714,9 @@
   ],
   "titulo": "Schalke 04 2–1 Borussia Monchengladbach",
   "liga": "ger.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:09:11 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvTy2njbQVZPa9TBWX-eE0n\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:18:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AARcEsH6b-kZ82nKuRYVjKd\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4728,8 +4728,8 @@
   "titulo": "Deportivo 0–3 Real Madrid",
   "liga": "esp.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:09:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AU50tl5NJURML4Hq5CwwSu5\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:18:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AqGeuOPSnydCwGcD9GOeolk\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4741,7 +4741,7 @@
   "titulo": "Atalanta 2–2 Napoli",
   "liga": "ita.1",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:09:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvfuuV1Npqdlhxqd_K3EtpF\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:19:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbR1LgHutysG_gi9gR0x2Lt\"}}",
+  "intentos": 2
  }
 ]
