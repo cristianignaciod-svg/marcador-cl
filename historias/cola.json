@@ -1,71 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.1:401884727",
-  "creado": "2026-11-29T17:35:54-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/ger1-borussia-dortmund-leverkusen.png"
-  ],
-  "titulo": "Borussia Dortmund 1–2 Leverkusen",
-  "liga": "ger.1",
-  "enviado": true,
-  "ig_id": "18114926954253720",
-  "publicado": "2026-11-29T20:36:30+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882788",
-  "creado": "2026-11-29T19:03:51-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/esp1-real-sociedad-sevilla.png"
-  ],
-  "titulo": "Real Sociedad 2–4 Sevilla",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18643162981051293",
-  "publicado": "2026-11-29T22:04:31+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ita.1:401874994",
-  "creado": "2026-11-29T19:14:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/ita1-como-juventus.png"
-  ],
-  "titulo": "Como 3–0 Juventus",
-  "liga": "ita.1",
-  "enviado": true,
-  "ig_id": "18426634564153111",
-  "publicado": "2026-11-29T22:14:30+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "fra.1:401876389",
-  "creado": "2026-11-29T19:14:07-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/fra1-lyon-as-monaco.png"
-  ],
-  "titulo": "Lyon 1–3 AS Mónaco",
-  "liga": "fra.1",
-  "enviado": true,
-  "ig_id": "18087151739720237",
-  "publicado": "2026-11-29T22:14:30+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "arg.1:401936373",
-  "creado": "2026-11-29T19:53:29-03:00",
-  "archivos": [
-   "historias/img/2026-11-29/arg1-rosario-central-barracas-central.png"
-  ],
-  "titulo": "Rosario Central 2–2 Barracas Central",
-  "liga": "arg.1",
-  "enviado": true,
-  "ig_id": "18111126728339550",
-  "publicado": "2026-11-29T22:53:58+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "chi.1:401850704",
   "creado": "2026-11-29T20:03:36-03:00",
   "archivos": [
@@ -4889,5 +4824,60 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:08:28 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AR81FdM1p2Wz-ebyS8SqjVo\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878739",
+  "creado": "2026-12-20T13:27:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/eng1-brighton-ipswich.png"
+  ],
+  "titulo": "Brighton 4–0 Ipswich",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879198",
+  "creado": "2026-12-20T13:27:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/eng1-nottingham-f-everton.png"
+  ],
+  "titulo": "Nottingham F. 2–1 Everton",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878738",
+  "creado": "2026-12-20T13:27:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/eng1-sunderland-crystal-palace.png"
+  ],
+  "titulo": "Sunderland 2–2 Crystal Palace",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401874785",
+  "creado": "2026-12-20T13:27:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/ita1-torino-cagliari.png"
+  ],
+  "titulo": "Torino 1–0 Cagliari",
+  "liga": "ita.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "ita.1:401875118",
+  "creado": "2026-12-20T13:27:28-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/ita1-venezia-monza.png"
+  ],
+  "titulo": "Venezia 1–2 Monza",
+  "liga": "ita.1",
+  "enviado": false
  }
 ]
