@@ -4834,7 +4834,9 @@
   ],
   "titulo": "Brighton 4–0 Ipswich",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:27:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AlsgCej9zecPFxl1KIcMExn\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4845,7 +4847,9 @@
   ],
   "titulo": "Nottingham F. 2–1 Everton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:28:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A0u2Uv0kcCL07OJGw9zUzUt\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4856,7 +4860,9 @@
   ],
   "titulo": "Sunderland 2–2 Crystal Palace",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:28:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMgxWDlvhSYXC7nJ7o-QB_p\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4867,7 +4873,9 @@
   ],
   "titulo": "Torino 1–0 Cagliari",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:28:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AtYC-7-Cd2BCVaFZ0me-TFA\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4878,6 +4886,8 @@
   ],
   "titulo": "Venezia 1–2 Monza",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 08:28:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbWDKkKqk-s-RcKCfPt8_43\"}}",
+  "intentos": 1
  }
 ]
