@@ -2,100 +2,106 @@
  "dias": {
   "2026-12-20": [
    {
-    "local": "Brighton & Hove Albion",
-    "visita": "Ipswich Town",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Nottingham Forest",
-    "visita": "Everton",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Sunderland",
-    "visita": "Crystal Palace",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Arsenal",
-    "visita": "Manchester United",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "Rayo Vallecano",
     "visita": "Málaga",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Celta Vigo",
     "visita": "Atlético Madrid",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Deportivo Alavés",
+    "local": "Alavés",
     "visita": "Elche",
     "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Getafe",
     "visita": "Levante",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Deportivo A Coruña",
+    "local": "Deportivo La Coruña",
     "visita": "Real Madrid",
     "tv": "DSports · DGO",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Fiorentina",
-    "visita": "Bologna",
+    "local": "Brighton",
+    "visita": "Ipswich Town",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Torino",
-    "visita": "Cagliari",
+    "local": "Nottingham Forest",
+    "visita": "Everton",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Venezia",
-    "visita": "Monza",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Sunderland",
+    "visita": "Crystal Palace",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Atalanta",
-    "visita": "Napoli",
-    "tv": "ESPN 3 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Arsenal",
+    "visita": "Manchester United",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Freiburg",
-    "visita": "VfB Stuttgart",
+    "visita": "Stuttgart",
     "tv": "ESPN Premium · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Union Berlin",
     "visita": "Hoffenheim",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Schalke 04",
     "visita": "Borussia Mönchengladbach",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Fiorentina",
+    "visita": "Bologna",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Torino",
+    "visita": "Cagliari",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Venezia",
+    "visita": "Monza",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Genoa",
+    "visita": "Udinese",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol"
+   },
+   {
+    "local": "Atalanta",
+    "visita": "Napoli",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Darmstadt",
