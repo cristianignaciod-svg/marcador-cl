@@ -875,7 +875,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Alavés: ESPN 21 pts/16 PJ, FotMob 22 pts/17 PJ"
+   "pendiente": "Alavés: ESPN 21 pts/16 PJ, FotMob 24 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1513,7 +1513,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Schalke 04: ESPN 10 pts/13 PJ, FotMob 13 pts/14 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -4170,8 +4171,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Génova: ESPN 17 pts/15 PJ, FotMob 17 pts/16 PJ"
+   ]
   }
  },
  "orden": [
