@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "fracoupe_de_france-lens-reipertswiller",
+  "liga": "fra.coupe_de_france",
+  "fase": "",
+  "fecha": "2026-12-20",
+  "local": "Lens",
+  "visita": "Reipertswiller",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "14'",
+    "jugador": "Michaël Cuisance",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "27'",
+    "jugador": "Florian Sotoca",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "23'",
+    "jugador": "Thomas Zerbini",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

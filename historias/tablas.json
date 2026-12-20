@@ -1512,8 +1512,7 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Schalke 04: ESPN 10 pts/13 PJ, FotMob 13 pts/14 PJ"
+   ]
   },
   "fra.1": {
    "nombre": "Ligue 1",
@@ -3976,14 +3975,14 @@
        "largo": "Atalanta",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
        "pos": 9,
-       "pj": 15,
+       "pj": 16,
        "g": 6,
-       "e": 4,
+       "e": 5,
        "p": 5,
-       "gf": 28,
-       "gc": 27,
+       "gf": 30,
+       "gc": 29,
        "dg": 1,
-       "pts": 22,
+       "pts": 23,
        "zona": null,
        "color": null
       },
@@ -3992,14 +3991,14 @@
        "largo": "Napoli",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
        "pos": 10,
-       "pj": 15,
+       "pj": 16,
        "g": 5,
-       "e": 5,
+       "e": 6,
        "p": 5,
-       "gf": 20,
-       "gc": 16,
+       "gf": 22,
+       "gc": 18,
        "dg": 4,
-       "pts": 20,
+       "pts": 21,
        "zona": null,
        "color": null
       },
@@ -4166,12 +4165,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-20T16:27-03:00",
+   "actualizado": "2026-12-20T19:38-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Atalanta: ESPN 22 pts/15 PJ, FotMob 23 pts/16 PJ"
+   ]
   }
  },
  "orden": [

@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936401",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/espcopa_del_rey-reus-fc-reddis-racing.png"
-  ],
-  "titulo": "Reus FC Reddis 3–1 Racing",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "18427663204154467",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.copa_del_rey:401936406",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4743,5 +4730,16 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 14:29:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ad9ifILpQznTQchFKgQsLYm\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "fra.coupe_de_france:401937580",
+  "creado": "2026-12-20T19:38:43-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/fracoupe_de_france-lens-reipertswiller.png"
+  ],
+  "titulo": "Lens 2–0 Reipertswiller",
+  "liga": "fra.coupe_de_france",
+  "enviado": false
  }
 ]
