@@ -108,10 +108,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "40‎’‎",
+       "shortKey": "",
+       "long": "39:54",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -147,10 +147,10 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "40‎’‎",
+       "shortKey": "",
+       "long": "39:22",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -326,16 +326,19 @@
        "secondHalfStarted": "20.12.2026 18:35:01"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "3 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "82‎’‎",
+       "shortKey": "",
+       "long": "81:10",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
@@ -400,7 +403,7 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 5
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
@@ -409,16 +412,19 @@
        "secondHalfStarted": "20.12.2026 18:34:30"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "1 - 5",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "1 - 4",
+      "liveTime": {
+       "short": "82‎’‎",
+       "shortKey": "",
+       "long": "81:46",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 54
@@ -583,7 +589,7 @@
       "name": "Udinese",
       "shortName": "Udinese",
       "id": 8600,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T17:00:00.000Z",
@@ -596,11 +602,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "71‎’‎",
+       "short": "54‎’‎",
        "shortKey": "",
-       "long": "70:04",
+       "long": "53:44",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -1000,19 +1006,16 @@
        "secondHalfStarted": "20.12.2026 18:36:38"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "97‎’‎",
-       "shortKey": "",
-       "long": "96:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
