@@ -20,7 +20,7 @@
       "name": "Málaga",
       "shortName": "Málaga",
       "id": 9864,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T13:00:00.000Z",
@@ -29,16 +29,19 @@
        "secondHalfStarted": "20.12.2026 15:05:44"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "3 - 1",
+      "liveTime": {
+       "short": "78‎’‎",
+       "shortKey": "",
+       "long": "77:51",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -183,10 +186,10 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "38‎’‎",
+       "shortKey": "",
+       "long": "37:51",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -202,7 +205,7 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Everton",
@@ -220,12 +223,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:30",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -247,7 +250,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
@@ -259,12 +262,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "39‎’‎",
+       "shortKey": "",
+       "long": "38:22",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -314,7 +317,7 @@
       "name": "Freiburg",
       "shortName": "Freiburg",
       "id": 8358,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "VfB Stuttgart",
@@ -332,11 +335,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "39‎’‎",
+       "short": "9‎’‎",
        "shortKey": "",
-       "long": "38:06",
+       "long": "8:29",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -462,8 +465,7 @@
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 15:01:45",
-       "secondHalfStarted": "20.12.2026 16:05:22"
+       "firstHalfStarted": "20.12.2026 15:01:45"
       },
       "periodLength": 45,
       "finished": false,
@@ -472,12 +474,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "37‎’‎",
        "shortKey": "",
-       "long": "47:54",
+       "long": "36:55",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -502,8 +504,7 @@
      "status": {
       "utcTime": "2026-12-20T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 15:01:24",
-       "secondHalfStarted": "20.12.2026 16:03:55"
+       "firstHalfStarted": "20.12.2026 15:01:24"
       },
       "periodLength": 45,
       "finished": false,
@@ -512,12 +513,12 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "38‎’‎",
        "shortKey": "",
-       "long": "49:21",
+       "long": "37:16",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -597,27 +598,26 @@
       "name": "Marseille",
       "shortName": "Marseille",
       "id": 8592,
-      "score": 5
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 14:45:31",
-       "secondHalfStarted": "20.12.2026 15:47:17"
+       "firstHalfStarted": "20.12.2026 14:45:31"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 5",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "67‎’‎",
-       "shortKey": "",
-       "long": "66:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -642,8 +642,7 @@
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 14:45:14",
-       "secondHalfStarted": "20.12.2026 15:50:55"
+       "firstHalfStarted": "20.12.2026 14:45:14"
       },
       "periodLength": 45,
       "finished": false,
@@ -652,12 +651,12 @@
       "ongoing": true,
       "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "63‎’‎",
-       "shortKey": "",
-       "long": "62:40",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -677,27 +676,26 @@
       "name": "Sochaux",
       "shortName": "Sochaux",
       "id": 9874,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 14:45:55",
-       "secondHalfStarted": "20.12.2026 15:49:31"
+       "firstHalfStarted": "20.12.2026 14:45:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "65‎’‎",
-       "shortKey": "",
-       "long": "64:04",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -717,27 +715,26 @@
       "name": "Rennes",
       "shortName": "Rennes",
       "id": 9851,
-      "score": 5
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 14:45:55",
-       "secondHalfStarted": "20.12.2026 15:48:16"
+       "firstHalfStarted": "20.12.2026 14:45:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 5",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "66‎’‎",
-       "shortKey": "",
-       "long": "65:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -751,33 +748,32 @@
       "name": "Valenciennes",
       "shortName": "Valenciennes",
       "id": 9873,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Lille",
       "shortName": "Lille",
       "id": 8639,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T13:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 14:45:31",
-       "secondHalfStarted": "20.12.2026 15:48:16"
+       "firstHalfStarted": "20.12.2026 14:45:31"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "66‎’‎",
-       "shortKey": "",
-       "long": "65:19",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
