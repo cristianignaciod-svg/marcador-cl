@@ -4873,7 +4873,9 @@
   ],
   "titulo": "Celta 0–2 Atlético",
   "liga": "esp.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 09:19:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFSRM418KR8h8_-8zr7G-eC\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4884,6 +4886,8 @@
   ],
   "titulo": "SC Freiburg 2–1 VfB Stuttgart",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 09:19:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AkdjAbU5gM5tiN31ph3QTvZ\"}}",
+  "intentos": 1
  }
 ]
