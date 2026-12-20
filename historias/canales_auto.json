@@ -53,7 +53,7 @@
     "local": "Arsenal",
     "visita": "Manchester United",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Freiburg",
@@ -65,7 +65,7 @@
     "local": "Union Berlin",
     "visita": "Hoffenheim",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Schalke 04",
@@ -110,27 +110,9 @@
     "fuentes": "fotmob"
    },
    {
-    "local": "Go Ahead Eagles",
-    "visita": "Ajax",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
     "local": "PSV Eindhoven",
     "visita": "PEC Zwolle",
     "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Ajax (W)",
-    "visita": "FC Utrecht (W)",
-    "tv": "DGO · DSPORTS+ Plus",
-    "fuentes": "fotmob"
-   },
-   {
-    "local": "Beşiktaş",
-    "visita": "Rizespor",
-    "tv": "ESPN 7 · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ],

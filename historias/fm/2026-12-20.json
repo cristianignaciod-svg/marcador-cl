@@ -87,22 +87,35 @@
      "home": {
       "name": "Deportivo Alavés",
       "shortName": "Deportivo Alavés",
-      "id": 9866
+      "id": 9866,
+      "score": 0
      },
      "away": {
       "name": "Elche",
       "shortName": "Elche",
-      "id": 10268
+      "id": 10268,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:30:00"
+       "firstHalfStarted": "20.12.2026 18:31:32"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -113,22 +126,35 @@
      "home": {
       "name": "Getafe",
       "shortName": "Getafe",
-      "id": 8305
+      "id": 8305,
+      "score": 0
      },
      "away": {
       "name": "Levante",
       "shortName": "Levante",
-      "id": 8581
+      "id": 8581,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:30:00"
+       "firstHalfStarted": "20.12.2026 18:32:04"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -285,33 +311,31 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 2
+      "score": 3
      },
      "away": {
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:10"
+       "firstHalfStarted": "20.12.2026 17:30:10",
+       "secondHalfStarted": "20.12.2026 18:35:01"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "49‎’‎",
-       "shortKey": "",
-       "long": "48:00",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "3 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -370,33 +394,31 @@
       "name": "Union Berlin",
       "shortName": "Union Berlin",
       "id": 8149,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 3
+      "score": 5
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:30:11"
+       "firstHalfStarted": "20.12.2026 17:30:11",
+       "secondHalfStarted": "20.12.2026 18:34:30"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 3",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 5",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 54
@@ -561,26 +583,27 @@
       "name": "Udinese",
       "shortName": "Udinese",
       "id": 8600,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:00:50"
+       "firstHalfStarted": "20.12.2026 18:00:50",
+       "secondHalfStarted": "20.12.2026 19:02:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "18‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "17:23",
+       "long": "70:04",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -813,33 +836,31 @@
       "name": "Bressuire",
       "shortName": "Bressuire",
       "id": 293303,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Genets Anglet",
       "shortName": "Genets Anglet",
       "id": 2513,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:29"
+       "firstHalfStarted": "20.12.2026 17:31:29",
+       "secondHalfStarted": "20.12.2026 18:33:50"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "48‎’‎",
-       "shortKey": "",
-       "long": "47:03",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -852,34 +873,32 @@
       "name": "FC Fleury 91",
       "shortName": "FC Fleury 91",
       "id": 238687,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Concarneau",
       "shortName": "Concarneau",
       "id": 47207,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:55"
+       "firstHalfStarted": "20.12.2026 17:31:55",
+       "secondHalfStarted": "20.12.2026 18:37:48"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:37",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -898,27 +917,25 @@
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 4
+      "score": 6
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:55"
+       "firstHalfStarted": "20.12.2026 17:31:55",
+       "secondHalfStarted": "20.12.2026 18:36:32"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 4",
-      "liveTime": {
-       "short": "47‎’‎",
-       "shortKey": "",
-       "long": "46:37",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 6",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -937,27 +954,25 @@
       "name": "Racing Besançon",
       "shortName": "Racing Besançon",
       "id": 7785,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:29"
+       "firstHalfStarted": "20.12.2026 17:31:29",
+       "secondHalfStarted": "20.12.2026 18:35:37"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "48‎’‎",
-       "shortKey": "",
-       "long": "47:03",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 134
@@ -970,7 +985,7 @@
       "name": "US Marseille Endoume Catalans",
       "shortName": "US Marseille Endoume Catalans",
       "id": 591794,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Bourg en Bresse Péronnas",
@@ -981,21 +996,22 @@
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:32:22"
+       "firstHalfStarted": "20.12.2026 17:32:22",
+       "secondHalfStarted": "20.12.2026 18:36:38"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "97‎’‎",
        "shortKey": "",
-       "long": "46:10",
+       "long": "96:18",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
