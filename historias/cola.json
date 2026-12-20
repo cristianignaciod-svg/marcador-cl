@@ -4887,7 +4887,7 @@
   "titulo": "Sablé FC 0–6 Stade Rennais",
   "liga": "fra.coupe_de_france",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 07:48:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AENaHAXg1UWAwA_e2dRgXOW\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 07:58:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AufFU3LFtWjPFrJO80PEcvG\"}}",
+  "intentos": 2
  }
 ]
