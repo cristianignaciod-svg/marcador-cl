@@ -305,9 +305,9 @@
       "ongoing": true,
       "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "39‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "38:30",
+       "long": "48:00",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -376,7 +376,7 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
@@ -388,12 +388,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "39‎’‎",
-       "shortKey": "",
-       "long": "38:29",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -575,9 +575,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "8‎’‎",
+       "short": "18‎’‎",
        "shortKey": "",
-       "long": "7:50",
+       "long": "17:23",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -824,8 +824,7 @@
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:29",
-       "secondHalfStarted": "20.12.2026 18:33:50"
+       "firstHalfStarted": "20.12.2026 17:31:29"
       },
       "periodLength": 45,
       "finished": false,
@@ -834,12 +833,12 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "50:00",
+       "long": "47:03",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -865,8 +864,7 @@
       "utcTime": "2026-12-20T16:30:00.000Z",
       "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:55",
-       "secondHalfStarted": "20.12.2026 18:37:48"
+       "firstHalfStarted": "20.12.2026 17:31:55"
       },
       "periodLength": 45,
       "finished": false,
@@ -877,10 +875,10 @@
       "liveTime": {
        "short": "47‎’‎",
        "shortKey": "",
-       "long": "46:02",
+       "long": "46:37",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -900,27 +898,26 @@
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 5
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:55",
-       "secondHalfStarted": "20.12.2026 18:36:32"
+       "firstHalfStarted": "20.12.2026 17:31:55"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 5",
+      "scoreStr": "0 - 4",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "47:18",
+       "long": "46:37",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -945,8 +942,7 @@
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:31:29",
-       "secondHalfStarted": "20.12.2026 18:35:37"
+       "firstHalfStarted": "20.12.2026 17:31:29"
       },
       "periodLength": 45,
       "finished": false,
@@ -955,12 +951,12 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "48‎’‎",
        "shortKey": "",
-       "long": "48:13",
+       "long": "47:03",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -985,8 +981,7 @@
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 17:32:22",
-       "secondHalfStarted": "20.12.2026 18:36:38"
+       "firstHalfStarted": "20.12.2026 17:32:22"
       },
       "periodLength": 45,
       "finished": false,
@@ -995,12 +990,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "47‎’‎",
        "shortKey": "",
-       "long": "47:12",
+       "long": "46:10",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
