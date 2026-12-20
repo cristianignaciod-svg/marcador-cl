@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Rayo: ESPN 18 pts/16 PJ, FotMob 18 pts/17 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -4170,7 +4171,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Bolonia: ESPN 22 pts/15 PJ, FotMob 22 pts/16 PJ"
+   "pendiente": "Bolonia: ESPN 22 pts/15 PJ, FotMob 25 pts/16 PJ"
   }
  },
  "orden": [
