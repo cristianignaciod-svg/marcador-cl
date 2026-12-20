@@ -1,1 +1,88 @@
-[]
+[
+ {
+  "id": "ita1-fiorentina-bolonia",
+  "liga": "ita.1",
+  "fase": "",
+  "fecha": "2026-12-20",
+  "local": "Fiorentina",
+  "visita": "Bolonia",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "12'",
+    "jugador": "Mateo Pellegrino",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Matteo Darmian",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "66'",
+    "jugador": "Roberto Piccoli",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Jens Odgaard",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "19'",
+    "jugador": "Radu Dragusin",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "34'",
+    "jugador": "Oussama El Azzouzi",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "37'",
+    "jugador": "Viery",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "41'",
+    "jugador": "Nadir Zortea",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Christ Inao Oulaï",
+    "lado": "local",
+    "tipo": "doble"
+   },
+   {
+    "min": "59'",
+    "jugador": "Matteo Darmian",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "79'",
+    "jugador": "Juan Miranda",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
