@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Atlético: ESPN 35 pts/17 PJ, FotMob 36 pts/18 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1514,7 +1515,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "SC Freiburg: ESPN 27 pts/13 PJ, FotMob 30 pts/14 PJ"
+   "pendiente": "SC Freiburg: ESPN 27 pts/13 PJ, FotMob 28 pts/14 PJ"
   },
   "fra.1": {
    "nombre": "Ligue 1",
