@@ -57,7 +57,7 @@
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "id": 9906,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-20T15:15:00.000Z",
@@ -69,12 +69,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "44‎’‎",
-       "shortKey": "",
-       "long": "43:06",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -228,19 +228,16 @@
        "secondHalfStarted": "20.12.2026 16:09:08"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 1",
-      "liveTime": {
-       "short": "95‎’‎",
-       "shortKey": "",
-       "long": "94:18",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -345,9 +342,9 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "69‎’‎",
+       "short": "78‎’‎",
        "shortKey": "",
-       "long": "68:10",
+       "long": "77:54",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
