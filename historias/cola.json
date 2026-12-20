@@ -4769,9 +4769,9 @@
   ],
   "titulo": "Arsenal 3–2 Man. United",
   "liga": "eng.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:57:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaliReSBSzkxVqZJW-Uho57\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:08:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFHSoxmkCsHFEhcmdeB-kQt\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4782,9 +4782,9 @@
   ],
   "titulo": "1. FC Union Berlin 1–5 TSG Hoffenheim",
   "liga": "ger.1",
-  "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:57:42 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AIkba7drevxrdFbl2d244AE\"}}",
-  "intentos": 2
+  "enviado": "error",
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:08:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQZfxeswG5ADllXUyutLqOs\"}}",
+  "intentos": 3
  },
  {
   "tipo": "historia",
@@ -4796,8 +4796,8 @@
   "titulo": "Riviera 0–6 AS Mónaco",
   "liga": "fra.coupe_de_france",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:57:47 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A74s438BBfWECh4T120rFYp\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:08:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AiK_oRb0blV69FX5-7t7vlD\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4809,8 +4809,8 @@
   "titulo": "US Marseille Endoume 1–0 Bourg-Péronnas",
   "liga": "fra.coupe_de_france",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:57:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALjVqQaJ3A2tlZTmSGjuIrO\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:08:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6ye0Hev5NKJSVUJ-MzTeLo\"}}",
+  "intentos": 2
  },
  {
   "tipo": "historia",
@@ -4821,6 +4821,8 @@
   ],
   "titulo": "Génova 0–2 Udinese",
   "liga": "ita.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 11:08:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZ8tzSUzR-I_A7peoVcEL9Y\"}}",
+  "intentos": 1
  }
 ]
