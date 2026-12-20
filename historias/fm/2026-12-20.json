@@ -66,16 +66,19 @@
        "secondHalfStarted": "20.12.2026 17:19:04"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "0 - 2",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "85‎’‎",
+       "shortKey": "",
+       "long": "84:47",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 87
@@ -285,7 +288,7 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Manchester United",
@@ -303,11 +306,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "29‎’‎",
        "shortKey": "",
-       "long": "48:00",
+       "long": "28:42",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -376,7 +379,7 @@
       "name": "Hoffenheim",
       "shortName": "Hoffenheim",
       "id": 8226,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
@@ -388,12 +391,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "29‎’‎",
+       "shortKey": "",
+       "long": "28:40",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -554,35 +557,22 @@
      "home": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233,
-      "score": 0
+      "id": 10233
      },
      "away": {
       "name": "Udinese",
       "shortName": "Udinese",
-      "id": 8600,
-      "score": 0
+      "id": 8600
      },
      "status": {
       "utcTime": "2026-12-20T17:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 18:00:50"
+       "firstHalfStarted": "20.12.2026 18:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "18‎’‎",
-       "shortKey": "",
-       "long": "17:23",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 55
     },
@@ -813,13 +803,13 @@
       "name": "Bressuire",
       "shortName": "Bressuire",
       "id": 293303,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Genets Anglet",
       "shortName": "Genets Anglet",
       "id": 2513,
-      "score": 2
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
@@ -831,11 +821,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "28‎’‎",
        "shortKey": "",
-       "long": "47:03",
+       "long": "27:24",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -862,7 +852,6 @@
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
-      "numberOfAwayRedCards": 1,
       "halfs": {
        "firstHalfStarted": "20.12.2026 17:31:55"
       },
@@ -873,9 +862,9 @@
       "ongoing": true,
       "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "46:37",
+       "long": "26:58",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -898,7 +887,7 @@
       "name": "Monaco",
       "shortName": "Monaco",
       "id": 9829,
-      "score": 4
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-20T16:30:00.000Z",
@@ -910,11 +899,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 4",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "46:37",
+       "long": "26:58",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -931,7 +920,7 @@
       "name": "St Omer",
       "shortName": "St Omer",
       "id": 1656,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Racing Besançon",
@@ -949,11 +938,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "28‎’‎",
        "shortKey": "",
-       "long": "47:03",
+       "long": "27:24",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -990,9 +979,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "47‎’‎",
+       "short": "27‎’‎",
        "shortKey": "",
-       "long": "46:10",
+       "long": "26:31",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
