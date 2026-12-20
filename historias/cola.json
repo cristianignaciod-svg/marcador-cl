@@ -4808,7 +4808,9 @@
   ],
   "titulo": "Arsenal 3–2 Man. United",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:47:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AeeqHH9y-xWvFyyBX-wZji8\"}}",
+  "intentos": 1
  },
  {
   "tipo": "historia",
@@ -4819,6 +4821,8 @@
   ],
   "titulo": "1. FC Union Berlin 1–5 TSG Hoffenheim",
   "liga": "ger.1",
-  "enviado": false
+  "enviado": false,
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Sunday, 20-Dec-26 10:47:43 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AP4zw3JwtSuQ2xbAPWnNlHr\"}}",
+  "intentos": 1
  }
 ]
