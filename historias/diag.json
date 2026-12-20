@@ -53,13 +53,13 @@
  },
  "canales": {
   "redgol": 0,
-  "fotmob": 26,
+  "fotmob": 25,
   "conflictos": [
    "River Plate-Belgrano: Señal de cable: La Tercera, Prensafútbol, FotMob y Fútbol en Vivo Chile dicen ESPN, ESPN.cl dice ESPN Premium. Se publica solo Disney+ Premium, donde coinciden las fuentes"
   ]
  },
  "tablas_web": {
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
-  "bra.1": "falta una de las dos fuentes"
+  "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
  }
 }
