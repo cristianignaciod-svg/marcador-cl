@@ -169,27 +169,25 @@
       "name": "Real Madrid",
       "shortName": "Real Madrid",
       "id": 8633,
-      "score": 1
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-20T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 21:00:36"
+       "firstHalfStarted": "20.12.2026 21:00:36",
+       "secondHalfStarted": "20.12.2026 22:03:41"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "44‎’‎",
-       "shortKey": "",
-       "long": "43:01",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 3",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 87
@@ -635,7 +633,7 @@
       "name": "Atalanta",
       "shortName": "Atalanta",
       "id": 8524,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Napoli",
@@ -646,22 +644,20 @@
      "status": {
       "utcTime": "2026-12-20T19:45:00.000Z",
       "halfs": {
-       "firstHalfStarted": "20.12.2026 20:45:10"
+       "firstHalfStarted": "20.12.2026 20:45:10",
+       "secondHalfStarted": "20.12.2026 21:50:35"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 2",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55
