@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932937",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/gerdfb_pokal-vfb-stuttgart-dynamo-dresden.png"
-  ],
-  "titulo": "VfB Stuttgart 2–1 Dynamo Dresden",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18362445151217746",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.dfb_pokal:401932935",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4819,5 +4806,92 @@
   "enviado": false,
   "texto": "¡Fecha cargadita en la Premier! 🔥 Arsenal le ganó un partidazo 3-2 al Man. United y Chelsea se cayó en casa 0-2 ante Aston Villa.\nNewcastle fue a golear 4-1 a Brentford y Brighton le metió cuatro a Ipswich (4-0).\nLiverpool y Man. City cumplieron con sendos 2-1 ante Tottenham y Hull City.\n¿Cuál fue para ustedes el resultado de la fecha? 👇\n\n#MarcadorCL #Futbol #PremierLeague #EPL #FutbolInglés",
   "avisado": true
+ },
+ {
+  "tipo": "resumen",
+  "clave": "esp.1:2026-12-19",
+  "creado": "2026-12-21T20:16:24-03:00",
+  "archivos": [
+   "historias/img/2026-12-21/esp1-20261219-1.png",
+   "historias/img/2026-12-21/esp1-20261219-2.png"
+  ],
+  "titulo": "esp.1 19 al 21 de diciembre",
+  "liga": "esp.1",
+  "fase": "",
+  "rango": "19 al 21 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 19",
+    "local": "Sevilla",
+    "visita": "Racing",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Valencia",
+    "visita": "Espanyol",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Osasuna",
+    "visita": "Villarreal",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Barcelona",
+    "visita": "Real Sociedad",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Rayo",
+    "visita": "Málaga",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Celta",
+    "visita": "Atlético",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Alavés",
+    "visita": "Elche",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Getafe",
+    "visita": "Levante",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Deportivo",
+    "visita": "Real Madrid",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "dia": "Lun 21",
+    "local": "Athletic",
+    "visita": "Betis",
+    "gl": 2,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
