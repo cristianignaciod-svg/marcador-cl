@@ -1,119 +1,24 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "fuentes": [
-  "https://www.futbolenvivochile.com/",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-domingo-20-de-diciembre-2026/",
-  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-el-arsenal-versus-manchester-united-por-la-premier/2026-12-19/213518.html",
-  "https://www.prensafutbol.cl/arsenal-vs-man-united-hora-los-xi-donde-ver/",
-  "https://www.prensafutbol.cl/la-coruna-real-madrid-hora-ver-tv-la-liga/",
-  "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-domingo-20-de-diciembre-del-2026-agenda-tv-canales-y-como-ver-futbol-en-vivo-online-noticia/",
-  "https://www.fotmob.com/tv-guide/cl",
-  "https://agenda.redgol.cl/tv/schedule/agenda-principal/widget/",
-  "https://www.latercera.com/servicios/noticia/donde-y-a-qupe-hora-ver-a-deportivo-vs-real-madrid-en-tv-y-streaming/",
-  "https://bolavip.com/bundesliga/donde-ver-en-vivo-freiburg-vs-stuttgart-por-la-jornada-14-de-la-bundesliga-tv-y-streaming-online",
-  "https://bolavip.com/laliga/donde-ver-en-vivo-alaves-vs-elche-por-la-jornada-17-de-la-laliga-tv-y-streaming-online"
+  "https://www.espn.cl/futbol/inglaterra/nota/_/id/17648714/chelsea-vs-aston-villa-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-lunes-21-de-diciembre-2026/",
+  "https://www.prensafutbol.cl/chelsea-vs-aston-villa-pronostico-apuestas-premier-league-21-12-2026/",
+  "https://www.alairelibre.cl/futbol/athletic-vs-betis-horario-donde-ver-laliga-2026/",
+  "https://radiolasenal.cl/cuando-y-donde-ver-al-betis-de-pellegrini-contra-athletic-de-bilbao-en-la-liga/",
+  "https://www.prensafutbol.cl/betis-de-manuel-pellegrini-cierra-la-fecha-17/"
  ],
  "partidos": [
   {
-   "local": "Rayo Vallecano",
-   "visita": "Málaga",
-   "tv": "ESPN 2 · Disney+ Premium",
+   "local": "Chelsea",
+   "visita": "Aston Villa",
+   "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   },
   {
-   "local": "Celta Vigo",
-   "visita": "Atlético Madrid",
-   "tv": "ESPN 2 · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Alavés",
-   "visita": "Elche",
-   "tv": "ESPN 3 · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Getafe",
-   "visita": "Levante",
+   "local": "Athletic Club",
+   "visita": "Real Betis",
    "tv": "DSports · DGO",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Deportivo La Coruña",
-   "visita": "Real Madrid",
-   "tv": "DSports · DGO",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Brighton",
-   "visita": "Ipswich Town",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Nottingham Forest",
-   "visita": "Everton",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Sunderland",
-   "visita": "Crystal Palace",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Arsenal",
-   "visita": "Manchester United",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Freiburg",
-   "visita": "Stuttgart",
-   "tv": "ESPN Premium · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Union Berlin",
-   "visita": "Hoffenheim",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Schalke 04",
-   "visita": "Borussia Mönchengladbach",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Fiorentina",
-   "visita": "Bologna",
-   "tv": "ESPN · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Torino",
-   "visita": "Cagliari",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Venezia",
-   "visita": "Monza",
-   "tv": "ESPN 3 · Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Genoa",
-   "visita": "Udinese",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Atalanta",
-   "visita": "Napoli",
-   "tv": "ESPN 3 · Disney+ Premium",
    "verificado": "2_fuentes"
   }
  ],
