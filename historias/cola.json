@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936397",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/espcopa_del_rey-gimnastica-torrelavega-alaves.png"
-  ],
-  "titulo": "Gimnástica Torrelavega 0–2 Alavés",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "18025899992949162",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936399",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/espcopa_del_rey-numancia-athletic.png"
-  ],
-  "titulo": "Numancia 0–2 Athletic",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "18205066057387349",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.dfb_pokal:401932919",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4743,5 +4717,27 @@
   "enviado": "error",
   "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Monday, 21-Dec-26 04:49:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUGconBD_8uHWV341XMU_GL\"}}",
   "intentos": 3
+ },
+ {
+  "tipo": "historia",
+  "clave": "esp.1:401882765",
+  "creado": "2026-12-21T19:36:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-21/esp1-athletic-betis.png"
+  ],
+  "titulo": "Athletic 2–1 Betis",
+  "liga": "esp.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879202",
+  "creado": "2026-12-21T19:36:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-21/eng1-chelsea-aston-villa.png"
+  ],
+  "titulo": "Chelsea 0–2 Aston Villa",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

@@ -1,1 +1,135 @@
-[]
+[
+ {
+  "id": "esp1-athletic-betis",
+  "liga": "esp.1",
+  "fase": "",
+  "fecha": "2026-12-21",
+  "local": "Athletic",
+  "visita": "Betis",
+  "gl": 2,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "10'",
+    "jugador": "Nelson Deossa",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "49'",
+    "jugador": "Robert Navarro",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "66'",
+    "jugador": "Nico Williams",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "44'",
+    "jugador": "Iñaki Williams",
+    "lado": "local",
+    "tipo": "roja"
+   },
+   {
+    "min": "45+4'",
+    "jugador": "Aymeric Laporte",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "51'",
+    "jugador": "Junior Firpo",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Natan",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Nelson Deossa",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-chelsea-aston-villa",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-21",
+  "local": "Chelsea",
+  "visita": "Aston Villa",
+  "gl": 0,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "9'",
+    "jugador": "Alysson",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "Alysson",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "21'",
+    "jugador": "John McGinn",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "36'",
+    "jugador": "Levi Colwill",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "36'",
+    "jugador": "Zion Suzuki",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "55'",
+    "jugador": "João Gomes",
+    "lado": "visita",
+    "tipo": "doble"
+   },
+   {
+    "min": "68'",
+    "jugador": "Alysson",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Valentín Barco",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
