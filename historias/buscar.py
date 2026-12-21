@@ -168,18 +168,124 @@ def escudo_copa(liga, team):
     if escudo(liga, n):
         return
     url = team.get("logo") or ((team.get("logos") or [{}])[0]).get("href")
-    if not url:
-        return
-    try:
-        req = urllib.request.Request(url, headers=UA)
-        with urllib.request.urlopen(req, timeout=12) as r:
-            img = r.read()
-    except Exception:
-        return
+    img = b""
+    if url:
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=12) as r:
+                img = r.read()
+        except Exception:
+            img = b""
     if img.startswith(b"\x89PNG"):
         d = os.path.join(BASE, "escudos", "copas-extra")
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, slug(n) + ".png"), "wb").write(img)
+        return
+    escudo_web(liga, n)  # ESPN no lo tiene: se busca en internet
+
+
+# ---- búsqueda de escudos en internet (TheSportsDB y Wikipedia) cuando ESPN no tiene el del club ----
+PAIS_LIGA = {"esp": ("Spain", "es"), "fra": ("France", "fr"), "eng": ("England", "en"), "ger": ("Germany", "de"),
+             "ita": ("Italy", "it"), "arg": ("Argentina", "es"), "bra": ("Brazil", "pt"), "chi": ("Chile", "es")}
+UA_WIKI = {"User-Agent": "MarcadorCL/1.0 (https://github.com/cristianignaciod-svg/marcador-cl)"}
+FUTBOL = re.compile(r"f[uú]tbol|football|soccer|fu(ss|ß)ball|calcio|futebol|footballeur|club de foot", re.I)
+
+
+def _nucleo_igual(a, b):
+    """La palabra que identifica al club tiene que coincidir (misma regla que render.escudo)."""
+    from render import GENERICOS, norm
+    da = {t for t in norm(a).split() if t not in GENERICOS and len(t) > 1}
+    db = {t for t in norm(b).split() if t not in GENERICOS and len(t) > 1}
+    if not da or not db:
+        return False
+    def pref(x, y):  # "bayonne" ~ "bayonnais": raíz común larga
+        k = len(os.path.commonprefix([x, y]))
+        return k >= 6 and k >= 0.75 * min(len(x), len(y))
+    return any(x == y or (min(len(x), len(y)) >= 4 and (x.startswith(y) or y.startswith(x))) or pref(x, y)
+               for x in da for y in db)
+
+
+def _bajar_png(url, headers):
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        img = r.read()
+    return img if img.startswith(b"\x89PNG") and len(img) > 1500 else None
+
+
+def _escudo_sportsdb(n, pais):
+    import time
+    time.sleep(3)  # límite de la API gratuita
+    data = get(f"https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t={urllib.parse.quote(n)}")
+    for t in (data or {}).get("teams") or []:
+        if t.get("strSport") != "Soccer" or (pais and t.get("strCountry") not in (pais, None, "")):
+            continue
+        nombres = [t.get("strTeam") or ""] + (t.get("strTeamAlternate") or "").split(",")
+        if any(_nucleo_igual(n, x) for x in nombres if x.strip()):
+            url = t.get("strBadge") or t.get("strTeamBadge")
+            if url:
+                img = _bajar_png(url, UA_WEB)
+                if img:
+                    return img, url, f"TheSportsDB: {t.get('strTeam')}"
+    return None
+
+
+def _escudo_wikipedia(n, lang):
+    q = urllib.parse.quote(f"{n} club fútbol" if lang in ("es", "pt") else f"{n} football club")
+    req = urllib.request.Request(f"https://{lang}.wikipedia.org/w/api.php?action=query&list=search&format=json"
+                                 f"&srlimit=5&srsearch={q}", headers=UA_WIKI)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        res = json.load(r).get("query", {}).get("search", [])
+    for it in res:
+        titulo = it.get("title", "")
+        if not _nucleo_igual(n, titulo):
+            continue
+        req = urllib.request.Request(f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/"
+                                     f"{urllib.parse.quote(titulo.replace(' ', '_'))}", headers=UA_WIKI)
+        with urllib.request.urlopen(req, timeout=20) as r:
+            sm = json.load(r)
+        texto = f"{sm.get('description', '')} {sm.get('extract', '')}"
+        orig = (sm.get("originalimage") or {}).get("source", "")
+        thumb = (sm.get("thumbnail") or {}).get("source", "")
+        # solo escudos: el club tiene que ser de fútbol y la imagen un dibujo (svg/png), no una foto (jpg)
+        if not FUTBOL.search(texto) or not orig or orig.lower().endswith((".jpg", ".jpeg")):
+            continue
+        url = re.sub(r"/\d+px-", "/400px-", thumb) if thumb else orig
+        img = _bajar_png(url, UA_WIKI)
+        if img:
+            return img, url, f"Wikipedia ({lang}): {titulo}"
+    return None
+
+
+def escudo_web(liga, n):
+    """Navega por TheSportsDB y Wikipedia buscando el escudo del club. Guarda el hallazgo en escudos_web.json
+    (con la fuente) para poder revisarlo. Si no hay coincidencia segura, no guarda nada (salen iniciales)."""
+    reg = cargar("escudos_web.json", {})
+    s = slug(n)
+    if reg.get(s, {}).get("intento", "") > (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat():
+        return False  # se buscó hace poco y no se encontró
+    pais, lang = PAIS_LIGA.get(liga.split(".")[0], (None, "en"))
+    hallazgo = None
+    for fn, arg in ((_escudo_sportsdb, pais), (_escudo_wikipedia, lang), (_escudo_wikipedia, "en")):
+        try:
+            hallazgo = fn(n, arg)
+        except Exception as ex:
+            DIAG.setdefault("escudo_web_error", []).append(f"{n}: {str(ex)[:80]}")
+        if hallazgo:
+            break
+    ahora = dt.datetime.now(dt.timezone.utc).isoformat()
+    if not hallazgo:
+        reg[s] = {"nombre": n, "liga": liga, "intento": ahora}
+        guardar("escudos_web.json", reg)
+        DIAG.setdefault("sin_escudo_web", []).append(f"{liga}: {n}")
+        return False
+    img, url, fuente = hallazgo
+    d = os.path.join(BASE, "escudos", "copas-extra")
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, s + ".png"), "wb").write(img)
+    reg[s] = {"nombre": n, "liga": liga, "fuente": fuente, "url": url, "fecha": ahora}
+    guardar("escudos_web.json", reg)
+    DIAG.setdefault("escudo_web", []).append(f"{n} ← {fuente}")
+    return True
 
 
 def _amistoso_conmebol(ev):
@@ -1566,6 +1672,13 @@ def main():
         os.makedirs(os.path.join(BASE, "debug"), exist_ok=True)
         guardar("debug/slugs.json", out)
         os.remove(os.path.join(BASE, "probar_slugs"))
+    if os.path.exists(os.path.join(BASE, "buscar_escudos.json")):
+        # búsqueda puntual de escudos faltantes: [[liga, nombre], ...]
+        for liga_, n_ in cargar("buscar_escudos.json", []):
+            from render import escudo as _esc
+            if not _esc(liga_, n_):
+                escudo_web(liga_, n_)
+        os.remove(os.path.join(BASE, "buscar_escudos.json"))
     if os.path.exists(os.path.join(BASE, "probar_formaciones")):
         # muestra cruda de alineaciones (ESPN summary + FotMob matchDetails) para diseñar la vista de formaciones
         out = {}
