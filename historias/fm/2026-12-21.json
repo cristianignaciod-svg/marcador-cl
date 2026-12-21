@@ -52,8 +52,11 @@
       "id": 10252
      },
      "status": {
-      "utcTime": "2026-12-21T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-21T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "21.12.2026 21:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
