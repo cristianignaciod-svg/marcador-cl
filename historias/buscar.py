@@ -10,7 +10,7 @@ Escribe:
   historias/publicados.json  -> claves ya procesadas (para no repetir)
   historias/resumenes.json   -> fechas completas ya procesadas
 """
-import datetime as dt
+import io, datetime as dt
 import json
 import os
 import re
@@ -209,7 +209,23 @@ def _bajar_png(url, headers):
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as r:
         img = r.read()
-    return img if img.startswith(b"\x89PNG") and len(img) > 1500 else None
+    if not (img.startswith(b"\x89PNG") and len(img) > 1500):
+        return None
+    try:  # descarta logos casi blancos (se pierden sobre el círculo claro de la historia)
+        from PIL import Image
+        im = Image.open(io.BytesIO(img)).convert("RGBA")
+        im.thumbnail((128, 128))
+        vis = [p[:3] for p in im.getdata() if p[3] > 128]
+        if len(vis) < 300:
+            return None
+        lum = sum(0.3 * r + 0.59 * g + 0.11 * b for r, g, b in vis) / len(vis)
+        if lum > 225:
+            return None
+    except ImportError:
+        pass
+    except Exception:
+        return None
+    return img
 
 
 def _escudo_sportsdb(n, pais):

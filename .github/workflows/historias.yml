@@ -37,7 +37,9 @@ jobs:
         env:
           DEBUG_FM_ID: ${{ github.event.inputs.debug_fm }}
           DEBUG_TABLA: ${{ github.event.inputs.debug_tabla }}
-        run: python3 historias/buscar.py
+        run: |
+          pip install -q pillow || true
+          python3 historias/buscar.py
 
       - name: Revisar si hay imágenes por generar
         id: hay
