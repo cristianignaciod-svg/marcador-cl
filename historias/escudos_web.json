@@ -68,5 +68,12 @@
   "fuente": "TheSportsDB: Reipertswiller",
   "url": "https://r2.thesportsdb.com/images/media/team/badge/4kijdi1793485166.png",
   "fecha": "2026-12-21T21:28:24.260951+00:00"
+ },
+ "stade-bordelais": {
+  "nombre": "Stade Bordelais",
+  "liga": "fra.coupe_de_france",
+  "fuente": "Wikipedia (fr): Stade bordelais (football)",
+  "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/5/51/Logo_Stade_Bordelais_Football_2018.svg/langfr-330px-Logo_Stade_Bordelais_Football_2018.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fecha": "2026-12-21T21:38:01.059936+00:00"
  }
 }

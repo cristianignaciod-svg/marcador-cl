@@ -7,7 +7,7 @@
    "401882766 STATUS_FULL_TIME 2026-12-20T17:30Z",
    "401882761 STATUS_FULL_TIME 2026-12-20T17:30Z",
    "401882763 STATUS_FULL_TIME 2026-12-20T20:00Z",
-   "401882765 STATUS_HALFTIME 2026-12-21T20:00Z"
+   "401882765 STATUS_SECOND_HALF 2026-12-21T20:00Z"
   ],
   "eng.1": [
    "401878739 STATUS_FULL_TIME 2026-12-20T14:00Z",
@@ -40,17 +40,7 @@
   ]
  },
  "escudo_web": [
-  "CE Europa ← TheSportsDB: CE Europa",
-  "Zamora CF ← TheSportsDB: Zamora",
-  "Antequera CF ← TheSportsDB: Antequera",
-  "Reus FC Reddis ← TheSportsDB: Reus FC Reddis",
-  "Arosa ← TheSportsDB: Arosa",
-  "Sant Andreu ← TheSportsDB: Sant Andreu",
-  "Real Ávila ← TheSportsDB: Real Ávila",
-  "Bayonne ← Wikipedia (fr): Aviron bayonnais Football Club",
-  "Oberlauterbach ← TheSportsDB: Oberlauterbach-Eberbach",
-  "Stade Bordelais ← TheSportsDB: Stade Bordelais",
-  "Reipertswiller ← TheSportsDB: Reipertswiller"
+  "Stade Bordelais ← Wikipedia (fr): Stade bordelais (football)"
  ],
  "canales": {
   "redgol": 0,
