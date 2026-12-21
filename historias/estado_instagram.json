@@ -1,4 +1,13 @@
 {
- "ok": false,
- "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Monday, 21-Dec-26 04:49:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ap72EeLfpKP3KVDOZbsloL7\"}}"
+ "ok": true,
+ "usuario": "marcador_cl",
+ "tipo": "BUSINESS",
+ "id_coincide": true,
+ "cupo": {
+  "quota_usage": 0,
+  "config": {
+   "quota_total": 50,
+   "quota_duration": 86400
+  }
+ }
 }
