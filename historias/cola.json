@@ -4741,7 +4741,7 @@
   "titulo": "Hoy se juega (2 partidos)",
   "liga": "agenda",
   "enviado": false,
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Monday, 21-Dec-26 04:29:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgAjuTgqac97V5WNGt_wQFt\"}}",
-  "intentos": 1
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 14:42:07 PST. The current time is Monday, 21-Dec-26 04:39:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Awwsyp2-IxQPBI5-YGLjDHE\"}}",
+  "intentos": 2
  }
 ]
