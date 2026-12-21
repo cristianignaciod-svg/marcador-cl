@@ -603,8 +603,8 @@
    "ccode": "FRA",
    "matches": [
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839080,
      "home": {
       "name": "Castanet US",
@@ -636,8 +636,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839100,
      "home": {
       "name": "Lyon",
@@ -669,8 +669,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839105,
      "home": {
       "name": "Paris FC",
@@ -702,8 +702,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839090,
      "home": {
       "name": "Sablé FC",
@@ -735,8 +735,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839103,
      "home": {
       "name": "Valenciennes",
@@ -768,8 +768,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839088,
      "home": {
       "name": "Bressuire",
@@ -801,8 +801,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839093,
      "home": {
       "name": "FC Fleury 91",
@@ -835,8 +835,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839076,
      "home": {
       "name": "Riviera",
@@ -868,8 +868,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839098,
      "home": {
       "name": "St Omer",
@@ -901,8 +901,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839075,
      "home": {
       "name": "US Marseille Endoume Catalans",
@@ -934,8 +934,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839096,
      "home": {
       "name": "Lens",

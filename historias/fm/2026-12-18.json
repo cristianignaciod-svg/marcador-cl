@@ -122,8 +122,8 @@
    "ccode": "FRA",
    "matches": [
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839081,
      "home": {
       "name": "Nice",
@@ -155,8 +155,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839084,
      "home": {
       "name": "Nîmes",
@@ -188,8 +188,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839099,
      "home": {
       "name": "Reims",
@@ -221,8 +221,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839089,
      "home": {
       "name": "Aviron Bayonnais FC",
@@ -254,8 +254,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839087,
      "home": {
       "name": "Clermont Foot",
@@ -287,8 +287,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839092,
      "home": {
       "name": "Stade Bordelais",
@@ -320,8 +320,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839104,
      "home": {
       "name": "US Oberlauterbach/Eberbach",
@@ -353,8 +353,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839091,
      "home": {
       "name": "Versailles",
@@ -386,8 +386,8 @@
      "leagueId": 134
     },
     {
-     "round": "32nd Finals",
-     "roundName": 32,
+     "round": "1/32",
+     "roundName": 1,
      "id": 6839083,
      "home": {
       "name": "CA Pontarlier",
