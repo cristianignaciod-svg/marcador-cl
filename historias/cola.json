@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932919",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/gerdfb_pokal-holstein-kiel-fc-cologne.png"
-  ],
-  "titulo": "Holstein Kiel 5–2 FC Cologne",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18459906328127605",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.dfb_pokal:401932937",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4743,5 +4730,92 @@
   "enviado": true,
   "ig_id": "18202203148389026",
   "publicado": "2026-12-21T22:37:01+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-12-19",
+  "creado": "2026-12-21T19:47:11-03:00",
+  "archivos": [
+   "historias/img/2026-12-21/eng1-20261219-1.png",
+   "historias/img/2026-12-21/eng1-20261219-2.png"
+  ],
+  "titulo": "eng.1 19 al 21 de diciembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "19 al 21 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 19",
+    "local": "Brentford",
+    "visita": "Newcastle",
+    "gl": 1,
+    "gv": 4
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Bournemouth",
+    "visita": "Coventry",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Leeds",
+    "visita": "Fulham",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Man. City",
+    "visita": "Hull City",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Liverpool",
+    "visita": "Tottenham",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Brighton",
+    "visita": "Ipswich",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Nottingham F.",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Sunderland",
+    "visita": "Crystal Palace",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Arsenal",
+    "visita": "Man. United",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "dia": "Lun 21",
+    "local": "Chelsea",
+    "visita": "Aston Villa",
+    "gl": 0,
+    "gv": 2
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
