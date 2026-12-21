@@ -1,1 +1,31 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-21",
+  "fecha": "2026-12-21",
+  "grupos": [
+   {
+    "liga": "esp.1",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Athletic",
+      "visita": "Betis",
+      "tv": "DSports · DGO"
+     }
+    ]
+   },
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "17:00",
+      "local": "Chelsea",
+      "visita": "Aston Villa",
+      "tv": "Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
