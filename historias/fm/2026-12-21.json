@@ -14,7 +14,7 @@
       "name": "Athletic Club",
       "shortName": "Athletic Club",
       "id": 8315,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Real Betis",
@@ -26,21 +26,22 @@
       "utcTime": "2026-12-21T20:00:00.000Z",
       "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "21.12.2026 21:02:05"
+       "firstHalfStarted": "21.12.2026 21:02:05",
+       "secondHalfStarted": "21.12.2026 22:08:29"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "48‎’‎",
+       "short": "94‎’‎",
        "shortKey": "",
-       "long": "47:04",
+       "long": "93:54",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -72,8 +73,10 @@
      },
      "status": {
       "utcTime": "2026-12-21T20:00:00.000Z",
+      "numberOfAwayRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "21.12.2026 21:00:11"
+       "firstHalfStarted": "21.12.2026 21:00:11",
+       "secondHalfStarted": "21.12.2026 22:03:40"
       },
       "periodLength": 45,
       "finished": false,
@@ -82,12 +85,12 @@
       "ongoing": true,
       "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "99‎’‎",
+       "shortKey": "",
+       "long": "98:44",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
