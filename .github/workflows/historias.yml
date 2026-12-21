@@ -89,6 +89,21 @@ jobs:
             fi
           fi
           rm -f "$TOKEN_NUEVO_ARCHIVO"
+          # prueba única del permiso GH_PAT (sin tocar IG_TOKEN): guarda un secreto de prueba y lista los nombres
+          if [ -f historias/probar_pat ]; then
+            R="sin GH_PAT"
+            if [ -n "$GH_PAT" ]; then
+              if GH_TOKEN="$GH_PAT" gh secret set PRUEBA_PAT --repo "$GITHUB_REPOSITORY" --body "ok"; then R="ok"; else R="error al guardar"; fi
+              N=$(GH_TOKEN="$GH_PAT" gh secret list --repo "$GITHUB_REPOSITORY" --json name --jq '[.[].name]|join(",")' 2>&1 | head -c 300)
+            fi
+            mkdir -p "$RUNNER_TEMP/p" && printf '{"resultado": "%s", "secretos": "%s"}\n' "$R" "$N" > "$RUNNER_TEMP/p/pat.json"
+            for i in 1 2 3; do
+              git fetch -q origin main && git reset -q --hard origin/main
+              mkdir -p historias/debug && cp "$RUNNER_TEMP/p/pat.json" historias/debug/pat.json && git rm -q historias/probar_pat
+              git add historias/debug/pat.json && git commit -q -m "Prueba del permiso GH_PAT" && git push -q && break
+              sleep 5
+            done
+          fi
       - name: Publicar en Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
