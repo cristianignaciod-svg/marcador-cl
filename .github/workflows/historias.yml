@@ -67,6 +67,28 @@ jobs:
           git pull --rebase -q origin main
           git push
 
+      - name: Renovar token de Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          export TOKEN_NUEVO_ARCHIVO="$RUNNER_TEMP/ig_token_nuevo"
+          python3 historias/renovar_token.py || true
+          if [ -s "$TOKEN_NUEVO_ARCHIVO" ] && [ -n "$GH_PAT" ]; then
+            if GH_TOKEN="$GH_PAT" gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_NUEVO_ARCHIVO"; then
+              echo "IG_TOKEN actualizado en los secretos de GitHub"
+              cp historias/token_renovado.json "$RUNNER_TEMP/token_renovado.json"
+              for i in 1 2 3; do
+                git fetch -q origin main && git reset -q --hard origin/main
+                cp "$RUNNER_TEMP/token_renovado.json" historias/token_renovado.json
+                git add historias/token_renovado.json && git commit -q -m "Token de Instagram renovado automáticamente" && git push -q && break
+                sleep 5
+              done
+            else
+              echo "::warning::No se pudo guardar el token renovado (revisa el permiso de GH_PAT)"
+            fi
+          fi
+          rm -f "$TOKEN_NUEVO_ARCHIVO"
       - name: Publicar en Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
