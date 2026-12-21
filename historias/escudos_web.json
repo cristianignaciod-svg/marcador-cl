@@ -1,0 +1,79 @@
+{
+ "ce-europa": {
+  "nombre": "CE Europa",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: CE Europa",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/xdfie41784675774.png",
+  "fecha": "2026-12-21T21:27:49.502123+00:00"
+ },
+ "zamora-cf": {
+  "nombre": "Zamora CF",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Zamora",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/61dbsg1578737886.png",
+  "fecha": "2026-12-21T21:27:52.939677+00:00"
+ },
+ "antequera-cf": {
+  "nombre": "Antequera CF",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Antequera",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/f7brqy1721094011.png",
+  "fecha": "2026-12-21T21:27:56.334936+00:00"
+ },
+ "reus-fc-reddis": {
+  "nombre": "Reus FC Reddis",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Reus FC Reddis",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/ieqtyv1734390600.png",
+  "fecha": "2026-12-21T21:27:59.751599+00:00"
+ },
+ "arosa": {
+  "nombre": "Arosa",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Arosa",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/8uq1771697090245.png",
+  "fecha": "2026-12-21T21:28:03.169226+00:00"
+ },
+ "sant-andreu": {
+  "nombre": "Sant Andreu",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Sant Andreu",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/rbs1t11790546825.png",
+  "fecha": "2026-12-21T21:28:06.609449+00:00"
+ },
+ "real-avila": {
+  "nombre": "Real Ávila",
+  "liga": "esp.copa_del_rey",
+  "fuente": "TheSportsDB: Real Ávila",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/ymdv3f1730648785.png",
+  "fecha": "2026-12-21T21:28:10.051724+00:00"
+ },
+ "bayonne": {
+  "nombre": "Bayonne",
+  "liga": "fra.coupe_de_france",
+  "fuente": "Wikipedia (fr): Aviron bayonnais Football Club",
+  "url": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/48/ABFC-2026-logo.svg/langfr-330px-ABFC-2026-logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fecha": "2026-12-21T21:28:13.913985+00:00"
+ },
+ "oberlauterbach": {
+  "nombre": "Oberlauterbach",
+  "liga": "fra.coupe_de_france",
+  "fuente": "TheSportsDB: Oberlauterbach-Eberbach",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/3pegxm1793571054.png",
+  "fecha": "2026-12-21T21:28:17.301511+00:00"
+ },
+ "stade-bordelais": {
+  "nombre": "Stade Bordelais",
+  "liga": "fra.coupe_de_france",
+  "fuente": "TheSportsDB: Stade Bordelais",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/vjw8wb1654868081.png",
+  "fecha": "2026-12-21T21:28:20.758812+00:00"
+ },
+ "reipertswiller": {
+  "nombre": "Reipertswiller",
+  "liga": "fra.coupe_de_france",
+  "fuente": "TheSportsDB: Reipertswiller",
+  "url": "https://r2.thesportsdb.com/images/media/team/badge/4kijdi1793485166.png",
+  "fecha": "2026-12-21T21:28:24.260951+00:00"
+ }
+}
