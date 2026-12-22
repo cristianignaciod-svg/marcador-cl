@@ -1408,10 +1408,16 @@ def fotmob_dia(fecha):
 _RELLENO = {"de", "del", "la", "el", "fc", "cf", "cd", "sc", "afc", "club", "ca", "sd", "ud"}
 
 
+EXONIMOS = [("cologne", "koln"), ("munich", "munchen"), ("nuremberg", "nurnberg"),
+            ("hanover", "hannover"), ("mainz-05", "mainz")]
+
+
 def _parecido(a, b):
     """0 a 1: qué tan seguro es que a y b son el mismo club."""
     import difflib
     a, b = slug(a), slug(b)
+    for en, local in EXONIMOS:  # nombres en inglés de ESPN ("FC Cologne") vs. nombre local de FotMob ("1. FC Köln")
+        a, b = a.replace(en, local), b.replace(en, local)
     if not a or not b:
         return 0.0
     if a == b:
