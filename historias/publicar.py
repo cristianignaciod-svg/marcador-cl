@@ -133,7 +133,9 @@ def texto_resumen(item):
         t = tag(e)
         if t not in tags and len(tags) < 5:
             tags.append(t)
-    return "\n".join(lineas) + "\n\n" + " ".join(tags)
+    texto = "\n".join(lineas)
+    texto = re.sub(r"(?<![\w.])1\. (?=FC )", "", texto)  # "5 a 1. FC Union Berlin" se leía como fin de frase
+    return texto + "\n\n" + " ".join(tags)
 
 
 def publicar(item):
