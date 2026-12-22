@@ -25,7 +25,7 @@ sys.path.insert(0, BASE)
 from paises import iso_de, CONMEBOL  # noqa: E402
 CL = ZoneInfo("America/Santiago")
 ESPN = "https://site.web.api.espn.com/apis/site/v2/sports/soccer/"
-LIGAS_PRINCIPALES = ["chi.1", "esp.1", "eng.1", "uefa.champions", "uefa.europa",
+LIGAS_PRINCIPALES = ["chi.1", "esp.1", "eng.1", "ger.1", "uefa.champions", "uefa.europa",
                      "conmebol.libertadores", "conmebol.sudamericana", "uefa.nations", "fifa.friendly"]
 # Selecciones: Nations League completa; amistosos solo si juega una selección de CONMEBOL.
 SELECCIONES = {"uefa.nations", "fifa.friendly"}
@@ -39,7 +39,7 @@ COPAS = {  # código ESPN: ligas de primera del país (para reconocer a sus equi
     "ita.super_cup": ["ita.1"], "fra.coupe_de_france": ["fra.1"], "arg.copa": ["arg.1"],
     "bra.copa_do_brazil": ["bra.1"],
 }
-SOLO_HISTORIAS = ["ger.1", "ita.1", "fra.1", "arg.1"] + list(COPAS)
+SOLO_HISTORIAS = ["ita.1", "fra.1", "arg.1"] + list(COPAS)
 LIGAS = LIGAS_PRINCIPALES + SOLO_HISTORIAS
 UA = {"User-Agent": "Mozilla/5.0 (MarcadorCL)", "Accept": "application/json"}
 DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
