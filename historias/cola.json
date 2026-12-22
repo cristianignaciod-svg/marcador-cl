@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932935",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/gerdfb_pokal-bayern-hertha-berlin.png"
-  ],
-  "titulo": "Bayern 6–1 Hertha Berlin",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18159724213518406",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.dfb_pokal:401932915",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4901,5 +4888,85 @@
   "aprobado": true,
   "ig_id": "18170616646542453",
   "publicado": "2026-12-22T00:14:54+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "ger.1:2026-12-18",
+  "creado": "2026-12-21T21:54:36-03:00",
+  "archivos": [
+   "historias/img/2026-12-20/ger1-20261218-1.png",
+   "historias/img/2026-12-20/ger1-20261218-2.png"
+  ],
+  "titulo": "ger.1 18 al 20 de diciembre",
+  "liga": "ger.1",
+  "fase": "",
+  "rango": "18 al 20 de diciembre",
+  "partidos": [
+   {
+    "dia": "Vie 18",
+    "local": "Bayern",
+    "visita": "Werder Bremen",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Leverkusen",
+    "visita": "Eintracht",
+    "gl": 4,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "F. C. Augsburgo",
+    "visita": "SC Paderborn 07",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "Mainz",
+    "visita": "FC Cologne",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "SV Elversberg",
+    "visita": "Hamburg SV",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 19",
+    "local": "RB Leipzig",
+    "visita": "Borussia Dortmund",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 20",
+    "local": "SC Freiburg",
+    "visita": "VfB Stuttgart",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "dia": "Dom 20",
+    "local": "1. FC Union Berlin",
+    "visita": "TSG Hoffenheim",
+    "gl": 1,
+    "gv": 5
+   },
+   {
+    "dia": "Dom 20",
+    "local": "Schalke 04",
+    "visita": "Borussia Monchengladbach",
+    "gl": 2,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
