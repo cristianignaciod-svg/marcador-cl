@@ -4803,10 +4803,12 @@
    }
   ],
   "sin_tabla": false,
-  "enviado": false,
+  "enviado": true,
   "texto": "¡Fecha cargadita en la Premier! 🔥 Arsenal le ganó un partidazo 3-2 al Man. United y Chelsea se cayó en casa 0-2 ante Aston Villa.\nNewcastle fue a golear 4-1 a Brentford y Brighton le metió cuatro a Ipswich (4-0).\nLiverpool y Man. City cumplieron con sendos 2-1 ante Tottenham y Hull City.\n¿Cuál fue para ustedes el resultado de la fecha? 👇\n\n#MarcadorCL #Futbol #PremierLeague #EPL #FutbolInglés",
   "avisado": true,
-  "aprobado": true
+  "aprobado": true,
+  "ig_id": "18444032752146210",
+  "publicado": "2026-12-22T00:14:54+00:00"
  },
  {
   "tipo": "resumen",
@@ -4893,9 +4895,11 @@
    }
   ],
   "sin_tabla": false,
-  "enviado": false,
+  "enviado": true,
   "texto": "¡Fecha a puro golazo en LaLiga! 🔥 Sevilla le pasó por encima al Racing con un 4-0 y el Barcelona despachó 3-0 a la Real Sociedad.\nEl Real Madrid no perdonó de visita: 0-3 ante el Deportivo, y el Atlético también ganó afuera, 0-2 en Vigo frente al Celta.\nOjo con el Espanyol, que se llevó los tres puntos de Mestalla (0-2 al Valencia).\n¿Cuál fue el resultado que más los sorprendió? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
   "avisado": true,
-  "aprobado": true
+  "aprobado": true,
+  "ig_id": "18170616646542453",
+  "publicado": "2026-12-22T00:14:54+00:00"
  }
 ]
