@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932915",
-  "creado": "2026-12-01T19:20:02-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/gerdfb_pokal-borussia-monchengladbach-sv-darmstadt-98.png"
-  ],
-  "titulo": "Borussia Monchengladbach 1–2 SV Darmstadt 98",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18030523904703702",
-  "publicado": "2026-12-01T22:21:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ita.coppa_italia:401912257",
   "creado": "2026-12-01T19:20:02-03:00",
   "archivos": [
@@ -4972,5 +4959,16 @@
   "ig_id": "18174092077412617",
   "publicado": "2026-12-22T01:04:45+00:00",
   "texto": "¡TSG Hoffenheim le metió 5 a FC Union Berlin! 🔥 El 5-1 fue el resultado más abultado de la fecha en la Bundesliga.\nLeverkusen le ganó 4-1 a Eintracht, F. C. Augsburgo le ganó 3-2 a SC Paderborn 07 y Bayern le ganó 2-0 a Werder Bremen.\n¿Quién la rompió esta fecha? 👇\n\n#MarcadorCL #Futbol #Bundesliga #FutbolAlemán #Bayern"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-22",
+  "creado": "2026-12-22T09:25:05-03:00",
+  "archivos": [
+   "historias/img/2026-12-22/agenda-2026-12-22-1.png"
+  ],
+  "titulo": "Hoy se juega (1 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
