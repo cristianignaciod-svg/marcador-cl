@@ -632,7 +632,7 @@ def fotmob_detalle(mid):
     return goles, tarjetas, anulados, data
 
 
-FM_LIGA = {"esp.1": 87, "eng.1": 47, "chi.1": 273, "chi.pb": 9126, "uefa.champions": 42, "uefa.europa": 73}
+FM_LIGA = {"esp.1": 87, "eng.1": 47, "ger.1": 54, "chi.1": 273, "chi.pb": 9126, "uefa.champions": 42, "uefa.europa": 73}
 CON_TABLA = set(FM_LIGA)
 
 
@@ -1742,10 +1742,13 @@ def main():
     pendientes = []
     espera = cargar("espera.json", {})
 
+    # resumen pedido a mano para una liga que normalmente va solo con historias (forzar_resumen.json: ["ger.1"])
+    forzar = set(cargar("forzar_resumen.json", []))
     for liga in LIGAS:
         # ventana para detectar fechas completas: 5 días atrás a 3 adelante
         eventos, datas = {}, {}
-        for k in ((-1, 0) if liga in SOLO_HISTORIAS else range(-5, 4)):
+        solo = liga in SOLO_HISTORIAS and liga not in forzar
+        for k in ((-1, 0) if solo else range(-5, 4)):
             data = scoreboard(liga, hoy + dt.timedelta(days=k))
             for ev in data.get("events", []):
                 eventos[ev["id"]] = ev
@@ -1792,7 +1795,7 @@ def main():
                          "archivos": [f"historias/img/{p['fecha']}/{p['id']}.png"],
                          "titulo": f"{p['local']} {p['gl']}–{p['gv']} {p['visita']}", "liga": liga, "enviado": False})
 
-        if liga in SOLO_HISTORIAS:
+        if solo:
             continue
         # B) resumen: agrupar en fechas (bloques de días seguidos, cortando con 2+ días sin partidos).
         #    Champions y Europa League: un resumen por cada día de la jornada.
@@ -1853,6 +1856,7 @@ def main():
                 r["tabla"] = tabla
             pendientes.append(r)
             resumenes.add(clave)
+            forzar.discard(liga)
             n = (len(filas) + 9) // 10 + (paginas_tabla(len(tabla)) if tabla else 0)
             cola.append({"tipo": "resumen", "clave": clave, "creado": ahora.isoformat(timespec="seconds"),
                          "archivos": [f"historias/img/{fin.isoformat()}/{rid}-{i + 1}.png" for i in range(n)],
@@ -1959,6 +1963,11 @@ def main():
     guardar("cola.json", cola)
     guardar("publicados.json", sorted(publicados)[-3000:])
     guardar("resumenes.json", sorted(resumenes)[-500:])
+    if os.path.exists(os.path.join(BASE, "forzar_resumen.json")):
+        if forzar:
+            guardar("forzar_resumen.json", sorted(forzar))
+        else:
+            os.remove(os.path.join(BASE, "forzar_resumen.json"))
     print(f"{len(pendientes)} imágenes por generar")
 
 

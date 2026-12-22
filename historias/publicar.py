@@ -31,7 +31,7 @@ LIGA_NOMBRE = {"esp.1": "LaLiga", "eng.1": "la Premier League", "chi.1": "la Lig
                "chi.pb": "la Primera B", "uefa.champions": "la Champions League",
                "uefa.europa": "la Europa League", "conmebol.libertadores": "la Copa Libertadores",
                "conmebol.sudamericana": "la Copa Sudamericana", "uefa.nations": "la Nations League",
-               "fifa.friendly": "los amistosos de selecciones"}
+               "fifa.friendly": "los amistosos de selecciones", "ger.1": "la Bundesliga"}
 LIGA_TAGS = {"esp.1": ["#LaLiga", "#LaLigaEA", "#FutbolEspañol"],
              "eng.1": ["#PremierLeague", "#EPL", "#FutbolInglés"],
              "chi.1": ["#CampeonatoNacional", "#FutbolChileno", "#LigaDePrimera"],
@@ -41,7 +41,8 @@ LIGA_TAGS = {"esp.1": ["#LaLiga", "#LaLigaEA", "#FutbolEspañol"],
              "conmebol.libertadores": ["#Libertadores", "#CopaLibertadores"],
              "conmebol.sudamericana": ["#Sudamericana", "#CopaSudamericana"],
              "uefa.nations": ["#NationsLeague", "#UNL", "#FutbolEuropeo"],
-             "fifa.friendly": ["#FechaFIFA", "#Selecciones", "#FutbolSudamericano"]}
+             "fifa.friendly": ["#FechaFIFA", "#Selecciones", "#FutbolSudamericano"],
+             "ger.1": ["#Bundesliga", "#FutbolAlemán"]}
 TAG_EQUIPO = {"Man. City": "#ManCity", "Man. United": "#ManUnited", "U. de Chile": "#UdeChile",
               "U. Católica": "#UC", "Universidad Católica": "#UC", "Colo-Colo": "#ColoColo",
               "Nottingham F.": "#NottinghamForest", "Santiago Wanderers": "#Wanderers",
