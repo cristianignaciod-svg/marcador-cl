@@ -1,23 +1,16 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-22",
  "fuentes": [
-  "https://www.espn.cl/futbol/inglaterra/nota/_/id/17648714/chelsea-vs-aston-villa-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-lunes-21-de-diciembre-2026/",
-  "https://www.prensafutbol.cl/chelsea-vs-aston-villa-pronostico-apuestas-premier-league-21-12-2026/",
-  "https://www.alairelibre.cl/futbol/athletic-vs-betis-horario-donde-ver-laliga-2026/",
-  "https://radiolasenal.cl/cuando-y-donde-ver-al-betis-de-pellegrini-contra-athletic-de-bilbao-en-la-liga/",
-  "https://www.prensafutbol.cl/betis-de-manuel-pellegrini-cierra-la-fecha-17/"
+  "https://elcomercio.pe/deporte-total/futbol-mundial/donde-ver-inter-de-milan-vs-lazio-en-vivo-gratis-hoy-por-la-supercopa-de-italia-a-que-hora-juegan-y-en-que-canales-transmiten-partido-online-streaming-noticia/",
+  "https://www.goal.com/es-cl/noticias/inter-lazio-en-directo-hoy-donde-ver-el-partido-por-television-y-en-streaming/blt92a47969a02a9437",
+  "https://espndeportes.espn.com/futbol/italia/nota/_/id/17665902/inter-vs-lazio-supercopa-de-italia-final-equipo-fecha-hora-tv-en-vivo",
+  "https://www.365scores.com/es/news/inter-vs-lazio-previa-supercopa/",
+  "https://redgol.cl/apuestas/pronosticos/inter-vs-lazio-supercopa-italiana-22-12-2026"
  ],
  "partidos": [
   {
-   "local": "Chelsea",
-   "visita": "Aston Villa",
-   "tv": "Disney+ Premium",
-   "verificado": "2_fuentes"
-  },
-  {
-   "local": "Athletic Club",
-   "visita": "Real Betis",
+   "local": "Inter",
+   "visita": "Lazio",
    "tv": "DSports · DGO",
    "verificado": "2_fuentes"
   }
