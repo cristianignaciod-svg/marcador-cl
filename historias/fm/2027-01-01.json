@@ -1,0 +1,35 @@
+{
+ "leagues": [
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5795600,
+     "home": {
+      "name": "Leeds United",
+      "shortName": "Leeds",
+      "id": 8463
+     },
+     "away": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "status": {
+      "utcTime": "2027-01-01T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  }
+ ]
+}
