@@ -214,19 +214,16 @@
        "secondHalfStarted": "26.12.2026 19:33:15"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "75‎’‎",
-       "shortKey": "",
-       "long": "74:59",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -238,22 +235,35 @@
      "home": {
       "name": "Newcastle United",
       "shortName": "Newcastle",
-      "id": 10261
+      "id": 10261,
+      "score": 0
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-26T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 21:00:00"
+       "firstHalfStarted": "26.12.2026 21:00:40"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "12‎’‎",
+       "shortKey": "",
+       "long": "11:22",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
