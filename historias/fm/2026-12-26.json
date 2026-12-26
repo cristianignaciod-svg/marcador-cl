@@ -14,7 +14,7 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 2
+      "score": 0
      },
      "away": {
       "name": "Leeds United",
@@ -32,12 +32,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "12‎’‎",
+       "shortKey": "",
+       "long": "11:14",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
