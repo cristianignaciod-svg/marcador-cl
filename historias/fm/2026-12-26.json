@@ -205,7 +205,7 @@
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-26T17:30:00.000Z",
@@ -217,12 +217,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "6‎’‎",
+       "shortKey": "",
+       "long": "5:49",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
