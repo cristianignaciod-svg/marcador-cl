@@ -199,7 +199,7 @@
       "name": "Hull City",
       "shortName": "Hull",
       "id": 8667,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
@@ -210,21 +210,22 @@
      "status": {
       "utcTime": "2026-12-26T17:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 18:30:20"
+       "firstHalfStarted": "26.12.2026 18:30:20",
+       "secondHalfStarted": "26.12.2026 19:33:15"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "short": "66‎’‎",
+       "shortKey": "",
+       "long": "65:07",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
