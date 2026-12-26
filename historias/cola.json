@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936400",
-  "creado": "2026-12-01T19:53:25-03:00",
-  "archivos": [
-   "historias/img/2026-12-01/espcopa_del_rey-ce-europa-rayo.png"
-  ],
-  "titulo": "CE Europa 4–4 Rayo",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "17885933658535294",
-  "publicado": "2026-12-01T22:53:45+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.copa_del_rey:401936408",
   "creado": "2026-12-01T19:53:25-03:00",
   "archivos": [
@@ -4972,5 +4959,16 @@
   "enviado": true,
   "ig_id": "18134008549892515",
   "publicado": "2026-12-22T22:30:07+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2026-12-26",
+  "creado": "2026-12-26T09:21:29-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/agenda-2026-12-26-1.png"
+  ],
+  "titulo": "Hoy se juega (7 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]

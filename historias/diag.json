@@ -20,6 +20,13 @@
   "fotmob": 4,
   "conflictos": []
  },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Sheffield United-Middlesbrough",
+   "Blackburn Rovers-Birmingham City"
+  ]
+ },
  "tablas_web": {
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "arg.1": "Instituto (Córdoba): ESPN 34 pts/16 PJ, FotMob 0 pts/0 PJ",
