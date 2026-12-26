@@ -5,7 +5,7 @@
     "local": "Aston Villa",
     "visita": "Leeds United",
     "tv": "Disney+",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Tottenham",
@@ -42,12 +42,6 @@
     "visita": "Man. City",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Sheffield United",
-    "visita": "Middlesbrough",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Blackburn Rovers",
