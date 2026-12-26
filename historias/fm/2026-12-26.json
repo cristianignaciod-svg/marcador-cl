@@ -50,22 +50,35 @@
      "home": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 0
      },
      "away": {
       "name": "Sunderland",
       "shortName": "Sunderland",
-      "id": 8472
+      "id": 8472,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:00"
+       "firstHalfStarted": "26.12.2026 16:00:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -76,22 +89,35 @@
      "home": {
       "name": "Fulham",
       "shortName": "Fulham",
-      "id": 9879
+      "id": 9879,
+      "score": 0
      },
      "away": {
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
-      "id": 10204
+      "id": 10204,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:00"
+       "firstHalfStarted": "26.12.2026 16:00:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -102,22 +128,35 @@
      "home": {
       "name": "Ipswich Town",
       "shortName": "Ipswich",
-      "id": 9902
+      "id": 9902,
+      "score": 0
      },
      "away": {
       "name": "Brentford",
       "shortName": "Brentford",
-      "id": 9937
+      "id": 9937,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:00"
+       "firstHalfStarted": "26.12.2026 16:00:22"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -128,22 +167,35 @@
      "home": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586
+      "id": 8586,
+      "score": 1
      },
      "away": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
-      "id": 8678
+      "id": 8678,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:00"
+       "firstHalfStarted": "26.12.2026 16:00:45"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
