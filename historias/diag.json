@@ -8,7 +8,7 @@
    "401878734 STATUS_FULL_TIME 2026-12-26T15:00Z",
    "401879196 STATUS_FULL_TIME 2026-12-26T15:00Z",
    "401878731 STATUS_FULL_TIME 2026-12-26T15:00Z",
-   "401878733 STATUS_HALFTIME 2026-12-26T17:30Z",
+   "401878733 STATUS_SECOND_HALF 2026-12-26T17:30Z",
    "401878732 STATUS_SCHEDULED 2026-12-26T20:00Z",
    "401878736 STATUS_SCHEDULED 2026-12-27T14:00Z",
    "401879195 STATUS_SCHEDULED 2026-12-27T16:30Z",
@@ -21,7 +21,7 @@
   "conflictos": []
  },
  "tablas_web": {
-  "eng.1": "Liverpool: ESPN 29 pts/16 PJ, FotMob 30 pts/17 PJ",
+  "eng.1": "Liverpool: ESPN 29 pts/16 PJ, FotMob 32 pts/17 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "arg.1": "Instituto (Córdoba): ESPN 34 pts/16 PJ, FotMob 0 pts/0 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
