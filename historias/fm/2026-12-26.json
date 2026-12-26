@@ -25,22 +25,20 @@
      "status": {
       "utcTime": "2026-12-26T12:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 13:30:57"
+       "firstHalfStarted": "26.12.2026 13:30:57",
+       "secondHalfStarted": "26.12.2026 14:33:23"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "2 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
