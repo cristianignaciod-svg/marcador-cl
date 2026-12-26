@@ -1,1 +1,45 @@
-[]
+[
+ {
+  "id": "eng1-newcastle-man-city",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-26",
+  "local": "Newcastle",
+  "visita": "Man. City",
+  "gl": 1,
+  "gv": 2,
+  "goles": [
+   {
+    "min": "17'",
+    "jugador": "Erling Haaland",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "41'",
+    "jugador": "Jacob Murphy",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "44'",
+    "jugador": "Jérémy Doku",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "90+8'",
+    "jugador": "Rayan Cherki",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

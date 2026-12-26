@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936415",
-  "creado": "2026-12-02T17:22:32-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/espcopa_del_rey-portugalete-deportivo.png"
-  ],
-  "titulo": "Portugalete 2–3 Deportivo",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "17968831230214406",
-  "publicado": "2026-12-02T20:22:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401879222",
   "creado": "2026-12-02T18:40:17-03:00",
   "archivos": [
@@ -4972,5 +4959,16 @@
   "intentos": 1,
   "ig_id": "18137706620504405",
   "publicado": "2026-12-26T20:02:04+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878732",
+  "creado": "2026-12-26T19:27:55-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-newcastle-man-city.png"
+  ],
+  "titulo": "Newcastle 1–2 Man. City",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
