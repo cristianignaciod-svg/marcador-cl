@@ -11,25 +11,25 @@
     "local": "Tottenham",
     "visita": "Bournemouth",
     "tv": "Disney+",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Everton",
     "visita": "Sunderland",
     "tv": "Disney+",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Fulham",
     "visita": "Brighton",
     "tv": "Disney+",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Ipswich Town",
     "visita": "Brentford",
     "tv": "Disney+",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Hull City",
@@ -42,6 +42,12 @@
     "visita": "Man. City",
     "tv": "Disney+ Premium",
     "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Blackburn Rovers",
+    "visita": "Birmingham City",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-27": [
