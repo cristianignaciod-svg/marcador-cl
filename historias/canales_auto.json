@@ -1,6 +1,5 @@
 {
  "dias": {
-  "2026-12-25": [],
   "2026-12-26": [
    {
     "local": "Aston Villa",
@@ -54,6 +53,32 @@
     "local": "Blackburn Rovers",
     "visita": "Birmingham City",
     "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-27": [
+   {
+    "local": "Coventry City",
+    "visita": "Chelsea",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Manchester United",
+    "visita": "Nottingham Forest",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Crystal Palace",
+    "visita": "Arsenal",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Al Nassr FC",
+    "visita": "Al-Wasl",
+    "tv": "ESPN 3 · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
