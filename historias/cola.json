@@ -1,60 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-12-02",
-  "creado": "2026-12-02T09:21:20-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/agenda-2026-12-02-1.png",
-   "historias/img/2026-12-02/agenda-2026-12-02-2.png",
-   "historias/img/2026-12-02/agenda-2026-12-02-3.png"
-  ],
-  "titulo": "Hoy se juega (21 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18096282686695354",
-  "publicado": "2026-12-02T12:21:44+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932917",
-  "creado": "2026-12-02T16:23:16-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/gerdfb_pokal-kaiserslautern-sc-freiburg.png"
-  ],
-  "titulo": "Kaiserslautern 1–2 SC Freiburg",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18140419928501515",
-  "publicado": "2026-12-02T19:23:52+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932936",
-  "creado": "2026-12-02T16:53:09-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/gerdfb_pokal-leverkusen-rb-leipzig.png"
-  ],
-  "titulo": "Leverkusen 4–5 RB Leipzig",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18002204894829357",
-  "publicado": "2026-12-02T19:53:35+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "esp.1:401882698",
-  "creado": "2026-12-02T17:22:32-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/esp1-real-sociedad-real-madrid.png"
-  ],
-  "titulo": "Real Sociedad 0–4 Real Madrid",
-  "liga": "esp.1",
-  "enviado": true,
-  "ig_id": "18345534907272781",
-  "publicado": "2026-12-02T20:22:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.copa_del_rey:401936412",
   "creado": "2026-12-02T17:22:32-03:00",
   "archivos": [
@@ -4972,5 +4918,49 @@
   "enviado": true,
   "ig_id": "18462776671127452",
   "publicado": "2026-12-26T14:47:55+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879197",
+  "creado": "2026-12-26T14:24:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-everton-sunderland.png"
+  ],
+  "titulo": "Everton 0–2 Sunderland",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878734",
+  "creado": "2026-12-26T14:24:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-fulham-brighton.png"
+  ],
+  "titulo": "Fulham 0–4 Brighton",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879196",
+  "creado": "2026-12-26T14:24:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-ipswich-brentford.png"
+  ],
+  "titulo": "Ipswich 0–0 Brentford",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878731",
+  "creado": "2026-12-26T14:24:56-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-tottenham-bournemouth.png"
+  ],
+  "titulo": "Tottenham 1–0 Bournemouth",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

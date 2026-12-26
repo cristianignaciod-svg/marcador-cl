@@ -57,27 +57,25 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "id": 8472,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:10"
+       "firstHalfStarted": "26.12.2026 16:00:10",
+       "secondHalfStarted": "26.12.2026 17:04:38"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 2",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -96,27 +94,25 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "id": 10204,
-      "score": 1
+      "score": 4
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:20"
+       "firstHalfStarted": "26.12.2026 16:00:20",
+       "secondHalfStarted": "26.12.2026 17:03:57"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "0 - 4",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -140,22 +136,20 @@
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:22"
+       "firstHalfStarted": "26.12.2026 16:00:22",
+       "secondHalfStarted": "26.12.2026 17:03:55"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
@@ -179,22 +173,20 @@
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:45"
+       "firstHalfStarted": "26.12.2026 16:00:45",
+       "secondHalfStarted": "26.12.2026 17:02:25"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
+      "awarded": false,
       "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
