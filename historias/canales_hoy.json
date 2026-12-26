@@ -1,17 +1,53 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-26",
  "fuentes": [
-  "https://elcomercio.pe/deporte-total/futbol-mundial/donde-ver-inter-de-milan-vs-lazio-en-vivo-gratis-hoy-por-la-supercopa-de-italia-a-que-hora-juegan-y-en-que-canales-transmiten-partido-online-streaming-noticia/",
-  "https://www.goal.com/es-cl/noticias/inter-lazio-en-directo-hoy-donde-ver-el-partido-por-television-y-en-streaming/blt92a47969a02a9437",
-  "https://espndeportes.espn.com/futbol/italia/nota/_/id/17665902/inter-vs-lazio-supercopa-de-italia-final-equipo-fecha-hora-tv-en-vivo",
-  "https://www.365scores.com/es/news/inter-vs-lazio-previa-supercopa/",
-  "https://redgol.cl/apuestas/pronosticos/inter-vs-lazio-supercopa-italiana-22-12-2026"
+  "https://redgol.cl/internacional/boxing-day-de-la-premier-league-programacion-de-los-partidos-de-nunez-y-osorio",
+  "https://www.t13.cl/noticia/deportes13/premier-league-todos-partidos-boxing-day-navidad-vivo-22-12-2026",
+  "https://eldinamo.cl/deportes/2026/12/24/dario-osorio-a-la-cancha-la-programacion-de-los-partidos-del-boxing-day-de-la-premier-league",
+  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17668144/newcastle-vs-manchester-city-premier-league-equipo-fecha-hora-tv-en-vivo",
+  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17663758/liverpool-vs-hull-city-fecha-17-premier-league-equipo-fecha-hora-y-tv-en-vivo"
  ],
  "partidos": [
   {
-   "local": "Inter",
-   "visita": "Lazio",
-   "tv": "DSports · DGO",
+   "local": "Aston Villa",
+   "visita": "Leeds United",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Tottenham",
+   "visita": "Bournemouth",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Everton",
+   "visita": "Sunderland",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Fulham",
+   "visita": "Brighton",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Ipswich Town",
+   "visita": "Brentford",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Hull City",
+   "visita": "Liverpool",
+   "tv": "Disney+",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Newcastle",
+   "visita": "Man. City",
+   "tv": "Disney+ Premium",
    "verificado": "2_fuentes"
   }
  ],
