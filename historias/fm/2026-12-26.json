@@ -57,7 +57,7 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "id": 8472,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
@@ -70,11 +70,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "71‎’‎",
        "shortKey": "",
-       "long": "50:01",
+       "long": "70:29",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -97,7 +97,7 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "id": 10204,
-      "score": 2
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
@@ -110,11 +110,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "50:42",
+       "long": "71:10",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -152,9 +152,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "72‎’‎",
        "shortKey": "",
-       "long": "50:44",
+       "long": "71:12",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -192,9 +192,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "53‎’‎",
+       "short": "73‎’‎",
        "shortKey": "",
-       "long": "52:14",
+       "long": "72:42",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
