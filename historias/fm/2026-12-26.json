@@ -236,32 +236,33 @@
       "name": "Newcastle United",
       "shortName": "Newcastle",
       "id": 10261,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
       "id": 8456,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-26T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 21:00:40"
+       "firstHalfStarted": "26.12.2026 21:00:40",
+       "secondHalfStarted": "26.12.2026 22:04:59"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "15‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "14:24",
+       "long": "49:58",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
