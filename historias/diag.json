@@ -3,7 +3,7 @@
  "eventos": {
   "esp.1": [],
   "eng.1": [
-   "401878737 STATUS_SCHEDULED 2026-12-26T12:30Z",
+   "401878737 STATUS_FIRST_HALF 2026-12-26T12:30Z",
    "401879197 STATUS_SCHEDULED 2026-12-26T15:00Z",
    "401878734 STATUS_SCHEDULED 2026-12-26T15:00Z",
    "401879196 STATUS_SCHEDULED 2026-12-26T15:00Z",
@@ -21,7 +21,6 @@
   "conflictos": []
  },
  "tablas_web": {
-  "eng.1": "Leeds: ESPN 27 pts/16 PJ, FotMob 28 pts/17 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "arg.1": "Instituto (Córdoba): ESPN 34 pts/16 PJ, FotMob 0 pts/0 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"

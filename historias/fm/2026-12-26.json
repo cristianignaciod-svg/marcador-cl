@@ -13,35 +13,22 @@
      "home": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252,
-      "score": 0
+      "id": 10252
      },
      "away": {
       "name": "Leeds United",
       "shortName": "Leeds",
-      "id": 8463,
-      "score": 0
+      "id": 8463
      },
      "status": {
       "utcTime": "2026-12-26T12:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 13:30:57"
+       "firstHalfStarted": "26.12.2026 13:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "12‎’‎",
-       "shortKey": "",
-       "long": "11:14",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
