@@ -57,27 +57,26 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "id": 8472,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:10",
-       "secondHalfStarted": "26.12.2026 17:04:38"
+       "firstHalfStarted": "26.12.2026 16:00:10"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 2",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "71‎’‎",
-       "shortKey": "",
-       "long": "70:29",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -97,27 +96,26 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "id": 10204,
-      "score": 3
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:20",
-       "secondHalfStarted": "26.12.2026 17:03:57"
+       "firstHalfStarted": "26.12.2026 16:00:20"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 3",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "72‎’‎",
-       "shortKey": "",
-       "long": "71:10",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -142,8 +140,7 @@
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:22",
-       "secondHalfStarted": "26.12.2026 17:03:55"
+       "firstHalfStarted": "26.12.2026 16:00:22"
       },
       "periodLength": 45,
       "finished": false,
@@ -152,12 +149,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "72‎’‎",
-       "shortKey": "",
-       "long": "71:12",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -182,8 +179,7 @@
      "status": {
       "utcTime": "2026-12-26T15:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "26.12.2026 16:00:45",
-       "secondHalfStarted": "26.12.2026 17:02:25"
+       "firstHalfStarted": "26.12.2026 16:00:45"
       },
       "periodLength": 45,
       "finished": false,
@@ -192,12 +188,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "73‎’‎",
-       "shortKey": "",
-       "long": "72:42",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
