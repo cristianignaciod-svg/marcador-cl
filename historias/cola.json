@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "esp.copa_del_rey:401936412",
-  "creado": "2026-12-02T17:22:32-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/espcopa_del_rey-ceuta-cadiz.png"
-  ],
-  "titulo": "Ceuta 1–2 Cádiz",
-  "liga": "esp.copa_del_rey",
-  "enviado": true,
-  "ig_id": "17869986684676051",
-  "publicado": "2026-12-02T20:22:49+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.copa_del_rey:401936415",
   "creado": "2026-12-02T17:22:32-03:00",
   "archivos": [
@@ -4970,5 +4957,16 @@
   "enviado": true,
   "ig_id": "18291130069294712",
   "publicado": "2026-12-26T17:25:29+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401878733",
+  "creado": "2026-12-26T16:51:21-03:00",
+  "archivos": [
+   "historias/img/2026-12-26/eng1-hull-city-liverpool.png"
+  ],
+  "titulo": "Hull City 1–1 Liverpool",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
