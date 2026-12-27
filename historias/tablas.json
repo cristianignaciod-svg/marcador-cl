@@ -995,10 +995,26 @@
        "color": null
       },
       {
+       "equipo": "Chelsea",
+       "largo": "Chelsea",
+       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+       "pos": 8,
+       "pj": 17,
+       "g": 8,
+       "e": 2,
+       "p": 7,
+       "gf": 33,
+       "gc": 30,
+       "dg": 3,
+       "pts": 26,
+       "zona": null,
+       "color": null
+      },
+      {
        "equipo": "Hull City",
        "largo": "Hull City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-       "pos": 8,
+       "pos": 9,
        "pj": 17,
        "g": 6,
        "e": 7,
@@ -1014,7 +1030,7 @@
        "equipo": "Newcastle",
        "largo": "Newcastle United",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-       "pos": 9,
+       "pos": 10,
        "pj": 17,
        "g": 7,
        "e": 4,
@@ -1023,22 +1039,6 @@
        "gc": 23,
        "dg": 3,
        "pts": 25,
-       "zona": null,
-       "color": null
-      },
-      {
-       "equipo": "Chelsea",
-       "largo": "Chelsea",
-       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-       "pos": 10,
-       "pj": 16,
-       "g": 7,
-       "e": 2,
-       "p": 7,
-       "gf": 30,
-       "gc": 29,
-       "dg": 1,
-       "pts": 23,
        "zona": null,
        "color": null
       },
@@ -1127,13 +1127,13 @@
        "largo": "Coventry City",
        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
        "pos": 16,
-       "pj": 16,
+       "pj": 17,
        "g": 5,
        "e": 1,
-       "p": 10,
-       "gf": 17,
-       "gc": 34,
-       "dg": -17,
+       "p": 11,
+       "gf": 18,
+       "gc": 37,
+       "dg": -19,
        "pts": 16,
        "zona": null,
        "color": null
@@ -1205,12 +1205,11 @@
      ]
     }
    ],
-   "actualizado": "2026-12-26T19:47-03:00",
+   "actualizado": "2026-12-27T13:53-03:00",
    "fuentes": [
     "ESPN",
     "FotMob"
-   ],
-   "pendiente": "Chelsea: ESPN 23 pts/16 PJ, FotMob 26 pts/17 PJ"
+   ]
   },
   "ger.1": {
    "nombre": "Bundesliga",
