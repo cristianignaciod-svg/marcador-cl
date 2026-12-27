@@ -94,26 +94,27 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-27T19:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "27.12.2026 20:00:27"
+       "firstHalfStarted": "27.12.2026 20:00:27",
+       "secondHalfStarted": "27.12.2026 21:02:32"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "25‎’‎",
+       "short": "79‎’‎",
        "shortKey": "",
-       "long": "24:01",
+       "long": "78:52",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
