@@ -13,35 +13,22 @@
      "home": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669,
-      "score": 0
+      "id": 8669
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
-      "id": 8455,
-      "score": 1
+      "id": 8455
      },
      "status": {
       "utcTime": "2026-12-27T14:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "27.12.2026 15:00:21"
+       "firstHalfStarted": "27.12.2026 15:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "8‎’‎",
-       "shortKey": "",
-       "long": "7:40",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
