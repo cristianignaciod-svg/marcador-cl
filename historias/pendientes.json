@@ -1,1 +1,76 @@
-[]
+[
+ {
+  "id": "eng1-coventry-chelsea",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-27",
+  "local": "Coventry",
+  "visita": "Chelsea",
+  "gl": 1,
+  "gv": 3,
+  "goles": [
+   {
+    "min": "7'",
+    "jugador": "João Pedro",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "56'",
+    "jugador": "João Pedro",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "62'",
+    "jugador": "João Pedro",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "76'",
+    "jugador": "Ephron Mason-Clark",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "50'",
+    "jugador": "Malo Gusto",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "81'",
+    "jugador": "Maxence Lacroix",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "82'",
+    "jugador": "Gustavo Hamer",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+1'",
+    "jugador": "Romeo Lavia",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+7'",
+    "jugador": "Caleb Yirenkyi",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
