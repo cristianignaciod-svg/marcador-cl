@@ -88,7 +88,7 @@
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
       "id": 9826,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Arsenal",
@@ -103,19 +103,16 @@
        "secondHalfStarted": "27.12.2026 21:02:32"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 1",
-      "liveTime": {
-       "short": "79‎’‎",
-       "shortKey": "",
-       "long": "78:52",
-       "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "1 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 47
