@@ -51,7 +51,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Nottingham Forest",
@@ -62,21 +62,22 @@
      "status": {
       "utcTime": "2026-12-27T16:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "27.12.2026 17:30:29"
+       "firstHalfStarted": "27.12.2026 17:30:29",
+       "secondHalfStarted": "27.12.2026 18:33:10"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "37‎’‎",
+       "short": "83‎’‎",
        "shortKey": "",
-       "long": "36:01",
+       "long": "82:20",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
