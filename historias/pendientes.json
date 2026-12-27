@@ -1,1 +1,56 @@
-[]
+[
+ {
+  "id": "eng1-man-united-nottingham-f",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-27",
+  "local": "Man. United",
+  "visita": "Nottingham F.",
+  "gl": 2,
+  "gv": 0,
+  "goles": [
+   {
+    "min": "47'",
+    "jugador": "Youri Tielemans",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "51'",
+    "jugador": "Marcus Rashford",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "28'",
+    "jugador": "Bruno Fernandes",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "49'",
+    "jugador": "Liam Delap",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Harry Maguire",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Ousmane Diomande",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
