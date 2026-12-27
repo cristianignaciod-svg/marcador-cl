@@ -1,7 +1,6 @@
 {
  "errores": [],
  "eventos": {
-  "esp.1": [],
   "eng.1": [
    "401878737 STATUS_FULL_TIME 2026-12-26T12:30Z",
    "401879197 STATUS_FULL_TIME 2026-12-26T15:00Z",
@@ -17,7 +16,7 @@
  },
  "canales": {
   "redgol": 0,
-  "fotmob": 4,
+  "fotmob": 2,
   "conflictos": []
  },
  "tablas_web": {

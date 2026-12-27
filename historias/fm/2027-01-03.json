@@ -1,0 +1,404 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868190,
+     "home": {
+      "name": "Villarreal",
+      "shortName": "Villarreal",
+      "id": 10205
+     },
+     "away": {
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "id": 8302
+     },
+     "status": {
+      "utcTime": "2027-01-03T13:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868188,
+     "home": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "away": {
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "id": 8305
+     },
+     "status": {
+      "utcTime": "2027-01-03T15:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868185,
+     "home": {
+      "name": "Málaga",
+      "shortName": "Málaga",
+      "id": 9864
+     },
+     "away": {
+      "name": "Elche",
+      "shortName": "Elche",
+      "id": 10268
+     },
+     "status": {
+      "utcTime": "2027-01-03T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868186,
+     "home": {
+      "name": "Racing Santander",
+      "shortName": "Racing Santander",
+      "id": 8696
+     },
+     "away": {
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "id": 8315
+     },
+     "status": {
+      "utcTime": "2027-01-03T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868182,
+     "home": {
+      "name": "Celta Vigo",
+      "shortName": "Celta Vigo",
+      "id": 9910
+     },
+     "away": {
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "id": 9783
+     },
+     "status": {
+      "utcTime": "2027-01-03T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5795599,
+     "home": {
+      "name": "Chelsea",
+      "shortName": "Chelsea",
+      "id": 8455
+     },
+     "away": {
+      "name": "Newcastle United",
+      "shortName": "Newcastle",
+      "id": 10261
+     },
+     "status": {
+      "utcTime": "2027-01-03T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5795602,
+     "home": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "away": {
+      "name": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "id": 8586
+     },
+     "status": {
+      "utcTime": "2027-01-03T16:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5749805,
+     "home": {
+      "name": "Inter",
+      "shortName": "Inter",
+      "id": 8636
+     },
+     "away": {
+      "name": "Sassuolo",
+      "shortName": "Sassuolo",
+      "id": 7943
+     },
+     "status": {
+      "utcTime": "2027-01-03T11:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5749803,
+     "home": {
+      "name": "Como",
+      "shortName": "Como",
+      "id": 10171
+     },
+     "away": {
+      "name": "Lecce",
+      "shortName": "Lecce",
+      "id": 9888
+     },
+     "status": {
+      "utcTime": "2027-01-03T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5749809,
+     "home": {
+      "name": "Udinese",
+      "shortName": "Udinese",
+      "id": 8600
+     },
+     "away": {
+      "name": "Atalanta",
+      "shortName": "Atalanta",
+      "id": 8524
+     },
+     "status": {
+      "utcTime": "2027-01-03T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5749807,
+     "home": {
+      "name": "Parma",
+      "shortName": "Parma",
+      "id": 10167
+     },
+     "away": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "id": 9875
+     },
+     "status": {
+      "utcTime": "2027-01-03T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "17",
+     "roundName": 17,
+     "id": 5749801,
+     "home": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "away": {
+      "name": "Juventus",
+      "shortName": "Juventus",
+      "id": 9885
+     },
+     "status": {
+      "utcTime": "2027-01-03T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 53,
+   "id": 53,
+   "name": "Ligue 1",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5803028,
+     "home": {
+      "name": "Le Mans",
+      "shortName": "Le Mans",
+      "id": 8682
+     },
+     "away": {
+      "name": "Lyon",
+      "shortName": "Lyon",
+      "id": 9748
+     },
+     "status": {
+      "utcTime": "2027-01-03T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5803029,
+     "home": {
+      "name": "Lille",
+      "shortName": "Lille",
+      "id": 8639
+     },
+     "away": {
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "id": 9848
+     },
+     "status": {
+      "utcTime": "2027-01-03T16:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5803032,
+     "home": {
+      "name": "Paris FC",
+      "shortName": "Paris FC",
+      "id": 6379
+     },
+     "away": {
+      "name": "Le Havre",
+      "shortName": "Le Havre",
+      "id": 9746
+     },
+     "status": {
+      "utcTime": "2027-01-03T16:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5803035,
+     "home": {
+      "name": "Lens",
+      "shortName": "Lens",
+      "id": 8588
+     },
+     "away": {
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "id": 9847
+     },
+     "status": {
+      "utcTime": "2027-01-03T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 53
+    }
+   ]
+  }
+ ]
+}

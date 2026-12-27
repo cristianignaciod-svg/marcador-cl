@@ -1,49 +1,5 @@
 {
  "dias": {
-  "2026-12-26": [
-   {
-    "local": "Aston Villa",
-    "visita": "Leeds United",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Tottenham",
-    "visita": "Bournemouth",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Everton",
-    "visita": "Sunderland",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Fulham",
-    "visita": "Brighton",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Ipswich Town",
-    "visita": "Brentford",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Hull City",
-    "visita": "Liverpool",
-    "tv": "Disney+",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Newcastle",
-    "visita": "Man. City",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-27": [
    {
     "local": "Coventry City",
@@ -67,6 +23,20 @@
     "local": "Al Nassr FC",
     "visita": "Al-Wasl",
     "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "local": "Marítimo",
+    "visita": "Braga",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "FC Porto",
+    "visita": "Nacional",
+    "tv": "DSports · DGO",
     "fuentes": "fotmob"
    }
   ]
