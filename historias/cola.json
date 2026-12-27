@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879223",
-  "creado": "2026-12-02T19:20:26-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/eng1-bournemouth-brighton.png"
-  ],
-  "titulo": "Bournemouth 0–0 Brighton",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "18024760436731410",
-  "publicado": "2026-12-02T22:21:12+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "eng.1:401878750",
   "creado": "2026-12-02T19:20:26-03:00",
   "archivos": [
@@ -4974,5 +4961,92 @@
   "enviado": true,
   "ig_id": "18226320985345240",
   "publicado": "2026-12-27T21:35:23+00:00"
+ },
+ {
+  "tipo": "resumen",
+  "clave": "eng.1:2026-12-26",
+  "creado": "2026-12-27T18:55:13-03:00",
+  "archivos": [
+   "historias/img/2026-12-27/eng1-20261226-1.png",
+   "historias/img/2026-12-27/eng1-20261226-2.png"
+  ],
+  "titulo": "eng.1 26 al 27 de diciembre",
+  "liga": "eng.1",
+  "fase": "",
+  "rango": "26 al 27 de diciembre",
+  "partidos": [
+   {
+    "dia": "Sáb 26",
+    "local": "Aston Villa",
+    "visita": "Leeds",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Everton",
+    "visita": "Sunderland",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Fulham",
+    "visita": "Brighton",
+    "gl": 0,
+    "gv": 4
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Ipswich",
+    "visita": "Brentford",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Tottenham",
+    "visita": "Bournemouth",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Hull City",
+    "visita": "Liverpool",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "dia": "Sáb 26",
+    "local": "Newcastle",
+    "visita": "Man. City",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "dia": "Dom 27",
+    "local": "Coventry",
+    "visita": "Chelsea",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "dia": "Dom 27",
+    "local": "Man. United",
+    "visita": "Nottingham F.",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Dom 27",
+    "local": "Crystal Palace",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 1
+   }
+  ],
+  "sin_tabla": false,
+  "enviado": false
  }
 ]
