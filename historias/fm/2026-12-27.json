@@ -51,7 +51,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Nottingham Forest",
@@ -69,11 +69,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "14‎’‎",
+       "short": "37‎’‎",
        "shortKey": "",
-       "long": "13:52",
+       "long": "36:01",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
