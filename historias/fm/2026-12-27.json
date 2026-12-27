@@ -14,13 +14,13 @@
       "name": "Coventry City",
       "shortName": "Coventry",
       "id": 8669,
-      "score": 1
+      "score": 0
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 3
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-27T14:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 3",
+      "scoreStr": "0 - 2",
       "liveTime": {
-       "short": "89‎’‎",
+       "short": "59‎’‎",
        "shortKey": "",
-       "long": "88:21",
+       "long": "58:38",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
