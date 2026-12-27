@@ -87,35 +87,22 @@
      "home": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
-      "id": 9826,
-      "score": 0
+      "id": 9826
      },
      "away": {
       "name": "Arsenal",
       "shortName": "Arsenal",
-      "id": 9825,
-      "score": 0
+      "id": 9825
      },
      "status": {
       "utcTime": "2026-12-27T19:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "27.12.2026 20:00:27"
+       "firstHalfStarted": "27.12.2026 20:00:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     }
