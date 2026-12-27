@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": "eng1-crystal-palace-arsenal",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-27",
+  "local": "Crystal Palace",
+  "visita": "Arsenal",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "71'",
+    "jugador": "Kai Havertz",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Axel Disasi",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "9'",
+    "jugador": "Chris Richards",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Darío Osorio",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "48'",
+    "jugador": "Ben White",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Riccardo Calafiori",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "54'",
+    "jugador": "Max Dowman",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]
