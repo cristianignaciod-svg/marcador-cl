@@ -66,16 +66,19 @@
        "secondHalfStarted": "27.12.2026 18:33:10"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
+      "ongoing": true,
       "scoreStr": "2 - 0",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "liveTime": {
+       "short": "93‎’‎",
+       "shortKey": "",
+       "long": "92:11",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
