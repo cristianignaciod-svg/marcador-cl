@@ -23,8 +23,12 @@
       "score": 3
      },
      "status": {
-      "utcTime": "2026-12-27T14:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-27T14:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "27.12.2026 15:00:21",
+       "secondHalfStarted": "27.12.2026 16:02:18"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -56,8 +60,12 @@
       "score": 0
      },
      "status": {
-      "utcTime": "2026-12-27T16:30:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-27T16:30:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "27.12.2026 17:30:29",
+       "secondHalfStarted": "27.12.2026 18:33:10"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
@@ -89,8 +97,12 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2026-12-27T19:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2026-12-27T19:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "27.12.2026 20:00:27",
+       "secondHalfStarted": "27.12.2026 21:02:32"
+      },
+      "periodLength": 45,
       "finished": true,
       "started": true,
       "cancelled": false,
