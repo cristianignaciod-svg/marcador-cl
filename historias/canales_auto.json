@@ -1,25 +1,5 @@
 {
  "dias": {
-  "2026-12-27": [
-   {
-    "local": "Coventry",
-    "visita": "Chelsea",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Man. United",
-    "visita": "Nottingham Forest",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Crystal Palace",
-    "visita": "Arsenal",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-28": [
    {
     "local": "Marítimo",
@@ -30,6 +10,44 @@
    {
     "local": "FC Porto",
     "visita": "Nacional",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-29": [
+   {
+    "local": "Hull City",
+    "visita": "Leeds United",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Tottenham Hotspur",
+    "visita": "Brighton & Hove Albion",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Everton",
+    "visita": "Manchester City",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Wrexham",
+    "visita": "Blackburn Rovers",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Southampton",
+    "visita": "West Ham United",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Benfica",
+    "visita": "Sporting CP",
     "tv": "DSports · DGO",
     "fuentes": "fotmob"
    }

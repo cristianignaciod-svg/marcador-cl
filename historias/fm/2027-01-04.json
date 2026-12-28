@@ -1,0 +1,35 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5868181,
+     "home": {
+      "name": "Real Betis",
+      "shortName": "Real Betis",
+      "id": 8603
+     },
+     "away": {
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "id": 9866
+     },
+     "status": {
+      "utcTime": "2027-01-04T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  }
+ ]
+}
