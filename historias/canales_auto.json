@@ -17,7 +17,13 @@
     "local": "Everton",
     "visita": "Man. City",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
+    "fuentes": "redgol+fotmob"
+   },
+   {
+    "local": "Benfica",
+    "visita": "Sporting CP",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
    }
   ],
   "2026-12-30": [
