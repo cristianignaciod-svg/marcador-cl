@@ -34,10 +34,10 @@
       "ongoing": true,
       "scoreStr": "0 - 3",
       "liveTime": {
-       "short": "42‎’‎",
-       "shortKey": "",
-       "long": "41:57",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -73,10 +73,10 @@
       "ongoing": true,
       "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "43‎’‎",
-       "shortKey": "",
-       "long": "42:33",
-       "longKey": "",
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -91,22 +91,35 @@
      "home": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 0
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-29T20:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "29.12.2026 21:15:00"
+       "firstHalfStarted": "29.12.2026 21:16:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "9‎’‎",
+       "shortKey": "",
+       "long": "8:10",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
