@@ -1,0 +1,235 @@
+{
+ "leagues": [
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795605,
+     "home": {
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "id": 9825
+     },
+     "away": {
+      "name": "Brentford",
+      "shortName": "Brentford",
+      "id": 9937
+     },
+     "status": {
+      "utcTime": "2027-01-05T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795606,
+     "home": {
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "id": 10204
+     },
+     "away": {
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "id": 8678
+     },
+     "status": {
+      "utcTime": "2027-01-05T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795608,
+     "home": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "away": {
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "id": 10252
+     },
+     "status": {
+      "utcTime": "2027-01-05T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795613,
+     "home": {
+      "name": "Nottingham Forest",
+      "shortName": "Nottm Forest",
+      "id": 10203
+     },
+     "away": {
+      "name": "Hull City",
+      "shortName": "Hull",
+      "id": 8667
+     },
+     "status": {
+      "utcTime": "2027-01-05T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795614,
+     "home": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "id": 8472
+     },
+     "away": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "id": 8650
+     },
+     "status": {
+      "utcTime": "2027-01-05T20:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749813,
+     "home": {
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "id": 10233
+     },
+     "away": {
+      "name": "Monza",
+      "shortName": "Monza",
+      "id": 6504
+     },
+     "status": {
+      "utcTime": "2027-01-05T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749819,
+     "home": {
+      "name": "Venezia",
+      "shortName": "Venezia",
+      "id": 7881
+     },
+     "away": {
+      "name": "Roma",
+      "shortName": "Roma",
+      "id": 8686
+     },
+     "status": {
+      "utcTime": "2027-01-05T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749810,
+     "home": {
+      "name": "Milan",
+      "shortName": "Milan",
+      "id": 8564
+     },
+     "away": {
+      "name": "Fiorentina",
+      "shortName": "Fiorentina",
+      "id": 8535
+     },
+     "status": {
+      "utcTime": "2027-01-05T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026251,
+     "home": {
+      "name": "Rayo Majadahonda",
+      "shortName": "Rayo Majadahonda",
+      "id": 189674
+     },
+     "away": {
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "id": 9906
+     },
+     "status": {
+      "utcTime": "2027-01-05T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  }
+ ]
+}

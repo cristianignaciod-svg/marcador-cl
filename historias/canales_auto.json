@@ -1,6 +1,5 @@
 {
  "dias": {
-  "2026-12-28": [],
   "2026-12-29": [
    {
     "local": "Hull City",
@@ -36,6 +35,50 @@
     "local": "Benfica",
     "visita": "Sporting CP",
     "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "local": "Coventry City",
+    "visita": "Brentford",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Crystal Palace",
+    "visita": "AFC Bournemouth",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Manchester United",
+    "visita": "Sunderland",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Newcastle United",
+    "visita": "Nottingham Forest",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Ipswich Town",
+    "visita": "Chelsea",
+    "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
