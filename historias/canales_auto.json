@@ -2,22 +2,22 @@
  "dias": {
   "2026-12-29": [
    {
-    "local": "Hull City",
-    "visita": "Leeds United",
-    "tv": "Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Tottenham",
+    "visita": "Brighton",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
-    "local": "Tottenham Hotspur",
-    "visita": "Brighton & Hove Albion",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "fotmob"
+    "local": "Hull City",
+    "visita": "Leeds",
+    "tv": "Disney+ Premium",
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Everton",
-    "visita": "Manchester City",
+    "visita": "Man. City",
     "tv": "ESPN · Disney+ Premium",
-    "fuentes": "fotmob"
+    "fuentes": "redgol+fotmob"
    },
    {
     "local": "Wrexham",
