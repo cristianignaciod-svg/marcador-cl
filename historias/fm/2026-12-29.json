@@ -13,22 +13,35 @@
      "home": {
       "name": "Hull City",
       "shortName": "Hull",
-      "id": 8667
+      "id": 8667,
+      "score": 0
      },
      "away": {
       "name": "Leeds United",
       "shortName": "Leeds",
-      "id": 8463
+      "id": 8463,
+      "score": 3
      },
      "status": {
       "utcTime": "2026-12-29T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "29.12.2026 20:30:00"
+       "firstHalfStarted": "29.12.2026 20:30:46"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 3",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -39,22 +52,35 @@
      "home": {
       "name": "Tottenham Hotspur",
       "shortName": "Tottenham",
-      "id": 8586
+      "id": 8586,
+      "score": 1
      },
      "away": {
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
-      "id": 10204
+      "id": 10204,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-29T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "29.12.2026 20:30:00"
+       "firstHalfStarted": "29.12.2026 20:30:10"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -65,22 +91,35 @@
      "home": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 0
      },
      "away": {
       "name": "Manchester City",
       "shortName": "Man City",
-      "id": 8456
+      "id": 8456,
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-29T20:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "29.12.2026 21:15:00"
+       "firstHalfStarted": "29.12.2026 21:16:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 0",
+      "liveTime": {
+       "short": "9‎’‎",
+       "shortKey": "",
+       "long": "8:10",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }

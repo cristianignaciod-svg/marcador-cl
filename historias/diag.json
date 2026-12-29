@@ -2,7 +2,7 @@
  "errores": [],
  "eventos": {
   "eng.1": [
-   "401879190 STATUS_IN_PROGRESS 2026-12-29T19:30Z",
+   "401879190 STATUS_FIRST_HALF 2026-12-29T19:30Z",
    "401879186 STATUS_FIRST_HALF 2026-12-29T19:30Z",
    "401879192 STATUS_SCHEDULED 2026-12-29T20:15Z",
    "401878730 STATUS_SCHEDULED 2026-12-30T19:30Z",
@@ -20,6 +20,7 @@
   "conflictos": []
  },
  "tablas_web": {
+  "eng.1": "Man. City: ESPN 34 pts/17 PJ, FotMob 35 pts/18 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "arg.1": "Instituto (Córdoba): ESPN 34 pts/16 PJ, FotMob 0 pts/0 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
