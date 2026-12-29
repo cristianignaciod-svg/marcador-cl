@@ -2,7 +2,7 @@
  "errores": [],
  "eventos": {
   "eng.1": [
-   "401879190 STATUS_SECOND_HALF 2026-12-29T19:30Z",
+   "401879190 STATUS_FULL_TIME 2026-12-29T19:30Z",
    "401879186 STATUS_FULL_TIME 2026-12-29T19:30Z",
    "401879192 STATUS_SECOND_HALF 2026-12-29T20:15Z",
    "401878730 STATUS_SCHEDULED 2026-12-30T19:30Z",
@@ -15,6 +15,9 @@
   ]
  },
  "cruce": {
+  "eng.1:401879190": [
+   "FotMob aún no lo da por terminado"
+  ],
   "eng.1:401879186": [
    "FotMob aún no lo da por terminado"
   ]
