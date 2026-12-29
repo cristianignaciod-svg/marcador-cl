@@ -1,18 +1,16 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2026-12-29",
  "fuentes": [
-  "https://redgol.cl/internacional/boxing-day-de-la-premier-league-programacion-de-los-partidos-de-nunez-y-osorio",
-  "https://redgol.cl/internacional/crystal-palace-vs-arsenal-a-que-hora-juega-y-donde-ver-en-vivo-a-dario-osorio-en-el-boxing-day",
-  "https://www.t13.cl/noticia/deportes13/premier-league-vivo-hora-donde-ver-partidos-del-boxing-day-2026-25-12-2026",
-  "https://www.latercera.com/el-deportivo/noticia/cuando-y-donde-ver-manchester-united-vs-nottingham-forest-por-la-premier-league/",
-  "https://www.latercera.com/el-deportivo/noticia/cuando-y-donde-ver-al-crystal-palace-de-dario-osorio-ante-arsenal-por-la-premier-league/",
-  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-a-crystal-palace-de-dario-osorio-ante-arsenal-en-la/2026-12-24/182612.html",
-  "https://www.prensafutbol.cl/agenda-deportiva-ver-tv-navidad-ano-nuevo/"
+  "https://www.t13.cl/noticia/deportes13/los-partidos-futbol-se-pueden-ver-vivo-ultima-semana-del-2026-27-12-2026",
+  "https://tecache.cl/futbol/tottenham-vs-brighton-por-la-premier-league-cuando-juegan-horario-y-donde-ver-en-vivo",
+  "https://tecache.cl/futbol/everton-vs-manchester-city-cuando-juegan-a-que-hora-y-donde-ver-en-vivo-la-premier-league/",
+  "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-tv-listings-29-december-63933904",
+  "https://bolavip.com/premier-league/donde-ver-en-vivo-hull-vs-leeds-por-la-jornada-18-de-la-premier-league-tv-y-streaming-online"
  ],
  "partidos": [
-  {"local": "Coventry", "visita": "Chelsea", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Man. United", "visita": "Nottingham Forest", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Crystal Palace", "visita": "Arsenal", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Tottenham", "visita": "Brighton", "tv": "ESPN 2 · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Hull City", "visita": "Leeds", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Everton", "visita": "Man. City", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"}
  ],
  "conflictos": []
 }
