@@ -1,1 +1,149 @@
-[]
+[
+ {
+  "id": "eng1-hull-city-leeds",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-29",
+  "local": "Hull City",
+  "visita": "Leeds",
+  "gl": 0,
+  "gv": 5,
+  "goles": [
+   {
+    "min": "5'",
+    "jugador": "Dominic Calvert-Lewin",
+    "lado": "visita",
+    "penal": true,
+    "autogol": false
+   },
+   {
+    "min": "37'",
+    "jugador": "James Justin",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "40'",
+    "jugador": "Nico Elvedi",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "80'",
+    "jugador": "Anton Stach",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "87'",
+    "jugador": "Anton Stach",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "25'",
+    "jugador": "Sorba Thomas",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "50'",
+    "jugador": "Semi Ajayi",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "73'",
+    "jugador": "Matt Crooks",
+    "lado": "local",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ },
+ {
+  "id": "eng1-tottenham-brighton",
+  "liga": "eng.1",
+  "fase": "",
+  "fecha": "2026-12-29",
+  "local": "Tottenham",
+  "visita": "Brighton",
+  "gl": 1,
+  "gv": 1,
+  "goles": [
+   {
+    "min": "4'",
+    "jugador": "Omar Marmoush",
+    "lado": "local",
+    "penal": false,
+    "autogol": false
+   },
+   {
+    "min": "33'",
+    "jugador": "Charalambos Kostoulas",
+    "lado": "visita",
+    "penal": false,
+    "autogol": false
+   }
+  ],
+  "tarjetas": [
+   {
+    "min": "21'",
+    "jugador": "Conor Gallagher",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Omar Marmoush",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "38'",
+    "jugador": "Ferdi Kadioglu",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "40'",
+    "jugador": "Charalambos Kostoulas",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "52'",
+    "jugador": "Diego Gómez",
+    "lado": "visita",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "80'",
+    "jugador": "James Maddison",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "87'",
+    "jugador": "Pedro Porro",
+    "lado": "local",
+    "tipo": "amarilla"
+   },
+   {
+    "min": "90+2'",
+    "jugador": "Mats Wieffer",
+    "lado": "visita",
+    "tipo": "amarilla"
+   }
+  ],
+  "anulados": [],
+  "verificado": "ESPN+FotMob"
+ }
+]

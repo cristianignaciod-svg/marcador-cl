@@ -1,32 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "eng.1:401879217",
-  "creado": "2026-12-02T19:20:26-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/eng1-newcastle-man-united.png"
-  ],
-  "titulo": "Newcastle 2–1 Man. United",
-  "liga": "eng.1",
-  "enviado": true,
-  "ig_id": "17872848801663369",
-  "publicado": "2026-12-02T22:21:12+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "ger.dfb_pokal:401932916",
-  "creado": "2026-12-02T19:20:26-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/gerdfb_pokal-eintracht-borussia-dortmund.png"
-  ],
-  "titulo": "Eintracht 5–2 Borussia Dortmund",
-  "liga": "ger.dfb_pokal",
-  "enviado": true,
-  "ig_id": "18006078878808259",
-  "publicado": "2026-12-02T22:21:12+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "ger.dfb_pokal:401932918",
   "creado": "2026-12-02T19:20:26-03:00",
   "archivos": [
@@ -5053,5 +5027,27 @@
   "enviado": true,
   "ig_id": "18483423070188635",
   "publicado": "2026-12-29T12:28:03+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879190",
+  "creado": "2026-12-29T18:42:50-03:00",
+  "archivos": [
+   "historias/img/2026-12-29/eng1-hull-city-leeds.png"
+  ],
+  "titulo": "Hull City 0–5 Leeds",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879186",
+  "creado": "2026-12-29T18:42:50-03:00",
+  "archivos": [
+   "historias/img/2026-12-29/eng1-tottenham-brighton.png"
+  ],
+  "titulo": "Tottenham 1–1 Brighton",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
