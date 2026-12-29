@@ -5,25 +5,19 @@
     "local": "Tottenham",
     "visita": "Brighton",
     "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Hull City",
     "visita": "Leeds",
     "tv": "Disney+ Premium",
-    "fuentes": "redgol+fotmob"
+    "fuentes": "redgol"
    },
    {
     "local": "Everton",
     "visita": "Man. City",
     "tv": "ESPN · Disney+ Premium",
     "fuentes": "redgol+fotmob"
-   },
-   {
-    "local": "Southampton",
-    "visita": "West Ham United",
-    "tv": "ESPN 5 · Disney+ Premium",
-    "fuentes": "fotmob"
    },
    {
     "local": "Benfica",
