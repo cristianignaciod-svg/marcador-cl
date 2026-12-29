@@ -5037,7 +5037,9 @@
   ],
   "titulo": "Hull City 0–5 Leeds",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18180608908457488",
+  "publicado": "2026-12-29T21:43:50+00:00"
  },
  {
   "tipo": "historia",
@@ -5048,6 +5050,8 @@
   ],
   "titulo": "Tottenham 1–1 Brighton",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17998478706399744",
+  "publicado": "2026-12-29T21:43:50+00:00"
  }
 ]
