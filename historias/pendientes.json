@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "tipo": "agenda",
+  "id": "agenda-2026-12-29",
+  "fecha": "2026-12-29",
+  "grupos": [
+   {
+    "liga": "eng.1",
+    "partidos": [
+     {
+      "hora": "16:30",
+      "local": "Hull City",
+      "visita": "Leeds",
+      "tv": "Disney+ Premium"
+     },
+     {
+      "hora": "16:30",
+      "local": "Tottenham",
+      "visita": "Brighton",
+      "tv": "ESPN 2 · Disney+ Premium"
+     },
+     {
+      "hora": "17:15",
+      "local": "Everton",
+      "visita": "Man. City",
+      "tv": "ESPN · Disney+ Premium"
+     }
+    ]
+   }
+  ]
+ }
+]
