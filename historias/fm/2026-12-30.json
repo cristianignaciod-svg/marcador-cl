@@ -20,26 +20,28 @@
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14"
+       "firstHalfStarted": "30.12.2026 20:30:14",
+       "secondHalfStarted": "30.12.2026 21:35:36"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "83‎’‎",
        "shortKey": "",
-       "long": "33:41",
+       "long": "82:08",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -59,26 +61,27 @@
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
       "id": 8678,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:05"
+       "firstHalfStarted": "30.12.2026 20:30:05",
+       "secondHalfStarted": "30.12.2026 21:38:54"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "0 - 1",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "79‎’‎",
        "shortKey": "",
-       "long": "33:50",
+       "long": "78:50",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -98,26 +101,27 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 1
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14"
+       "firstHalfStarted": "30.12.2026 20:30:14",
+       "secondHalfStarted": "30.12.2026 21:33:02"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 1",
+      "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "85‎’‎",
        "shortKey": "",
-       "long": "33:41",
+       "long": "84:42",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -131,7 +135,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Sunderland",
@@ -142,21 +146,22 @@
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:18"
+       "firstHalfStarted": "30.12.2026 20:30:18",
+       "secondHalfStarted": "30.12.2026 21:34:16"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "33:37",
+       "long": "83:28",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -176,26 +181,27 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 0
+      "score": 2
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:33"
+       "firstHalfStarted": "30.12.2026 20:30:33",
+       "secondHalfStarted": "30.12.2026 21:34:23"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "2 - 2",
       "liveTime": {
-       "short": "34‎’‎",
+       "short": "84‎’‎",
        "shortKey": "",
-       "long": "33:22",
+       "long": "83:21",
        "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
+       "maxTime": 90,
+       "basePeriod": 90,
        "addedTime": 0
       }
      },
@@ -208,22 +214,36 @@
      "home": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252
+      "id": 10252,
+      "score": 2
      },
      "away": {
       "name": "Liverpool",
       "shortName": "Liverpool",
-      "id": 8650
+      "id": 8650,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
+      "numberOfHomeRedCards": 1,
       "halfs": {
-       "firstHalfStarted": "30.12.2026 21:15:00"
+       "firstHalfStarted": "30.12.2026 21:16:17"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "2 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -234,22 +254,35 @@
      "home": {
       "name": "Ipswich Town",
       "shortName": "Ipswich",
-      "id": 9902
+      "id": 9902,
+      "score": 0
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
-      "id": 8455
+      "id": 8455,
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 21:15:00"
+       "firstHalfStarted": "30.12.2026 21:15:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }

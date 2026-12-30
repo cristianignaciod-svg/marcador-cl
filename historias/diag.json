@@ -12,7 +12,7 @@
    "401879188 STATUS_SECOND_HALF 2026-12-30T19:30Z",
    "401879187 STATUS_SECOND_HALF 2026-12-30T19:30Z",
    "401879194 STATUS_FIRST_HALF 2026-12-30T20:15Z",
-   "401879189 STATUS_FIRST_HALF 2026-12-30T20:15Z"
+   "401879189 STATUS_HALFTIME 2026-12-30T20:15Z"
   ]
  },
  "canales": {
@@ -23,7 +23,7 @@
   ]
  },
  "tablas_web": {
-  "eng.1": "Arsenal: ESPN 38 pts/17 PJ, FotMob 39 pts/18 PJ",
+  "eng.1": "Arsenal: ESPN 38 pts/17 PJ, FotMob 41 pts/18 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ",
   "arg.1": "Instituto (Córdoba): ESPN 34 pts/16 PJ, FotMob 0 pts/0 PJ",
   "bra.1": "Flamengo: ESPN 82 pts/38 PJ, FotMob 0 pts/0 PJ"
