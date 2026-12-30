@@ -1,254 +1,63 @@
 [
  {
-  "id": "eng1-coventry-brentford",
+  "id": "eng1-crystal-palace-bournemouth",
   "liga": "eng.1",
   "fase": "",
   "fecha": "2026-12-30",
-  "local": "Coventry",
-  "visita": "Brentford",
-  "gl": 1,
-  "gv": 3,
+  "local": "Crystal Palace",
+  "visita": "Bournemouth",
+  "gl": 0,
+  "gv": 2,
   "goles": [
    {
-    "min": "5'",
-    "jugador": "Jaidon Anthony",
+    "min": "72'",
+    "jugador": "David Brooks",
     "lado": "visita",
     "penal": false,
     "autogol": false
    },
    {
-    "min": "27'",
-    "jugador": "Jack Rudoni",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "45'",
-    "jugador": "Igor Thiago",
+    "min": "90+2'",
+    "jugador": "Justin Kluivert",
     "lado": "visita",
     "penal": true,
     "autogol": false
-   },
-   {
-    "min": "87'",
-    "jugador": "Fábio Carvalho",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
    }
   ],
   "tarjetas": [
    {
-    "min": "66'",
-    "jugador": "Frank Onyeka",
-    "lado": "local",
-    "tipo": "doble"
+    "min": "5'",
+    "jugador": "James Hill",
+    "lado": "visita",
+    "tipo": "amarilla"
    },
    {
-    "min": "76'",
-    "jugador": "Stephen Mfuni",
+    "min": "13'",
+    "jugador": "Axel Disasi",
     "lado": "local",
     "tipo": "amarilla"
    },
-   {
-    "min": "83'",
-    "jugador": "Michael Kayode",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-fulham-arsenal",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-30",
-  "local": "Fulham",
-  "visita": "Arsenal",
-  "gl": 1,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "12'",
-    "jugador": "Calvin Bassey",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "20'",
-    "jugador": "Piero Hincapié",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "41'",
-    "jugador": "Christos Tzolis",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "83'",
-    "jugador": "Antonee Robinson",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "86'",
-    "jugador": "Jurriën Timber",
-    "lado": "visita",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-man-united-sunderland",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-30",
-  "local": "Man. United",
-  "visita": "Sunderland",
-  "gl": 2,
-  "gv": 0,
-  "goles": [
-   {
-    "min": "2'",
-    "jugador": "Marcus Rashford",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "67'",
-    "jugador": "Bruno Fernandes",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
    {
     "min": "26'",
-    "jugador": "Bryan Mbeumo",
+    "jugador": "Daichi Kamada",
     "lado": "local",
     "tipo": "amarilla"
    },
    {
-    "min": "32'",
-    "jugador": "Jocelin Ta Bi",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "34'",
-    "jugador": "Luke Shaw",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "58'",
-    "jugador": "Andrey Santos",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "64'",
-    "jugador": "Luke O'Nien",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "67'",
-    "jugador": "Amad Diallo",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "83'",
-    "jugador": "Patrick Dorgu",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-newcastle-nottingham-f",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-30",
-  "local": "Newcastle",
-  "visita": "Nottingham F.",
-  "gl": 2,
-  "gv": 2,
-  "goles": [
-   {
-    "min": "10'",
-    "jugador": "Harvey Barnes",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "20'",
-    "jugador": "Harvey Barnes",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "49'",
-    "jugador": "Liam Delap",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "62'",
-    "jugador": "Morgan Gibbs-White",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "23'",
-    "jugador": "Liam Delap",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "39'",
-    "jugador": "Malick Thiaw",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "72'",
-    "jugador": "Nikola Milenkovic",
+    "min": "45+4'",
+    "jugador": "Ryan Christie",
     "lado": "visita",
     "tipo": "amarilla"
    },
    {
     "min": "90+3'",
-    "jugador": "Dan Burn",
+    "jugador": "Dean Henderson",
     "lado": "local",
-    "tipo": "roja"
+    "tipo": "amarilla"
    },
    {
-    "min": "90+3'",
-    "jugador": "Joelinton",
+    "min": "90+5'",
+    "jugador": "Chris Richards",
     "lado": "local",
     "tipo": "amarilla"
    }

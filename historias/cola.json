@@ -1,38 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "esp.1:2026-12-02",
-  "creado": "2026-12-02T20:24:03-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/esp1-20261202-1.png",
-   "historias/img/2026-12-02/esp1-20261202-2.png"
-  ],
-  "titulo": "esp.1 2 de diciembre",
-  "liga": "esp.1",
-  "fase": "",
-  "rango": "2 de diciembre",
-  "partidos": [
-   {
-    "dia": "Mié 2",
-    "local": "Real Sociedad",
-    "visita": "Real Madrid",
-    "gl": 0,
-    "gv": 4
-   },
-   {
-    "dia": "Mié 2",
-    "local": "Barcelona",
-    "visita": "Atlético",
-    "gl": 2,
-    "gv": 1
-   }
-  ],
-  "sin_tabla": false,
-  "enviado": "vencido",
-  "texto": "¡Paliza merengue! 🔥 El Real Madrid visitó a la Real Sociedad y le metió 4 sin recibir ninguno.\n\nReal Sociedad 0-4 Real Madrid\nBarcelona 2-1 Atlético\n\nEl Barça se quedó con el duelo de grandes ante el Atlético en un partido apretado.\n\n¿Cuál fue el resultado que más te sorprendió? 👇\n\n#MarcadorCL #Futbol #LaLiga #LaLigaEA #FutbolEspañol",
-  "avisado": true
- },
- {
   "tipo": "historia",
   "clave": "chi.pb:fm1000024891",
   "creado": "2026-12-02T21:12:42-03:00",
@@ -5053,5 +5020,16 @@
   "enviado": true,
   "ig_id": "17963989107328459",
   "publicado": "2026-12-30T21:33:11+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879193",
+  "creado": "2026-12-30T18:43:58-03:00",
+  "archivos": [
+   "historias/img/2026-12-30/eng1-crystal-palace-bournemouth.png"
+  ],
+  "titulo": "Crystal Palace 0–2 Bournemouth",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
