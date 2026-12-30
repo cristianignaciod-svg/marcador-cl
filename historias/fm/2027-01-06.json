@@ -1,0 +1,304 @@
+{
+ "leagues": [
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795607,
+     "home": {
+      "name": "Crystal Palace",
+      "shortName": "Crystal Palace",
+      "id": 9826
+     },
+     "away": {
+      "name": "Chelsea",
+      "shortName": "Chelsea",
+      "id": 8455
+     },
+     "status": {
+      "utcTime": "2027-01-06T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795609,
+     "home": {
+      "name": "Fulham",
+      "shortName": "Fulham",
+      "id": 9879
+     },
+     "away": {
+      "name": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "id": 8586
+     },
+     "status": {
+      "utcTime": "2027-01-06T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795610,
+     "home": {
+      "name": "Ipswich Town",
+      "shortName": "Ipswich",
+      "id": 9902
+     },
+     "away": {
+      "name": "Coventry City",
+      "shortName": "Coventry",
+      "id": 8669
+     },
+     "status": {
+      "utcTime": "2027-01-06T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    },
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795611,
+     "home": {
+      "name": "Leeds United",
+      "shortName": "Leeds",
+      "id": 8463
+     },
+     "away": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "status": {
+      "utcTime": "2027-01-06T20:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749814,
+     "home": {
+      "name": "Juventus",
+      "shortName": "Juventus",
+      "id": 9885
+     },
+     "away": {
+      "name": "Torino",
+      "shortName": "Torino",
+      "id": 9804
+     },
+     "status": {
+      "utcTime": "2027-01-06T11:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749812,
+     "home": {
+      "name": "Frosinone",
+      "shortName": "Frosinone",
+      "id": 9891
+     },
+     "away": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "status": {
+      "utcTime": "2027-01-06T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749816,
+     "home": {
+      "name": "Lecce",
+      "shortName": "Lecce",
+      "id": 9888
+     },
+     "away": {
+      "name": "Parma",
+      "shortName": "Parma",
+      "id": 10167
+     },
+     "status": {
+      "utcTime": "2027-01-06T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749811,
+     "home": {
+      "name": "Atalanta",
+      "shortName": "Atalanta",
+      "id": 8524
+     },
+     "away": {
+      "name": "Como",
+      "shortName": "Como",
+      "id": 10171
+     },
+     "status": {
+      "utcTime": "2027-01-06T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749815,
+     "home": {
+      "name": "Lazio",
+      "shortName": "Lazio",
+      "id": 8543
+     },
+     "away": {
+      "name": "Inter",
+      "shortName": "Inter",
+      "id": 8636
+     },
+     "status": {
+      "utcTime": "2027-01-06T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026250,
+     "home": {
+      "name": "Antequera",
+      "shortName": "Antequera",
+      "id": 161849
+     },
+     "away": {
+      "name": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "id": 8560
+     },
+     "status": {
+      "utcTime": "2027-01-06T15:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026253,
+     "home": {
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "id": 8315
+     },
+     "away": {
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "id": 9783
+     },
+     "status": {
+      "utcTime": "2027-01-06T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026248,
+     "home": {
+      "name": "CE Europa",
+      "shortName": "CE Europa",
+      "id": 189639
+     },
+     "away": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "status": {
+      "utcTime": "2027-01-06T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  }
+ ]
+}

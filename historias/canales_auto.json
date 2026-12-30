@@ -1,25 +1,5 @@
 {
  "dias": {
-  "2026-12-29": [
-   {
-    "local": "Tottenham",
-    "visita": "Brighton",
-    "tv": "ESPN 2 · Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Hull City",
-    "visita": "Leeds",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Everton",
-    "visita": "Man. City",
-    "tv": "ESPN · Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2026-12-30": [
    {
     "local": "Coventry City",
@@ -63,6 +43,7 @@
     "tv": "Disney+ Premium",
     "fuentes": "fotmob"
    }
-  ]
+  ],
+  "2026-12-31": []
  }
 }
