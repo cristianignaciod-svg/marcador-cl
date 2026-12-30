@@ -20,27 +20,26 @@
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14",
-       "secondHalfStarted": "30.12.2026 21:35:36"
+       "firstHalfStarted": "30.12.2026 20:30:14"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "49‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "48:45",
+       "long": "33:41",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -65,8 +64,7 @@
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:05",
-       "secondHalfStarted": "30.12.2026 21:38:54"
+       "firstHalfStarted": "30.12.2026 20:30:05"
       },
       "periodLength": 45,
       "finished": false,
@@ -75,12 +73,12 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "46‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "45:27",
+       "long": "33:50",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -100,27 +98,26 @@
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14",
-       "secondHalfStarted": "30.12.2026 21:33:02"
+       "firstHalfStarted": "30.12.2026 20:30:14"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "1 - 2",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "52‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "51:19",
+       "long": "33:41",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -145,8 +142,7 @@
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:18",
-       "secondHalfStarted": "30.12.2026 21:34:16"
+       "firstHalfStarted": "30.12.2026 20:30:18"
       },
       "periodLength": 45,
       "finished": false,
@@ -155,12 +151,12 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "51‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "50:05",
+       "long": "33:37",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -180,27 +176,26 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:33",
-       "secondHalfStarted": "30.12.2026 21:34:23"
+       "firstHalfStarted": "30.12.2026 20:30:33"
       },
       "periodLength": 45,
       "finished": false,
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "50‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "49:58",
+       "long": "33:22",
        "longKey": "",
-       "maxTime": 90,
-       "basePeriod": 90,
+       "maxTime": 45,
+       "basePeriod": 45,
        "addedTime": 0
       }
      },
@@ -213,35 +208,22 @@
      "home": {
       "name": "Aston Villa",
       "shortName": "Aston Villa",
-      "id": 10252,
-      "score": 1
+      "id": 10252
      },
      "away": {
       "name": "Liverpool",
       "shortName": "Liverpool",
-      "id": 8650,
-      "score": 0
+      "id": 8650
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 21:16:17"
+       "firstHalfStarted": "30.12.2026 21:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "24‎’‎",
-       "shortKey": "",
-       "long": "23:04",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -252,35 +234,22 @@
      "home": {
       "name": "Ipswich Town",
       "shortName": "Ipswich",
-      "id": 9902,
-      "score": 0
+      "id": 9902
      },
      "away": {
       "name": "Chelsea",
       "shortName": "Chelsea",
-      "id": 8455,
-      "score": 0
+      "id": 8455
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 21:15:14"
+       "firstHalfStarted": "30.12.2026 21:15:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "25‎’‎",
-       "shortKey": "",
-       "long": "24:07",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     }
