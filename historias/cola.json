@@ -1,33 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "chi.pb:fm1000024891",
-  "creado": "2026-12-02T21:12:42-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/chipb-deportes-recoleta-san-luis.png"
-  ],
-  "titulo": "Deportes Recoleta 2–3 San Luis",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "18104150429534330",
-  "publicado": "2026-12-03T00:13:54+00:00"
- },
- {
-  "tipo": "historia",
-  "clave": "chi.copa_chi:401936515",
-  "creado": "2026-12-02T21:42:41-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/chicopa_chi-o-higgins-colo-colo.png"
-  ],
-  "titulo": "O'Higgins 2–5 Colo-Colo",
-  "liga": "chi.copa_chi",
-  "enviado": true,
-  "ig_id": "18099115727484271",
-  "publicado": "2026-12-03T00:43:13+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "arg.copa:401932277",
   "creado": "2026-12-02T22:50:15-03:00",
   "archivos": [
@@ -5033,5 +5006,27 @@
   "enviado": true,
   "ig_id": "18066159125802479",
   "publicado": "2026-12-30T21:44:52+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879194",
+  "creado": "2026-12-30T20:12:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-30/eng1-aston-villa-liverpool.png"
+  ],
+  "titulo": "Aston Villa 2–5 Liverpool",
+  "liga": "eng.1",
+  "enviado": false
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879189",
+  "creado": "2026-12-30T20:12:00-03:00",
+  "archivos": [
+   "historias/img/2026-12-30/eng1-ipswich-chelsea.png"
+  ],
+  "titulo": "Ipswich 0–4 Chelsea",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]
