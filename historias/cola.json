@@ -5011,7 +5011,9 @@
   ],
   "titulo": "Coventry 1–3 Brentford",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18505796425129932",
+  "publicado": "2026-12-30T21:33:11+00:00"
  },
  {
   "tipo": "historia",
@@ -5022,7 +5024,9 @@
   ],
   "titulo": "Fulham 1–2 Arsenal",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17899142736450355",
+  "publicado": "2026-12-30T21:33:11+00:00"
  },
  {
   "tipo": "historia",
@@ -5033,7 +5037,9 @@
   ],
   "titulo": "Man. United 2–0 Sunderland",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18002109666062653",
+  "publicado": "2026-12-30T21:33:11+00:00"
  },
  {
   "tipo": "historia",
@@ -5044,6 +5050,8 @@
   ],
   "titulo": "Newcastle 2–2 Nottingham F.",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "17963989107328459",
+  "publicado": "2026-12-30T21:33:11+00:00"
  }
 ]
