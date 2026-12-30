@@ -1,16 +1,24 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "fuentes": [
   "https://www.t13.cl/noticia/deportes13/los-partidos-futbol-se-pueden-ver-vivo-ultima-semana-del-2026-27-12-2026",
-  "https://tecache.cl/futbol/tottenham-vs-brighton-por-la-premier-league-cuando-juegan-horario-y-donde-ver-en-vivo",
-  "https://tecache.cl/futbol/everton-vs-manchester-city-cuando-juegan-a-que-hora-y-donde-ver-en-vivo-la-premier-league/",
-  "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-tv-listings-29-december-63933904",
-  "https://bolavip.com/premier-league/donde-ver-en-vivo-hull-vs-leeds-por-la-jornada-18-de-la-premier-league-tv-y-streaming-online"
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-miercoles-30-de-diciembre-2026/",
+  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-crystal-palace-de-dario-osorio-vs-bournemouth-por-la-premier-league/",
+  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-a-crystal-palace-de-dario-osorio-ante-bournemouth-en/2026-12-28/180813.html",
+  "https://www.alairelibre.cl/futbol/ipswich-vs-chelsea-horario-donde-ver-premier-league-2026/",
+  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17683130/fulham-vs-arsenal-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+  "https://tecache.cl/futbol/arsenal-visita-a-fulham-por-la-premier-league-como-ver-el-partido-en-vivo"
  ],
  "partidos": [
-  {"local": "Tottenham", "visita": "Brighton", "tv": "ESPN 2 · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Hull City", "visita": "Leeds", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Everton", "visita": "Man. City", "tv": "ESPN · Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Crystal Palace", "visita": "Bournemouth", "tv": "ESPN 4 · Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Newcastle", "visita": "Nottingham Forest", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Man. United", "visita": "Sunderland", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Fulham", "visita": "Arsenal", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Coventry City", "visita": "Brentford", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Ipswich Town", "visita": "Chelsea", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
+  {"local": "Aston Villa", "visita": "Liverpool", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
- "conflictos": []
+ "conflictos": [
+  {"local": "Fulham", "visita": "Arsenal", "detalle": "Canal de TV abierta/cable en disputa: Al Aire Libre dice Chilevisión + Disney+ Premium, T13 dice ESPN 3 + Disney+ Premium. Se publica solo Disney+ Premium (coinciden T13, Al Aire Libre, ESPN y Te Caché)."}
+ ]
 }
