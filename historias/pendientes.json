@@ -1,165 +1,224 @@
 [
  {
-  "id": "eng1-aston-villa-liverpool",
+  "tipo": "resumen",
+  "id": "eng1-20261229",
   "liga": "eng.1",
   "fase": "",
   "fecha": "2026-12-30",
-  "local": "Aston Villa",
-  "visita": "Liverpool",
-  "gl": 2,
-  "gv": 5,
-  "goles": [
+  "rango": "29 al 30 de diciembre",
+  "partidos": [
    {
-    "min": "21'",
-    "jugador": "Pau Torres",
-    "lado": "local",
-    "penal": false,
-    "autogol": false
+    "dia": "Mar 29",
+    "local": "Hull City",
+    "visita": "Leeds",
+    "gl": 0,
+    "gv": 5
    },
    {
-    "min": "26'",
-    "jugador": "John McGinn",
-    "lado": "local",
-    "penal": true,
-    "autogol": false
+    "dia": "Mar 29",
+    "local": "Tottenham",
+    "visita": "Brighton",
+    "gl": 1,
+    "gv": 1
    },
    {
-    "min": "45+8'",
-    "jugador": "Trey Nyoni",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Mar 29",
+    "local": "Everton",
+    "visita": "Man. City",
+    "gl": 0,
+    "gv": 0
    },
    {
-    "min": "62'",
-    "jugador": "Alexis Mac Allister",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Mié 30",
+    "local": "Coventry",
+    "visita": "Brentford",
+    "gl": 1,
+    "gv": 3
    },
    {
-    "min": "71'",
-    "jugador": "Federico Chiesa",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Mié 30",
+    "local": "Crystal Palace",
+    "visita": "Bournemouth",
+    "gl": 0,
+    "gv": 2
    },
    {
-    "min": "87'",
-    "jugador": "Lewis Koumas",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Mié 30",
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 2
    },
    {
-    "min": "89'",
-    "jugador": "Florian Wirtz",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
+    "dia": "Mié 30",
+    "local": "Man. United",
+    "visita": "Sunderland",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "dia": "Mié 30",
+    "local": "Newcastle",
+    "visita": "Nottingham F.",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "dia": "Mié 30",
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "gl": 2,
+    "gv": 5
+   },
+   {
+    "dia": "Mié 30",
+    "local": "Ipswich",
+    "visita": "Chelsea",
+    "gl": 0,
+    "gv": 4
    }
   ],
-  "tarjetas": [
+  "tabla": [
    {
-    "min": "40'",
-    "jugador": "Tyrone Mings",
-    "lado": "local",
-    "tipo": "roja"
+    "equipo": "Arsenal",
+    "pj": 18,
+    "dg": 15,
+    "pts": 41,
+    "pos": 1
    },
    {
-    "min": "45+5'",
-    "jugador": "Johan Manzambi",
-    "lado": "local",
-    "tipo": "amarilla"
+    "equipo": "Man. City",
+    "pj": 18,
+    "dg": 12,
+    "pts": 35,
+    "pos": 2
    },
    {
-    "min": "56'",
-    "jugador": "Ronald Araujo",
-    "lado": "visita",
-    "tipo": "amarilla"
+    "equipo": "Brighton",
+    "pj": 18,
+    "dg": 25,
+    "pts": 34,
+    "pos": 3
    },
    {
-    "min": "71'",
-    "jugador": "Alexis Mac Allister",
-    "lado": "visita",
-    "tipo": "amarilla"
+    "equipo": "Liverpool",
+    "pj": 18,
+    "dg": 10,
+    "pts": 33,
+    "pos": 4
    },
    {
-    "min": "85'",
-    "jugador": "Taylor Harwood-Bellis",
-    "lado": "local",
-    "tipo": "amarilla"
+    "equipo": "Leeds",
+    "pj": 18,
+    "dg": 13,
+    "pts": 30,
+    "pos": 5
+   },
+   {
+    "equipo": "Brentford",
+    "pj": 18,
+    "dg": 14,
+    "pts": 29,
+    "pos": 6
+   },
+   {
+    "equipo": "Chelsea",
+    "pj": 18,
+    "dg": 7,
+    "pts": 29,
+    "pos": 7
+   },
+   {
+    "equipo": "Aston Villa",
+    "pj": 18,
+    "dg": 5,
+    "pts": 28,
+    "pos": 8
+   },
+   {
+    "equipo": "Newcastle",
+    "pj": 18,
+    "dg": 3,
+    "pts": 26,
+    "pos": 9
+   },
+   {
+    "equipo": "Bournemouth",
+    "pj": 18,
+    "dg": 1,
+    "pts": 26,
+    "pos": 10
+   },
+   {
+    "equipo": "Hull City",
+    "pj": 18,
+    "dg": 1,
+    "pts": 25,
+    "pos": 11
+   },
+   {
+    "equipo": "Tottenham",
+    "pj": 18,
+    "dg": 1,
+    "pts": 24,
+    "pos": 12
+   },
+   {
+    "equipo": "Nottingham F.",
+    "pj": 18,
+    "dg": -6,
+    "pts": 19,
+    "pos": 13
+   },
+   {
+    "equipo": "Everton",
+    "pj": 18,
+    "dg": -7,
+    "pts": 19,
+    "pos": 14
+   },
+   {
+    "equipo": "Man. United",
+    "pj": 18,
+    "dg": -10,
+    "pts": 17,
+    "pos": 15
+   },
+   {
+    "equipo": "Sunderland",
+    "pj": 18,
+    "dg": -11,
+    "pts": 17,
+    "pos": 16
+   },
+   {
+    "equipo": "Coventry",
+    "pj": 18,
+    "dg": -21,
+    "pts": 16,
+    "pos": 17
+   },
+   {
+    "equipo": "Fulham",
+    "pj": 18,
+    "dg": -13,
+    "pts": 13,
+    "pos": 18
+   },
+   {
+    "equipo": "Crystal Palace",
+    "pj": 18,
+    "dg": -18,
+    "pts": 13,
+    "pos": 19
+   },
+   {
+    "equipo": "Ipswich",
+    "pj": 18,
+    "dg": -21,
+    "pts": 13,
+    "pos": 20
    }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
- },
- {
-  "id": "eng1-ipswich-chelsea",
-  "liga": "eng.1",
-  "fase": "",
-  "fecha": "2026-12-30",
-  "local": "Ipswich",
-  "visita": "Chelsea",
-  "gl": 0,
-  "gv": 4,
-  "goles": [
-   {
-    "min": "37'",
-    "jugador": "Moisés Caicedo",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "50'",
-    "jugador": "Moisés Caicedo",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "78'",
-    "jugador": "Morgan Rogers",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   },
-   {
-    "min": "83'",
-    "jugador": "João Pedro",
-    "lado": "visita",
-    "penal": false,
-    "autogol": false
-   }
-  ],
-  "tarjetas": [
-   {
-    "min": "31'",
-    "jugador": "Pep Chavarría",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "53'",
-    "jugador": "Moisés Caicedo",
-    "lado": "visita",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "82'",
-    "jugador": "Fatawu Issahaku",
-    "lado": "local",
-    "tipo": "amarilla"
-   },
-   {
-    "min": "90'",
-    "jugador": "Marcelino Núñez",
-    "lado": "local",
-    "tipo": "amarilla"
-   }
-  ],
-  "anulados": [],
-  "verificado": "ESPN+FotMob"
+  ]
  }
 ]
