@@ -14,13 +14,13 @@
       "name": "Coventry City",
       "shortName": "Coventry",
       "id": 8669,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Brentford",
       "shortName": "Brentford",
       "id": 9937,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "3:58",
+       "long": "33:41",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -73,9 +73,9 @@
       "ongoing": true,
       "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "5‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "4:07",
+       "long": "33:50",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -92,13 +92,13 @@
       "name": "Fulham",
       "shortName": "Fulham",
       "id": 9879,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Arsenal",
       "shortName": "Arsenal",
       "id": 9825,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
@@ -110,11 +110,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "3:58",
+       "long": "33:41",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -151,9 +151,9 @@
       "ongoing": true,
       "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "3:54",
+       "long": "33:37",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
@@ -170,7 +170,7 @@
       "name": "Newcastle United",
       "shortName": "Newcastle",
       "id": 10261,
-      "score": 0
+      "score": 2
      },
      "away": {
       "name": "Nottingham Forest",
@@ -188,11 +188,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 0",
+      "scoreStr": "2 - 0",
       "liveTime": {
-       "short": "4‎’‎",
+       "short": "34‎’‎",
        "shortKey": "",
-       "long": "3:39",
+       "long": "33:22",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
