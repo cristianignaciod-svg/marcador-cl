@@ -13,35 +13,22 @@
      "home": {
       "name": "Coventry City",
       "shortName": "Coventry",
-      "id": 8669,
-      "score": 0
+      "id": 8669
      },
      "away": {
       "name": "Brentford",
       "shortName": "Brentford",
-      "id": 9937,
-      "score": 0
+      "id": 9937
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14"
+       "firstHalfStarted": "30.12.2026 20:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:58",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -52,35 +39,22 @@
      "home": {
       "name": "Crystal Palace",
       "shortName": "Crystal Palace",
-      "id": 9826,
-      "score": 0
+      "id": 9826
      },
      "away": {
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
-      "id": 8678,
-      "score": 0
+      "id": 8678
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:05"
+       "firstHalfStarted": "30.12.2026 20:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "5‎’‎",
-       "shortKey": "",
-       "long": "4:07",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -91,35 +65,22 @@
      "home": {
       "name": "Fulham",
       "shortName": "Fulham",
-      "id": 9879,
-      "score": 0
+      "id": 9879
      },
      "away": {
       "name": "Arsenal",
       "shortName": "Arsenal",
-      "id": 9825,
-      "score": 0
+      "id": 9825
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:14"
+       "firstHalfStarted": "30.12.2026 20:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:58",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -130,35 +91,22 @@
      "home": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260,
-      "score": 1
+      "id": 10260
      },
      "away": {
       "name": "Sunderland",
       "shortName": "Sunderland",
-      "id": 8472,
-      "score": 0
+      "id": 8472
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:18"
+       "firstHalfStarted": "30.12.2026 20:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:54",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
@@ -169,35 +117,22 @@
      "home": {
       "name": "Newcastle United",
       "shortName": "Newcastle",
-      "id": 10261,
-      "score": 0
+      "id": 10261
      },
      "away": {
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
-      "id": 10203,
-      "score": 0
+      "id": 10203
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "30.12.2026 20:30:33"
+       "firstHalfStarted": "30.12.2026 20:30:00"
       },
       "periodLength": 45,
-      "finished": false,
-      "started": true,
+      "started": false,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "0 - 0",
-      "liveTime": {
-       "short": "4‎’‎",
-       "shortKey": "",
-       "long": "3:39",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
-      }
+      "finished": false
      },
      "leagueId": 47
     },
