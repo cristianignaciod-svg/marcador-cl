@@ -5016,7 +5016,9 @@
   ],
   "titulo": "Aston Villa 2–5 Liverpool",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18108406799553908",
+  "publicado": "2026-12-30T23:12:48+00:00"
  },
  {
   "tipo": "historia",
@@ -5027,6 +5029,8 @@
   ],
   "titulo": "Ipswich 0–4 Chelsea",
   "liga": "eng.1",
-  "enviado": false
+  "enviado": true,
+  "ig_id": "18138307795684069",
+  "publicado": "2026-12-30T23:12:48+00:00"
  }
 ]
