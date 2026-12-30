@@ -11,14 +11,20 @@
    "401879191 STATUS_FULL_TIME 2026-12-30T19:30Z",
    "401879188 STATUS_FULL_TIME 2026-12-30T19:30Z",
    "401879187 STATUS_FULL_TIME 2026-12-30T19:30Z",
-   "401879194 STATUS_SECOND_HALF 2026-12-30T20:15Z",
+   "401879194 STATUS_FULL_TIME 2026-12-30T20:15Z",
    "401879189 STATUS_FULL_TIME 2026-12-30T20:15Z"
   ]
  },
  "cruce": {
+  "eng.1:401879194": [
+   "FotMob aún no lo da por terminado"
+  ],
   "eng.1:401879189": [
    "FotMob aún no lo da por terminado"
   ]
+ },
+ "tablas": {
+  "eng.1:2026-12-29": "Liverpool: ESPN 30 pts/17 PJ, FotMob 31 pts/18 PJ"
  },
  "canales": {
   "redgol": 0,
