@@ -24,7 +24,6 @@
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "30.12.2026 20:30:14",
        "secondHalfStarted": "30.12.2026 21:35:36"
@@ -36,9 +35,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "83‎’‎",
+       "short": "49‎’‎",
        "shortKey": "",
-       "long": "82:08",
+       "long": "48:45",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -61,7 +60,7 @@
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth",
       "id": 8678,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
@@ -74,11 +73,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "79‎’‎",
+       "short": "46‎’‎",
        "shortKey": "",
-       "long": "78:50",
+       "long": "45:27",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -116,9 +115,9 @@
       "ongoing": true,
       "scoreStr": "1 - 2",
       "liveTime": {
-       "short": "85‎’‎",
+       "short": "52‎’‎",
        "shortKey": "",
-       "long": "84:42",
+       "long": "51:19",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -135,7 +134,7 @@
       "name": "Manchester United",
       "shortName": "Man United",
       "id": 10260,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Sunderland",
@@ -154,11 +153,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "84‎’‎",
+       "short": "51‎’‎",
        "shortKey": "",
-       "long": "83:28",
+       "long": "50:05",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -181,7 +180,7 @@
       "name": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "id": 10203,
-      "score": 2
+      "score": 1
      },
      "status": {
       "utcTime": "2026-12-30T19:30:00.000Z",
@@ -194,11 +193,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 2",
+      "scoreStr": "2 - 1",
       "liveTime": {
-       "short": "84‎’‎",
+       "short": "50‎’‎",
        "shortKey": "",
-       "long": "83:21",
+       "long": "49:58",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
@@ -215,17 +214,16 @@
       "name": "Aston Villa",
       "shortName": "Aston Villa",
       "id": 10252,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Liverpool",
       "shortName": "Liverpool",
       "id": 8650,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
-      "numberOfHomeRedCards": 1,
       "halfs": {
        "firstHalfStarted": "30.12.2026 21:16:17"
       },
@@ -234,12 +232,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 1",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "24‎’‎",
+       "shortKey": "",
+       "long": "23:04",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
@@ -261,7 +259,7 @@
       "name": "Chelsea",
       "shortName": "Chelsea",
       "id": 8455,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2026-12-30T20:15:00.000Z",
@@ -273,12 +271,12 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "0 - 0",
       "liveTime": {
-       "short": "HT",
-       "shortKey": "halftime_short",
-       "long": "Half-Time",
-       "longKey": "pause_match",
+       "short": "25‎’‎",
+       "shortKey": "",
+       "long": "24:07",
+       "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
        "addedTime": 0
