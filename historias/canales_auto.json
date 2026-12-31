@@ -1,49 +1,25 @@
 {
  "dias": {
-  "2026-12-30": [
+  "2026-12-31": [],
+  "2027-01-01": [
    {
-    "local": "Crystal Palace",
-    "visita": "Bournemouth",
-    "tv": "ESPN 4 · Disney+ Premium",
-    "fuentes": "redgol"
+    "local": "Leeds United",
+    "visita": "Everton",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
    },
    {
-    "local": "Newcastle",
-    "visita": "Nottingham Forest",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "local": "Millwall",
+    "visita": "Wolverhampton Wanderers",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
    },
    {
-    "local": "Man. United",
-    "visita": "Sunderland",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Fulham",
-    "visita": "Arsenal",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Coventry City",
-    "visita": "Brentford",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Ipswich Town",
-    "visita": "Chelsea",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   },
-   {
-    "local": "Aston Villa",
-    "visita": "Liverpool",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
+    "local": "Burnley",
+    "visita": "Sheffield United",
+    "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
    }
-  ],
-  "2026-12-31": []
+  ]
  }
 }

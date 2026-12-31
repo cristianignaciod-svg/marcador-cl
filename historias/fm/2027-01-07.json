@@ -1,0 +1,189 @@
+{
+ "leagues": [
+  {
+   "primaryId": 47,
+   "id": 47,
+   "name": "Premier League",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "20",
+     "roundName": 20,
+     "id": 5795612,
+     "home": {
+      "name": "Manchester United",
+      "shortName": "Man United",
+      "id": 10260
+     },
+     "away": {
+      "name": "Newcastle United",
+      "shortName": "Newcastle",
+      "id": 10261
+     },
+     "status": {
+      "utcTime": "2027-01-07T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 47
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749818,
+     "home": {
+      "name": "Sassuolo",
+      "shortName": "Sassuolo",
+      "id": 7943
+     },
+     "away": {
+      "name": "Udinese",
+      "shortName": "Udinese",
+      "id": 8600
+     },
+     "status": {
+      "utcTime": "2027-01-07T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "18",
+     "roundName": 18,
+     "id": 5749817,
+     "home": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "id": 9875
+     },
+     "away": {
+      "name": "Cagliari",
+      "shortName": "Cagliari",
+      "id": 8529
+     },
+     "status": {
+      "utcTime": "2027-01-07T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 138,
+   "id": 138,
+   "name": "Copa del Rey",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026247,
+     "home": {
+      "name": "Castellón",
+      "shortName": "Castellón",
+      "id": 10279
+     },
+     "away": {
+      "name": "Real Betis",
+      "shortName": "Real Betis",
+      "id": 8603
+     },
+     "status": {
+      "utcTime": "2027-01-07T18:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026246,
+     "home": {
+      "name": "Tenerife",
+      "shortName": "Tenerife",
+      "id": 9867
+     },
+     "away": {
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "id": 8302
+     },
+     "status": {
+      "utcTime": "2027-01-07T19:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026252,
+     "home": {
+      "name": "Sporting Gijón",
+      "shortName": "Sporting Gijón",
+      "id": 9869
+     },
+     "away": {
+      "name": "Barcelona",
+      "shortName": "Barcelona",
+      "id": 8634
+     },
+     "status": {
+      "utcTime": "2027-01-07T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    },
+    {
+     "round": "8th Finals",
+     "roundName": 8,
+     "id": 1000026249,
+     "home": {
+      "name": "Valencia",
+      "shortName": "Valencia",
+      "id": 10267
+     },
+     "away": {
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "id": 9866
+     },
+     "status": {
+      "utcTime": "2027-01-07T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 138
+    }
+   ]
+  }
+ ]
+}
