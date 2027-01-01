@@ -21,8 +21,11 @@
       "id": 8668
      },
      "status": {
-      "utcTime": "2027-01-01T20:00:00Z",
-      "timezone": "UTC",
+      "utcTime": "2027-01-01T20:00:00.000Z",
+      "halfs": {
+       "firstHalfStarted": "01.01.2027 21:00:00"
+      },
+      "periodLength": 45,
       "started": false,
       "cancelled": false,
       "finished": false
