@@ -1,24 +1,12 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2027-01-01",
  "fuentes": [
-  "https://www.t13.cl/noticia/deportes13/los-partidos-futbol-se-pueden-ver-vivo-ultima-semana-del-2026-27-12-2026",
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-miercoles-30-de-diciembre-2026/",
-  "https://www.latercera.com/el-deportivo/noticia/donde-y-a-que-hora-ver-crystal-palace-de-dario-osorio-vs-bournemouth-por-la-premier-league/",
-  "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-a-crystal-palace-de-dario-osorio-ante-bournemouth-en/2026-12-28/180813.html",
-  "https://www.alairelibre.cl/futbol/ipswich-vs-chelsea-horario-donde-ver-premier-league-2026/",
-  "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17683130/fulham-vs-arsenal-premier-league-equipo-fecha-hora-y-tv-en-vivo",
-  "https://tecache.cl/futbol/arsenal-visita-a-fulham-por-la-premier-league-como-ver-el-partido-en-vivo"
+  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-1-de-enero-2027/",
+  "https://tecache.cl/futbol/leeds-vs-everton-por-la-premier-league-cuando-juegan-horario-y-donde-ver-en-vivo",
+  "https://www.espn.com.co/futbol/inglaterra/nota/_/id/17689470/leeds-vs-everton-premier-league-equipo-fecha-hora-y-tv-en-vivo"
  ],
  "partidos": [
-  {"local": "Crystal Palace", "visita": "Bournemouth", "tv": "ESPN 4 · Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Newcastle", "visita": "Nottingham Forest", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Man. United", "visita": "Sunderland", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Fulham", "visita": "Arsenal", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Coventry City", "visita": "Brentford", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Ipswich Town", "visita": "Chelsea", "tv": "Disney+ Premium", "verificado": "2_fuentes"},
-  {"local": "Aston Villa", "visita": "Liverpool", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {"local": "Leeds", "visita": "Everton", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
  ],
- "conflictos": [
-  {"local": "Fulham", "visita": "Arsenal", "detalle": "Canal de TV abierta/cable en disputa: Al Aire Libre dice Chilevisión + Disney+ Premium, T13 dice ESPN 3 + Disney+ Premium. Se publica solo Disney+ Premium (coinciden T13, Al Aire Libre, ESPN y Te Caché)."}
- ]
+ "conflictos": []
 }
