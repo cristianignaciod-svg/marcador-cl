@@ -20,7 +20,7 @@
       "name": "Everton",
       "shortName": "Everton",
       "id": 8668,
-      "score": 1
+      "score": 0
      },
      "status": {
       "utcTime": "2027-01-01T20:00:00.000Z",
@@ -29,16 +29,19 @@
        "secondHalfStarted": "01.01.2027 22:05:45"
       },
       "periodLength": 45,
-      "finished": true,
+      "finished": false,
       "started": true,
       "cancelled": false,
-      "awarded": false,
-      "scoreStr": "3 - 1",
-      "reason": {
-       "short": "FT",
-       "shortKey": "fulltime_short",
-       "long": "Full-Time",
-       "longKey": "finished"
+      "ongoing": true,
+      "scoreStr": "3 - 0",
+      "liveTime": {
+       "short": "59‎’‎",
+       "shortKey": "",
+       "long": "58:42",
+       "longKey": "",
+       "maxTime": 90,
+       "basePeriod": 90,
+       "addedTime": 0
       }
      },
      "leagueId": 47
