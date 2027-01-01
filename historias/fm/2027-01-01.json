@@ -20,7 +20,7 @@
       "name": "Everton",
       "shortName": "Everton",
       "id": 8668,
-      "score": 0
+      "score": 1
      },
      "status": {
       "utcTime": "2027-01-01T20:00:00.000Z",
@@ -33,11 +33,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "3 - 0",
+      "scoreStr": "3 - 1",
       "liveTime": {
-       "short": "79‎’‎",
+       "short": "81‎’‎",
        "shortKey": "",
-       "long": "78:25",
+       "long": "80:59",
        "longKey": "",
        "maxTime": 90,
        "basePeriod": 90,
