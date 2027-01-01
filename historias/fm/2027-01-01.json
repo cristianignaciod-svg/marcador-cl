@@ -13,22 +13,35 @@
      "home": {
       "name": "Leeds United",
       "shortName": "Leeds",
-      "id": 8463
+      "id": 8463,
+      "score": 1
      },
      "away": {
       "name": "Everton",
       "shortName": "Everton",
-      "id": 8668
+      "id": 8668,
+      "score": 0
      },
      "status": {
       "utcTime": "2027-01-01T20:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "01.01.2027 21:00:00"
+       "firstHalfStarted": "01.01.2027 21:00:59"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "20‎’‎",
+       "shortKey": "",
+       "long": "19:48",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     }
