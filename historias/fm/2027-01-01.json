@@ -14,7 +14,7 @@
       "name": "Leeds United",
       "shortName": "Leeds",
       "id": 8463,
-      "score": 2
+      "score": 1
      },
      "away": {
       "name": "Everton",
@@ -32,11 +32,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "2 - 0",
+      "scoreStr": "1 - 0",
       "liveTime": {
-       "short": "37‎’‎",
+       "short": "20‎’‎",
        "shortKey": "",
-       "long": "36:58",
+       "long": "19:48",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
