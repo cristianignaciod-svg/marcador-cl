@@ -1,40 +1,5 @@
 [
  {
-  "tipo": "resumen",
-  "clave": "chi.pb:2026-12-02",
-  "creado": "2026-12-02T23:50:22-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/chipb-20261202-1.png",
-   "historias/img/2026-12-02/chipb-20261202-2.png"
-  ],
-  "titulo": "Primera B Liguilla · Semifinal",
-  "liga": "chi.pb",
-  "fase": "Liguilla · Semifinal",
-  "rango": "2 al 2 de diciembre",
-  "partidos": [
-   {
-    "dia": "Mié 2",
-    "local": "Deportes Recoleta",
-    "visita": "San Luis",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "dia": "Mié 2",
-    "local": "San Marcos",
-    "visita": "Antofagasta",
-    "gl": 1,
-    "gv": 2
-   }
-  ],
-  "enviado": true,
-  "texto": "¡Noche de visitas en la Liguilla de la Primera B! 🔥\nSan Luis se impuso 3-2 a Deportes Recoleta en un partidazo de cinco goles.\nAntofagasta también ganó afuera: 2-1 ante San Marcos.\n¿Quién creen que se queda con el ascenso? 👇\n\n#MarcadorCL #Futbol #PrimeraB #FutbolChileno #AscensoChile",
-  "avisado": true,
-  "aprobado": true,
-  "ig_id": "17904526854386780",
-  "publicado": "2026-12-03T12:32:30+00:00"
- },
- {
   "tipo": "historia",
   "clave": "agenda:2026-12-03",
   "creado": "2026-12-03T09:21:36-03:00",
@@ -5110,5 +5075,16 @@
   "enviado": true,
   "ig_id": "18425637187095105",
   "publicado": "2027-01-01T12:23:56+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "eng.1:401879182",
+  "creado": "2027-01-01T19:47:13-03:00",
+  "archivos": [
+   "historias/img/2027-01-01/eng1-leeds-everton.png"
+  ],
+  "titulo": "Leeds 3–1 Everton",
+  "liga": "eng.1",
+  "enviado": false
  }
 ]

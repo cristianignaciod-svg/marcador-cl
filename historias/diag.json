@@ -18,18 +18,12 @@
    "401878729 STATUS_SCHEDULED 2027-01-02T17:30Z"
   ]
  },
- "cruce": {
-  "eng.1:401879182": [
-   "FotMob aún no lo da por terminado"
-  ]
- },
  "canales": {
   "redgol": 0,
   "fotmob": 21,
   "conflictos": []
  },
  "tablas_web": {
-  "eng.1": "Leeds: ESPN 30 pts/18 PJ, FotMob 33 pts/19 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
  }
 }
