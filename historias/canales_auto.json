@@ -1,6 +1,5 @@
 {
  "dias": {
-  "2026-12-31": [],
   "2027-01-01": [
    {
     "local": "Leeds United",
@@ -18,6 +17,134 @@
     "local": "Burnley",
     "visita": "Sheffield United",
     "tv": "ESPN 5 · Disney+ Premium",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "local": "Brighton & Hove Albion",
+    "visita": "Manchester United",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Arsenal",
+    "visita": "Ipswich Town",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Brentford",
+    "visita": "Crystal Palace",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Liverpool",
+    "visita": "Coventry City",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Nottingham Forest",
+    "visita": "Fulham",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sunderland",
+    "visita": "Hull City",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "AFC Bournemouth",
+    "visita": "Aston Villa",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Rayo Vallecano",
+    "visita": "Atlético Madrid",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Levante",
+    "visita": "Valencia",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Real Sociedad",
+    "visita": "Osasuna",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Espanyol",
+    "visita": "Barcelona",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Cagliari",
+    "visita": "Genoa",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Torino",
+    "visita": "Venezia",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Roma",
+    "visita": "Frosinone",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Monza",
+    "visita": "Milan",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Brest",
+    "visita": "Marseille",
+    "tv": "ESPN 4 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lorient",
+    "visita": "Auxerre",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Monaco",
+    "visita": "Nice",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Toulouse",
+    "visita": "Angers",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Troyes",
+    "visita": "Rennes",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Sporting CP",
+    "visita": "Santa Clara",
+    "tv": "DSports · DGO",
     "fuentes": "fotmob"
    }
   ]

@@ -1,0 +1,220 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5868195,
+     "home": {
+      "name": "Elche",
+      "shortName": "Elche",
+      "id": 10268
+     },
+     "away": {
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "id": 8305
+     },
+     "status": {
+      "utcTime": "2027-01-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881270,
+     "home": {
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "id": 9789
+     },
+     "away": {
+      "name": "Mainz 05",
+      "shortName": "Mainz",
+      "id": 9905
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 132,
+   "id": 132,
+   "name": "FA Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861556,
+     "home": {
+      "name": "Leicester City",
+      "shortName": "Leicester",
+      "id": 8197
+     },
+     "away": {
+      "name": "Wigan Athletic",
+      "shortName": "Wigan",
+      "id": 8528
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861553,
+     "home": {
+      "name": "Southampton",
+      "shortName": "Southampton",
+      "id": 8466
+     },
+     "away": {
+      "name": "Millwall",
+      "shortName": "Millwall",
+      "id": 10004
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861549,
+     "home": {
+      "name": "Wolverhampton Wanderers",
+      "shortName": "Wolves",
+      "id": 8602
+     },
+     "away": {
+      "name": "Everton",
+      "shortName": "Everton",
+      "id": 8668
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861565,
+     "home": {
+      "name": "Bradford City",
+      "shortName": "Bradford",
+      "id": 8484
+     },
+     "away": {
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "id": 9825
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    }
+   ]
+  },
+  {
+   "primaryId": 134,
+   "id": 134,
+   "name": "Coupe de France",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912438,
+     "home": {
+      "name": "Nîmes",
+      "shortName": "Nîmes",
+      "id": 6394
+     },
+     "away": {
+      "name": "Montpellier",
+      "shortName": "Montpellier",
+      "id": 10249
+     },
+     "status": {
+      "utcTime": "2027-01-08T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912437,
+     "home": {
+      "name": "US Marseille Endoume Catalans",
+      "shortName": "US Marseille Endoume Catalans",
+      "id": 591794
+     },
+     "away": {
+      "name": "Lyon",
+      "shortName": "Lyon",
+      "id": 9748
+     },
+     "status": {
+      "utcTime": "2027-01-08T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    }
+   ]
+  }
+ ]
+}
