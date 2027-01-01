@@ -1,19 +1,5 @@
 [
  {
-  "tipo": "historia",
-  "clave": "chi.pb:fm1000024892",
-  "creado": "2026-12-02T23:50:22-03:00",
-  "archivos": [
-   "historias/img/2026-12-02/chipb-san-marcos-antofagasta.png"
-  ],
-  "titulo": "San Marcos 1–2 Antofagasta",
-  "liga": "chi.pb",
-  "sin_goleadores": false,
-  "enviado": true,
-  "ig_id": "17932707906177951",
-  "publicado": "2026-12-03T02:50:54+00:00"
- },
- {
   "tipo": "resumen",
   "clave": "chi.pb:2026-12-02",
   "creado": "2026-12-02T23:50:22-03:00",
@@ -5111,5 +5097,16 @@
   "aprobado": true,
   "ig_id": "18135392945513254",
   "publicado": "2026-12-31T01:16:17+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2027-01-01",
+  "creado": "2027-01-01T09:23:17-03:00",
+  "archivos": [
+   "historias/img/2027-01-01/agenda-2027-01-01-1.png"
+  ],
+  "titulo": "Hoy se juega (1 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]
