@@ -1,0 +1,964 @@
+{
+ "leagues": [
+  {
+   "primaryId": 87,
+   "id": 87,
+   "name": "LaLiga",
+   "ccode": "ESP",
+   "matches": [
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5868193,
+     "home": {
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "id": 9906
+     },
+     "away": {
+      "name": "Racing Santander",
+      "shortName": "Racing Santander",
+      "id": 8696
+     },
+     "status": {
+      "utcTime": "2027-01-09T13:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5868194,
+     "home": {
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "id": 9783
+     },
+     "away": {
+      "name": "Rayo Vallecano",
+      "shortName": "Rayo Vallecano",
+      "id": 8370
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    },
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5868198,
+     "home": {
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "id": 8633
+     },
+     "away": {
+      "name": "Levante",
+      "shortName": "Levante",
+      "id": 8581
+     },
+     "status": {
+      "utcTime": "2027-01-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 87
+    }
+   ]
+  },
+  {
+   "primaryId": 54,
+   "id": 54,
+   "name": "Bundesliga",
+   "ccode": "GER",
+   "matches": [
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881272,
+     "home": {
+      "name": "1. FC Köln",
+      "shortName": "Köln",
+      "id": 8722
+     },
+     "away": {
+      "name": "Freiburg",
+      "shortName": "Freiburg",
+      "id": 8358
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881271,
+     "home": {
+      "name": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "id": 9810
+     },
+     "away": {
+      "name": "Schalke 04",
+      "shortName": "Schalke 04",
+      "id": 10189
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881274,
+     "home": {
+      "name": "Hoffenheim",
+      "shortName": "Hoffenheim",
+      "id": 8226
+     },
+     "away": {
+      "name": "Elversberg",
+      "shortName": "Elversberg",
+      "id": 8232
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881275,
+     "home": {
+      "name": "Paderborn",
+      "shortName": "Paderborn",
+      "id": 8460
+     },
+     "away": {
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig",
+      "id": 178475
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881276,
+     "home": {
+      "name": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "id": 10269
+     },
+     "away": {
+      "name": "Augsburg",
+      "shortName": "Augsburg",
+      "id": 8406
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    },
+    {
+     "round": "15",
+     "roundName": 15,
+     "id": 5881269,
+     "home": {
+      "name": "Borussia Mönchengladbach",
+      "shortName": "M'gladbach",
+      "id": 9788
+     },
+     "away": {
+      "name": "Bayern München",
+      "shortName": "Bayern München",
+      "id": 9823
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:30:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 54
+    }
+   ]
+  },
+  {
+   "primaryId": 55,
+   "id": 55,
+   "name": "Serie A",
+   "ccode": "ITA",
+   "matches": [
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5749826,
+     "home": {
+      "name": "Monza",
+      "shortName": "Monza",
+      "id": 6504
+     },
+     "away": {
+      "name": "Frosinone",
+      "shortName": "Frosinone",
+      "id": 9891
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5749820,
+     "home": {
+      "name": "Roma",
+      "shortName": "Roma",
+      "id": 8686
+     },
+     "away": {
+      "name": "Milan",
+      "shortName": "Milan",
+      "id": 8564
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    },
+    {
+     "round": "19",
+     "roundName": 19,
+     "id": 5749821,
+     "home": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "id": 9857
+     },
+     "away": {
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "id": 10233
+     },
+     "status": {
+      "utcTime": "2027-01-09T19:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 55
+    }
+   ]
+  },
+  {
+   "primaryId": 132,
+   "id": 132,
+   "name": "FA Cup",
+   "ccode": "ENG",
+   "matches": [
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861572,
+     "home": {
+      "name": "Bolton Wanderers",
+      "shortName": "Bolton",
+      "id": 8559
+     },
+     "away": {
+      "name": "Burnley",
+      "shortName": "Burnley",
+      "id": 8191
+     },
+     "status": {
+      "utcTime": "2027-01-09T12:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861564,
+     "home": {
+      "name": "Newport County",
+      "shortName": "Newport",
+      "id": 10262
+     },
+     "away": {
+      "name": "Swansea City",
+      "shortName": "Swansea",
+      "id": 10003
+     },
+     "status": {
+      "utcTime": "2027-01-09T12:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861555,
+     "home": {
+      "name": "Shrewsbury Town",
+      "shortName": "Shrewsbury",
+      "id": 9896
+     },
+     "away": {
+      "name": "Birmingham City",
+      "shortName": "Birmingham",
+      "id": 8658
+     },
+     "status": {
+      "utcTime": "2027-01-09T12:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861542,
+     "home": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "id": 8472
+     },
+     "away": {
+      "name": "Middlesbrough",
+      "shortName": "Middlesbrough",
+      "id": 8549
+     },
+     "status": {
+      "utcTime": "2027-01-09T12:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861559,
+     "home": {
+      "name": "Barnet",
+      "shortName": "Barnet",
+      "id": 8175
+     },
+     "away": {
+      "name": "York City",
+      "shortName": "York City",
+      "id": 9916
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861561,
+     "home": {
+      "name": "Blackpool",
+      "shortName": "Blackpool",
+      "id": 8483
+     },
+     "away": {
+      "name": "Queens Park Rangers",
+      "shortName": "QPR",
+      "id": 10172
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861568,
+     "home": {
+      "name": "Charlton Athletic",
+      "shortName": "Charlton",
+      "id": 8451
+     },
+     "away": {
+      "name": "Rotherham United",
+      "shortName": "Rotherham",
+      "id": 8119
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861569,
+     "home": {
+      "name": "Crewe Alexandra",
+      "shortName": "Crewe",
+      "id": 9784
+     },
+     "away": {
+      "name": "Notts County",
+      "shortName": "Notts County",
+      "id": 9819
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861566,
+     "home": {
+      "name": "Fulham",
+      "shortName": "Fulham",
+      "id": 9879
+     },
+     "away": {
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "id": 10204
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861543,
+     "home": {
+      "name": "Ipswich Town",
+      "shortName": "Ipswich",
+      "id": 9902
+     },
+     "away": {
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "id": 8678
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861554,
+     "home": {
+      "name": "Leyton Orient",
+      "shortName": "Leyton Orient",
+      "id": 8351
+     },
+     "away": {
+      "name": "Chesterfield",
+      "shortName": "Chesterfield",
+      "id": 9786
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861552,
+     "home": {
+      "name": "Luton Town",
+      "shortName": "Luton",
+      "id": 8346
+     },
+     "away": {
+      "name": "Portsmouth",
+      "shortName": "Portsmouth",
+      "id": 8462
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861567,
+     "home": {
+      "name": "Milton Keynes Dons",
+      "shortName": "MK Dons",
+      "id": 8645
+     },
+     "away": {
+      "name": "Cardiff City",
+      "shortName": "Cardiff",
+      "id": 8344
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861548,
+     "home": {
+      "name": "Sheffield United",
+      "shortName": "Sheff Utd",
+      "id": 8657
+     },
+     "away": {
+      "name": "Lincoln City",
+      "shortName": "Lincoln",
+      "id": 8430
+     },
+     "status": {
+      "utcTime": "2027-01-09T15:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861544,
+     "home": {
+      "name": "Nottingham Forest",
+      "shortName": "Nottm Forest",
+      "id": 10203
+     },
+     "away": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "id": 8650
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861545,
+     "home": {
+      "name": "Wrexham",
+      "shortName": "Wrexham",
+      "id": 9841
+     },
+     "away": {
+      "name": "Watford",
+      "shortName": "Watford",
+      "id": 9817
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:15:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861551,
+     "home": {
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "id": 10252
+     },
+     "away": {
+      "name": "Bristol City",
+      "shortName": "Bristol City",
+      "id": 8427
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861546,
+     "home": {
+      "name": "Leeds United",
+      "shortName": "Leeds",
+      "id": 8463
+     },
+     "away": {
+      "name": "Crystal Palace",
+      "shortName": "Crystal Palace",
+      "id": 9826
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:45:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    },
+    {
+     "round": "3",
+     "roundName": 3,
+     "id": 6861563,
+     "home": {
+      "name": "Exeter City",
+      "shortName": "Exeter",
+      "id": 9833
+     },
+     "away": {
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "id": 8456
+     },
+     "status": {
+      "utcTime": "2027-01-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 132
+    }
+   ]
+  },
+  {
+   "primaryId": 134,
+   "id": 134,
+   "name": "Coupe de France",
+   "ccode": "FRA",
+   "matches": [
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912432,
+     "home": {
+      "name": "Clermont Foot",
+      "shortName": "Clermont Foot",
+      "id": 8311
+     },
+     "away": {
+      "name": "Le Mans",
+      "shortName": "Le Mans",
+      "id": 8682
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912434,
+     "home": {
+      "name": "Genets Anglet",
+      "shortName": "Genets Anglet",
+      "id": 2513
+     },
+     "away": {
+      "name": "Annecy FC",
+      "shortName": "Annecy FC",
+      "id": 293352
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912441,
+     "home": {
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "id": 9848
+     },
+     "away": {
+      "name": "Le Havre",
+      "shortName": "Le Havre",
+      "id": 9746
+     },
+     "status": {
+      "utcTime": "2027-01-09T14:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912430,
+     "home": {
+      "name": "Brest",
+      "shortName": "Brest",
+      "id": 8521
+     },
+     "away": {
+      "name": "Rennes",
+      "shortName": "Rennes",
+      "id": 9851
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912444,
+     "home": {
+      "name": "Lens",
+      "shortName": "Lens",
+      "id": 8588
+     },
+     "away": {
+      "name": "Auxerre",
+      "shortName": "Auxerre",
+      "id": 8583
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912436,
+     "home": {
+      "name": "Lille",
+      "shortName": "Lille",
+      "id": 8639
+     },
+     "away": {
+      "name": "Troyes",
+      "shortName": "Troyes",
+      "id": 10242
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912429,
+     "home": {
+      "name": "Racing Besançon",
+      "shortName": "Racing Besançon",
+      "id": 7785
+     },
+     "away": {
+      "name": "Saint-Étienne",
+      "shortName": "Saint-Étienne",
+      "id": 9853
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912439,
+     "home": {
+      "name": "Reims",
+      "shortName": "Reims",
+      "id": 9837
+     },
+     "away": {
+      "name": "Versailles",
+      "shortName": "Versailles",
+      "id": 191111
+     },
+     "status": {
+      "utcTime": "2027-01-09T17:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    },
+    {
+     "round": "16th Finals",
+     "roundName": 16,
+     "id": 6912433,
+     "home": {
+      "name": "Concarneau",
+      "shortName": "Concarneau",
+      "id": 47207
+     },
+     "away": {
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "id": 9847
+     },
+     "status": {
+      "utcTime": "2027-01-09T20:00:00Z",
+      "timezone": "UTC",
+      "started": false,
+      "cancelled": false,
+      "finished": false
+     },
+     "leagueId": 134
+    }
+   ]
+  }
+ ]
+}

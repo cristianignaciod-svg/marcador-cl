@@ -1,13 +1,5 @@
 {
  "dias": {
-  "2027-01-01": [
-   {
-    "local": "Leeds",
-    "visita": "Everton",
-    "tv": "Disney+ Premium",
-    "fuentes": "redgol"
-   }
-  ],
   "2027-01-02": [
    {
     "local": "Brighton & Hove Albion",
@@ -133,6 +125,98 @@
     "local": "Sporting CP",
     "visita": "Santa Clara",
     "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "local": "Chelsea",
+    "visita": "Newcastle United",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Manchester City",
+    "visita": "Tottenham Hotspur",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Villarreal",
+    "visita": "Sevilla",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Real Madrid",
+    "visita": "Getafe",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Málaga",
+    "visita": "Elche",
+    "tv": "DSports · DGO",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Racing Santander",
+    "visita": "Athletic Club",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Celta Vigo",
+    "visita": "Deportivo A Coruña",
+    "tv": "ESPN 3 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Inter",
+    "visita": "Sassuolo",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Como",
+    "visita": "Lecce",
+    "tv": "ESPN 2 · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Parma",
+    "visita": "Napoli",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Bologna",
+    "visita": "Juventus",
+    "tv": "ESPN · Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Le Mans",
+    "visita": "Lyon",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lille",
+    "visita": "Strasbourg",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Paris FC",
+    "visita": "Le Havre",
+    "tv": "Disney+ Premium",
+    "fuentes": "fotmob"
+   },
+   {
+    "local": "Lens",
+    "visita": "Paris Saint-Germain",
+    "tv": "ESPN 2 · Disney+ Premium",
     "fuentes": "fotmob"
    }
   ]
