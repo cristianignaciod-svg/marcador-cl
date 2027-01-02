@@ -23,12 +23,8 @@
       "score": 1
      },
      "status": {
-      "utcTime": "2027-01-01T20:00:00.000Z",
-      "halfs": {
-       "firstHalfStarted": "01.01.2027 21:00:59",
-       "secondHalfStarted": "01.01.2027 22:05:45"
-      },
-      "periodLength": 45,
+      "utcTime": "2027-01-01T20:00:00Z",
+      "timezone": "UTC",
       "finished": true,
       "started": true,
       "cancelled": false,
