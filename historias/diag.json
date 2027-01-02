@@ -25,7 +25,7 @@
    "401879180 STATUS_SCHEDULED 2027-01-03T16:30Z"
   ],
   "ita.1": [
-   "401875057 STATUS_IN_PROGRESS 2027-01-02T11:30Z",
+   "401875057 STATUS_SECOND_HALF 2027-01-02T11:30Z",
    "401875014 STATUS_SCHEDULED 2027-01-02T14:00Z",
    "401875042 STATUS_SCHEDULED 2027-01-02T14:00Z",
    "401875076 STATUS_SCHEDULED 2027-01-02T17:00Z",
@@ -45,7 +45,7 @@
   "conflictos": []
  },
  "tablas_web": {
-  "ita.1": "Cagliari: ESPN 17 pts/16 PJ, FotMob 18 pts/17 PJ",
+  "ita.1": "Cagliari: ESPN 17 pts/16 PJ, FotMob 17 pts/17 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
  }
 }
