@@ -315,22 +315,35 @@
      "home": {
       "name": "Cagliari",
       "shortName": "Cagliari",
-      "id": 8529
+      "id": 8529,
+      "score": 1
      },
      "away": {
       "name": "Genoa",
       "shortName": "Genoa",
-      "id": 10233
+      "id": 10233,
+      "score": 1
      },
      "status": {
       "utcTime": "2027-01-02T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.01.2027 12:30:00"
+       "firstHalfStarted": "02.01.2027 12:31:14"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 1",
+      "liveTime": {
+       "short": "38‎’‎",
+       "shortKey": "",
+       "long": "37:52",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 55
     },
