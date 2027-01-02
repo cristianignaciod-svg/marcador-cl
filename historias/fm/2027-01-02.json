@@ -316,7 +316,7 @@
       "name": "Cagliari",
       "shortName": "Cagliari",
       "id": 8529,
-      "score": 0
+      "score": 1
      },
      "away": {
       "name": "Genoa",
@@ -334,11 +334,11 @@
       "started": true,
       "cancelled": false,
       "ongoing": true,
-      "scoreStr": "0 - 1",
+      "scoreStr": "1 - 1",
       "liveTime": {
-       "short": "26‎’‎",
+       "short": "36‎’‎",
        "shortKey": "",
-       "long": "25:31",
+       "long": "35:24",
        "longKey": "",
        "maxTime": 45,
        "basePeriod": 45,
