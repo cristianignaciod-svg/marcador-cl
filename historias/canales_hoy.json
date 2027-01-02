@@ -1,12 +1,133 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "fuentes": [
-  "https://www.alairelibre.cl/futbol/partidos-de-hoy-en-tv-viernes-1-de-enero-2027/",
-  "https://tecache.cl/futbol/leeds-vs-everton-por-la-premier-league-cuando-juegan-horario-y-donde-ver-en-vivo",
-  "https://www.espn.com.co/futbol/inglaterra/nota/_/id/17689470/leeds-vs-everton-premier-league-equipo-fecha-hora-y-tv-en-vivo"
+  "https://www.futbolenvivochile.com/",
+  "https://www.latercera.com/servicios/noticia/a-que-hora-y-donde-ver-a-arsenal-vs-ipswich-town-en-tv-y-streaming/",
+  "https://www.latercera.com/servicios/noticia/donde-y-a-que-hora-ver-a-brentford-vs-crystal-palace-por-la-premier-league/",
+  "https://www.fotmob.com/",
+  "https://redgol.cl/resultados/futbol"
  ],
  "partidos": [
-  {"local": "Leeds", "visita": "Everton", "tv": "Disney+ Premium", "verificado": "2_fuentes"}
+  {
+   "local": "Brighton",
+   "visita": "Man. United",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Arsenal",
+   "visita": "Ipswich",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Brentford",
+   "visita": "Crystal Palace",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Liverpool",
+   "visita": "Coventry",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Nottingham Forest",
+   "visita": "Fulham",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Sunderland",
+   "visita": "Hull City",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Bournemouth",
+   "visita": "Aston Villa",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Rayo Vallecano",
+   "visita": "Atlético de Madrid",
+   "tv": "DSports · DGO",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Levante",
+   "visita": "Valencia",
+   "tv": "DSports · DGO",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Real Sociedad",
+   "visita": "Osasuna",
+   "tv": "ESPN 3 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Espanyol",
+   "visita": "Barcelona",
+   "tv": "ESPN · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Cagliari",
+   "visita": "Genoa",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Torino",
+   "visita": "Venezia",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Roma",
+   "visita": "Frosinone",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Monza",
+   "visita": "Milan",
+   "tv": "ESPN 2 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Brest",
+   "visita": "Marsella",
+   "tv": "ESPN 4 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Lorient",
+   "visita": "Auxerre",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Mónaco",
+   "visita": "Niza",
+   "tv": "ESPN 3 · Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Toulouse",
+   "visita": "Angers",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  },
+  {
+   "local": "Troyes",
+   "visita": "Rennes",
+   "tv": "Disney+ Premium",
+   "verificado": "2_fuentes"
+  }
  ],
  "conflictos": []
 }
