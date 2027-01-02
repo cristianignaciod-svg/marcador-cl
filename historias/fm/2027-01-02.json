@@ -13,22 +13,35 @@
      "home": {
       "name": "Rayo Vallecano",
       "shortName": "Rayo Vallecano",
-      "id": 8370
+      "id": 8370,
+      "score": 0
      },
      "away": {
       "name": "Atlético Madrid",
       "shortName": "Atlético Madrid",
-      "id": 9906
+      "id": 9906,
+      "score": 1
      },
      "status": {
       "utcTime": "2027-01-02T13:00:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.01.2027 14:00:00"
+       "firstHalfStarted": "02.01.2027 14:00:20"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "0 - 1",
+      "liveTime": {
+       "short": "26‎’‎",
+       "shortKey": "",
+       "long": "25:32",
+       "longKey": "",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 87
     },
@@ -125,22 +138,35 @@
      "home": {
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
-      "id": 10204
+      "id": 10204,
+      "score": 1
      },
      "away": {
       "name": "Manchester United",
       "shortName": "Man United",
-      "id": 10260
+      "id": 10260,
+      "score": 0
      },
      "status": {
       "utcTime": "2027-01-02T12:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.01.2027 13:30:00"
+       "firstHalfStarted": "02.01.2027 13:30:16"
       },
       "periodLength": 45,
-      "started": false,
+      "finished": false,
+      "started": true,
       "cancelled": false,
-      "finished": false
+      "ongoing": true,
+      "scoreStr": "1 - 0",
+      "liveTime": {
+       "short": "HT",
+       "shortKey": "halftime_short",
+       "long": "Half-Time",
+       "longKey": "pause_match",
+       "maxTime": 45,
+       "basePeriod": 45,
+       "addedTime": 0
+      }
      },
      "leagueId": 47
     },
@@ -316,7 +342,7 @@
       "name": "Cagliari",
       "shortName": "Cagliari",
       "id": 8529,
-      "score": 1
+      "score": 2
      },
      "away": {
       "name": "Genoa",
@@ -327,22 +353,20 @@
      "status": {
       "utcTime": "2027-01-02T11:30:00.000Z",
       "halfs": {
-       "firstHalfStarted": "02.01.2027 12:31:14"
+       "firstHalfStarted": "02.01.2027 12:31:14",
+       "secondHalfStarted": "02.01.2027 13:35:04"
       },
       "periodLength": 45,
-      "finished": false,
+      "finished": true,
       "started": true,
       "cancelled": false,
-      "ongoing": true,
-      "scoreStr": "1 - 1",
-      "liveTime": {
-       "short": "36‎’‎",
-       "shortKey": "",
-       "long": "35:24",
-       "longKey": "",
-       "maxTime": 45,
-       "basePeriod": 45,
-       "addedTime": 0
+      "awarded": false,
+      "scoreStr": "2 - 1",
+      "reason": {
+       "short": "FT",
+       "shortKey": "fulltime_short",
+       "long": "Full-Time",
+       "longKey": "finished"
       }
      },
      "leagueId": 55

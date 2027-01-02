@@ -874,7 +874,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Atlético: ESPN 38 pts/18 PJ, FotMob 41 pts/19 PJ"
   },
   "eng.1": {
    "nombre": "Premier League",
@@ -1209,7 +1210,8 @@
    "fuentes": [
     "ESPN",
     "FotMob"
-   ]
+   ],
+   "pendiente": "Brighton: ESPN 34 pts/18 PJ, FotMob 37 pts/19 PJ"
   },
   "ger.1": {
    "nombre": "Bundesliga",
@@ -4164,7 +4166,7 @@
     "ESPN",
     "FotMob"
    ],
-   "pendiente": "Cagliari: ESPN 17 pts/16 PJ, FotMob 18 pts/17 PJ"
+   "pendiente": "Cagliari: ESPN 17 pts/16 PJ, FotMob 20 pts/17 PJ"
   }
  },
  "orden": [
