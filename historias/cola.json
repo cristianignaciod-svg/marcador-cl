@@ -1,19 +1,6 @@
 [
  {
   "tipo": "historia",
-  "clave": "agenda:2026-12-03",
-  "creado": "2026-12-03T09:21:36-03:00",
-  "archivos": [
-   "historias/img/2026-12-03/agenda-2026-12-03-1.png"
-  ],
-  "titulo": "Hoy se juega (8 partidos)",
-  "liga": "agenda",
-  "enviado": true,
-  "ig_id": "18142130452630480",
-  "publicado": "2026-12-03T12:22:26+00:00"
- },
- {
-  "tipo": "historia",
   "clave": "esp.copa_del_rey:401936409",
   "creado": "2026-12-03T17:00:05-03:00",
   "archivos": [
@@ -5088,5 +5075,18 @@
   "enviado": true,
   "ig_id": "18120532388146949",
   "publicado": "2027-01-01T22:47:36+00:00"
+ },
+ {
+  "tipo": "historia",
+  "clave": "agenda:2027-01-02",
+  "creado": "2027-01-02T09:25:42-03:00",
+  "archivos": [
+   "historias/img/2027-01-02/agenda-2027-01-02-1.png",
+   "historias/img/2027-01-02/agenda-2027-01-02-2.png",
+   "historias/img/2027-01-02/agenda-2027-01-02-3.png"
+  ],
+  "titulo": "Hoy se juega (21 partidos)",
+  "liga": "agenda",
+  "enviado": false
  }
 ]

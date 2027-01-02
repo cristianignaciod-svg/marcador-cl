@@ -44,6 +44,14 @@
   "fotmob": 15,
   "conflictos": []
  },
+ "agenda": {
+  "corregidos": [],
+  "canales_sin_partido": [
+   "Mónaco-Niza",
+   "Troyes-Rennes",
+   "Sporting CP-Santa Clara"
+  ]
+ },
  "tablas_web": {
   "ita.1": "Cagliari: ESPN 17 pts/16 PJ, FotMob 18 pts/17 PJ",
   "fra.1": "Marseille: ESPN 27 pts/14 PJ, FotMob 26 pts/14 PJ"
